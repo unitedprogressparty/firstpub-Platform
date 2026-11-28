@@ -77,6 +77,16 @@ const config = {
             position: 'left',
           },
           {
+            to: '/docs/Departments',
+            label: 'Departments',
+            position: 'left',
+          },
+          {
+            href: 'https://unitedprogressparty.github.io/firstpub-Platform/explorer/',
+            label: 'Damage Explorer',
+            position: 'left',
+          },
+          {
             href: partyHome,
             label: 'Party home',
             position: 'right',

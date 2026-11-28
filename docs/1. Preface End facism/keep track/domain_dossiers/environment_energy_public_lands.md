@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Environment, Energy & Public Lands
 
-**Total Documented Canonical Events:** 744  
+**Total Documented Canonical Events:** 750  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 
@@ -68,13 +68,6 @@ This dossier provides a comprehensive operational audit of all executive actions
 - **Reversal Action Strategy:**
   * **Tier 1:** Undo President Trump Orders Expansion of Timber Production: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [2025-03-19] Federal Challenge: Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152
-- **Subcategory:** Environmental Deregulation & Climate Rollbacks
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)' in D.S.C.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
 ### [2025-03-20] Climate Deregulation: President Trump Orders Expansion of Domestic Mineral Production
 - **Subcategory:** Environmental Deregulation & Climate Rollbacks
 - **Severity Level:** 4/5 | **Corroborating Trackers:** 2
@@ -116,6 +109,13 @@ This dossier provides a comprehensive operational audit of all executive actions
 - **Summary:** White House - President Trump issued an executive order directing relevant agencies to fund development of and fast-track permitting for data centers.
 - **Reversal Action Strategy:**
   * **Tier 1:** Undo President Trump Orders Expedited Permitting for Data Centers: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+
+### [2025-07-30] Climate Deregulation: BOEM Rescinds All Designated Wind Energy Areas on the Outer Continental Shelf
+- **Subcategory:** Environmental Deregulation & Climate Rollbacks
+- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
+- **Summary:** DOI - DOI's Bureau of Ocean Energy Management rescinded its previous designation of over 3.5 million acres of the outer continental shelf for wind energy leasing.
+- **Reversal Action Strategy:**
+  * **Tier 2:** Undo BOEM Rescinds All Designated Wind Energy Areas on the Outer Continental Shelf: Initiate expedited notice-and-comment rulemaking at DOI under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
 ---
 

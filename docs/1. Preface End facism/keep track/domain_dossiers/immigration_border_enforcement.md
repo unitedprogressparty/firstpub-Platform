@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Immigration & Border Enforcement
 
-**Total Documented Canonical Events:** 1,785  
+**Total Documented Canonical Events:** 1,802  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 

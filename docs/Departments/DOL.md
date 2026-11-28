@@ -50,9 +50,9 @@ title: "Department of Labor (DOL)"
 - **Labor & Worker Rights:** 14 events
 - **Corporate Accountability & Financial Regulation:** 8 events
 - **Civil Service & Government Restructuring:** 6 events
-- **Economy & Fiscal Policy:** 2 events
-- **Justice, Civil Rights & Rule of Law:** 2 events
+- **Economy & Fiscal Policy:** 3 events
 - **Executive Action & General Governance:** 1 events
+- **Justice, Civil Rights & Rule of Law:** 1 events
 
 ---
 
@@ -141,14 +141,14 @@ Meta is listed as a sponsor of the Trump White House's April 2025 Easter egg rol
 ### [2026-01-06] Democracy Forward [LEGAL]: Defending Protections for Minimum Wage Restaurant Workers
 - **Sub-Agency / Unit:** Wage and Hour Division (WHD)
 - **Named Leadership:** Lori Chavez-DeRemer (Labor Secretary)
-- **Attributed Sources (32):** American Oversight, Democracy Forward
+- **Attributed Sources (43):** American Oversight, Democracy Forward
 - **Summary:** Defending Protections for Minimum Wage Restaurant Workers
 - **Reversal Mechanism (Tier 2):** Rescind and Reverse: Democracy Forward [LEGAL]: Defending Protections for Minimum Wage Restaurant Wor: Issue immediate revocation directive targeting Democracy Forward [LEGAL]: Defending Protections for Minimum Wage Restaurant Workers. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [2025-02-05] Federal Challenge: AFL-CIO v. Department of Labor (D.D.C.)1:25-cv-00339
 - **Sub-Agency / Unit:** DOL Main
 - **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Lori Chavez-DeRemer (Labor Secretary)
-- **Attributed Sources (6):** Democracy Forward, DOGE Official Portal, Just Security Litigation Tracker
+- **Attributed Sources (9):** Democracy Forward, DOGE Official Portal, Just Security Litigation Tracker
 - **Summary:** Litigation challenging 'Disclosure of Personal and Financial Records to DOGE' in D.D.C.. Status: Temporary Block of Government Action Denied.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in AFL-CIO v. Department of Labor (D.D.C.)1:25-cv-00339: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Disclosure of Personal and Financial Records to DOGE', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
@@ -229,7 +229,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-06-18 | As You Sow v. Department of Labor (D.D.C.)1:26-cv-02158 | D.D.C. | Case Pending |
+| 2026-06-18 | As You Sow v. Department of Labor (D.D.C.)1:26-cv-02158 | D.D.C. | Decision Pending |
 | 2026-06-10 | American Federation of Labor and Congress of Industrial Organizations v. So | D.D.C. | Temporary Block of Government Action Denied |
 | 2025-11-25 | United Farm Workers v. United States Department of Labor (E.D. Cal.)1:25-cv | E.D. Cal. | Government Action Blocked |
 | 2025-11-21 | United Farm Workers v. United States Department of Labor (E.D. Cal.)1:25-at | E.D. Cal. | Temporary Block of Government Action Denied |

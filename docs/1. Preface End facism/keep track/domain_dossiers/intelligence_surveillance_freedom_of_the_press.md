@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 
-**Total Documented Canonical Events:** 214  
+**Total Documented Canonical Events:** 221  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 

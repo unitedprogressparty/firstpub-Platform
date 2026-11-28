@@ -14,8 +14,8 @@ title: "Department of Commerce (DOC)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **59** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **328** | DOGE Official Portal receipts |
+| **Documented Canonical Events** | **56** | Cross-deduplicated tracker records |
+| **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Regulatory & Enforcement Rollbacks** | **9 itemized actions** | Sabin / Public Citizen / KFF |
 | **Linked Federal Lawsuits** | **10 dockets** | Just Security / Democracy Forward / CourtListener |
@@ -26,13 +26,16 @@ title: "Department of Commerce (DOC)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Howard Lutnick (Commerce Secretary)** | 59 |
-| **Donald Trump (President)** | 33 |
-| **Elon Musk (DOGE)** | 8 |
-| **JD Vance (Vice President)** | 1 |
+| **Howard Lutnick (Commerce Secretary)** | 55 |
+| **Donald Trump (President)** | 35 |
+| **Elon Musk (DOGE)** | 3 |
+| **JD Vance (Vice President)** | 2 |
 | **Pam Bondi (Attorney General)** | 1 |
 | **Robert F. Kennedy Jr. (HHS Secretary)** | 1 |
 | **Pete Hegseth (Defense Secretary)** | 1 |
+| **Scott Bessent (Treasury Secretary)** | 1 |
+| **Stephen Miller (White House Deputy Chief of Staff)** | 1 |
+| **Todd Blanche (Deputy Attorney General)** | 1 |
 
 ---
 
@@ -40,22 +43,22 @@ title: "Department of Commerce (DOC)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| NOAA & National Weather Service | 28 |
+| NOAA & National Weather Service | 29 |
 | Department of Commerce / NOAA / Census | 13 |
-| Commerce Main | 6 |
 | International Trade Administration & BIS | 6 |
+| NIST & CHIPS Program Office | 4 |
 | U.S. Census Bureau & BEA | 3 |
-| NIST & CHIPS Program Office | 3 |
+| Commerce Main | 1 |
 
 ### Policy Domains Impacted by This Department
 
 - **Environment, Energy & Public Lands:** 16 events
-- **Corporate Accountability & Financial Regulation:** 14 events
-- **Civil Service & Government Restructuring:** 9 events
+- **Corporate Accountability & Financial Regulation:** 15 events
 - **Executive Action & General Governance:** 6 events
 - **Healthcare, Reproductive Rights & Public Health:** 5 events
+- **Civil Service & Government Restructuring:** 4 events
 - **Economy & Fiscal Policy:** 3 events
-- **National Security, Defense & Foreign Policy:** 2 events
+- **National Security, Defense & Foreign Policy:** 3 events
 - **Immigration & Border Enforcement:** 1 events
 
 ---
@@ -85,47 +88,12 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** White House - President Trump issued an executive order directing the Department of Commerce to take several steps to deregulate the commercial fishing industry and increase fishing output in US-controlled waters.
 - **Reversal Mechanism (Tier 1):** Undo President Trump Seeks to Deregulate the Commercial Fishing Industry: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [2025-02-12] DOGE Cancelled Contract: Department of Commerce (OCEAN ASSOCIATES INC) - \$3,204,694.00
-- **Sub-Agency / Unit:** Commerce Main
-- **Named Leadership:** Elon Musk (DOGE); Howard Lutnick (Commerce Secretary)
-- **Attributed Sources (131):** DOGE Official Portal
-- **Summary:** DOGE contract termination for Department of Commerce. Vendor: OCEAN ASSOCIATES INC. PIID: 1305M324F0343. Ceiling Value: \$3,204,694.00. Status: BLANK REASON FOR MODIFICATION IN FPDS. Description: VIDEO AND DIGITAL MEDIA COMMUNICATIONS SUPPORT: VIDEO PRODUCTION, & PODCASTS PRODUCTION
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Cancelled Contract: Department of Commerce (OCEAN ASSOCIATES INC) - \$3,204,: Issue immediate revocation directive targeting DOGE Cancelled Contract: Department of Commerce (OCEAN ASSOCIATES INC) - \$3,204,694.00. Restore regulatory baselines and civil service protections in effect prior to action.
-
-### [2025-02-11] DOGE Cancelled Contract: Department of Commerce (URBAN ALLIANCE FOUNDATION INC) - \$3,825,140.00
-- **Sub-Agency / Unit:** Commerce Main
-- **Named Leadership:** Elon Musk (DOGE); Howard Lutnick (Commerce Secretary)
-- **Attributed Sources (113):** DOGE Official Portal
-- **Summary:** DOGE contract termination for Department of Commerce. Vendor: URBAN ALLIANCE FOUNDATION INC. PIID: 1333BJ21P00220003. Ceiling Value: \$3,825,140.00. Status: TERMINATE FOR CONVENIENCE (COMPLETE OR PARTIAL). Description: YOUTH WORK EXPERIENCE - YOUTH JOB PARTNERSHIP
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Cancelled Contract: Department of Commerce (URBAN ALLIANCE FOUNDATION INC) : Issue immediate revocation directive targeting DOGE Cancelled Contract: Department of Commerce (URBAN ALLIANCE FOUNDATION INC) - \$3,825,140.00. Restore regulatory baselines and civil service protections in effect prior to action.
-
 ### [2025-08-01] [IN_PROGRESS] Dept. of Commerce: "downsize" the Office of Oceanic and Atmospheric Research, which focuses too much on "climate alarmism".
 - **Sub-Agency / Unit:** NOAA & National Weather Service
 - **Named Leadership:** Howard Lutnick (Commerce Secretary)
 - **Attributed Sources (45):** Project 2025 Observer
 - **Summary:** Project 2025 Mandate Implementation (IN_PROGRESS). Agency: Dept. of Commerce. Page: 676. Notes: The administration has begun laying off OAR staff, proposed budget would abolish the OAR office ..
 - **Reversal Mechanism (Tier 2):** Rescind and Reverse: [IN_PROGRESS] Dept. of Commerce: "downsize" the Office of Oceanic and Atmospheri: Issue immediate revocation directive targeting [IN_PROGRESS] Dept. of Commerce: "downsize" the Office of Oceanic and Atmospheric Research, which focuses too much on "climate alarmism".. Restore regulatory baselines and civil service protections in effect prior to action.
-
-### [2025-01-23] DOGE Cancelled Contract: Department of Commerce (ELEVATE USA INC) - \$205,525.00
-- **Sub-Agency / Unit:** Commerce Main
-- **Named Leadership:** Elon Musk (DOGE); Howard Lutnick (Commerce Secretary)
-- **Attributed Sources (35):** DOGE Official Portal
-- **Summary:** DOGE contract termination for Department of Commerce. Vendor: ELEVATE USA INC. PIID: 1305M222FNCNA0020. Ceiling Value: \$205,525.00. Status: TERMINATE FOR CONVENIENCE (COMPLETE OR PARTIAL). Description: EEO & DIVERSITY TRAINING
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Cancelled Contract: Department of Commerce (ELEVATE USA INC) - \$205,525.00: Issue immediate revocation directive targeting DOGE Cancelled Contract: Department of Commerce (ELEVATE USA INC) - \$205,525.00. Restore regulatory baselines and civil service protections in effect prior to action.
-
-### [2025-02-04] DOGE Cancelled Contract: Department of Commerce (THE CONFERENCE BOARD, INC.) - \$111,000.00
-- **Sub-Agency / Unit:** Commerce Main
-- **Named Leadership:** Elon Musk (DOGE); Howard Lutnick (Commerce Secretary)
-- **Attributed Sources (32):** DOGE Official Portal
-- **Summary:** DOGE contract termination for Department of Commerce. Vendor: THE CONFERENCE BOARD, INC.. PIID: 1333BJ24P00270002. Ceiling Value: \$111,000.00. Status: EXERCISE AN OPTION. Description: CONFERENCE BOARD/ENGAGEMENT INSTITUTE MEMBERSHIP
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Cancelled Contract: Department of Commerce (THE CONFERENCE BOARD, INC.) - \$: Issue immediate revocation directive targeting DOGE Cancelled Contract: Department of Commerce (THE CONFERENCE BOARD, INC.) - \$111,000.00. Restore regulatory baselines and civil service protections in effect prior to action.
-
-### [2025-01-24] DOGE Cancelled Contract: Department of Commerce (THE AVARNA GROUP LLC) - \$106,250.00
-- **Sub-Agency / Unit:** Commerce Main
-- **Named Leadership:** Elon Musk (DOGE); Howard Lutnick (Commerce Secretary)
-- **Attributed Sources (17):** DOGE Official Portal
-- **Summary:** DOGE contract termination for Department of Commerce. Vendor: THE AVARNA GROUP LLC. PIID: 1305M323PNRMN0583. Ceiling Value: \$106,250.00. Status: TERMINATE FOR CONVENIENCE (COMPLETE OR PARTIAL). Description: NON-PERSONAL SERVICES FOR JEDI TRAINING
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Cancelled Contract: Department of Commerce (THE AVARNA GROUP LLC) - \$106,25: Issue immediate revocation directive targeting DOGE Cancelled Contract: Department of Commerce (THE AVARNA GROUP LLC) - \$106,250.00. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [2026-01-21] TAT #2342: Trump administration has made deep-sea mining permits in international waters easier to obtain. The National Oceanic and...
 - **Sub-Agency / Unit:** NOAA & National Weather Service
@@ -190,6 +158,41 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** At least two large law firms that struck deals with President Trump to avoid punitive executive orders have committed to doing free legal work for the Commerce Department
 - **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #1037: At least two large law firms that struck deals with President Trump t: Issue immediate revocation directive targeting TAT #1037: At least two large law firms that struck deals with President Trump to avoid punitive executive orders have committed to.... Restore regulatory baselines and civil service protections in effect prior to action.
 
+### [2025-08-15] TAT #1005: U.S. President Donald Trump's administration is eyeing Chips Act funds for Intel in exchange for a stake in the chipmake...
+- **Sub-Agency / Unit:** NIST & CHIPS Program Office
+- **Named Leadership:** Donald Trump (President); Howard Lutnick (Commerce Secretary)
+- **Attributed Sources (3):** Democracy Forward, Trump Action Tracker (Pagel)
+- **Summary:** U.S. President Donald Trump's administration is eyeing Chips Act funds for Intel in exchange for a stake in the chipmaker
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #1005: U.S. President Donald Trump's administration is eyeing Chips Act fund: Issue immediate revocation directive targeting TAT #1005: U.S. President Donald Trump's administration is eyeing Chips Act funds for Intel in exchange for a stake in the chipmake.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [2025-08-12] Climate Deregulation: DOC, DOE, DOT, and State Department Reject International Maritime Organization’s Net-Zero Framework
+- **Sub-Agency / Unit:** NOAA & National Weather Service
+- **Named Leadership:** Howard Lutnick (Commerce Secretary)
+- **Attributed Sources (3):** Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
+- **Summary:** DOC, DOE, DOT - In advance of the International Maritime Organization (IMO) annual meeting under the London Protocol, DOC, DOE, DOT, and the State Department jointly announced that the U.S. will not accept the IMO’s adoption of its Net-Zero Framework, approved in April, 2025.
+- **Reversal Mechanism (Tier 2):** Undo DOC, DOE, DOT, and State Department Reject International Maritime Organization’s Net-Zero Framework: Initiate expedited notice-and-comment rulemaking at DOC under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+
+### [2025-08-08] TAT #955: Trump administration threatens to take Harvard's patents in new escalation - "Commerce Secretary Howard Lutnick is launc...
+- **Sub-Agency / Unit:** Department of Commerce / NOAA / Census
+- **Named Leadership:** Donald Trump (President); Howard Lutnick (Commerce Secretary)
+- **Attributed Sources (3):** American Oversight, Trump Action Tracker (Pagel)
+- **Summary:** Trump administration threatens to take Harvard's patents in new escalation - "Commerce Secretary Howard Lutnick is launching an "immediate comprehensive review" of whether Harvard has complied with federal laws around patents"
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #955: Trump administration threatens to take Harvard's patents in new escala: Issue immediate revocation directive targeting TAT #955: Trump administration threatens to take Harvard's patents in new escalation - "Commerce Secretary Howard Lutnick is launc.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [2025-05-14] TAT #409: While the Trump administration strengthens ties to El Salvador and its dictator Nayib Bukele, U.S. Commerce Secretary Ho...
+- **Sub-Agency / Unit:** Department of Commerce / NOAA / Census
+- **Named Leadership:** Donald Trump (President); Howard Lutnick (Commerce Secretary)
+- **Attributed Sources (3):** ACLU, Trump Action Tracker (Pagel)
+- **Summary:** While the Trump administration strengthens ties to El Salvador and its dictator Nayib Bukele, U.S. Commerce Secretary Howard Lutnick and his family have extensive business ties to El Salvador cryptocurrency firm Tether.
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #409: While the Trump administration strengthens ties to El Salvador and its: Issue immediate revocation directive targeting TAT #409: While the Trump administration strengthens ties to El Salvador and its dictator Nayib Bukele, U.S. Commerce Secretary Ho.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [2025-03-04] [COMPLETED] Dept. of Commerce: Abolish non-statutory standing committees within the Census Bureau, including the Census Scientific Advisory Committee.
+- **Sub-Agency / Unit:** U.S. Census Bureau & BEA
+- **Named Leadership:** Howard Lutnick (Commerce Secretary)
+- **Attributed Sources (3):** Project 2025 Observer
+- **Summary:** Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Commerce. Page: 682. Notes: .
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: [COMPLETED] Dept. of Commerce: Abolish non-statutory standing committees within : Issue immediate revocation directive targeting [COMPLETED] Dept. of Commerce: Abolish non-statutory standing committees within the Census Bureau, including the Census Scientific Advisory Committee.. Restore regulatory baselines and civil service protections in effect prior to action.
+
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
@@ -208,23 +211,6 @@ The entries below represent the most widely corroborated actions recorded for th
 | DOC | Agency Announcement | — | — | DOC Announces Second Deal with Japan to Fund Fossil Fuel ... |
 | DOC | Agency Announcement | — | — | DOC Announces Deal with Japan to Fund Fossil Fuel Develop... |
 
-### DOGE Contract & Lease Terminations (328 Recorded)
-
-| Date | Vendor / Lessor | Action | Reported Ceiling / Value |
-| :--- | :--- | :--- | :---: |
-| 2025-02-11 | PALLADIUM INTERNATIONAL LLC | contract_cancellation | \$249,999,999 |
-| 2025-02-11 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$249,547,177 |
-| 2025-02-11 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$157,795,259 |
-| 2025-02-11 | THE CADMUS GROUP LLC | contract_cancellation | \$149,992,012 |
-| 2025-02-12 | TETRA TECH ES, INC. | contract_cancellation | \$144,785,130 |
-| 2025-02-12 | DAI GLOBAL LLC | contract_cancellation | \$115,874,054 |
-| 2025-02-11 | DALBERG CONSULTING US LLC | contract_cancellation | \$99,127,143 |
-| 2025-01-24 | DELOITTE CONSULTING LLP | contract_cancellation | \$99,078,584 |
-| 2025-02-12 | TETRA TECH, INC. | contract_cancellation | \$95,490,240 |
-| 2025-02-11 | PM CONSULTING GROUP LLC | contract_cancellation | \$95,000,000 |
-| 2025-02-11 | JEFFERSON CONSULTING GROUP LLC | contract_cancellation | \$94,648,999 |
-| 2025-02-12 | DAI GLOBAL LLC | contract_cancellation | \$93,300,000 |
-
 ---
 
 ## 6. Federal Litigation Dockets (10 Cases)
@@ -233,16 +219,16 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-07-07 | Center for Biological Diversity v. National Oceanic and Atmospheric Adminis | D. Md. | Case Pending |
+| 2026-07-07 | Center for Biological Diversity v. National Oceanic and Atmospheric Adminis | D. Md. | Decision Pending |
 | 2026-06-23 | Legion LegalTech, Corp. v. United States of America (D.D.C.)1:26-cv-02225 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
 | 2026-03-16 | University Corporation for Atmospheric Research v. National Science Foundat | D. Colo. | Government Action Temporarily Blocked |
 | 2026-02-03 | Confederated Tribes of the Colville Reservation v. National Oceanic and Atm | E.D. Wash. | Temporary Block of Government Action Denied; Appeal Pending |
-| 2026-01-27 | Public Citizen v. U.S. Department of Health & Human Services et al (D.D.C.) | D.D.C. | Case Pending |
-| 2025-10-07 | National Digital Inclusion Alliance v. Trump (D.D.C.)1:25-cv-03606 | D.D.C. | Case Pending |
-| 2025-09-22 | Freeman v. U.S. Census Bureau (S.D.N.Y.)1:25-cv-07834 | S.D.N.Y. | Case Pending |
-| 2025-09-02 | National Weather Service Employees Organization v. Trump (D.D.C.)1:25-cv-02 | D.D.C. | Case Pending |
+| 2026-01-27 | Public Citizen v. U.S. Department of Health & Human Services et al (D.D.C.) | D.D.C. | Decision Pending |
+| 2025-10-07 | National Digital Inclusion Alliance v. Trump (D.D.C.)1:25-cv-03606 | D.D.C. | Decision Pending |
+| 2025-09-22 | Freeman v. U.S. Census Bureau (S.D.N.Y.)1:25-cv-07834 | S.D.N.Y. | Decision Pending |
+| 2025-09-02 | National Weather Service Employees Organization v. Trump (D.D.C.)1:25-cv-02 | D.D.C. | Decision Pending |
 | 2025-08-08 | State of Washington v. United States Department of Commerce (W.D. Wash.)2:2 | W.D. Wash. | Case Closed |
-| 2025-06-30 | Goodman v. Lutnick (D. Md.)8:25-cv-02097 | D. Md. | Case Pending |
+| 2025-06-30 | Goodman v. Lutnick (D. Md.)8:25-cv-02097 | D. Md. | Decision Pending |
 
 ---
 
@@ -251,7 +237,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 1 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 47 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 44 | Emergency Interim Final Rules and formal CFR re-codification |
 | **Tier 3: Judicial Confessions & Consent Decrees** | 10 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 1 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |

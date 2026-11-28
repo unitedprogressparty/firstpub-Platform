@@ -14,8 +14,8 @@ title: "Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **246** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **322** | DOGE Official Portal receipts |
+| **Documented Canonical Events** | **241** | Cross-deduplicated tracker records |
+| **DOGE Terminated Contracts / Leases** | **6** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Dropped Corporate Penalties / Fines** | **\$356,500,000** | Public Citizen Corporate Enforcement Tracker |
 | **Linked Federal Lawsuits** | **18 dockets** | Just Security / Democracy Forward / CourtListener |
@@ -27,13 +27,13 @@ title: "Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)"
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
 | **Donald Trump (President)** | 204 |
-| **Russell Vought (Acting CFPB Director)** | 82 |
+| **Russell Vought (Acting CFPB Director)** | 79 |
 | **Paul Atkins (SEC Chair)** | 77 |
-| **Andrew Ferguson (FTC Chair)** | 45 |
+| **Andrew Ferguson (FTC Chair)** | 43 |
 | **Federal Reserve / Banking Leadership** | 40 |
 | **Scott Bessent (Treasury Secretary)** | 21 |
-| **Elon Musk (DOGE)** | 18 |
 | **Russell Vought (OMB Director)** | 15 |
+| **Elon Musk (DOGE)** | 13 |
 | **JD Vance (Vice President)** | 5 |
 | **Pam Bondi (Attorney General)** | 5 |
 
@@ -46,23 +46,23 @@ title: "Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)"
 | Securities and Exchange Commission | 54 |
 | Consumer Financial Protection Bureau | 50 |
 | Federal Reserve / Banking Regulators | 39 |
-| CFPB | 32 |
 | Federal Trade Commission / CFTC | 31 |
+| CFPB | 29 |
 | SEC | 25 |
 | FTC | 9 |
-| Commodity Futures Trading Commission (CFTC) | 5 |
+| Commodity Futures Trading Commission (CFTC) | 3 |
 | Federal Reserve System | 1 |
 
 ### Policy Domains Impacted by This Department
 
-- **Corporate Accountability & Financial Regulation:** 160 events
-- **Economy & Fiscal Policy:** 31 events
-- **Civil Service & Government Restructuring:** 19 events
+- **Corporate Accountability & Financial Regulation:** 161 events
+- **Economy & Fiscal Policy:** 34 events
+- **Civil Service & Government Restructuring:** 15 events
 - **Environment, Energy & Public Lands:** 11 events
-- **Justice, Civil Rights & Rule of Law:** 9 events
-- **Healthcare, Reproductive Rights & Public Health:** 6 events
-- **Democracy, Elections & Ethics:** 3 events
-- **National Security, Defense & Foreign Policy:** 3 events
+- **Justice, Civil Rights & Rule of Law:** 7 events
+- **Healthcare, Reproductive Rights & Public Health:** 4 events
+- **Immigration & Border Enforcement:** 2 events
+- **National Security, Defense & Foreign Policy:** 2 events
 
 ---
 
@@ -232,22 +232,16 @@ Cook.
 | CFPB | Corporate Enforcement Rollback (Civil case dismissed) | — | — | Alleged poor communication around introduction of high-in... |
 | CFPB | Corporate Enforcement Rollback (Prior penalty or consequences canceled) | — | — | Wrongly charging fees and inaccurately reporting homeowne... |
 
-### DOGE Contract & Lease Terminations (322 Recorded)
+### DOGE Contract & Lease Terminations (6 Recorded)
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-02-05 | DELOITTE CONSULTING LLP | contract_cancellation | \$222,821,284 |
-| 2025-02-10 | WESTAT, INC. | contract_cancellation | \$105,979,407 |
-| 2025-02-10 | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$98,525,000 |
-| 2025-02-10 | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$87,901,218 |
-| 2025-02-10 | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$76,241,771 |
-| 2025-02-10 | WESTAT, INC. | contract_cancellation | \$67,589,195 |
-| 2025-01-27 | ECODIT LLC | contract_cancellation | \$56,575,516 |
-| 2025-01-28 | SOCHA, LLC | contract_cancellation | \$51,561,586 |
-| 2025-01-28 | JEFFERSON CONSULTING GROUP LLC | contract_cancellation | \$40,730,465 |
-| 2025-02-10 | APPLIED ENTERPRISE MANAGEMENT CORPORATION | contract_cancellation | \$39,369,398 |
-| 2025-01-27 | TETRA TECH, INC. | contract_cancellation | \$39,338,939 |
-| 2025-01-27 | TETRA TECH, INC. | contract_cancellation | \$37,997,981 |
+| 2025-02-14 | Federal Contractor | lease_termination | \$11,466,505 |
+| 2025-02-14 | Federal Contractor | lease_termination | \$223,483 |
+| 2025-02-14 | Federal Contractor | lease_termination | \$128,233 |
+| 2025-02-14 | Federal Contractor | lease_termination | \$85,087 |
+| 2025-02-14 | Federal Contractor | lease_termination | \$39,208 |
+| 2025-02-14 | Federal Contractor | lease_termination | \$19,938 |
 
 ---
 
@@ -257,16 +251,16 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-05-27 | National Fair Housing Alliance v. Consumer Financial Protection Bureau (D.D | D.D.C. | Case Pending |
+| 2026-05-27 | National Fair Housing Alliance v. Consumer Financial Protection Bureau (D.D | D.D.C. | Decision Pending |
 | 2025-12-22 | State of New York v. Vought (D. Or.)6:25-cv-02384 | D. Or. | Government Action Blocked |
 | 2025-12-05 | Rise Economy v. Vought (N.D. Cal)5:25-cv-10481 | N.D. Cal | Case Closed in Favor of Plaintiff(s) |
 | 2025-07-23 | Rise Economy v. Vought (D.D.C.)1:25-cv-02374 | D.D.C. | Case Closed |
-| 2025-06-05 | Citizens For Responsibility And Ethics In Washington v. Consumer Financial | D.D.C. | Case Pending |
+| 2025-06-05 | Citizens For Responsibility And Ethics In Washington v. Consumer Financial | D.D.C. | Decision Pending |
 | 2025-02-12 | Mayor and City Council of Baltimore et al. v. CFPB (D. Md.)1:25-cv-00458 | D. Md. | Case Closed |
 | 2025-02-09 | National Treasury Employees Union v. Russell Vought (D.D.C.)1:25-cv-00381 | D.D.C. | Government Action Temporarily Blocked; Appellate Court Affirmed B |
 | 2025-02-09 | National Treasury Employees Union v. Russell Vought (D.D.C.)1:25-cv-00380 | D.D.C. | Case Closed |
 | 2025 | United States / CFPB v. 1st Alliance Lending | Federal District Court | Dismissed / Intervention by Trump Admin (Trump CFPB moved to dism |
-| 2026-03-19 | Interfaith Center on Corporate Responsibility v. SEC (D.D.C.)1:26-cv-00957 | D.D.C. | Case Pending |
+| 2026-03-19 | Interfaith Center on Corporate Responsibility v. SEC (D.D.C.)1:26-cv-00957 | D.D.C. | Decision Pending |
 | 2026-02-18 | World Professional Association for Transgender Health v. Federal Trade Comm | D.D.C | Government Action Temporarily Blocked in Part; Temporary Block De |
 | 2026-02-17 | American Academy of Pediatrics v. Federal Trade Commission (D.D.C.)1:26-cv- | D.D.C. | Case Closed |
 | 2026-02-17 | Endocrine Society v. Federal Trade Commission (D.D.C) 1:26-cv-00512 | D.D.C | Government Action Temporarily Blocked in Part; Temporary Block De |
@@ -283,7 +277,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 3 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 115 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 110 | Emergency Interim Final Rules and formal CFR re-codification |
 | **Tier 3: Judicial Confessions & Consent Decrees** | 17 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 111 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |

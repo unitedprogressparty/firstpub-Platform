@@ -1,6 +1,6 @@
 # Policy Domain Dossier: National Security, Defense & Foreign Policy
 
-**Total Documented Canonical Events:** 916  
+**Total Documented Canonical Events:** 928  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 

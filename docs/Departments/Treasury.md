@@ -14,7 +14,7 @@ title: "Department of the Treasury"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **107** | Cross-deduplicated tracker records |
+| **Documented Canonical Events** | **109** | Cross-deduplicated tracker records |
 | **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | **21,500** | OpenFeds / Partnership for Public Service |
 | **Regulatory & Enforcement Rollbacks** | **15 itemized actions** | Sabin / Public Citizen / KFF |
@@ -26,13 +26,14 @@ title: "Department of the Treasury"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Scott Bessent (Treasury Secretary)** | 107 |
-| **Donald Trump (President)** | 74 |
+| **Scott Bessent (Treasury Secretary)** | 109 |
+| **Donald Trump (President)** | 75 |
 | **Elon Musk (DOGE)** | 4 |
+| **Marco Rubio (Secretary of State / Acting USAID)** | 2 |
 | **Todd Blanche (Deputy Attorney General)** | 2 |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 1 |
 | **JD Vance (Vice President)** | 1 |
 | **Susie Wiles (White House Chief of Staff)** | 1 |
+| **Howard Lutnick (Commerce Secretary)** | 1 |
 
 ---
 
@@ -40,22 +41,22 @@ title: "Department of the Treasury"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| OFAC & FinCEN | 41 |
-| Internal Revenue Service (IRS) | 34 |
+| OFAC & FinCEN | 42 |
+| Internal Revenue Service (IRS) | 35 |
 | Department of the Treasury / IRS / OCC | 16 |
 | Office of the Comptroller of the Currency (OCC) | 9 |
 | Treasury Main | 7 |
 
 ### Policy Domains Impacted by This Department
 
-- **Economy & Fiscal Policy:** 31 events
-- **Corporate Accountability & Financial Regulation:** 18 events
+- **Economy & Fiscal Policy:** 34 events
+- **Corporate Accountability & Financial Regulation:** 17 events
+- **Executive Action & General Governance:** 13 events
 - **Environment, Energy & Public Lands:** 12 events
-- **Executive Action & General Governance:** 12 events
 - **National Security, Defense & Foreign Policy:** 10 events
 - **Civil Service & Government Restructuring:** 8 events
-- **Immigration & Border Enforcement:** 4 events
 - **Justice, Civil Rights & Rule of Law:** 4 events
+- **Immigration & Border Enforcement:** 3 events
 
 ---
 
@@ -223,17 +224,17 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-10-27 | State of Oregon v. Bessent (D. Or.)6:26-cv-02359 | D. Or. | Case Pending |
-| 2026-08-11 | American Friends Service Committee v. Trump (S.D.N.Y.)1:26-cv-06830 | S.D.N.Y. | Case Pending |
-| 2026-08-03 | Citizens for Responsibility and Ethics in Washington v. U.S. Department of | D.D.C. | Case Pending |
-| 2026-07-15 | Democracy for the Arab World Now, Inc. d/b/a DAWN v. Trump (S.D.N.Y.)1:26-c | S.D.N.Y. | Government Action Temporarily Blocked |
-| 2026-06-29 | National Treasury Employees Union v. Internal Revenue Service (D.D.C.)1:26- | D.D.C. | Case Pending |
-| 2026-06-15 | National Treasury Employees Union v. Internal Revenue Service (D.D.C.)1:26- | D.D.C. | Case Pending |
+| 2026-10-27 | State of Oregon v. Bessent (D. Or.)6:26-cv-02359 | D. Or. | Decision Pending |
+| 2026-08-11 | American Friends Service Committee v. Trump (S.D.N.Y.)1:26-cv-06830 | S.D.N.Y. | Decision Pending |
+| 2026-08-03 | Citizens for Responsibility and Ethics in Washington v. U.S. Department of | D.D.C. | Decision Pending |
+| 2026-07-15 | Democracy for the Arab World Now, Inc. d/b/a DAWN v. Trump (S.D.N.Y.)1:26-c | S.D.N.Y. | Government Action Blocked |
+| 2026-06-29 | National Treasury Employees Union v. Internal Revenue Service (D.D.C.)1:26- | D.D.C. | Decision Pending |
+| 2026-06-15 | National Treasury Employees Union v. Internal Revenue Service (D.D.C.)1:26- | D.D.C. | Decision Pending |
 | 2026-05-20 | Dunn v. Bessent (D.D.C.)1:26-cv-01719 | D.D.C. | Case Closed |
-| 2026-04-29 | Protect Democracy Project v. Internal Revenue Service (D.D.C.)1:26-cv-01486 | D.D.C. | Case Pending |
+| 2026-04-29 | Protect Democracy Project v. Internal Revenue Service (D.D.C.)1:26-cv-01486 | D.D.C. | Decision Pending |
 | 2026-02-02 | Hamilton v. Scavino (D.D.C.)1:26-cv-00290 | D.D.C. | Case Closed |
 | 2025-12-18 | Oregon Environmental Council v. Internal Revenue Service (D.D.C.)1:25-cv-04 | D.D.C. | Government Action Blocked |
-| 2025-11-24 | Protect Democracy Project v. U.S. Department of the Treasury (D.D.C.)1:25-c | D.D.C. | Case Pending |
+| 2025-11-24 | Protect Democracy Project v. U.S. Department of the Treasury (D.D.C.)1:25-c | D.D.C. | Decision Pending |
 | 2025-09-18 | Paz v. Internal Revenue Service (D.D.C.)1:25-cv-03256 | D.D.C. | Case Closed |
 | 2025-04-15 | Rona v. Trump (S.D.N.Y.)1:25-cv-03114 | S.D.N.Y. | Case Closed in Favor of Plaintiff(s) |
 | 2025-04-11 | Smith v. Trump (D. Me.)1:25-cv-00158 | D. Me. | Government Action Temporarily Blocked |
@@ -249,7 +250,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 5 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 76 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 78 | Emergency Interim Final Rules and formal CFR re-codification |
 | **Tier 3: Judicial Confessions & Consent Decrees** | 18 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 7 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |

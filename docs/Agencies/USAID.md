@@ -14,8 +14,8 @@ title: "U.S. Agency for International Development (USAID)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **38** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **32** | DOGE Official Portal receipts |
+| **Documented Canonical Events** | **42** | Cross-deduplicated tracker records |
+| **DOGE Terminated Contracts / Leases** | **147** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | **7,800** | OpenFeds / Partnership for Public Service |
 | **Regulatory & Enforcement Rollbacks** | **1 itemized actions** | Sabin / Public Citizen / KFF |
 | **Linked Federal Lawsuits** | **7 dockets** | Just Security / Democracy Forward / CourtListener |
@@ -27,8 +27,8 @@ title: "U.S. Agency for International Development (USAID)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 38 |
-| **Elon Musk (DOGE)** | 38 |
+| **Marco Rubio (Secretary of State / Acting USAID)** | 42 |
+| **Elon Musk (DOGE)** | 42 |
 | **Donald Trump (President)** | 25 |
 | **JD Vance (Vice President)** | 2 |
 | **Russell Vought (OMB Director)** | 1 |
@@ -39,19 +39,19 @@ title: "U.S. Agency for International Development (USAID)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| USAID & Global Humanitarian Programs | 31 |
-| USAID | 7 |
+| USAID & Global Humanitarian Programs | 32 |
+| USAID | 10 |
 
 ### Policy Domains Impacted by This Department
 
-- **National Security, Defense & Foreign Policy:** 15 events
-- **Civil Service & Government Restructuring:** 9 events
+- **National Security, Defense & Foreign Policy:** 16 events
+- **Civil Service & Government Restructuring:** 11 events
 - **Healthcare, Reproductive Rights & Public Health:** 8 events
 - **Economy & Fiscal Policy:** 2 events
+- **Democracy, Elections & Ethics:** 1 events
 - **Justice, Civil Rights & Rule of Law:** 1 events
 - **Intelligence, Surveillance & Freedom of the Press:** 1 events
 - **Labor & Worker Rights:** 1 events
-- **Corporate Accountability & Financial Regulation:** 1 events
 
 ---
 
@@ -87,12 +87,26 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** Litigation challenging 'Dismantling of USAID' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Global Health Council v. Trump (D.D.C.)​​1:25-cv-00402: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling of USAID', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
+### [2025-02-10] TAT #82: Elon Musk's role leading DOGE (Department of Government Efficiency) and the financial arrangements of his companies, whi...
+- **Sub-Agency / Unit:** USAID
+- **Named Leadership:** Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
+- **Attributed Sources (200):** DOGE Official Portal, Trump Action Tracker (Pagel)
+- **Summary:** Elon Musk's role leading DOGE (Department of Government Efficiency) and the financial arrangements of his companies, which benefit from federal government contracts, potentially violates the federal criminal conflict of interest statute; a written waiver from a senior White House official, in consul
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #82: Elon Musk's role leading DOGE (Department of Government Efficiency) and: Issue immediate revocation directive targeting TAT #82: Elon Musk's role leading DOGE (Department of Government Efficiency) and the financial arrangements of his companies, whi.... Restore regulatory baselines and civil service protections in effect prior to action.
+
 ### [2025-02-10] DOGE Cancelled Contract: National Gallery of Art (NEWPOINT STRATEGIES, LLC) - \$177,109.00
 - **Sub-Agency / Unit:** USAID
 - **Named Leadership:** Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
 - **Attributed Sources (28):** DOGE Official Portal
 - **Summary:** DOGE contract termination for National Gallery of Art. Vendor: NEWPOINT STRATEGIES, LLC. PIID: 33301123FSS0108. Ceiling Value: \$177,109.00. Status: SUPPLEMENTAL AGREEMENT FOR WORK WITHIN SCOPE. Description: HARASSMENT PREVENTION & LGBTQIA+ AWARENESS TRAINING
 - **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Cancelled Contract: National Gallery of Art (NEWPOINT STRATEGIES, LLC) - \$1: Issue immediate revocation directive targeting DOGE Cancelled Contract: National Gallery of Art (NEWPOINT STRATEGIES, LLC) - \$177,109.00. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [2025-01-27] DOGE Cancelled Contract: Consumer Financial Protection Bureau (NEUROLEADERSHIP INSTITUTE INC) - \$9,999,999.00
+- **Sub-Agency / Unit:** USAID
+- **Named Leadership:** Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
+- **Attributed Sources (22):** DOGE Official Portal
+- **Summary:** DOGE contract termination for Consumer Financial Protection Bureau. Vendor: NEUROLEADERSHIP INSTITUTE INC. PIID: 9531CB24A0009. Ceiling Value: \$9,999,999.00. Status: CLOSE OUT. Description: OMWI TRAINING SUPPORT - PSYCHOLOGICAL SAFETY
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Cancelled Contract: Consumer Financial Protection Bureau (NEUROLEADERSHIP I: Issue immediate revocation directive targeting DOGE Cancelled Contract: Consumer Financial Protection Bureau (NEUROLEADERSHIP INSTITUTE INC) - \$9,999,999.00. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [2025-03-10] Democracy Forward [PRESS-RELEASES]: Government Employee Unions, Oxfam America File New Motion in Defense of United States Agency for International Development
 - **Sub-Agency / Unit:** USAID & Global Humanitarian Programs
@@ -136,6 +150,20 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** Litigation challenging 'Dismantling of USAID' in D.D.C.. Status: Block of Government Action Denied; Appeal Pending.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Government Employees v. Trump (D.D.C.)1:25-cv-00352: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling of USAID', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
+### [2025-02-02] DOGE Cancelled Contract: Department of Homeland Security (MO'OLELO GROUP LLC, THE) - \$161,999.00
+- **Sub-Agency / Unit:** USAID
+- **Named Leadership:** Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
+- **Attributed Sources (3):** DOGE Official Portal
+- **Summary:** DOGE contract termination for Department of Homeland Security. Vendor: MO'OLELO GROUP LLC, THE. PIID: 70FBR924P00000002. Ceiling Value: \$161,999.00. Status: CLOSE OUT. Description: THE PURPOSE OF THIS ACTION IS TO CREATE AND PROVIDE CULTURAL AWARENESS TRAINING TO FEMA STAFF IN SUPPORT OF THE MAUI WILDFIRES DR-4724-HI.
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Cancelled Contract: Department of Homeland Security (MO'OLELO GROUP LLC, TH: Issue immediate revocation directive targeting DOGE Cancelled Contract: Department of Homeland Security (MO'OLELO GROUP LLC, THE) - \$161,999.00. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [2026-11-17] brookings_outlay: The US Agency for International Development (USAID) | The Deep Cuts Podcast, Episode 2
+- **Sub-Agency / Unit:** USAID & Global Humanitarian Programs
+- **Named Leadership:** Marco Rubio (Secretary of State / Acting USAID); Elon Musk (DOGE)
+- **Attributed Sources (2):** Brookings Institution
+- **Summary:** The US Agency for International Development (USAID) | The Deep Cuts Podcast, Episode 2
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: brookings_outlay: The US Agency for International Development (USAID) | The Deep: Issue immediate revocation directive targeting brookings_outlay: The US Agency for International Development (USAID) | The Deep Cuts Podcast, Episode 2. Restore regulatory baselines and civil service protections in effect prior to action.
+
 ### [2026-03-18] Federal Challenge: Bradley v. United States Agency for International Development (D.D.C.)1:26-cv-00950
 - **Sub-Agency / Unit:** USAID & Global Humanitarian Programs
 - **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director); Marco Rubio (Secretary of State / Acting USAID); Elon Musk (DOGE)
@@ -157,34 +185,6 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in D.D.C.. Status: Case Pending.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Center For Reproductive Rights v. U.S. Department of State (D.D.C.)1:25-cv-04338: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-08-20] Federal Challenge: Center for Constitutional Rights v. United States Department of State (S.D.N.Y.)1:25-cv-06879
-- **Sub-Agency / Unit:** USAID & Global Humanitarian Programs
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID); Elon Musk (DOGE)
-- **Attributed Sources (2):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in S.D.N.Y.. Status: Case Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Center for Constitutional Rights v. United States Department of State (S.D.N.Y.)1:25-cv-06879: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-04-21] Democracy Forward [PRESS-RELEASES]: Government Employee Unions and Oxfam America Seek Court Ruling to Stop USAID Shutdown
-- **Sub-Agency / Unit:** USAID & Global Humanitarian Programs
-- **Named Leadership:** Donald Trump (President); JD Vance (Vice President); Marco Rubio (Secretary of State / Acting USAID); Elon Musk (DOGE)
-- **Attributed Sources (2):** Democracy Forward
-- **Summary:** Government Employee Unions and Oxfam America Seek Court Ruling to Stop USAID Shutdown
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: Democracy Forward [PRESS-RELEASES]: Government Employee Unions and Oxfam America: Issue immediate revocation directive targeting Democracy Forward [PRESS-RELEASES]: Government Employee Unions and Oxfam America Seek Court Ruling to Stop USAID Shutdown. Restore regulatory baselines and civil service protections in effect prior to action.
-
-### [2025-02-10] Democracy Forward [PRESS-RELEASES]: Emergency Motion Seeks Hearing on Trump Administration’s Non-Compliance with Court Order Regarding USAID
-- **Sub-Agency / Unit:** USAID & Global Humanitarian Programs
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID); Elon Musk (DOGE)
-- **Attributed Sources (2):** American Oversight, Democracy Forward
-- **Summary:** Emergency Motion Seeks Hearing on Trump Administration’s Non-Compliance with Court Order Regarding USAID
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: Democracy Forward [PRESS-RELEASES]: Emergency Motion Seeks Hearing on Trump Admi: Issue immediate revocation directive targeting Democracy Forward [PRESS-RELEASES]: Emergency Motion Seeks Hearing on Trump Administration’s Non-Compliance with Court Order Regarding USAID. Restore regulatory baselines and civil service protections in effect prior to action.
-
-### [2026-08-17] American Oversight [Press Release]: Following Court Victory Against Energy Dept., American Oversight Demands USAID Abandon Similar FOIA Purge Policy
-- **Sub-Agency / Unit:** USAID & Global Humanitarian Programs
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID); Elon Musk (DOGE)
-- **Attributed Sources (1):** American Oversight
-- **Summary:** We renewed our demand after USAID ignored our earlier warning over its “still interested” policy.
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: American Oversight [Press Release]: Following Court Victory Against Energy Dept.: Issue immediate revocation directive targeting American Oversight [Press Release]: Following Court Victory Against Energy Dept., American Oversight Demands USAID Abandon Similar FOIA Purge Policy. Restore regulatory baselines and civil service protections in effect prior to action.
-
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
@@ -195,22 +195,22 @@ The entries below represent the most widely corroborated actions recorded for th
 | :--- | :--- | :---: | :---: | :--- |
 | U.S. Agency for International Development | Mass Layoff / RIF & Deferred Resignation (DRP) | 7,800 | — | Agency Record |
 
-### DOGE Contract & Lease Terminations (32 Recorded)
+### DOGE Contract & Lease Terminations (147 Recorded)
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
 | 2025-02-10 | THE CADMUS GROUP LLC | contract_cancellation | \$200,000,000 |
+| 2025-02-10 | WESTAT, INC. | contract_cancellation | \$105,979,407 |
+| 2025-02-10 | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$98,525,000 |
 | 2025-02-10 | ENCOMPASS LLC | contract_cancellation | \$96,000,000 |
+| 2025-02-10 | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$87,901,218 |
+| 2025-02-10 | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$76,241,771 |
+| 2025-02-10 | WESTAT, INC. | contract_cancellation | \$67,589,195 |
 | 2025-02-10 | INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, | contract_cancellation | \$64,999,195 |
-| 2025-02-10 | THE KONTERRA GROUP LLC | contract_cancellation | \$36,710,914 |
-| 2025-02-10 | TETRA TECH ES, INC. | contract_cancellation | \$21,349,558 |
-| 2025-02-10 | DEMOCRACY INTERNATIONAL, INC | contract_cancellation | \$15,799,179 |
-| 2025-02-10 | DELOITTE CONSULTING LLP | contract_cancellation | \$12,840,714 |
-| 2025-02-10 | DELOITTE CONSULTING LLP | contract_cancellation | \$10,206,089 |
-| 2025-02-10 | OCT CONSULTING LLC | contract_cancellation | \$9,986,678 |
-| 2025-02-10 | COHO CONSULTING GROUP LLC | contract_cancellation | \$5,269,382 |
-| 2025-02-10 | EUROSIS CONSULTORIA E FORMACAO EM GESTAO LDA. | contract_cancellation | \$4,896,947 |
-| 2025-02-10 | FIRST RAY CONSULTING LLC | contract_cancellation | \$4,499,174 |
+| 2025-01-27 | ECODIT LLC | contract_cancellation | \$56,575,516 |
+| 2025-02-10 | APPLIED ENTERPRISE MANAGEMENT CORPORATION | contract_cancellation | \$39,369,398 |
+| 2025-01-27 | TETRA TECH, INC. | contract_cancellation | \$39,338,939 |
+| 2025-01-27 | TETRA TECH, INC. | contract_cancellation | \$37,997,981 |
 
 ---
 
@@ -220,10 +220,10 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-03-18 | Bradley v. United States Agency for International Development (D.D.C.)1:26- | D.D.C. | Case Pending |
-| 2026-01-21 | Smith v. United States Agency for International Development (D.D.C.)1:26-cv | D.D.C. | Case Pending |
-| 2025-12-15 | Center For Reproductive Rights v. U.S. Department of State (D.D.C.)1:25-cv- | D.D.C. | Case Pending |
-| 2025-08-20 | Center for Constitutional Rights v. United States Department of State (S.D. | S.D.N.Y. | Case Pending |
+| 2026-03-18 | Bradley v. United States Agency for International Development (D.D.C.)1:26- | D.D.C. | Decision Pending |
+| 2026-01-21 | Smith v. United States Agency for International Development (D.D.C.)1:26-cv | D.D.C. | Decision Pending |
+| 2025-12-15 | Center For Reproductive Rights v. U.S. Department of State (D.D.C.)1:25-cv- | D.D.C. | Decision Pending |
+| 2025-08-20 | Center for Constitutional Rights v. United States Department of State (S.D. | S.D.N.Y. | Decision Pending |
 | 2025-02-18 | Personal Services Contractor Association v. Trump et al (D.D.C.)1:25-cv-004 | D.D.C. | Temporary Block of Government Action Denied; Appeal Pending |
 | 2025-02-11 | Global Health Council v. Trump (D.D.C.)​​1:25-cv-00402 | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
 | 2025-02-06 | American Federation of Government Employees v. Trump (D.D.C.)1:25-cv-00352 | D.D.C. | Block of Government Action Denied; Appeal Pending |
@@ -235,7 +235,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 0 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 28 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 32 | Emergency Interim Final Rules and formal CFR re-codification |
 | **Tier 3: Judicial Confessions & Consent Decrees** | 7 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 0 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |

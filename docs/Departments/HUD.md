@@ -14,11 +14,11 @@ title: "Department of Housing and Urban Development (HUD)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **37** | Cross-deduplicated tracker records |
+| **Documented Canonical Events** | **39** | Cross-deduplicated tracker records |
 | **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Regulatory & Enforcement Rollbacks** | **0 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **22 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Linked Federal Lawsuits** | **24 dockets** | Just Security / Democracy Forward / CourtListener |
 
 ---
 
@@ -26,8 +26,8 @@ title: "Department of Housing and Urban Development (HUD)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Scott Turner (HUD Secretary)** | 37 |
-| **Donald Trump (President)** | 33 |
+| **Scott Turner (HUD Secretary)** | 39 |
+| **Donald Trump (President)** | 35 |
 | **JD Vance (Vice President)** | 2 |
 | **Robert F. Kennedy Jr. (HHS Secretary)** | 1 |
 | **Russell Vought (OMB Director)** | 1 |
@@ -39,18 +39,18 @@ title: "Department of Housing and Urban Development (HUD)"
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
 | FHA, Ginnie Mae & Homelessness Programs | 16 |
-| Office of Fair Housing and Equal Opportunity (FHEO) | 12 |
-| Office of Public and Indian Housing (PIH) & Vouchers | 4 |
+| Office of Fair Housing and Equal Opportunity (FHEO) | 13 |
+| Office of Public and Indian Housing (PIH) & Vouchers | 5 |
 | Department of Housing and Urban Development | 4 |
 | HUD Main | 1 |
 
 ### Policy Domains Impacted by This Department
 
-- **Immigration & Border Enforcement:** 8 events
+- **Immigration & Border Enforcement:** 9 events
 - **Justice, Civil Rights & Rule of Law:** 6 events
+- **Economy & Fiscal Policy:** 6 events
 - **Executive Action & General Governance:** 5 events
 - **Healthcare, Reproductive Rights & Public Health:** 5 events
-- **Economy & Fiscal Policy:** 5 events
 - **Civil Service & Government Restructuring:** 4 events
 - **Corporate Accountability & Financial Regulation:** 3 events
 - **Education & Civil Rights in Schools:** 1 events
@@ -109,6 +109,13 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Attributed Sources (2):** Just Security Litigation Tracker
 - **Summary:** Litigation challenging 'Pocket Rescissions of Government Grants, Loans, and Assistance' in D.D.C.. Status: Government Action Temporarily Blocked.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Urban League v. Trump (D.D.C.)1:26-cv-03401: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Pocket Rescissions of Government Grants, Loans, and Assistance', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [2026-07-23] Federal Challenge: Massachusetts Fair Housing Center v. The Department of Housing and Urban Development (D. Mass.)3:26-cv-30117
+- **Sub-Agency / Unit:** Office of Fair Housing and Equal Opportunity (FHEO)
+- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
+- **Attributed Sources (2):** Just Security Litigation Tracker
+- **Summary:** Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in D. Mass.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part; Appeal Pending.
+- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Massachusetts Fair Housing Center v. The Department of Housing and Urban Development (D. Mass.)3:26-: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [2026-07-07] Federal Challenge: State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:26-cv-00439
 - **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
@@ -180,41 +187,34 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** The Trump administration has issued a revised plan to address homelessness that shifts large sums of federal aid from long-term housing to time-limited programs that emphasize treatment for mental illness and addiction.  It challenges the well established and longstanding Housing First program and w
 - **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #3340: The Trump administration has issued a revised plan to address homeles: Issue immediate revocation directive targeting TAT #3340: The Trump administration has issued a revised plan to address homelessness that shifts large sums of federal aid from lo.... Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2026-08-26] Federal Challenge: National Housing Law Project v. U.S. Department of Housing and Urban Development (N.D. Cal.)3:26-cv-08909
-- **Sub-Agency / Unit:** Office of Public and Indian Housing (PIH) & Vouchers
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (3):** Democracy Forward, Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in N.D. Cal.. Status: Case Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Housing Law Project v. U.S. Department of Housing and Urban Development (N.D. Cal.)3:26-cv-: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
 ---
 
-## 6. Federal Litigation Dockets (22 Cases)
+## 6. Federal Litigation Dockets (24 Cases)
 
 Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-09-30 | State of New York v. U.S. Department of Housing and Urban Development (S.D. | S.D.N.Y. | Case Pending |
+| 2026-11-23 | State of California v. Turner (D. Mass.)1:26-cv-15218 | D. Mass. | Decision Pending |
+| 2026-09-30 | State of New York v. U.S. Department of Housing and Urban Development (S.D. | S.D.N.Y. | Decision Pending |
 | 2026-09-29 | National Urban League v. Trump (D.D.C.)1:26-cv-03401 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-08-26 | National Housing Law Project v. U.S. Department of Housing and Urban Develo | N.D. Cal. | Case Pending |
-| 2026-07-27 | District of Columbia v. U.S. Department of Housing and Urban Development (D | D.D.C. | Case Pending |
-| 2026-07-07 | State of Washington v. United States Department of Housing and Urban Develo | D.R.I. | Government Action Unblocked by Appellate Court |
-| 2026-07-02 | National Alliance to End Homelessness v. United States Department of Housin | D.R.I. | Government Action Unblocked by Appellate Court |
-| 2026-06-29 | Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26- | C.D. Cal. | Government Action Temporarily Blocked; Appeal Pending |
-| 2026-06-29 | Total Fright Productions, LLC v. Turner (D.D.C.) 1:26-cv-02304 | D.D.C. | Case Pending |
+| 2026-08-26 | National Housing Law Project v. U.S. Department of Housing and Urban Develo | N.D. Cal. | Decision Pending |
+| 2026-07-27 | District of Columbia v. U.S. Department of Housing and Urban Development (D | D.D.C. | Decision Pending |
+| 2026-07-23 | Massachusetts Fair Housing Center v. The Department of Housing and Urban De | D. Mass. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| 2026-07-07 | State of Washington v. United States Department of Housing and Urban Develo | D.R.I. | Government Action Blocked in Part; Block Denied in Part |
+| 2026-07-02 | National Alliance to End Homelessness v. United States Department of Housin | D.R.I. | Government Action Blocked in Part; Block Denied in Part |
+| 2026-06-29 | Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26- | C.D. Cal. | Case Closed; Split Outcome |
+| 2026-06-29 | Total Fright Productions, LLC v. Turner (D.D.C.) 1:26-cv-02304 | D.D.C. | Decision Pending |
 | 2026-03-16 | Illinois v. HUD (N.D. Cal.) 3:26-cv-02262 | N.D. Cal. | Case Closed |
 | 2026-03-02 | Jane Addams Senior Caucus v. HUD (D.D.C)1:26-cv-00718 | D.D.C | Case Closed in Favor of Plaintiff(s) |
 | 2025-12-01 | National Alliance to End Homelessness v. United States Department of Housin | D.R.I. | Government Action Blocked |
 | 2025-11-25 | State of Washington v. United States Department of Housing and Urban Develo | D.R.I. | Government Action Blocked |
 | 2025-10-15 | Housing Authority of the County of San Diego v. Turner (N.D. Cal.) 4:25-cv- | N.D. Cal. | Government Action Temporarily Blocked; Appeal Pending |
-| 2025-10-01 | Democracy Forward Foundation v. U.S. Office Of Personnel Management (D.D.C. | D.D.C. | Case Pending |
+| 2025-10-01 | Democracy Forward Foundation v. U.S. Office Of Personnel Management (D.D.C. | D.D.C. | Decision Pending |
 | 2025-09-11 | National Alliance to End Homelessness v. Turner (D.R.I.)1:25-cv-00447 | D.R.I. | Government Action Blocked |
 | 2025-07-21 | Rhode Island Coalition Against Domestic Violence v. Kennedy (D.R.I.)1:25-cv | D.R.I. | Case Closed in Favor of Plaintiff(s) |
 | 2025-07-21 | State of New York v. U.S. Department of Justice (D.R.I.)1:25-cv-00345 | D.R.I. | Government Action Blocked |
-| 2025-06-24 | National Fair Housing Alliance v. Department of Housing and Urban Developme | D.D.C. | Case Pending |
-| 2025-05-02 | King County v. Turner (W.D. Wash.)2:25-cv-00814 | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
-| 2025-04-21 | President and Fellows of Harvard College v. US Department of Health and Hum | D. Mass. | Government Action Blocked; Appeal Pending |
+| 2025-06-24 | National Fair Housing Alliance v. Department of Housing and Urban Developme | D.D.C. | Decision Pending |
 
 ---
 
@@ -224,7 +224,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 0 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
 | **Tier 2: APA Notice-and-Comment Rulemaking** | 14 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 22 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| **Tier 3: Judicial Confessions & Consent Decrees** | 24 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 1 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 

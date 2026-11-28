@@ -14,11 +14,11 @@ title: "Department of Homeland Security (DHS)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **1,578** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **11** | DOGE Official Portal receipts |
+| **Documented Canonical Events** | **1,589** | Cross-deduplicated tracker records |
+| **DOGE Terminated Contracts / Leases** | **9** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Regulatory & Enforcement Rollbacks** | **8 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **312 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Linked Federal Lawsuits** | **318 dockets** | Just Security / Democracy Forward / CourtListener |
 | **Documented Fatalities / Casualty Incidents** | **40 incidents (100 confirmed deaths)** | Airwars / New America / AILA / HRW / SBCC / ProPublica |
 
 ---
@@ -27,16 +27,16 @@ title: "Department of Homeland Security (DHS)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Kristi Noem (DHS Secretary)** | 1,566 |
-| **Tom Homan (Border Czar)** | 1,532 |
-| **Donald Trump (President)** | 836 |
-| **JD Vance (Vice President)** | 73 |
+| **Kristi Noem (DHS Secretary)** | 1,575 |
+| **Tom Homan (Border Czar)** | 1,541 |
+| **Donald Trump (President)** | 846 |
+| **JD Vance (Vice President)** | 76 |
 | **Pam Bondi (Attorney General)** | 31 |
-| **Elon Musk (DOGE)** | 30 |
+| **Elon Musk (DOGE)** | 29 |
 | **Marco Rubio (Secretary of State / Acting USAID)** | 25 |
-| **Stephen Miller (White House Deputy Chief of Staff)** | 22 |
-| **Pete Hegseth (Defense Secretary)** | 19 |
-| **Robert F. Kennedy Jr. (HHS Secretary)** | 10 |
+| **Stephen Miller (White House Deputy Chief of Staff)** | 23 |
+| **Pete Hegseth (Defense Secretary)** | 21 |
+| **Robert F. Kennedy Jr. (HHS Secretary)** | 11 |
 
 ---
 
@@ -44,11 +44,11 @@ title: "Department of Homeland Security (DHS)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| U.S. Immigration and Customs Enforcement (ICE) | 1,059 |
+| U.S. Immigration and Customs Enforcement (ICE) | 1,067 |
 | DHS / USCIS / FEMA / CISA | 262 |
-| U.S. Citizenship and Immigration Services (USCIS) | 101 |
-| U.S. Customs and Border Protection (CBP) | 101 |
-| Federal Emergency Management Agency (FEMA) | 33 |
+| U.S. Citizenship and Immigration Services (USCIS) | 104 |
+| U.S. Customs and Border Protection (CBP) | 102 |
+| Federal Emergency Management Agency (FEMA) | 32 |
 | DHS Headquarters | 6 |
 | U.S. Secret Service (USSS) | 6 |
 | Transportation Security Administration (TSA) | 5 |
@@ -57,14 +57,14 @@ title: "Department of Homeland Security (DHS)"
 
 ### Policy Domains Impacted by This Department
 
-- **Immigration & Border Enforcement:** 1,328 events
-- **Corporate Accountability & Financial Regulation:** 54 events
+- **Immigration & Border Enforcement:** 1,348 events
+- **Corporate Accountability & Financial Regulation:** 52 events
 - **Justice, Civil Rights & Rule of Law:** 47 events
-- **National Security, Defense & Foreign Policy:** 35 events
+- **National Security, Defense & Foreign Policy:** 27 events
 - **Labor & Worker Rights:** 21 events
 - **Economy & Fiscal Policy:** 16 events
+- **Intelligence, Surveillance & Freedom of the Press:** 15 events
 - **Executive Action & General Governance:** 13 events
-- **Education & Civil Rights in Schools:** 13 events
 
 ---
 
@@ -233,11 +233,10 @@ The entries below represent the most widely corroborated actions recorded for th
 | Immigration and Customs Enforcement (ICE) | Detention Expansion & Confinement Surge | — | — | Immigration and Nationality Act § 236 (8 U.S.C. § 1226) -... |
 | Immigration and Customs Enforcement (ICE) | Detention Expansion & Confinement Surge | — | — | Immigration and Nationality Act § 236 (8 U.S.C. § 1226) -... |
 
-### DOGE Contract & Lease Terminations (11 Recorded)
+### DOGE Contract & Lease Terminations (9 Recorded)
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-02-02 | RELIEF SUPPLIER | contract_cancellation | \$30,000,000 |
 | 2025-01-22 | THE DISTRICT COMMUNICATIONS GROUP LLC | contract_cancellation | \$15,882,719 |
 | 2025-01-24 | PERFORMANCE EXCELLENCE PARTNERS, LLC | contract_cancellation | \$11,050,476 |
 | 2025-01-22 | ECU COMMUNICATIONS LLC | contract_cancellation | \$2,761,383 |
@@ -245,38 +244,37 @@ The entries below represent the most widely corroborated actions recorded for th
 | 2025-01-23 | FEDERAL MANAGEMENT PARTNERS, LLC | contract_cancellation | \$765,965 |
 | 2025-02-11 | AECOM TECHNICAL SERVICES, INC. | contract_cancellation | \$405,986 |
 | 2025-01-23 | RUSHFORD & ASSOCIATES LLC | contract_cancellation | \$192,500 |
-| 2025-02-02 | MO'OLELO GROUP LLC, THE | contract_cancellation | \$161,999 |
 | 2025-01-27 | BLANCHARD TRAINING & DEVELOPMENT INC | contract_cancellation | \$103,575 |
 | 2025-01-22 | MANAGEMENT CONCEPTS, INC | contract_cancellation | \$36,126 |
 
 ---
 
-## 6. Federal Litigation Dockets (312 Cases)
+## 6. Federal Litigation Dockets (318 Cases)
 
 Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
 | 2026-10-28 | OCA-Asian Pacific American Advocates v. Department of Homeland Security (N. | N.D. Cal. | Case Pending |
+| 2026-10-28 | OCA-Asian Pacific American Advocates v. Department of Homeland Security (N. | N.D. Cal. | Decision Pending |
+| 2026-10-26 | Partnership for the Advancement of New Americans v. Edlow (D. Mass.)1:26-cv | D. Mass. | Decision Pending |
 | 2026-10-15 | League of Women Voters v. Department of Homeland Security (D.D.C.)1:26-cv-0 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-10-13 | Gonzalez v. U.S. Department of Homeland Security (D.D.C.)1:26-cv-03564 | D.D.C. | Case Pending |
-| 2026-10-07 | Common Cause v. Department of Homeland Security (S.D.N.Y.)1:26-cv-08882 | S.D.N.Y. | Government Action Temporarily Blocked |
-| 2026-10-05 | American Association of University Professors v. Mullin (D. Mass.)1:26-cv-1 | D. Mass. | Case Pending |
+| 2026-10-15 | State of California v. U.S. Immigration and Customs Enforcement (C.D. Cal.) | C.D. Cal. | Decision Pending |
+| 2026-10-13 | Gonzalez v. U.S. Department of Homeland Security (D.D.C.)1:26-cv-03564 | D.D.C. | Decision Pending |
+| 2026-10-07 | Common Cause v. Department of Homeland Security (S.D.N.Y.)1:26-cv-08882 | S.D.N.Y. | Temporary Block of Government Action Denied |
+| 2026-10-05 | American Association of University Professors v. Mullin (D. Mass.)1:26-cv-1 | D. Mass. | Decision Pending |
 | 2026-10-01 | Democratic National Committee v. Trump (D.D.C.) 1:26-cv-03506 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-09-29 | State of Colorado v. U.S. Department of Homeland Security (D. Colo.)1:26-cv | D. Colo. | Case Pending |
-| 2026-09-23 | DSCC v. U.S. Immigration and Customs Enforcement (D.D.C.)1:26-cv-03330 | D.D.C. | Case Pending |
+| 2026-09-29 | State of Colorado v. U.S. Department of Homeland Security (D. Colo.)1:26-cv | D. Colo. | Decision Pending |
+| 2026-09-23 | DSCC v. U.S. Immigration and Customs Enforcement (D.D.C.)1:26-cv-03330 | D.D.C. | Decision Pending |
 | 2026-09-21 | Cable News Network, Inc. v. Trump (D.D.C.)1:26-cv-03287 | D.D.C. | Government Action Temporarily Blocked; Appeal Pending |
-| 2026-09-18 | National Association for the Advancement of Colored People v. U.S. Departme | D.D.C. | Case Pending |
-| 2026-09-18 | California Nurses Association v. Mullin (N.D. Cal.)4:26-cv-10680 | N.D. Cal. | Government Action Temporarily Blocked; Appellate Court Affirmed B |
-| 2026-09-14 | State of New York v. U.S. Department of Homeland Security (S.D.N.Y.)1:26-cv | S.D.N.Y. | Case Pending |
-| 2026-09-14 | City of New York v. United States Department of Homeland Security (S.D.N.Y. | S.D.N.Y. | Case Pending |
+| 2026-09-18 | National Association for the Advancement of Colored People v. U.S. Departme | D.D.C. | Decision Pending |
+| 2026-09-18 | California Nurses Association v. Mullin (N.D. Cal.)4:26-cv-10680 | N.D. Cal. | Case Closed |
+| 2026-09-14 | State of New York v. U.S. Department of Homeland Security (S.D.N.Y.)1:26-cv | S.D.N.Y. | Decision Pending |
+| 2026-09-14 | City of New York v. United States Department of Homeland Security (S.D.N.Y. | S.D.N.Y. | Decision Pending |
 | 2026-08-18 | Presidents’ Alliance on Higher Education and Immigration v. United States D | D. Mass. | Government Action Temporarily Blocked |
-| 2026-08-17 | Metropolitan Government of Nashville and Davidson County, Tennessee v. U.S. | D.D.C. | Case Closed; Split Outcome |
-| 2026-08-14 | The People of La Junta for Preservation v. Department of Homeland Security | W.D. Tex. | Case Pending |
+| 2026-08-17 | Metropolitan Government of Nashville and Davidson County, Tennessee v. U.S. | D.D.C. | Government Action Blocked; Appeal Pending |
+| 2026-08-14 | The People of La Junta for Preservation v. Department of Homeland Security | W.D. Tex. | Decision Pending |
 | 2026-08-13 | State of Illinois v. United States Department of Transportation (E.D. Va.)1 | E.D. Va. | Government Action Temporarily Blocked; Appeal Pending |
-| 2026-08-13 | American Oversight v. U.S. Immigration and Customs Enforcement (D.D.C.)1:26 | D.D.C. | Case Pending |
-| 2026-08-03 | State of New York v. Administration for Children and Families (D.D.C.)1:26- | D.D.C. | Case Pending |
-| 2026-07-24 | Electronic Privacy Information Center v. Mullin (S.D. Cal.)3:26-cv-04232 | S.D. Cal. | Case Pending |
 
 ---
 
@@ -285,8 +283,8 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 50 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 1,215 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 312 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 1,220 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 3: Judicial Confessions & Consent Decrees** | 318 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 1 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 

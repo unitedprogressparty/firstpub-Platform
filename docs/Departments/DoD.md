@@ -14,11 +14,11 @@ title: "Department of Defense (DoD)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **696** | Cross-deduplicated tracker records |
+| **Documented Canonical Events** | **704** | Cross-deduplicated tracker records |
 | **DOGE Terminated Contracts / Leases** | **5** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Regulatory & Enforcement Rollbacks** | **1 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **31 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Linked Federal Lawsuits** | **35 dockets** | Just Security / Democracy Forward / CourtListener |
 | **Documented Fatalities / Casualty Incidents** | **226 incidents (1,777 confirmed deaths)** | Airwars / New America / AILA / HRW / SBCC / ProPublica |
 
 ---
@@ -27,11 +27,11 @@ title: "Department of Defense (DoD)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Pete Hegseth (Defense Secretary)** | 696 |
-| **Donald Trump (President)** | 210 |
-| **JD Vance (Vice President)** | 13 |
+| **Pete Hegseth (Defense Secretary)** | 704 |
+| **Donald Trump (President)** | 216 |
+| **JD Vance (Vice President)** | 14 |
+| **Elon Musk (DOGE)** | 8 |
 | **Marco Rubio (Secretary of State / Acting USAID)** | 8 |
-| **Elon Musk (DOGE)** | 7 |
 | **Stephen Miller (White House Deputy Chief of Staff)** | 4 |
 | **Pam Bondi (Attorney General)** | 3 |
 | **Russell Vought (OMB Director)** | 3 |
@@ -44,23 +44,23 @@ title: "Department of Defense (DoD)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| Department of Defense / Combatant Commands | 250 |
+| Department of Defense / Combatant Commands | 254 |
 | U.S. Africa Command (AFRICOM) | 202 |
-| U.S. Central Command (CENTCOM) | 100 |
-| Armed Services & Personnel Policy | 82 |
-| U.S. Southern Command (SOUTHCOM) | 37 |
+| U.S. Central Command (CENTCOM) | 102 |
+| Armed Services & Personnel Policy | 83 |
+| U.S. Southern Command (SOUTHCOM) | 38 |
 | U.S. Northern Command (NORTHCOM) & Domestic Deployments | 19 |
 | Office of the Secretary of Defense | 6 |
 
 ### Policy Domains Impacted by This Department
 
-- **National Security, Defense & Foreign Policy:** 558 events
+- **National Security, Defense & Foreign Policy:** 567 events
 - **Corporate Accountability & Financial Regulation:** 30 events
 - **Immigration & Border Enforcement:** 18 events
 - **Justice, Civil Rights & Rule of Law:** 17 events
 - **Intelligence, Surveillance & Freedom of the Press:** 15 events
-- **Civil Service & Government Restructuring:** 14 events
 - **Executive Action & General Governance:** 14 events
+- **Civil Service & Government Restructuring:** 13 events
 - **Economy & Fiscal Policy:** 11 events
 
 ---
@@ -218,32 +218,32 @@ The entries below represent the most widely corroborated actions recorded for th
 
 ---
 
-## 6. Federal Litigation Dockets (31 Cases)
+## 6. Federal Litigation Dockets (35 Cases)
 
 Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-10-08 | New Mexico Wildlife Federation v. U.S. Department of the Interior (D.N.M.)1 | D.N.M. | Case Pending |
-| 2026-10-01 | Democratic National Committee v. U.S. Department of Defense (D.D.C.)1:26-cv | D.D.C. | Case Pending |
-| 2026-08-31 | Trainor v. United States of America (D.D.C.)1:26-cv-03029 | D.D.C. | Case Pending |
+| 2026-11-16 | Flores Franco v. United States (W.D. Pa.)2:26-cv-02459 | W.D. Pa. | Decision Pending |
+| 2026-11-02 | Citizens for Responsibility and Ethics in Washington v. U.S. Department of | D.D.C. | Decision Pending |
+| 2026-10-26 | Roth v. Trump (S.D.N.Y.) 1:26-cv-09327 | S.D.N.Y. | Decision Pending |
+| 2026-10-08 | New Mexico Wildlife Federation v. U.S. Department of the Interior (D.N.M.)1 | D.N.M. | Decision Pending |
+| 2026-10-08 | American Civil Liberties Union v. U.S. Department of Defense (D.D.C.)1:26-c | D.D.C. | Decision Pending |
+| 2026-10-01 | Democratic National Committee v. U.S. Department of Defense (D.D.C.)1:26-cv | D.D.C. | Decision Pending |
+| 2026-08-31 | Trainor v. United States of America (D.D.C.)1:26-cv-03029 | D.D.C. | Decision Pending |
 | 2026-08-27 | Slavin v. Parnell (D.D.C.)1:26-cv-03009 | D.D.C. | Temporary Block of Government Action Denied |
-| 2026-07-02 | American Federation of Government Employees Local 1410 v. Department of Def | D. Md. | Case Pending |
+| 2026-07-02 | American Federation of Government Employees Local 1410 v. Department of Def | D. Md. | Decision Pending |
 | 2026-06-25 | Smith v. U.S. Department of Defense (D.D.C.)1:26-cv-02248 | D.D.C. | Temporary Block of Government Action Denied |
-| 2026-06-25 | Dale v. U.S. Department of Defense (S.D.N.Y.)1:26-cv-05367 | S.D.N.Y. | Case Pending |
+| 2026-06-25 | Dale v. U.S. Department of Defense (S.D.N.Y.)1:26-cv-05367 | S.D.N.Y. | Decision Pending |
 | 2026-06-23 | Alibaba Group Holding Limited v. United States Department of Defense (N.D. | N.D. Cal. | Government Action Temporarily Blocked |
-| 2026-06-16 | United Power Trades Organization v. Trump (W.D. Wash.)2:26-cv-02107 | W.D. Wash. | Case Pending |
+| 2026-06-16 | United Power Trades Organization v. Trump (W.D. Wash.)2:26-cv-02107 | W.D. Wash. | Decision Pending |
 | 2026-06-11 | WuXi AppTec Co., Ltd. v. Department of Defense (D.D.C.)1:26-cv-02069 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-06-03 | Dardarian v. Department of Defense (D.D.C.)1:26-cv-01965 | D.D.C. | Case Pending |
+| 2026-06-03 | Dardarian v. Department of Defense (D.D.C.)1:26-cv-01965 | D.D.C. | Decision Pending |
 | 2026-05-31 | Renewable Northwest v. Peter B. Hegseth (D. Or.)3:26-cv-01092 | D. Or. | Government Action Temporarily Blocked |
 | 2026-05-18 | The New York Times Company v. Department of Defense (D.D.C.)1:26-cv-01690 | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
 | 2026-03-09 | Anthropic PBC v. U.S. Department of War (N.D. Cal.)3:26-cv-01996 | N.D. Cal. | Case Closed; Split Outcome |
 | 2026-03-09 | Anthropic PBC v. U.S. Department of War (D.C. Cir.)26-1049 | D.C. Cir. | Temporary Block of Government Action Denied |
-| 2026-01-27 | Burnley v. United States (D. Mass.)1:26-cv-10364 | D. Mass. | Case Pending |
-| 2026-01-12 | Kelly v. Hegseth (D.D.C.)1:26-cv-00081 | D.D.C. | Government Action Temporarily Blocked; Appeal Pending |
-| 2025-12-04 | The New York Times Company v. Department of Defense (D.D.C.)1:25-cv-04218 | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
-| 2025-11-10 | Ireland v. United States (Ct. Fed. Cl.)1:25-cv-01921 | Ct. Fed. Cl. | Case Pending |
-| 2025-10-15 | American Oversight v. U.S. Department Of State (D.D.C.)1:25-cv-03669 | D.D.C. | Case Pending |
+| 2026-01-27 | Burnley v. United States (D. Mass.)1:26-cv-10364 | D. Mass. | Decision Pending |
 
 ---
 
@@ -252,8 +252,8 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 5 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 435 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 31 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 439 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 3: Judicial Confessions & Consent Decrees** | 35 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 0 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 

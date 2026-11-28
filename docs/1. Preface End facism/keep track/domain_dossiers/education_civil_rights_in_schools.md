@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Education & Civil Rights in Schools
 
-**Total Documented Canonical Events:** 206  
+**Total Documented Canonical Events:** 209  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 

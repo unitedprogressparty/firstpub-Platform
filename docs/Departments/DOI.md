@@ -14,11 +14,11 @@ title: "Department of the Interior (DOI)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **181** | Cross-deduplicated tracker records |
+| **Documented Canonical Events** | **187** | Cross-deduplicated tracker records |
 | **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Regulatory & Enforcement Rollbacks** | **64 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **61 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Linked Federal Lawsuits** | **64 dockets** | Just Security / Democracy Forward / CourtListener |
 
 ---
 
@@ -26,11 +26,12 @@ title: "Department of the Interior (DOI)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Doug Burgum (Interior Secretary)** | 181 |
-| **Donald Trump (President)** | 117 |
-| **JD Vance (Vice President)** | 7 |
+| **Doug Burgum (Interior Secretary)** | 187 |
+| **Donald Trump (President)** | 122 |
+| **JD Vance (Vice President)** | 9 |
 | **Elon Musk (DOGE)** | 1 |
 | **Sean Duffy (Transportation Secretary)** | 1 |
+| **Pete Hegseth (Defense Secretary)** | 1 |
 | **Todd Blanche (Deputy Attorney General)** | 1 |
 | **Marco Rubio (Secretary of State / Acting USAID)** | 1 |
 
@@ -40,19 +41,19 @@ title: "Department of the Interior (DOI)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| Bureau of Land Management (BLM) | 54 |
-| Bureau of Ocean Energy Management (BOEM) | 41 |
-| National Park Service (NPS) | 38 |
+| Bureau of Land Management (BLM) | 56 |
+| Bureau of Ocean Energy Management (BOEM) | 42 |
+| National Park Service (NPS) | 41 |
 | Interior Main | 22 |
 | U.S. Fish and Wildlife Service (USFWS) | 18 |
 | Department of the Interior / BLM / NPS | 8 |
 
 ### Policy Domains Impacted by This Department
 
-- **Environment, Energy & Public Lands:** 142 events
+- **Environment, Energy & Public Lands:** 147 events
+- **Executive Action & General Governance:** 9 events
 - **Healthcare, Reproductive Rights & Public Health:** 9 events
-- **Executive Action & General Governance:** 8 events
-- **Corporate Accountability & Financial Regulation:** 6 events
+- **Corporate Accountability & Financial Regulation:** 7 events
 - **Civil Service & Government Restructuring:** 4 events
 - **Immigration & Border Enforcement:** 4 events
 - **Economy & Fiscal Policy:** 2 events
@@ -141,6 +142,13 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** DOI - The Secretary of the Interior issued a Secretarial Order to temporarily suspend the agency's authority to authorize onshore or offshore wind energy projects, consistent with President Trump's executive orders.
 - **Reversal Mechanism (Tier 1):** Undo DOI Issues Secretarial Order to Halt Permitting of Wind Energy Projects: Incoming Secretary of DOI issues immediate administrative rescission of the guidance or secretarial order.
 
+### [2026-10-31] Federal Challenge: District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838
+- **Sub-Agency / Unit:** Bureau of Land Management (BLM)
+- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
+- **Attributed Sources (2):** Just Security Litigation Tracker
+- **Summary:** Litigation challenging 'Construction or Modification of Public Lands' in D.D.C.. Status: Government Action Temporarily Blocked.
+- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
 ### [2026-05-12] Climate Deregulation: BLM Rescinds Land Conservation Rule
 - **Sub-Agency / Unit:** Bureau of Land Management (BLM)
 - **Named Leadership:** Doug Burgum (Interior Secretary)
@@ -183,13 +191,6 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** Litigation challenging 'Construction or Modification of Public Lands' in D.D.C.. Status: Government Action Temporarily Blocked.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Conserve Southwest Utah v. U.S. Department of the Interior (D.D.C.)1:26-cv-00317: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-01-22] Federal Challenge: City of Philadelphia v. Burgum (E.D. Pa.)2:26-cv-00434
-- **Sub-Agency / Unit:** National Park Service (NPS)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Implementation of “Restoring Truth and Sanity to American History” (Executive Order 14253)' in E.D. Pa.. Status: Government Action Temporarily Unblocked by Appellate Court.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in City of Philadelphia v. Burgum (E.D. Pa.)2:26-cv-00434: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Implementation of “Restoring Truth and Sanity to American History” (Executive Order 14253)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
@@ -216,32 +217,32 @@ The entries below represent the most widely corroborated actions recorded for th
 
 ---
 
-## 6. Federal Litigation Dockets (61 Cases)
+## 6. Federal Litigation Dockets (64 Cases)
 
 Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-09-22 | State of New York v. U.S. Department of the Interior (E.D.N.Y.)1:26-cv-0585 | E.D.N.Y. | Case Pending |
-| 2026-09-22 | State of New York v. U.S. Department of Interior (D. Me.)2:26-cv-00453 | D. Me. | Case Pending |
-| 2026-09-09 | Commonwealth of Massachusetts v. United States Fish and Wildlife Service (N | N.D. Cal. | Case Pending |
-| 2026-09-09 | State of California v. Burgum (N.D. Cal.) 3:26-cv-10071 | N.D. Cal. | Case Pending |
-| 2026-08-24 | State of Nevada v. Burgum (D. Nev.)2:26-cv-02665 | D. Nev. | Case Pending |
-| 2026-07-30 | Center for Biological Diversity v. Burgum (D. Haw.)1:26-cv-00405 | D. Haw. | Case Pending |
-| 2026-07-28 | Center for Biological Diversity v. U.S. Bureau of Land Management (C.D. Cal | C.D. Cal. | Case Pending |
-| 2026-07-17 | National Wildlife Federation v. United States Fish and Wildlife Service (D. | D.D.C. | Case Pending |
-| 2026-07-14 | Swinomish Indian Tribal Community v. National Marine Fisheries Service (W.D | W.D. Wash. | Case Pending |
-| 2026-07-14 | Center for Biological Diversity v. Burgum (W.D. Wash.)2:26-cv-02474 | W.D. Wash. | Case Pending |
-| 2026-07-14 | Puyallup v. National Marine Fisheries Service (W.D. Wash.)3:26-cv-05788 | W.D. Wash. | Case Pending |
+| 2026-10-31 | District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838 | D.D.C. | Government Action Temporarily Blocked |
+| 2026-10-08 | County Board of Arlington County, Virginia v. National Park Service (E.D. V | E.D. Va. | Government Action Temporarily Blocked |
+| 2026-09-22 | State of New York v. U.S. Department of the Interior (E.D.N.Y.)1:26-cv-0585 | E.D.N.Y. | Decision Pending |
+| 2026-09-22 | State of New York v. U.S. Department of Interior (D. Me.)2:26-cv-00453 | D. Me. | Decision Pending |
+| 2026-09-09 | Commonwealth of Massachusetts v. United States Fish and Wildlife Service (N | N.D. Cal. | Decision Pending |
+| 2026-09-09 | State of California v. Burgum (N.D. Cal.) 3:26-cv-10071 | N.D. Cal. | Decision Pending |
+| 2026-08-24 | State of Nevada v. Burgum (D. Nev.)2:26-cv-02665 | D. Nev. | Decision Pending |
+| 2026-07-30 | Center for Biological Diversity v. Burgum (D. Haw.)1:26-cv-00405 | D. Haw. | Decision Pending |
+| 2026-07-28 | Center for Biological Diversity v. U.S. Bureau of Land Management (C.D. Cal | C.D. Cal. | Decision Pending |
+| 2026-07-17 | National Wildlife Federation v. United States Fish and Wildlife Service (D. | D.D.C. | Decision Pending |
+| 2026-07-14 | Swinomish Indian Tribal Community v. National Marine Fisheries Service (W.D | W.D. Wash. | Decision Pending |
+| 2026-07-14 | Center for Biological Diversity v. Burgum (W.D. Wash.)2:26-cv-02474 | W.D. Wash. | Decision Pending |
+| 2026-07-14 | Puyallup v. National Marine Fisheries Service (W.D. Wash.)3:26-cv-05788 | W.D. Wash. | Decision Pending |
 | 2026-07-01 | Mytych v. Griess (D.D.C.)1:26-cv-02332 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2026-06-24 | Cascadia Wildlands v. Burgum (D. Or.)6:26-cv-01262 | D. Or. | Case Pending |
-| 2026-06-17 | Healthy Gulf v. Burgum (D.D.C.)1:26-cv-02150 | D.D.C. | Case Pending |
-| 2026-06-15 | National Parks Conservation Association v. Burgum (D.D.C.)1:26-cv-02103 | D.D.C. | Case Pending |
-| 2026-06-10 | Center for Biological Diversity v. Nesvik (D.D.C.)1:26-cv-02053 | D.D.C. | Case Pending |
+| 2026-06-24 | Cascadia Wildlands v. Burgum (D. Or.)6:26-cv-01262 | D. Or. | Decision Pending |
+| 2026-06-17 | Healthy Gulf v. Burgum (D.D.C.)1:26-cv-02150 | D.D.C. | Decision Pending |
+| 2026-06-15 | National Parks Conservation Association v. Burgum (D.D.C.)1:26-cv-02103 | D.D.C. | Decision Pending |
+| 2026-06-10 | Center for Biological Diversity v. Nesvik (D.D.C.)1:26-cv-02053 | D.D.C. | Decision Pending |
 | 2026-06-06 | Douglas v. National Park Service (D.D.C.)1:26-cv-02016 | D.D.C. | Case Closed |
-| 2026-05-11 | Cultural Landscape Foundation v. U.S. Department of the Interior (D.D.C.)1: | D.D.C. | Case Pending |
-| 2026-05-11 | Public Employees for Environmental Responsibility v. U.S. Department of the | D.D.C. | Case Pending |
-| 2026-04-23 | Accountability NOW USA v. Griess (D.D.C.)1:26-cv-01385 | D.D.C. | Government Action Blocked |
+| 2026-05-11 | Cultural Landscape Foundation v. U.S. Department of the Interior (D.D.C.)1: | D.D.C. | Decision Pending |
 
 ---
 
@@ -250,8 +251,8 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 13 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 106 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 61 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 109 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 3: Judicial Confessions & Consent Decrees** | 64 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 1 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 

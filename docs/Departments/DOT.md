@@ -220,16 +220,16 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-09-28 | City of Boston v. Duffy (D. Mass.)1:26-cv-14419 | D. Mass. | Case Pending |
-| 2026-06-23 | Kamga v. U.S. Department of Transportation (S.D.N.Y.)1:26-cv-05292 | S.D.N.Y. | Case Pending |
-| 2026-04-24 | State of New York v. U.S. Department of Transportation (2nd Cir.)26-1097 | 2nd Cir. | Case Pending |
+| 2026-09-28 | City of Boston v. Duffy (D. Mass.)1:26-cv-14419 | D. Mass. | Decision Pending |
+| 2026-06-23 | Kamga v. U.S. Department of Transportation (S.D.N.Y.)1:26-cv-05292 | S.D.N.Y. | Decision Pending |
+| 2026-04-24 | State of New York v. U.S. Department of Transportation (2nd Cir.)26-1097 | 2nd Cir. | Decision Pending |
 | 2026-04-17 | City of Shoreline v. United States Department of Transportation (W.D. Wash. | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
 | 2026-03-20 | Chicago Transit Authority v. United States Department of Transportation (N. | N.D. Ill | Government Action Temporarily Blocked |
-| 2026-03-17 | Metropolitan Transportation Authority v. United States (Fed. Cl.)1:26-cv-00 | Fed. Cl. | Case Pending |
+| 2026-03-17 | Metropolitan Transportation Authority v. United States (Fed. Cl.)1:26-cv-00 | Fed. Cl. | Decision Pending |
 | 2026-02-03 | New Jersey v. Department of Transportation (S.D.N.Y.)1:26-cv-00939 | S.D.N.Y. | Case Closed in Favor of Plaintiff(s) |
-| 2026-02-02 | Gateway Development Commission v. United States (Fed. Cl.)1:26-cv-00176 | Fed. Cl. | Case Pending |
-| 2025-12-16 | State of California v. United States Department of Transportation (W.D. Was | W.D. Wash. | Case Pending |
-| 2025-12-16 | Climate Solutions v. U.S. Department of Transportation (W.D. Wash.)2:25-cv- | W.D. Wash. | Case Pending |
+| 2026-02-02 | Gateway Development Commission v. United States (Fed. Cl.)1:26-cv-00176 | Fed. Cl. | Decision Pending |
+| 2025-12-16 | State of California v. United States Department of Transportation (W.D. Was | W.D. Wash. | Decision Pending |
+| 2025-12-16 | Climate Solutions v. U.S. Department of Transportation (W.D. Wash.)2:25-cv- | W.D. Wash. | Decision Pending |
 | 2025-12-12 | State of California v. United States Department of Transportation (N.D. Cal | N.D. Cal. | Case Closed |
 | 2025-10-20 | Jorge Lujan v. FMCSA (D.C. Cir.)25-1215 | D.C. Cir. | Government Action Temporarily Blocked; Appeal Pending |
 | 2025-08-20 | City of Fresno v. Turner (N.D. Cal.)3:25-cv-07070 | N.D. Cal. | Government Action Temporarily Blocked in Part; Temporary Block De |

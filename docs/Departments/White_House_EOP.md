@@ -14,8 +14,8 @@ title: "Executive Office of the President (White House & OMB)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **2,697** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
+| **Documented Canonical Events** | **2,771** | Cross-deduplicated tracker records |
+| **DOGE Terminated Contracts / Leases** | **41** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Regulatory & Enforcement Rollbacks** | **68 itemized actions** | Sabin / Public Citizen / KFF |
 | **Linked Federal Lawsuits** | **49 dockets** | Just Security / Democracy Forward / CourtListener |
@@ -27,14 +27,14 @@ title: "Executive Office of the President (White House & OMB)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Donald Trump (President)** | 2,697 |
-| **Russell Vought (OMB Director)** | 2,696 |
+| **Donald Trump (President)** | 2,771 |
+| **Russell Vought (OMB Director)** | 2,770 |
 | **JD Vance (Vice President)** | 34 |
 | **Pete Hegseth (Defense Secretary)** | 10 |
 | **Scott Bessent (Treasury Secretary)** | 8 |
+| **Elon Musk (DOGE)** | 6 |
 | **Pam Bondi (Attorney General)** | 6 |
 | **Marco Rubio (Secretary of State / Acting USAID)** | 5 |
-| **Elon Musk (DOGE)** | 5 |
 | **Kari Lake (USAGM Senior Advisor)** | 2 |
 | **Stephen Miller (White House Deputy Chief of Staff)** | 2 |
 
@@ -44,22 +44,22 @@ title: "Executive Office of the President (White House & OMB)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| Executive Office of the President | 2,392 |
-| White House Counsel, Pardons & Ethics | 128 |
+| Executive Office of the President | 2,464 |
+| White House Counsel, Pardons & Ethics | 130 |
 | U.S. Trade Representative (USTR) & Tariff Policy | 85 |
 | Office of Management and Budget (OMB) | 69 |
 | Council on Environmental Quality (CEQ) | 23 |
 
 ### Policy Domains Impacted by This Department
 
-- **Executive Action & General Governance:** 877 events
-- **Immigration & Border Enforcement:** 296 events
-- **National Security, Defense & Foreign Policy:** 207 events
+- **Executive Action & General Governance:** 915 events
+- **Immigration & Border Enforcement:** 295 events
+- **National Security, Defense & Foreign Policy:** 218 events
+- **Corporate Accountability & Financial Regulation:** 209 events
 - **Environment, Energy & Public Lands:** 206 events
-- **Corporate Accountability & Financial Regulation:** 203 events
-- **Healthcare, Reproductive Rights & Public Health:** 185 events
-- **Economy & Fiscal Policy:** 168 events
-- **Justice, Civil Rights & Rule of Law:** 165 events
+- **Healthcare, Reproductive Rights & Public Health:** 188 events
+- **Economy & Fiscal Policy:** 175 events
+- **Justice, Civil Rights & Rule of Law:** 164 events
 
 ---
 
@@ -87,6 +87,13 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Attributed Sources (6):** ACLU, Democracy Forward, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
 - **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Radio Free Asia v. United States (D.D.C.)1:25-cv-00907: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [2026-11-03] Ethics/Rule of Law Investigation: Judge blocks Trump administration scheme to disenfranchise voters
+- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
+- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
+- **Attributed Sources (5):** CREW, Democracy Forward
+- **Summary:** The post Judge blocks Trump administration scheme to &lt;span class="dewidow"&gt;disenfranchise voters&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in Judge blocks Trump administration scheme to disenfranchise voters: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [2025-07-21] Ethics/Rule of Law Investigation: Court orders Trump administration to restore public federal spending database
 - **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
@@ -116,12 +123,19 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part; Appeal Pending.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in League of Women Voters Education Fund v. Trump (D.D.C.)1:25-cv-00955: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-11-03] Ethics/Rule of Law Investigation: Judge blocks Trump administration scheme to disenfranchise voters
-- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
+### [2026-11-02] Tyranny & Foreign Influence Analysis: Ahead of the Midterms: Russia’s Election Attack Playbook and What Americans Should Watch For
+- **Sub-Agency / Unit:** Executive Office of the President
 - **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** CREW, Democracy Forward
-- **Summary:** The post Judge blocks Trump administration scheme to &lt;span class="dewidow"&gt;disenfranchise voters&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in Judge blocks Trump administration scheme to disenfranchise voters: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Attributed Sources (3):** Trump Tyranny Tracker
+- **Summary:** Hi Friends,
+- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in Ahead of the Midterms: Russia’s Election Attack Playbook and What Americans Shou: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+
+### [2026-11-02] Tyranny & Foreign Influence Analysis: Ukraine’s Air Raid Alert App Hacked with Fake Nuclear and Chemical Warnings
+- **Sub-Agency / Unit:** Executive Office of the President
+- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
+- **Attributed Sources (3):** Trump Tyranny Tracker
+- **Summary:** It was late Sunday night in Ukraine when air raid warnings began appearing on phones in Kyiv and across the country, but these were not the usual alerts warning Ukrainians of incoming Russian missiles and drones.
+- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in Ukraine’s Air Raid Alert App Hacked with Fake Nuclear and Chemical Warnings: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
 ### [2026-10-30] Tyranny & Foreign Influence Analysis: Trump’s Russian Blood Diesel Deal Faces Growing Pushback From Congress, States, and American Companies
 - **Sub-Agency / Unit:** Executive Office of the President
@@ -179,20 +193,6 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** The post CREW statement on &lt;span class="dewidow"&gt;Bondi firing&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
 - **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in CREW statement on Bondi firing: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2026-03-13] Climate Deregulation: President Trump Issues Executive Order Directing Removal of Regulatory Barriers to Affordable Home Construction
-- **Sub-Agency / Unit:** Council on Environmental Quality (CEQ)
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
-- **Summary:** White House - President Trump issued an executive order directing several agencies to eliminate, reform, or otherwise reduce regulatory barriers to affordable home construction, including energy requirements and NEPA rules.
-- **Reversal Mechanism (Tier 1):** Undo President Trump Issues Executive Order Directing Removal of Regulatory Barriers to Affordable Home Construction: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
-
-### [2025-07-23] Climate Deregulation: President Trump Orders Expedited Permitting for Data Centers
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
-- **Summary:** White House - President Trump issued an executive order directing relevant agencies to fund development of and fast-track permitting for data centers.
-- **Reversal Mechanism (Tier 1):** Undo President Trump Orders Expedited Permitting for Data Centers: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
-
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
@@ -217,6 +217,23 @@ The entries below represent the most widely corroborated actions recorded for th
 | White House | Memorandum | — | — | President Trump Revives California Water Management Polic... |
 | White House | Memorandum | — | — | President Trump Institutes Hiring Freeze |
 
+### DOGE Contract & Lease Terminations (41 Recorded)
+
+| Date | Vendor / Lessor | Action | Reported Ceiling / Value |
+| :--- | :--- | :--- | :---: |
+| 2025-02-07 | DFS CONSTRUCTION, LLC | contract_cancellation | \$28,000,000 |
+| 2025-02-07 | HASKONINGDHV MOCAMBIQUE, LDA | contract_cancellation | \$5,850,000 |
+| 2025-02-07 | CONSULTEC - CONSULTORES ASSOCIADOS, LDA | contract_cancellation | \$5,000,000 |
+| 2025-02-07 | DORA AND BVI JV | contract_cancellation | \$5,000,000 |
+| 2025-02-07 | EXPEDITEINFOTECH, INC. | contract_cancellation | \$4,498,436 |
+| 2025-02-07 | AKIMA DATA MANAGEMENT LLC | contract_cancellation | \$3,406,477 |
+| 2025-02-07 | CONSTITUENT SERVICES WORLDWIDE PUBLIC BENEFIT CORP | contract_cancellation | \$3,153,440 |
+| 2025-02-07 | THE RAND CORPORATION | contract_cancellation | \$2,584,102 |
+| 2025-02-07 | FRANKLIN COVEY CLIENT SALES INC | contract_cancellation | \$2,264,147 |
+| 2025-02-07 | POLITICO, LLC | contract_cancellation | \$2,000,000 |
+| 2025-02-07 | COLLABRALINK TECHNOLOGIES, INCORPORATED | contract_cancellation | \$1,546,848 |
+| 2025-02-07 | KNOLL, INC. | contract_cancellation | \$1,115,300 |
+
 ---
 
 ## 6. Federal Litigation Dockets (49 Cases)
@@ -225,25 +242,25 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-09-30 | State of California v. Trump (N.D. Cal.)3:26-cv-11185 | N.D. Cal. | Case Pending |
-| 2026-09-24 | National Iranian American Council Action v. Trump (D.D.C.) 1:26-cv-03331 | D.D.C. | Case Pending |
-| 2026-08-18 | Knight First Amendment Institute v. Office of Management and Budget (S.D.N. | S.D.N.Y. | Case Pending |
-| 2026-08-12 | The Intercept Media, Inc. v. Trump (S.D.N.Y.)1:26-cv-06867 | S.D.N.Y. | Case Pending |
-| 2026-08-11 | State of Oregon v. Office of the Comptroller of the Currency (D. Or.)3:26-c | D. Or. | Case Pending |
-| 2026-08-05 | American Federation of Government Employees, AFL-CIO v. Transportation Secu | D.D.C. | Case Pending |
-| 2026-08-03 | Oregon v. Trump (Ct. Int'l Trade)1:26-cv-03467 | Ct. Int'l Trade | Case Pending |
-| 2026-07-24 | Burlap and Barrel, Inc. v. Greer (Ct. Intl. Trade)1:26-cv-03345 | Ct. Intl. Trade | Case Pending |
+| 2026-09-30 | State of California v. Trump (N.D. Cal.)3:26-cv-11185 | N.D. Cal. | Decision Pending |
+| 2026-09-24 | National Iranian American Council Action v. Trump (D.D.C.) 1:26-cv-03331 | D.D.C. | Decision Pending |
+| 2026-08-18 | Knight First Amendment Institute v. Office of Management and Budget (S.D.N. | S.D.N.Y. | Decision Pending |
+| 2026-08-12 | The Intercept Media, Inc. v. Trump (S.D.N.Y.)1:26-cv-06867 | S.D.N.Y. | Decision Pending |
+| 2026-08-11 | State of Oregon v. Office of the Comptroller of the Currency (D. Or.)3:26-c | D. Or. | Decision Pending |
+| 2026-08-05 | American Federation of Government Employees, AFL-CIO v. Transportation Secu | D.D.C. | Decision Pending |
+| 2026-08-03 | Oregon v. Trump (Ct. Int'l Trade)1:26-cv-03467 | Ct. Int'l Trade | Decision Pending |
+| 2026-07-24 | Burlap and Barrel, Inc. v. Greer (Ct. Intl. Trade)1:26-cv-03345 | Ct. Intl. Trade | Decision Pending |
 | 2026-06-30 | National Center for Learning Disabilities v. Office of Management and Budge | D. Mass. | Government Action Blocked |
-| 2026-06-10 | American Academy of HIV Medicine v. Health Resources and Services Administr | D. Mass. | Case Pending |
-| 2026-04-15 | Democracy Forward Foundation v. U.S. Election Assistance Commission (D.D.C. | D.D.C. | Case Pending |
-| 2026-04-14 | State of Louisiana v. U.S. Election Assistance Commission (W.D. La.)3:26-cv | W.D. La. | Case Pending |
-| 2026-04-13 | Center for Biological Diversity v. U.S. Office of Management and Budget (D. | D.D.C. | Case Pending |
-| 2026-03-05 | Zhaocheng Tan v. Donald Trump (D.C. Cir.) 26-1047 | D.C. Cir. | Case Pending |
-| 2025-12-17 | Public Employees for Environmental Responsibility v. Office of Management a | D. Md. | Case Pending |
-| 2025-10-23 | O’Hara v. Beck (D.D.C.)1:25-cv-03753 | D.D.C. | Case Pending |
-| 2025-10-01 | Primus v. Trump (D.D.C.)1:25-cv-03521 | D.D.C. | Case Pending |
+| 2026-06-10 | American Academy of HIV Medicine v. Health Resources and Services Administr | D. Mass. | Decision Pending |
+| 2026-04-15 | Democracy Forward Foundation v. U.S. Election Assistance Commission (D.D.C. | D.D.C. | Decision Pending |
+| 2026-04-14 | State of Louisiana v. U.S. Election Assistance Commission (W.D. La.)3:26-cv | W.D. La. | Decision Pending |
+| 2026-04-13 | Center for Biological Diversity v. U.S. Office of Management and Budget (D. | D.D.C. | Decision Pending |
+| 2026-03-05 | Zhaocheng Tan v. Donald Trump (D.C. Cir.) 26-1047 | D.C. Cir. | Decision Pending |
+| 2025-12-17 | Public Employees for Environmental Responsibility v. Office of Management a | D. Md. | Case Closed |
+| 2025-10-23 | O’Hara v. Beck (D.D.C.)1:25-cv-03753 | D.D.C. | Decision Pending |
+| 2025-10-01 | Primus v. Trump (D.D.C.)1:25-cv-03521 | D.D.C. | Block of Government Action Denied |
 | 2025-09-18 | Jones v. U.S. Department of Labor (D. Mass.)1:25-cv-12653 | D. Mass. | Case Closed in Favor of Plaintiff(s) |
-| 2025-09-10 | Civil Servant 1 v. U.S. Office of Special Counsel (D.D.C.)1:25-cv-03107 | D.D.C. | Case Pending |
+| 2025-09-10 | Civil Servant 1 v. U.S. Office of Special Counsel (D.D.C.)1:25-cv-03107 | D.D.C. | Decision Pending |
 | 2025-09-04 | District of Columbia v. Trump (D.D.C.) 1:25-cv-03005 | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
 
 ---
@@ -252,8 +269,8 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 137 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 2,497 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 1: Day-One Executive Orders** | 139 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 2,569 | Emergency Interim Final Rules and formal CFR re-codification |
 | **Tier 3: Judicial Confessions & Consent Decrees** | 49 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 3 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 10 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |

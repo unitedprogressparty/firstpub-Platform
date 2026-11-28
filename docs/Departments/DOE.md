@@ -177,12 +177,12 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** DOE - DOE stayed the compliance deadline for regulations requiring that certain new federal buildings, and federal buildings undergoing major renovations, reduce their fossil fuel consumption.
 - **Reversal Mechanism (Tier 2):** Undo DOE Issues Notice of Stay on Fossil Fuel Requirements for Federal Buildings: Initiate expedited notice-and-comment rulemaking at DOE under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-01-21] [COMPLETED] Dept. of Energy: Eliminate the Office of Fossil Energy and Carbon Management or redirect it to increasing fossil fuel use.
+### [2025-01-21] Climate Deregulation: Department of Energy Restarts Review of LNG Export Applications
 - **Sub-Agency / Unit:** Office of Fossil Energy & LNG Exports
-- **Named Leadership:** Chris Wright (Energy Secretary)
-- **Attributed Sources (4):** Democracy Forward, Project 2025 Observer
-- **Summary:** Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Energy. Page: 377. Notes: .
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: [COMPLETED] Dept. of Energy: Eliminate the Office of Fossil Energy and Carbon Ma: Issue immediate revocation directive targeting [COMPLETED] Dept. of Energy: Eliminate the Office of Fossil Energy and Carbon Management or redirect it to increasing fossil fuel use.. Restore regulatory baselines and civil service protections in effect prior to action.
+- **Named Leadership:** Elon Musk (DOGE); Chris Wright (Energy Secretary)
+- **Attributed Sources (4):** DOGE Official Portal, Sabin Center Climate Backtracker
+- **Summary:** DOE - DOE ended the Biden Administration's pause on reviewing applications to export LNG to countries without a free trade agreement.
+- **Reversal Mechanism (Tier 2):** Undo Department of Energy Restarts Review of LNG Export Applications: Initiate expedited notice-and-comment rulemaking at DOE under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
 ---
 
@@ -223,7 +223,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
 | 2026-03-23 | State of California v. Wright (N.D. Cal.)3:26-cv-02500 | N.D. Cal. | Case Closed |
-| 2026-02-18 | State of California v. Wright (N.D. Cal.)3:26-cv-01417 | N.D. Cal. | Case Pending |
+| 2026-02-18 | State of California v. Wright (N.D. Cal.)3:26-cv-01417 | N.D. Cal. | Decision Pending |
 | 2025-11-10 | City of Saint Paul v. Wright (D.D.C.)1:25-cv-03899 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
 | 2025-09-03 | American Oversight v. U.S. Department of Energy (D.D.C.)1:25-cv-02981 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
 | 2025-08-15 | State of New York v. U.S. Department of Energy et al (D. Or.)6:25-cv-01458 | D. Or. | Case Closed in Favor of Plaintiff(s) |

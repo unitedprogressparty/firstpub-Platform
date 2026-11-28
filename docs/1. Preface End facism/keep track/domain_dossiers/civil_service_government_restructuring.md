@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Civil Service & Government Restructuring
 
-**Total Documented Canonical Events:** 473  
+**Total Documented Canonical Events:** 480  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 

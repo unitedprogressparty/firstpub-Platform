@@ -14,8 +14,8 @@ title: "DOGE, Office of Personnel Management (OPM) & GSA"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **207** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **42** | DOGE Official Portal receipts |
+| **Documented Canonical Events** | **216** | Cross-deduplicated tracker records |
+| **DOGE Terminated Contracts / Leases** | **620** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | **590,000** | OpenFeds / Partnership for Public Service |
 | **Regulatory & Enforcement Rollbacks** | **14 itemized actions** | Sabin / Public Citizen / KFF |
 | **Linked Federal Lawsuits** | **59 dockets** | Just Security / Democracy Forward / CourtListener |
@@ -26,11 +26,11 @@ title: "DOGE, Office of Personnel Management (OPM) & GSA"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Russell Vought (OMB Director)** | 179 |
+| **Russell Vought (OMB Director)** | 180 |
+| **Elon Musk (DOGE)** | 154 |
 | **Donald Trump (President)** | 145 |
-| **Elon Musk (DOGE)** | 145 |
-| **Charles Ezell (Acting OPM Director)** | 69 |
-| **Stephen Ehikian (Acting GSA Administrator)** | 21 |
+| **Charles Ezell (Acting OPM Director)** | 70 |
+| **Stephen Ehikian (Acting GSA Administrator)** | 29 |
 | **JD Vance (Vice President)** | 16 |
 | **Marco Rubio (Secretary of State / Acting USAID)** | 7 |
 | **Scott Bessent (Treasury Secretary)** | 4 |
@@ -45,21 +45,21 @@ title: "DOGE, Office of Personnel Management (OPM) & GSA"
 | :--- | :---: |
 | Department of Government Efficiency (DOGE) | 111 |
 | Office of Personnel Management | 64 |
-| GSA | 12 |
+| GSA | 20 |
 | General Services Administration | 10 |
-| OPM | 6 |
+| OPM | 7 |
 | DOGE Cross-Agency Operations | 4 |
 
 ### Policy Domains Impacted by This Department
 
-- **Civil Service & Government Restructuring:** 153 events
+- **Civil Service & Government Restructuring:** 163 events
 - **Executive Action & General Governance:** 8 events
 - **Economy & Fiscal Policy:** 8 events
 - **Labor & Worker Rights:** 7 events
-- **National Security, Defense & Foreign Policy:** 6 events
 - **Environment, Energy & Public Lands:** 6 events
 - **Corporate Accountability & Financial Regulation:** 5 events
-- **Justice, Civil Rights & Rule of Law:** 5 events
+- **National Security, Defense & Foreign Policy:** 5 events
+- **Justice, Civil Rights & Rule of Law:** 4 events
 
 ---
 
@@ -216,22 +216,22 @@ The entries below represent the most widely corroborated actions recorded for th
 | GSA | Memorandum | — | — | GSA Takes First Step to Eliminate EV Charging Stations at... |
 | GSA | Agency Announcement, Notice | — | — | GSA to Rescind Rule Facilitating Shipment of Relocating E... |
 
-### DOGE Contract & Lease Terminations (42 Recorded)
+### DOGE Contract & Lease Terminations (620 Recorded)
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-01-28 | YOUR RECRUITING COMPANY, INC. | contract_cancellation | \$45,593,373 |
-| 2025-02-10 | REI SYSTEMS, INC. | contract_cancellation | \$29,997,093 |
-| 2025-02-10 | STRATEGIC RESOLUTION EXPERTS INC | contract_cancellation | \$10,722,115 |
-| 2025-07-01 | WASHINGTON BUSINESS DYNAMICS, LLC | contract_cancellation | \$10,480,946 |
-| 2025-02-03 | BIXAL SOLUTIONS INCORPORATED | contract_cancellation | \$9,433,515 |
-| 2025-02-03 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$9,400,075 |
-| 2025-01-28 | FEDERAL MANAGEMENT PARTNERS, LLC | contract_cancellation | \$7,211,760 |
-| 2025-02-03 | CENSEO CONSULTING GROUP, INC. | contract_cancellation | \$7,068,884 |
-| 2025-02-03 | THE CLEARING, INC. | contract_cancellation | \$4,499,790 |
-| 2025-09-27 | SIGNET PARTNERS A CORP | contract_cancellation | \$3,357,559 |
-| 2025-02-13 | Federal Contractor | lease_termination | \$2,774,013 |
-| 2025-02-13 | Federal Contractor | lease_termination | \$2,547,874 |
+| 2025-02-05 | DELOITTE CONSULTING LLP | contract_cancellation | \$222,821,284 |
+| 2025-02-12 | TETRA TECH ES, INC. | contract_cancellation | \$144,785,130 |
+| 2025-02-12 | DAI GLOBAL LLC | contract_cancellation | \$115,874,054 |
+| 2025-01-24 | DELOITTE CONSULTING LLP | contract_cancellation | \$99,078,584 |
+| 2025-02-12 | TETRA TECH, INC. | contract_cancellation | \$95,490,240 |
+| 2025-02-12 | DAI GLOBAL LLC | contract_cancellation | \$93,300,000 |
+| 2025-02-12 | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$88,993,687 |
+| 2025-02-12 | TETRA TECH ES, INC. | contract_cancellation | \$83,132,725 |
+| 2025-02-12 | EDUCATION DEVELOPMENT CENTER, INC. | contract_cancellation | \$79,477,408 |
+| 2025-02-12 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$74,988,869 |
+| 2025-02-12 | TETRA TECH ES, INC. | contract_cancellation | \$73,048,710 |
+| 2025-02-12 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$72,904,539 |
 
 ---
 
@@ -247,17 +247,17 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | 2025-05-12 | The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-c | S.D.N.Y. | Government Action Blocked; Appeal Pending |
 | 2025-05-01 | American Council of Learned Societies v. McDonald (S.D.N.Y.)1:25-cv-03657 | S.D.N.Y. | Government Action Blocked; Appeal Pending |
 | 2025-04-28 | American Federation Of Government Employees, AFL-CIO v. Trump (N.D. Cal.)3: | N.D. Cal. | Government Action Blocked |
-| 2025-04-23 | American Oversight v. U.S. Department Of Government Efficiency (D.D.C.)1:25 | D.D.C. | Case Pending |
+| 2025-04-23 | American Oversight v. U.S. Department Of Government Efficiency (D.D.C.)1:25 | D.D.C. | Decision Pending |
 | 2025-04-16 | Porwancher v. National Endowment for the Humanities (D.D.C.)1:25-cv-01180 | D.D.C. | Government Action Temporarily Blocked |
 | 2025-04-14 | American Federation of Teachers, AFL-CIO v. Goldstein (S.D.N.Y.)1:25-cv-030 | S.D.N.Y. | Case Closed in Favor of Plaintiff(s) |
 | 2025-04-07 | American Library Association v. Sonderling et al. (D.D.C.)1:25-cv-01050 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2025-04-03 | State of California v. Trump (D. Mass.)1:25-cv-10810 | D. Mass. | Government Action Blocked; Appeal Pending |
+| 2025-04-03 | State of California v. Trump (D. Mass.)1:25-cv-10810 | D. Mass. | Government Action Blocked |
 | 2025-03-31 | Democratic National Committee v. Trump (D.D.C.)1:25-cv-00952 | D.D.C. | Government Action Blocked in Part; Block Denied in Part; Appeal P |
-| 2025-03-24 | The Intercept v. DOGE (S.D.N.Y.)1:25-cv-02404 | S.D.N.Y. | Case Pending |
+| 2025-03-24 | The Intercept v. DOGE (S.D.N.Y.)1:25-cv-02404 | S.D.N.Y. | Decision Pending |
 | 2025-03-20 | The New York Times Company v. United States Defense Counterintelligence and | S.D.N.Y. | Government Action Blocked |
 | 2025-03-18 | U.S. Institute of Peace v. Jackson (D.D.C.)1:25-cv-00804 | D.D.C. | Government Action Blocked; Appeal Pending |
 | 2025-03-17 | Aviel v. Gor et al (D.D.C.)1:25-cv-00778 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2025-03-14 | Democracy Forward Foundation v. U.S. Marshals Service (D.D.C.)1:25-cv-00749 | D.D.C. | Case Pending |
+| 2025-03-14 | Democracy Forward Foundation v. U.S. Marshals Service (D.D.C.)1:25-cv-00749 | D.D.C. | Decision Pending |
 | 2025-03-06 | Brehm v. Marocco (D.D.C.)1:25-cv-00660 | D.D.C. | Case Closed/Dismissed in Favor of Government |
 | 2025-03-05 | Japanese American Citizens League v. Musk (D.D.C.)1:25-cv-00643 | D.D.C. | Temporary Block of Government Action Denied |
 | 2025-02-21 | Project on Government Oversight, Inc. v. Trump (D.D.C.)1:25-cv-00527 | D.D.C. | Temporary Block of Government Action Denied |
@@ -269,7 +269,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 9 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 138 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 147 | Emergency Interim Final Rules and formal CFR re-codification |
 | **Tier 3: Judicial Confessions & Consent Decrees** | 59 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 0 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |

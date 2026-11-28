@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Democracy, Elections & Ethics
 
-**Total Documented Canonical Events:** 140  
+**Total Documented Canonical Events:** 146  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 

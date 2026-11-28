@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Economy & Fiscal Policy
 
-**Total Documented Canonical Events:** 336  
+**Total Documented Canonical Events:** 348  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 
@@ -46,6 +46,13 @@ This dossier provides a comprehensive operational audit of all executive actions
 - **Summary:** Litigation challenging 'Denial of State Department Funds' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
 - **Reversal Action Strategy:**
   * **Tier 3:** Settle / Withdraw Appeals in National Endowment for Democracy v. United States (D.D.C.)1:25-cv-00648: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of State Department Funds', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [2025-03-19] Federal Challenge: Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152
+- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
+- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
+- **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)' in D.S.C.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal Action Strategy:**
+  * **Tier 3:** Settle / Withdraw Appeals in Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [2025-04-01] Federal Challenge: Middle East Broadcasting Networks v. United States (D.D.C.)1:25-cv-00966
 - **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
@@ -109,13 +116,6 @@ This dossier provides a comprehensive operational audit of all executive actions
 - **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)' in D.R.I.. Status: Government Action Temporarily Blocked; Appellate Court Affirmed Block.
 - **Reversal Action Strategy:**
   * **Tier 3:** Settle / Withdraw Appeals in Woonasquatucket River Watershed Council v. Department of Agriculture (D.R.I.)1:25-cv-00097: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-03-18] Federal Challenge: RFE/RL, Inc. v. Lake (D.D.C.)1:25-cv-00799
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in RFE/RL, Inc. v. Lake (D.D.C.)1:25-cv-00799: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 

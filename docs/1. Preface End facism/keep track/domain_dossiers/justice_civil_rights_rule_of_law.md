@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Justice, Civil Rights & Rule of Law
 
-**Total Documented Canonical Events:** 768  
+**Total Documented Canonical Events:** 766  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 

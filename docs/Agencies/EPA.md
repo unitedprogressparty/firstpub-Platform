@@ -14,11 +14,11 @@ title: "Environmental Protection Agency (EPA)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **241** | Cross-deduplicated tracker records |
+| **Documented Canonical Events** | **245** | Cross-deduplicated tracker records |
 | **DOGE Terminated Contracts / Leases** | **17** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | **4,600** | OpenFeds / Partnership for Public Service |
 | **Regulatory & Enforcement Rollbacks** | **87 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **49 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Linked Federal Lawsuits** | **52 dockets** | Just Security / Democracy Forward / CourtListener |
 
 ---
 
@@ -26,11 +26,11 @@ title: "Environmental Protection Agency (EPA)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Lee Zeldin (EPA Administrator)** | 240 |
-| **Donald Trump (President)** | 120 |
+| **Lee Zeldin (EPA Administrator)** | 244 |
+| **Donald Trump (President)** | 123 |
 | **Elon Musk (DOGE)** | 4 |
+| **Howard Lutnick (Commerce Secretary)** | 4 |
 | **Chris Wright (Energy Secretary)** | 3 |
-| **Howard Lutnick (Commerce Secretary)** | 2 |
 | **Tulsi Gabbard (DNI)** | 2 |
 | **Pam Bondi (Attorney General)** | 2 |
 | **Todd Blanche (Deputy Attorney General)** | 2 |
@@ -43,20 +43,20 @@ title: "Environmental Protection Agency (EPA)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| Environmental Protection Agency | 158 |
+| Environmental Protection Agency | 162 |
 | EPA Headquarters | 80 |
 | Office of Enforcement and Compliance Assurance | 3 |
 
 ### Policy Domains Impacted by This Department
 
-- **Environment, Energy & Public Lands:** 201 events
+- **Environment, Energy & Public Lands:** 202 events
 - **Civil Service & Government Restructuring:** 14 events
 - **Corporate Accountability & Financial Regulation:** 11 events
 - **Executive Action & General Governance:** 3 events
 - **Justice, Civil Rights & Rule of Law:** 3 events
-- **Economy & Fiscal Policy:** 2 events
+- **Economy & Fiscal Policy:** 3 events
+- **Labor & Worker Rights:** 2 events
 - **Immigration & Border Enforcement:** 2 events
-- **Healthcare, Reproductive Rights & Public Health:** 2 events
 
 ---
 
@@ -233,32 +233,32 @@ The entries below represent the most widely corroborated actions recorded for th
 
 ---
 
-## 6. Federal Litigation Dockets (49 Cases)
+## 6. Federal Litigation Dockets (52 Cases)
 
 Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-07-27 | Alabama Rivers Alliance v. United States Army Corps of Engineers (D.D.C.) 1 | D.D.C. | Case Pending |
-| 2026-07-08 | City of Salem v. United States of America (D. Or.)6:26-cv-01381 | D. Or. | Case Pending |
-| 2026-06-30 | Balani v. U.S. Environmental Protection Agency (D.D.C.)1:26-cv-02316 | D.D.C. | Case Pending |
-| 2026-06-30 | Harris v. U.S. Environmental Protection Agency (N.D. Ill.)1:26-cv-07640 | N.D. Ill. | Case Pending |
-| 2026-06-22 | Betanzo v. United States Environmental Protection Agency (E.D. Mich.)2:26-c | E.D. Mich. | Case Pending |
+| 2026-11-17 | Oasis Earth v. National Marine Fisheries Service (N.D. Cal.)3:26-cv-13925 | N.D. Cal. | Decision Pending |
+| 2026-09-29 | American Federation of Government Employees Local 3428 v. Zeldin (D. Mass.) | D. Mass. | Decision Pending |
+| 2026-08-18 | Fa'asao Amerika Samoa v. National Marine Fisheries Service (D. Haw.) 1:26-c | D. Haw. | Government Action Blocked |
+| 2026-07-27 | Alabama Rivers Alliance v. United States Army Corps of Engineers (D.D.C.) 1 | D.D.C. | Decision Pending |
+| 2026-07-08 | City of Salem v. United States of America (D. Or.)6:26-cv-01381 | D. Or. | Temporary Block of Government Action Denied; Appeal Pending |
+| 2026-06-30 | Balani v. U.S. Environmental Protection Agency (D.D.C.)1:26-cv-02316 | D.D.C. | Decision Pending |
+| 2026-06-30 | Harris v. U.S. Environmental Protection Agency (N.D. Ill.)1:26-cv-07640 | N.D. Ill. | Decision Pending |
+| 2026-06-22 | Betanzo v. United States Environmental Protection Agency (E.D. Mich.)2:26-c | E.D. Mich. | Decision Pending |
 | 2026-06-22 | California v. U.S. Environmental Protection Agency (D.D.C.)1:26-cv-02185 | D.D.C. | Government Action Temporarily Blocked; Appeal Pending |
-| 2026-06-08 | Grand Traverse Band of Ottawa and Chippewa Indians v. National Indian Gamin | D.C.C. | Case Pending |
-| 2026-05-04 | Conservation Law Foundation v. Trump (D.D.C.)1:26-cv-01528 | D.D.C. | Case Pending |
+| 2026-06-08 | Grand Traverse Band of Ottawa and Chippewa Indians v. National Indian Gamin | D.C.C. | Decision Pending |
+| 2026-05-04 | Conservation Law Foundation v. Trump (D.D.C.)1:26-cv-01528 | D.D.C. | Decision Pending |
 | 2026-04-24 | State of California v. Zeldin (N.D. Cal.)4:26-cv-03500 | N.D. Cal. | Government Action Blocked; Appeal Pending |
-| 2026-04-21 | In Re Environmental Working Group (D.C. Cir.)26-1094 | D.C. Cir. | Case Pending |
-| 2026-04-20 | Healthy Gulf v. U.S. Department of the Interior (11th Cir.)26-11284 | 11th Cir. | Case Pending |
+| 2026-04-21 | In Re Environmental Working Group (D.C. Cir.)26-1094 | D.C. Cir. | Decision Pending |
+| 2026-04-20 | Healthy Gulf v. U.S. Department of the Interior (11th Cir.)26-11284 | 11th Cir. | Decision Pending |
 | 2026-04-13 | Alliance of Nurses for Healthy Environments v. Zeldin (N.D. Cal.)4:26-cv-03 | N.D. Cal. | Government Action Blocked; Appeal Pending |
-| 2026-04-06 | Greater Hells Canyon Council v. United States Forest Service (D. Or.)2:26-c | D. Or. | Case Pending |
-| 2026-03-31 | State of Illinois v. EPA (D.C. Cir.)26-1072 | D.C. Cir. | Case Pending |
-| 2026-03-30 | Air Alliance Houston v. EPA (D.C. Cir.)26-1070 | D.C. Cir. | Case Pending |
-| 2026-03-19 | Massachusetts v. EPA (D.C. Cir.)26-1061 | D.C. Cir. | Case Pending |
-| 2026-03-17 | Environmental Defense Fund v. Wright (D.D.C.)1:26-cv-00928 | D.D.C. | Case Pending |
-| 2026-02-19 | Lemmon v. Trump (D.D.C.)1:26-cv-00544 | D.D.C. | Case Pending |
-| 2026-02-18 | American Public Health Association v. EPA (D.C. Cir.)26-1037 | D.C. Cir. | Case Pending |
-| 2026-01-28 | CleanAIRE NC v. Trump (D.D.C.)1:26-cv-00233 | D.D.C. | Case Pending |
+| 2026-04-06 | Greater Hells Canyon Council v. United States Forest Service (D. Or.)2:26-c | D. Or. | Decision Pending |
+| 2026-03-31 | State of Illinois v. EPA (D.C. Cir.)26-1072 | D.C. Cir. | Decision Pending |
+| 2026-03-30 | Air Alliance Houston v. EPA (D.C. Cir.)26-1070 | D.C. Cir. | Decision Pending |
+| 2026-03-19 | Massachusetts v. EPA (D.C. Cir.)26-1061 | D.C. Cir. | Decision Pending |
+| 2026-03-17 | Environmental Defense Fund v. Wright (D.D.C.)1:26-cv-00928 | D.D.C. | Decision Pending |
 
 ---
 
@@ -267,8 +267,8 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 7 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 174 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 49 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 175 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 3: Judicial Confessions & Consent Decrees** | 52 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 10 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 

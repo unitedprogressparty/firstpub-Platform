@@ -14,11 +14,11 @@ title: "Department of State (DOS)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **126** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **10** | DOGE Official Portal receipts |
+| **Documented Canonical Events** | **131** | Cross-deduplicated tracker records |
+| **DOGE Terminated Contracts / Leases** | **7** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Regulatory & Enforcement Rollbacks** | **4 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **15 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Linked Federal Lawsuits** | **16 dockets** | Just Security / Democracy Forward / CourtListener |
 
 ---
 
@@ -26,10 +26,10 @@ title: "Department of State (DOS)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 126 |
-| **Donald Trump (President)** | 82 |
-| **Elon Musk (DOGE)** | 9 |
-| **JD Vance (Vice President)** | 9 |
+| **Marco Rubio (Secretary of State / Acting USAID)** | 131 |
+| **Donald Trump (President)** | 84 |
+| **JD Vance (Vice President)** | 10 |
+| **Elon Musk (DOGE)** | 8 |
 | **Charles Ezell (Acting OPM Director)** | 1 |
 | **Robert F. Kennedy Jr. (HHS Secretary)** | 1 |
 | **Chris Wright (Energy Secretary)** | 1 |
@@ -42,21 +42,21 @@ title: "Department of State (DOS)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| Department of State / Diplomatic Corps | 112 |
-| Office of the Secretary of State | 12 |
+| Department of State / Diplomatic Corps | 118 |
+| Office of the Secretary of State | 11 |
 | UNITED STATES TRUSTEES | 1 |
 | DHS UNITED STATES SECRET SERVICE | 1 |
 
 ### Policy Domains Impacted by This Department
 
-- **Corporate Accountability & Financial Regulation:** 26 events
-- **Immigration & Border Enforcement:** 21 events
-- **National Security, Defense & Foreign Policy:** 17 events
+- **Corporate Accountability & Financial Regulation:** 25 events
+- **Immigration & Border Enforcement:** 22 events
+- **National Security, Defense & Foreign Policy:** 22 events
 - **Executive Action & General Governance:** 13 events
-- **Civil Service & Government Restructuring:** 9 events
+- **Civil Service & Government Restructuring:** 8 events
+- **Democracy, Elections & Ethics:** 7 events
 - **Healthcare, Reproductive Rights & Public Health:** 6 events
 - **Environment, Energy & Public Lands:** 6 events
-- **Democracy, Elections & Ethics:** 6 events
 
 ---
 
@@ -67,7 +67,7 @@ The entries below represent the most widely corroborated actions recorded for th
 ### [2026-02-02] Federal Challenge: Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858
 - **Sub-Agency / Unit:** Department of State / Diplomatic Corps
 - **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (5):** Democracy Forward, Just Security Litigation Tracker
+- **Attributed Sources (8):** Democracy Forward, Just Security Litigation Tracker
 - **Summary:** Litigation challenging 'Visa Policy' in S.D.N.Y.. Status: Government Action Blocked; Appeal Pending.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Visa Policy', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
@@ -141,6 +141,20 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** Energy Secretary Chris Wright, saying that the US intends to maintain significant control over Venezuela’s oil industry, including by overseeing the sale of the country’s production “indefinitely.”
 - **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #2185: Energy Secretary Chris Wright, saying that the US intends to maintain: Issue immediate revocation directive targeting TAT #2185: Energy Secretary Chris Wright, saying that the US intends to maintain significant control over Venezuela’s oil industry,.... Restore regulatory baselines and civil service protections in effect prior to action.
 
+### [2025-01-29] Federal Challenge: American Federation of Government Employees, AFL-CIO and American Federation of State, County And Municipal Employees, AFL-CIO v. Donald Trump et al (D.D.C.)1:25-cv-00264
+- **Sub-Agency / Unit:** Office of the Secretary of State
+- **Named Leadership:** Donald Trump (President); Charles Ezell (Acting OPM Director); Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
+- **Attributed Sources (5):** DOGE Official Portal, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+- **Summary:** Litigation challenging 'Reinstatement of Schedule F for Policy/Career Employees (Executive Order 14171)' in D.D.C.. Status: Case Closed.
+- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO and American Federation of State, County And Mu: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Reinstatement of Schedule F for Policy/Career Employees (Executive Order 14171)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [2026-03-17] TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape and ⁠that ​the country ​was speaking with U.S. Secret...
+- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
+- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
+- **Attributed Sources (4):** Democracy Forward, Trump Action Tracker (Pagel)
+- **Summary:** President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape and ⁠that ​the country ​was speaking with U.S. Secretary ​of State ​Marco Rubio. Washington would ‌be ⁠doing "something with Cuba" very soon, ​he ​said ⁠in comments to ​reporters in ​the ⁠Oval Office
+- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape an: Issue immediate revocation directive targeting TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape and ⁠that ​the country ​was speaking with U.S. Secret.... Restore regulatory baselines and civil service protections in effect prior to action.
+
 ### [2026-02-13] TAT #2550: Trump’s nominee for a senior State Department post Jeremy Carl told the Senate Foreign Relations Committee that a loss o...
 - **Sub-Agency / Unit:** Department of State / Diplomatic Corps
 - **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
@@ -169,26 +183,12 @@ The entries below represent the most widely corroborated actions recorded for th
 - **Summary:** Executive Order (EO) "Withdrawing The United States From And Ending Funding To Certain United Nations Organizations And Reviewing United States Support To All International Organizations" that the U.S. will not participate in the United Nations Human Rights Council (UNHRC), and will conduct a review
 - **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #62: Executive Order (EO) "Withdrawing The United States From And Ending Fun: Issue immediate revocation directive targeting TAT #62: Executive Order (EO) "Withdrawing The United States From And Ending Funding To Certain United Nations Organizations And .... Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2025-01-29] Federal Challenge: American Federation of Government Employees, AFL-CIO and American Federation of State, County And Municipal Employees, AFL-CIO v. Donald Trump et al (D.D.C.)1:25-cv-00264
-- **Sub-Agency / Unit:** Office of the Secretary of State
-- **Named Leadership:** Donald Trump (President); Charles Ezell (Acting OPM Director); Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (4):** DOGE Official Portal, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Reinstatement of Schedule F for Policy/Career Employees (Executive Order 14171)' in D.D.C.. Status: Case Closed.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO and American Federation of State, County And Mu: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Reinstatement of Schedule F for Policy/Career Employees (Executive Order 14171)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
 ### [2026-05-01] Climate Deregulation: State Department Delays Adoption of IMO Global Shipping Carbon Tax Negotiations
 - **Sub-Agency / Unit:** Office of the Secretary of State
 - **Named Leadership:** Marco Rubio (Secretary of State / Acting USAID)
 - **Attributed Sources (3):** Sabin Center Climate Backtracker
 - **Summary:** State - The State Department announced its success in delaying adoption of a Net-Zero Framework for curbing global carbon emissions at a recent meeting of the International Maritime Organization.
 - **Reversal Mechanism (Tier 2):** Undo State Department Delays Adoption of IMO Global Shipping Carbon Tax Negotiations: Initiate expedited notice-and-comment rulemaking at State under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
-
-### [2026-03-26] Federal Challenge: Campaign Legal Center v. U.S. Department of State (D.D.C.)1:26-cv-01034
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (3):** American Oversight, Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Visa Policy' in D.D.C.. Status: Case Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Campaign Legal Center v. U.S. Department of State (D.D.C.)1:26-cv-01034: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Visa Policy', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 
@@ -203,40 +203,38 @@ The entries below represent the most widely corroborated actions recorded for th
 | State | Agency Announcement | — | — | State Department Blocks Global Carbon Tax from Internatio... |
 | State | Agency Announcement | — | — | State Department Delays Adoption of IMO Global Shipping C... |
 
-### DOGE Contract & Lease Terminations (10 Recorded)
+### DOGE Contract & Lease Terminations (7 Recorded)
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-01-21 | JAMA ENTERPRISES, INC. | contract_cancellation | \$34,072,612 |
 | 2025-01-29 | FEDERAL MANAGEMENT PARTNERS, LLC | contract_cancellation | \$636,456 |
-| 2025-01-21 | CORICHIA BRISCO ENTERPRISES LLC | contract_cancellation | \$440,000 |
 | 2025-02-12 | Federal Contractor | lease_termination | \$71,820 |
 | 2025-02-12 | Federal Contractor | lease_termination | \$67,411 |
 | 2025-02-12 | Federal Contractor | lease_termination | \$65,406 |
 | 2025-02-04 | Federal Contractor | lease_termination | \$58,142 |
 | 2025-02-12 | Federal Contractor | lease_termination | \$42,000 |
 | 2025-02-04 | Federal Contractor | lease_termination | \$33,574 |
-| 2025-01-21 | MISCELLANEOUS FOREIGN AWARDEES | contract_cancellation | \$13,662 |
 
 ---
 
-## 6. Federal Litigation Dockets (15 Cases)
+## 6. Federal Litigation Dockets (16 Cases)
 
 Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-06-24 | Prost v. Trump (S.D.N.Y.)1:26-cv-05305 | S.D.N.Y. | Case Pending |
-| 2026-03-26 | Campaign Legal Center v. U.S. Department of State (D.D.C.)1:26-cv-01034 | D.D.C. | Case Pending |
+| 2026-10-14 | CREW v. Kushner (D.D.C.) 1:26-cv-03580 | D.D.C. | Decision Pending |
+| 2026-06-24 | Prost v. Trump (S.D.N.Y.)1:26-cv-05305 | S.D.N.Y. | Decision Pending |
+| 2026-03-26 | Campaign Legal Center v. U.S. Department of State (D.D.C.)1:26-cv-01034 | D.D.C. | Decision Pending |
 | 2026-03-09 | Coalition for Independent Technology Research v. Rubio (D.D.C.)1:26-cv-0081 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-02-25 | L.C. v. Trump (D.D.C.)1:26-cv-00688 | D.D.C. | Government Action Temporarily Blocked; Appeal Pending |
+| 2026-02-25 | L.C. v. Trump (D.D.C.)1:26-cv-00688 | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
 | 2026-02-02 | Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858 | S.D.N.Y. | Government Action Blocked; Appeal Pending |
 | 2026-01-11 | Citizens Against Donald Trump, Inc. v. Donald J. Trump (E.D. Mo.)4:26-cv-00 | E.D. Mo. | Case Closed |
 | 2025-08-21 | Citizens For Responsibility and Ethics In Washington v. Department of State | D.D.C. | Case Closed |
-| 2025-08-11 | Council for Global Equality v. U.S. Department of State (D.D.C.)1:25-cv-026 | D.D.C. | Case Pending |
+| 2025-08-11 | Council for Global Equality v. U.S. Department of State (D.D.C.)1:25-cv-026 | D.D.C. | Decision Pending |
 | 2025-06-05 | Robert F. Kennedy Human Rights v. Department of State (D.D.C.)1:25-cv-01774 | D.D.C. | Case Closed/Dismissed in Favor of Government |
 | 2025-05-05 | Iverson v. Trump (D.D.C.)1:25-cv-01353 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2025-04-25 | Schlacter v. U.S. Department of State (D. Md.)1:25-cv-01344 | D. Md. | Temporary Block of Government Action Denied; Appeal Pending |
+| 2025-04-25 | Schlacter v. U.S. Department of State (D. Md.)1:25-cv-01344 | D. Md. | Government Action Temporarily Blocked; Appeal Pending |
 | 2025-04-22 | Learning Resources v. Trump (D.D.C.)1:25-cv-01248 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
 | 2025-02-18 | United States Conference of Catholic Bishops v. Department of State et al. | D.D.C. | Case Closed |
 | 2025-02-07 | Orr v. Trump (D. Mass.)1:25-cv-10313 | D. Mass. | Government Action Temporarily Unblocked by Appellate Court |
@@ -249,8 +247,8 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 6 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 105 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 15 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 109 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 3: Judicial Confessions & Consent Decrees** | 16 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 0 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 

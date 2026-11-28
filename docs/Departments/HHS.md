@@ -14,11 +14,11 @@ title: "Department of Health and Human Services (HHS)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **648** | Cross-deduplicated tracker records |
+| **Documented Canonical Events** | **661** | Cross-deduplicated tracker records |
 | **DOGE Terminated Contracts / Leases** | **9** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | **24,000** | OpenFeds / Partnership for Public Service |
 | **Regulatory & Enforcement Rollbacks** | **106 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **65 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Linked Federal Lawsuits** | **66 dockets** | Just Security / Democracy Forward / CourtListener |
 | **Documented Fatalities / Casualty Incidents** | **8 incidents (7 confirmed deaths)** | Airwars / New America / AILA / HRW / SBCC / ProPublica |
 
 ---
@@ -27,12 +27,12 @@ title: "Department of Health and Human Services (HHS)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Robert F. Kennedy Jr. (HHS Secretary)** | 638 |
-| **Donald Trump (President)** | 226 |
+| **Robert F. Kennedy Jr. (HHS Secretary)** | 651 |
+| **Donald Trump (President)** | 231 |
 | **Elon Musk (DOGE)** | 20 |
 | **JD Vance (Vice President)** | 19 |
 | **Jay Bhattacharya (NIH Director)** | 11 |
-| **Mehmet Oz (CMS Administrator)** | 10 |
+| **Mehmet Oz (CMS Administrator)** | 11 |
 | **Susie Wiles (White House Chief of Staff)** | 7 |
 | **Pete Hegseth (Defense Secretary)** | 7 |
 | **Stephen Miller (White House Deputy Chief of Staff)** | 5 |
@@ -45,10 +45,10 @@ title: "Department of Health and Human Services (HHS)"
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
 | Centers for Disease Control and Prevention (CDC) | 191 |
-| Centers for Medicare & Medicaid Services (CMS) | 145 |
-| National Institutes of Health (NIH) | 140 |
-| Food and Drug Administration (FDA) | 99 |
-| HHS / FDA / CDC / NIH / CMS | 55 |
+| Centers for Medicare & Medicaid Services (CMS) | 149 |
+| National Institutes of Health (NIH) | 141 |
+| Food and Drug Administration (FDA) | 104 |
+| HHS / FDA / CDC / NIH / CMS | 58 |
 | HHS Office of the Secretary | 8 |
 | Administration for Children and Families (ACF) | 7 |
 | Health Resources and Services Administration (HRSA) | 2 |
@@ -56,14 +56,14 @@ title: "Department of Health and Human Services (HHS)"
 
 ### Policy Domains Impacted by This Department
 
-- **Healthcare, Reproductive Rights & Public Health:** 569 events
-- **Immigration & Border Enforcement:** 24 events
+- **Healthcare, Reproductive Rights & Public Health:** 589 events
+- **Immigration & Border Enforcement:** 23 events
 - **Civil Service & Government Restructuring:** 18 events
-- **National Security, Defense & Foreign Policy:** 16 events
-- **Justice, Civil Rights & Rule of Law:** 9 events
-- **Economy & Fiscal Policy:** 3 events
-- **Corporate Accountability & Financial Regulation:** 3 events
-- **Executive Action & General Governance:** 2 events
+- **National Security, Defense & Foreign Policy:** 8 events
+- **Justice, Civil Rights & Rule of Law:** 7 events
+- **Corporate Accountability & Financial Regulation:** 4 events
+- **Executive Action & General Governance:** 3 events
+- **Education & Civil Rights in Schools:** 2 events
 
 ---
 
@@ -137,7 +137,7 @@ The entries below represent the most widely corroborated actions recorded for th
 ### [2025-02-10] Federal Challenge: Commonwealth of Massachusetts v. National Institutes of Health (D. Mass.)1:25-cv-10338
 - **Sub-Agency / Unit:** National Institutes of Health (NIH)
 - **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (7):** DOGE Official Portal, Just Security Litigation Tracker
+- **Attributed Sources (10):** DOGE Official Portal, Just Security Litigation Tracker
 - **Summary:** Litigation challenging 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)' in D. Mass.. Status: Government Action Blocked; Appellate Court Affirmed Block.
 - **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Commonwealth of Massachusetts v. National Institutes of Health (D. Mass.)1:25-cv-10338: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
@@ -244,32 +244,32 @@ The entries below represent the most widely corroborated actions recorded for th
 
 ---
 
-## 6. Federal Litigation Dockets (65 Cases)
+## 6. Federal Litigation Dockets (66 Cases)
 
 Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-09-16 | Salles v. National Institutes of Health (N.D. Cal.)3:26-cv-10510 | N.D. Cal. | Case Pending |
-| 2026-09-02 | State of Illinois v. Department of Health and Human Services (D. Mass.)1:26 | D. Mass. | Case Pending |
-| 2026-08-27 | State of New York v. U.S. Department of Health and Human Services (D. Md.)1 | D. Md. | Case Pending |
-| 2026-07-31 | State of California v. Kennedy (N.D. Cal.)4:26-cv-07991 | N.D. Cal. | Case Pending |
-| 2026-07-28 | Planned Parenthood Federation of America, Inc. v. U.S. Department of Health | D.D.C. | Case Pending |
-| 2026-07-20 | American Civil Liberties Union et al. v. Department of Health and Human Ser | D.D.C. | Case Pending |
-| 2026-07-14 | Campaign for Tobacco-Free Kids v. FDA (D. Md.) 8:26-cv-02767 | D. Md. | Case Pending |
+| 2026-10-07 | Pharmaceutical Research and Manufacturers of America v. Kennedy (D.D.C.)1:2 | D.D.C. | Decision Pending |
+| 2026-09-16 | Salles v. National Institutes of Health (N.D. Cal.)3:26-cv-10510 | N.D. Cal. | Decision Pending |
+| 2026-09-02 | State of Illinois v. Department of Health and Human Services (D. Mass.)1:26 | D. Mass. | Decision Pending |
+| 2026-08-27 | State of New York v. U.S. Department of Health and Human Services (D. Md.)1 | D. Md. | Decision Pending |
+| 2026-07-31 | State of California v. Kennedy (N.D. Cal.)4:26-cv-07991 | N.D. Cal. | Decision Pending |
+| 2026-07-28 | Planned Parenthood Federation of America, Inc. v. U.S. Department of Health | D.D.C. | Decision Pending |
+| 2026-07-20 | American Civil Liberties Union et al. v. Department of Health and Human Ser | D.D.C. | Decision Pending |
+| 2026-07-14 | Campaign for Tobacco-Free Kids v. FDA (D. Md.) 8:26-cv-02767 | D. Md. | Decision Pending |
 | 2026-07-14 | Hennepin County, Minnesota v. U.S. Department of Health and Human Services | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2026-06-30 | American Federation of State, County and Municipal Employees, AFL-CIO v. Un | W.D. Wash. | Case Pending |
-| 2026-06-29 | Commonwealth of Massachusetts v. Oz (D. Mass.)1:26-cv-12962 | D. Mass. | Case Pending |
-| 2026-06-23 | Ber v. Centers for Disease Control and Prevention (M.D. Fla.)8:26-cv-01822 | M.D. Fla. | Case Pending |
-| 2026-06-18 | National Family Planning & Reproductive Health Association v. Kennedy (M.D. | M.D. Pa. | Case Pending |
-| 2026-06-15 | Perera v. National Institute of Health (D. Md.)8:26-cv-02389 | D. Md. | Case Pending |
+| 2026-06-30 | American Federation of State, County and Municipal Employees, AFL-CIO v. Un | W.D. Wash. | Decision Pending |
+| 2026-06-29 | Commonwealth of Massachusetts v. Oz (D. Mass.)1:26-cv-12962 | D. Mass. | Case Closed |
+| 2026-06-23 | Ber v. Centers for Disease Control and Prevention (M.D. Fla.)8:26-cv-01822 | M.D. Fla. | Decision Pending |
+| 2026-06-18 | National Family Planning & Reproductive Health Association v. Kennedy (M.D. | M.D. Pa. | Decision Pending |
+| 2026-06-15 | Perera v. National Institute of Health (D. Md.)8:26-cv-02389 | D. Md. | Decision Pending |
 | 2026-06-03 | City of Columbus v. Kennedy (D. Md.)1:26-cv-02215 | D. Md. | Government Action Temporarily Blocked |
-| 2026-05-21 | National Federation of the Blind v. Department of Justice (D. Md.)1:26-cv-0 | D. Md. | Case Pending |
-| 2026-04-15 | American Civil Liberties Union Foundation v. Department of Health and Human | S.D.N.Y. | Case Pending |
+| 2026-05-21 | National Federation of the Blind v. Department of Justice (D. Md.)1:26-cv-0 | D. Md. | Decision Pending |
+| 2026-04-15 | American Civil Liberties Union Foundation v. Department of Health and Human | S.D.N.Y. | Decision Pending |
 | 2026-03-30 | Smart Approaches to Marijuana v. Kennedy (D.D.C.)1:26-cv-01081 | D.D.C. | Temporary Block of Government Action Denied; Appeal Pending |
-| 2026-03-09 | American Federation of State, County, and Municipal Employees, AFLCIO v. Vo | N.D. Ill. | Case Pending |
+| 2026-03-09 | American Federation of State, County, and Municipal Employees, AFLCIO v. Vo | N.D. Ill. | Decision Pending |
 | 2026-03-02 | State of Minnesota v. Oz (D. Minn.)0:26-cv-01701 | D. Minn. | Temporary Block of Government Action Denied |
-| 2026-02-24 | State of Arizona v. Kennedy (N.D. Cal.)3:26-cv-01609 | N.D. Cal. | Case Pending |
 
 ---
 
@@ -278,8 +278,8 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 110 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 471 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 65 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 483 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 3: Judicial Confessions & Consent Decrees** | 66 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 0 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 

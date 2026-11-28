@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Corporate Accountability & Financial Regulation
 
-**Total Documented Canonical Events:** 714  
+**Total Documented Canonical Events:** 725  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 

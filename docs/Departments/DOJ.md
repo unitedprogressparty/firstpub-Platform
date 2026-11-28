@@ -14,11 +14,11 @@ title: "Department of Justice (DOJ)"
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **719** | Cross-deduplicated tracker records |
+| **Documented Canonical Events** | **725** | Cross-deduplicated tracker records |
 | **DOGE Terminated Contracts / Leases** | **17** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Dropped Corporate Penalties / Fines** | **\$931,553,017** | Public Citizen Corporate Enforcement Tracker |
-| **Linked Federal Lawsuits** | **115 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Linked Federal Lawsuits** | **118 dockets** | Just Security / Democracy Forward / CourtListener |
 
 ---
 
@@ -26,13 +26,13 @@ title: "Department of Justice (DOJ)"
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Pam Bondi (Attorney General)** | 709 |
-| **Donald Trump (President)** | 539 |
-| **Todd Blanche (Deputy Attorney General)** | 79 |
-| **Kash Patel (FBI Director)** | 65 |
-| **JD Vance (Vice President)** | 44 |
-| **Pete Hegseth (Defense Secretary)** | 16 |
-| **Elon Musk (DOGE)** | 13 |
+| **Pam Bondi (Attorney General)** | 715 |
+| **Donald Trump (President)** | 545 |
+| **Todd Blanche (Deputy Attorney General)** | 81 |
+| **Kash Patel (FBI Director)** | 66 |
+| **JD Vance (Vice President)** | 46 |
+| **Pete Hegseth (Defense Secretary)** | 17 |
+| **Elon Musk (DOGE)** | 14 |
 | **Emil Bove (Principal Associate DAG)** | 12 |
 | **Ed Martin (DOJ / U.S. Attorney)** | 10 |
 | **Marco Rubio (Secretary of State / Acting USAID)** | 8 |
@@ -43,9 +43,9 @@ title: "Department of Justice (DOJ)"
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| Federal Bureau of Investigation (FBI) | 200 |
-| Office of the Solicitor General & Civil Division | 145 |
-| Civil Rights Division | 144 |
+| Federal Bureau of Investigation (FBI) | 202 |
+| Office of the Solicitor General & Civil Division | 148 |
+| Civil Rights Division | 145 |
 | Criminal Division & U.S. Attorneys | 117 |
 | Department of Justice / FBI / Civil Rights | 79 |
 | Antitrust Division | 12 |
@@ -58,12 +58,12 @@ title: "Department of Justice (DOJ)"
 
 ### Policy Domains Impacted by This Department
 
-- **Justice, Civil Rights & Rule of Law:** 431 events
-- **Corporate Accountability & Financial Regulation:** 109 events
-- **Immigration & Border Enforcement:** 43 events
+- **Justice, Civil Rights & Rule of Law:** 438 events
+- **Corporate Accountability & Financial Regulation:** 111 events
+- **Immigration & Border Enforcement:** 40 events
 - **Civil Service & Government Restructuring:** 34 events
-- **National Security, Defense & Foreign Policy:** 24 events
-- **Economy & Fiscal Policy:** 19 events
+- **National Security, Defense & Foreign Policy:** 27 events
+- **Economy & Fiscal Policy:** 17 events
 - **Education & Civil Rights in Schools:** 15 events
 - **Healthcare, Reproductive Rights & Public Health:** 13 events
 
@@ -217,15 +217,15 @@ Goldman Sachs donated \$1 million to Trump's 2024 inaugural fund..
 | DOJ | Corporate Enforcement Rollback (Pardoned) | — | \$36,769,154 | Ozy Media was convicted along with CEO Carlos Watson for ... |
 | DOJ | Corporate Enforcement Rollback (Criminal investigation closed) | — | \$1,000,000 | Whether there was collusion or a conspiracy to collude to... |
 | DOJ | Corporate Enforcement Rollback (Pardoned) | — | \$250,000 | Alleged to be a "functionary for aspects of Live Nation’s... |
-| DOJ | Corporate Enforcement Rollback (Criminal investigation closed) | — | — | To collect \$7.6 million in unpaid civil penalties previou... |
-| DOJ | Corporate Enforcement Rollback (Prior penalty or consequences canceled (criminal)) | — | — | Violations of the Foreign Corrupt Practices Act stemming ... |
-| DOJ | Corporate Enforcement Rollback (Criminal investigation closed) | — | — | Misconduct connected with tainted baby formula |
-| DOJ | Corporate Enforcement Rollback (Pardoned) | — | — | Corporation sentenced after pleading guilty to conspiring... |
-| DOJ, SEC | Corporate Enforcement Rollback (Criminal and civil cases dismissed) | — | — | Whistleblower complaints allege FCPA misconduct |
-| DOJ | Corporate Enforcement Rollback (Prior penalty or consequences canceled (criminal)) | — | — | Albemarle entered a three-year leniency agreement to reso... |
-| DOJ | Corporate Enforcement Rollback (Civil investigation closed) | — | — | Anticompetitive acquisition of home health & hospice prov... |
-| DOJ | Corporate Enforcement Rollback (Prior penalty or consequences canceled) | — | — | Allegations that Ameris engaged in a pattern or practice ... |
-| DOJ and SEC | Corporate Enforcement Rollback (Criminal investigation closed) | — | — | For potentially evading export restrictions on Chinese ch... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | Judge blocks Trump administration scheme to disenfranchis... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | Judge denies another Trump administration attempt to medd... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | Senior DOJ official Leo Terrell must resign |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | Federal court sides with Common Cause and voters, ruling ... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | Why Trump’s voter roll consolidation attempts are illegal... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | Appeals court rejects Trump administration effort to rein... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | CREW statement on Blanche’s confirmation as attorney gene... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | 6 potential reforms to protect against government weaponi... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | CREW statement on Trump’s firing of Election Assistance C... |
 
 ### DOGE Contract & Lease Terminations (17 Recorded)
 
@@ -246,32 +246,32 @@ Goldman Sachs donated \$1 million to Trump's 2024 inaugural fund..
 
 ---
 
-## 6. Federal Litigation Dockets (115 Cases)
+## 6. Federal Litigation Dockets (118 Cases)
 
 Tracked by Just Security, Democracy Forward, and CourtListener:
 
 | Date Filed | Case Name | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-11-02 | DePodesta v. Boutros (N.D. Ill.)1:26-cv-13506 | N.D. Ill. | Case Pending |
-| 2026-10-30 | OneAmerica Votes v. Trump (W.D. Wash.)2:26-cv-04223 | W.D. Wash. | Case Pending |
+| 2026-11-18 | Khalil v. Executive Office for Immigration Review (S.D.N.Y.)1:26-cv-10119 | S.D.N.Y. | Decision Pending |
+| 2026-11-02 | DePodesta v. Boutros (N.D. Ill.)1:26-cv-13506 | N.D. Ill. | Decision Pending |
+| 2026-10-30 | OneAmerica Votes v. Trump (W.D. Wash.)2:26-cv-04223 | W.D. Wash. | Government Action Temporarily Blocked |
 | 2026-10-29 | Service Employees International Union, AFL-CIO v. United States Department | N.D. Cal. | Government Action Temporarily Blocked; Appeal Pending |
 | 2026-10-20 | DSCC v. Trump (D.D.C.)1:26-cv-03674 | D.D.C. | Temporary Block of Government Action Denied |
 | 2026-10-16 | National Association for the Advancement of Colored People v. Blanche (D.D. | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2026-09-10 | League of United Latin American Citizens v. U.S. Department of Homeland Sec | D.D.C. | Case Pending |
-| 2026-09-10 | Common Cause v. Mullin (D.D.C.)1:26-cv-03172 | D.D.C. | Case Pending |
-| 2026-09-03 | Oyer v. Blanche (D.D.C.)1:26-cv-03092 | D.D.C. | Case Pending |
+| 2026-10-15 | Bacon v. Patel (D.D.C.)1:26-cv-03604 | D.D.C. | Decision Pending |
+| 2026-09-10 | League of United Latin American Citizens v. U.S. Department of Homeland Sec | D.D.C. | Decision Pending |
+| 2026-09-10 | Common Cause v. Mullin (D.D.C.)1:26-cv-03172 | D.D.C. | Decision Pending |
+| 2026-09-03 | Oyer v. Blanche (D.D.C.)1:26-cv-03092 | D.D.C. | Decision Pending |
 | 2026-09-02 | Trujillo v. DHS (D.D.C)1:26-cv-03072 | D.D.C | Government Action Temporarily Blocked |
-| 2026-08-28 | State of California v. Department of the Interior (N.D. Cal.)3:26-cv-09123 | N.D. Cal. | Case Pending |
-| 2026-08-20 | Democratic National Committee v. U.S. Department of Justice (D.D.C.)1:26-cv | D.D.C. | Case Pending |
-| 2026-08-17 | Doddamani v. Blanche (D.D.C.)1:26-cv-02885 | D.D.C. | Case Pending |
-| 2026-08-07 | Rosenzweig v. Blanche (S.D. Fla.)1:26-cv-25321 | S.D. Fla. | Case Pending |
-| 2026-08-05 | Rahman Petit v. Blanche (D.D.C.)1:26-cv-02765 | D.D.C. | Case Pending |
-| 2026-08-05 | State of New Mexico v. U.S. Department of Justice (D.D.C.)1:26-cv-02762 | D.D.C. | Case Pending |
-| 2026-08-04 | Democracy Forward Foundation v. United States Citizenship and Immigration S | D. Md. | Case Pending |
+| 2026-08-28 | State of California v. Department of the Interior (N.D. Cal.)3:26-cv-09123 | N.D. Cal. | Decision Pending |
+| 2026-08-20 | Democratic National Committee v. U.S. Department of Justice (D.D.C.)1:26-cv | D.D.C. | Decision Pending |
+| 2026-08-17 | Doddamani v. Blanche (D.D.C.)1:26-cv-02885 | D.D.C. | Decision Pending |
+| 2026-08-07 | Rosenzweig v. Blanche (S.D. Fla.)1:26-cv-25321 | S.D. Fla. | Decision Pending |
+| 2026-08-05 | Rahman Petit v. Blanche (D.D.C.)1:26-cv-02765 | D.D.C. | Decision Pending |
+| 2026-08-05 | State of New Mexico v. U.S. Department of Justice (D.D.C.)1:26-cv-02762 | D.D.C. | Decision Pending |
+| 2026-08-04 | Democracy Forward Foundation v. United States Citizenship and Immigration S | D. Md. | Decision Pending |
 | 2026-07-21 | Rogoff v. Trump (W.D. Wash.)2:26-cv-02566 | W.D. Wash. | Government Action Temporarily Unblocked by Appellate Court |
-| 2026-07-17 | Democracy Forward Foundation v. Office of the Director of National Intellig | D.D.C. | Case Pending |
-| 2026-06-25 | Brennan Center for Justice at New York University School of Law v. U.S. Dep | S.D.N.Y. | Case Pending |
-| 2026-06-11 | Democracy Forward Foundation v. Federal Bureau of Investigation (D.D.C.) 1: | D.D.C. | Case Pending |
+| 2026-07-17 | Democracy Forward Foundation v. Office of the Director of National Intellig | D.D.C. | Decision Pending |
 
 ---
 
@@ -280,8 +280,8 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 7 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 528 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 115 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 531 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 3: Judicial Confessions & Consent Decrees** | 118 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 69 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 

@@ -14,8 +14,8 @@ title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Age
 
 | Metric | Documented Count / Scale | Source Basis |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **312** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **23** | DOGE Official Portal receipts |
+| **Documented Canonical Events** | **321** | Cross-deduplicated tracker records |
+| **DOGE Terminated Contracts / Leases** | **298** | DOGE Official Portal receipts |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
 | **Dropped Corporate Penalties / Fines** | **\$37,000,000** | Public Citizen Corporate Enforcement Tracker |
 | **Linked Federal Lawsuits** | **48 dockets** | Just Security / Democracy Forward / CourtListener |
@@ -26,16 +26,16 @@ title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Age
 
 | Official & Role | Linked Canonical Events |
 | :--- | :---: |
-| **Donald Trump (President)** | 217 |
-| **Appointed Agency Leadership** | 107 |
-| **Tulsi Gabbard (DNI)** | 67 |
-| **John Ratcliffe (CIA Director)** | 65 |
+| **Donald Trump (President)** | 220 |
+| **Appointed Agency Leadership** | 109 |
+| **Tulsi Gabbard (DNI)** | 68 |
+| **John Ratcliffe (CIA Director)** | 66 |
 | **Frank Bisignano / Leland Dudek (SSA Leadership)** | 36 |
+| **Brendan Carr (FCC Chair)** | 35 |
 | **Andrea Lucas (Acting EEOC Chair)** | 34 |
-| **Brendan Carr (FCC Chair)** | 33 |
-| **Elon Musk (DOGE)** | 18 |
-| **JD Vance (Vice President)** | 18 |
-| **Marvin Kaplan (NLRB Chair)** | 13 |
+| **Elon Musk (DOGE)** | 24 |
+| **JD Vance (Vice President)** | 19 |
+| **Marvin Kaplan (NLRB Chair)** | 17 |
 
 ---
 
@@ -43,31 +43,31 @@ title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Age
 
 | Component Sub-Agency / Division | Documented Events |
 | :--- | :---: |
-| Independent Cultural, Scientific & Civic Agencies | 105 |
-| Intelligence Community (ODNI / CIA / NSA / USAGM) | 72 |
+| Independent Cultural, Scientific & Civic Agencies | 106 |
+| Intelligence Community (ODNI / CIA / NSA / USAGM) | 73 |
+| Federal Communications Commission | 33 |
 | Social Security Administration | 33 |
-| Federal Communications Commission | 32 |
 | Equal Employment Opportunity Commission | 29 |
 | National Labor Relations Board / FLRA | 11 |
 | Federal Energy Regulatory Commission (FERC) | 7 |
 | Federal Energy Regulatory Commission / NRC | 6 |
 | EEOC | 5 |
+| Federal Mediation and Conciliation Service (FMCS) | 3 |
+| National Labor Relations Board (NLRB) | 3 |
 | Social Security Administration (SSA) | 3 |
 | Office of the Director of National Intelligence (ODNI) | 3 |
-| National Labor Relations Board (NLRB) | 2 |
+| Federal Communications Commission (FCC) | 2 |
 | Small Business Administration (SBA) | 2 |
-| Federal Communications Commission (FCC) | 1 |
-| U.S. Agency for Global Media (USAGM) | 1 |
 
 ### Policy Domains Impacted by This Department
 
-- **Civil Service & Government Restructuring:** 51 events
-- **Justice, Civil Rights & Rule of Law:** 39 events
-- **Intelligence, Surveillance & Freedom of the Press:** 32 events
-- **Corporate Accountability & Financial Regulation:** 30 events
+- **Civil Service & Government Restructuring:** 59 events
+- **Justice, Civil Rights & Rule of Law:** 38 events
+- **Intelligence, Surveillance & Freedom of the Press:** 35 events
+- **Corporate Accountability & Financial Regulation:** 32 events
 - **Education & Civil Rights in Schools:** 27 events
 - **Executive Action & General Governance:** 24 events
-- **Healthcare, Reproductive Rights & Public Health:** 21 events
+- **Healthcare, Reproductive Rights & Public Health:** 20 events
 - **Democracy, Elections & Ethics:** 17 events
 
 ---
@@ -230,22 +230,22 @@ Amazon is listed among the sponsors of the federal government's official 250th A
 | FERC | Notice of Proposed Rulemaking | — | — | FERC Proposes Sunset Provisions for Existing Regulations |
 | FERC | Agency Announcement | — | — | FERC Announces Consideration of Blanket Authorizations fo... |
 
-### DOGE Contract & Lease Terminations (23 Recorded)
+### DOGE Contract & Lease Terminations (298 Recorded)
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
 | 2025-02-01 | LEIDOS, INC. | contract_cancellation | \$1,033,638,089 |
-| 2025-01-29 | Federal Contractor | lease_termination | \$2,595,912 |
-| 2025-02-07 | Federal Contractor | lease_termination | \$1,800,000 |
-| 2025-02-07 | Federal Contractor | lease_termination | \$1,512,990 |
-| 2025-02-07 | Federal Contractor | lease_termination | \$1,480,913 |
-| 2025-02-04 | Federal Contractor | lease_termination | \$1,046,843 |
-| 2025-02-11 | Federal Contractor | lease_termination | \$1,020,916 |
-| 2025-02-11 | Federal Contractor | lease_termination | \$795,617 |
-| 2025-02-04 | Federal Contractor | lease_termination | \$722,044 |
-| 2025-01-29 | Federal Contractor | lease_termination | \$511,908 |
-| 2025-02-07 | Federal Contractor | lease_termination | \$478,213 |
-| 2025-02-07 | Federal Contractor | lease_termination | \$146,733 |
+| 2025-02-06 | INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, | contract_cancellation | \$655,000,000 |
+| 2025-02-06 | DAI GLOBAL LLC | contract_cancellation | \$520,776,180 |
+| 2025-02-11 | PALLADIUM INTERNATIONAL LLC | contract_cancellation | \$249,999,999 |
+| 2025-02-11 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$249,547,177 |
+| 2025-02-11 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$157,795,259 |
+| 2025-02-11 | THE CADMUS GROUP LLC | contract_cancellation | \$149,992,012 |
+| 2025-02-06 | SALIENT FEDERAL-SGIS INC | contract_cancellation | \$108,266,786 |
+| 2025-02-11 | DALBERG CONSULTING US LLC | contract_cancellation | \$99,127,143 |
+| 2025-02-11 | PM CONSULTING GROUP LLC | contract_cancellation | \$95,000,000 |
+| 2025-02-11 | JEFFERSON CONSULTING GROUP LLC | contract_cancellation | \$94,648,999 |
+| 2025-02-06 | ICF INCORPORATED, L.L.C. | contract_cancellation | \$94,000,000 |
 
 ---
 
@@ -258,23 +258,23 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | 2026-04-15 | American Federation of Government Employees AFL-CIO v. U.S. Federal Labor R | D. Mass. | Case Closed in Favor of Plaintiff(s) |
 | 2025-04-28 | Harper v. Bessent (D.D.C.)1:25-cv-01294 | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
 | 2025-02-13 | Grundmann v. Trump et al. (D.D.C.)1:25-cv-00425 | D.D.C. | Case Closed/Dismissed in Favor of Government |
-| 2026-07-10 | U.S. Equal Employment Opportunity Commission v. The New York Times Company | S.D.N.Y. | Case Pending |
+| 2026-07-10 | U.S. Equal Employment Opportunity Commission v. The New York Times Company | S.D.N.Y. | Decision Pending |
 | 2025-10-20 | Cross v. Equal Employment Opportunity Commission (D.D.C.)1:25-cv-03702 | D.D.C. | Case Closed/Dismissed in Favor of Government |
 | 2025-07-29 | FreeState Justice v. Equal Employment Opportunity Commission (D. Md.)1:25-c | D. Md. | Case Closed/Dismissed in Favor of Government |
-| 2025-06-16 | American Bar Association v. Trump (D.D.C.)1:25-cv-01888 | D.D.C. | Case Pending |
+| 2025-06-16 | American Bar Association v. Trump (D.D.C.)1:25-cv-01888 | D.D.C. | Decision Pending |
 | 2025-04-15 | Doe et al v. EEOC (D.D.C.)1:25-cv-01124 | D.D.C. | Case Closed |
 | 2025-04-09 | Samuels v. Trump (D.D.C.)1:25-cv-01069 | D.D.C. | Case Closed/Dismissed in Favor of Government |
-| 2026-08-18 | American Broadcasting Companies, Inc. v. Federal Communications Commission | D.D.C. | Case Pending |
-| 2025-11-20 | Democracy Forward Foundation v. Federal Communications Commission (D.D.C.)1 | D.D.C. | Case Pending |
-| 2026-09-28 | Nathan v. Trump (D.D.C.)1:26-cv-03377 | D.D.C. | Case Pending |
-| 2026-08-31 | Electronic Privacy Information Center v. U.S. Citizenship and Immigration S | D. Md. | Case Pending |
+| 2026-08-18 | American Broadcasting Companies, Inc. v. Federal Communications Commission | D.D.C. | Decision Pending |
+| 2025-11-20 | Democracy Forward Foundation v. Federal Communications Commission (D.D.C.)1 | D.D.C. | Decision Pending |
+| 2026-09-28 | Nathan v. Trump (D.D.C.)1:26-cv-03377 | D.D.C. | Decision Pending |
+| 2026-08-31 | Electronic Privacy Information Center v. U.S. Citizenship and Immigration S | D. Md. | Decision Pending |
 | 2026-04-03 | NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151 | D.D.C. | Government Action Temporarily Blocked |
 | 2026-04-01 | DSCC v. Trump (D.D.C.)1:26-cv-01114 | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2025-10-31 | Campaign Legal Center v. Social Security Administration (D.D.C.)1:25-cv-038 | D.D.C. | Case Pending |
-| 2025-10-14 | Democracy Forward Foundation v. Social Security Administration (D. Md.)1:25 | D. Md. | Case Pending |
+| 2025-10-31 | Campaign Legal Center v. Social Security Administration (D.D.C.)1:25-cv-038 | D.D.C. | Decision Pending |
+| 2025-10-14 | Democracy Forward Foundation v. Social Security Administration (D. Md.)1:25 | D. Md. | Decision Pending |
 | 2025-09-30 | League of Women Voters v. U.S. Department of Homeland Security (D.D.C.)1:25 | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
-| 2025-08-18 | Bower v. U.S. Social Security Administration (D.D.C.)1:25-cv-02713 | D.D.C. | Case Pending |
-| 2025-04-21 | ACLU v. United States Social Security Administration (D.D.C.)1:25-cv-01217 | D.D.C. | Case Pending |
+| 2025-08-18 | Bower v. U.S. Social Security Administration (D.D.C.)1:25-cv-02713 | D.D.C. | Decision Pending |
+| 2025-04-21 | ACLU v. United States Social Security Administration (D.D.C.)1:25-cv-01217 | D.D.C. | Decision Pending |
 
 ---
 
@@ -283,7 +283,7 @@ Tracked by Just Security, Democracy Forward, and CourtListener:
 | Reversal Tier | Action Count | Operational Mechanism |
 | :--- | :---: | :--- |
 | **Tier 1: Day-One Executive Orders** | 6 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 246 | Emergency Interim Final Rules and formal CFR re-codification |
+| **Tier 2: APA Notice-and-Comment Rulemaking** | 255 | Emergency Interim Final Rules and formal CFR re-codification |
 | **Tier 3: Judicial Confessions & Consent Decrees** | 48 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
 | **Tier 4: Enforcement & Penalty Recoupment** | 12 | Re-opening quashed corporate investigations within statutes of limitations |
 | **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |

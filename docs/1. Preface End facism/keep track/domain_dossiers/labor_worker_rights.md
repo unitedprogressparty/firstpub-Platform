@@ -1,6 +1,6 @@
 # Policy Domain Dossier: Labor & Worker Rights
 
-**Total Documented Canonical Events:** 94  
+**Total Documented Canonical Events:** 96  
 **Scope:** November 5, 2024 to Present  
 **Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
 
