@@ -4,200 +4,236 @@ title: "Executive Office of the President (White House & OMB)"
 
 # Executive Office of the President (White House & OMB)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `WHITE_HOUSE`  
-**Primary Leadership & Named Officials:** Donald Trump (President); JD Vance (Vice President); Susie Wiles (Chief of Staff); Stephen Miller (Deputy Chief of Staff for Policy); Russell Vought (OMB Director); Jamieson Greer (U.S. Trade Representative)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `WHITE_HOUSE` | **[Search All 2,771 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE)**  
+**Primary Leadership & Named Officials:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [JD Vance (Vice President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=JD%20Vance%20%28Vice%20President%29); [Susie Wiles (Chief of Staff)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Susie%20Wiles%20%28Chief%20of%20Staff%29); [Stephen Miller (Deputy Chief of Staff for Policy)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Miller%20%28Deputy%20Chief%20of%20Staff%20for%20Policy%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29); [Jamieson Greer (U.S. Trade Representative)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Jamieson%20Greer%20%28U.S.%20Trade%20Representative%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **2,771** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **41** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
-| **Regulatory & Enforcement Rollbacks** | **68 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **49 dockets** | Just Security / Democracy Forward / CourtListener |
-| **Documented Fatalities / Casualty Incidents** | **1 incidents (0 confirmed deaths)** | Airwars / New America / AILA / HRW / SBCC / ProPublica |
+| **Documented Canonical Events** | **[**2,771 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE)** | [Interactive Public Explorer (WHITE_HOUSE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE) |
+| **DOGE Terminated Contracts / Leases** | **41** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Regulatory & Enforcement Rollbacks** | **68 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **49 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
+| **Documented Fatalities / Casualty Incidents** | **1 incidents (0 confirmed deaths)** | [Master Mortality & Lethal Toll Ledger](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Donald Trump (President)** | 2,771 |
-| **Russell Vought (OMB Director)** | 2,770 |
-| **JD Vance (Vice President)** | 34 |
-| **Pete Hegseth (Defense Secretary)** | 10 |
-| **Scott Bessent (Treasury Secretary)** | 8 |
-| **Elon Musk (DOGE)** | 6 |
-| **Pam Bondi (Attorney General)** | 6 |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 5 |
-| **Kari Lake (USAGM Senior Advisor)** | 2 |
-| **Stephen Miller (White House Deputy Chief of Staff)** | 2 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29)** | **2,771** | [Filter 2,771 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Donald%20Trump%20%28President%29) |
+| **[Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)** | **2,770** | [Filter 2,770 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Russell%20Vought%20%28OMB%20Director%29) |
+| **[JD Vance (Vice President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=JD%20Vance%20%28Vice%20President%29)** | **34** | [Filter 34 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Pete Hegseth (Defense Secretary)](./DoD.md)** | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
+| **[Scott Bessent (Treasury Secretary)](./Treasury.md)** | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Scott%20Bessent%20%28Treasury%20Secretary%29) |
+| **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Elon%20Musk%20%28DOGE%29) |
+| **[Pam Bondi (Attorney General)](./DOJ.md)** | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Pam%20Bondi%20%28Attorney%20General%29) |
+| **[Marco Rubio (Secretary of State / Acting USAID)](./DOS.md)** | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29) |
+| **[Kari Lake (USAGM Senior Advisor)](../Agencies/Independent_Commissions_and_IC.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Kari%20Lake%20%28USAGM%20Senior%20Advisor%29) |
+| **[Stephen Miller (White House Deputy Chief of Staff)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Miller%20%28White%20House%20Deputy%20Chief%20of%20Staff%29)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Stephen%20Miller%20%28White%20House%20Deputy%20Chief%20of%20Staff%29) |
+| **[Howard Lutnick (Commerce Secretary)](./Commerce.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Howard%20Lutnick%20%28Commerce%20Secretary%29) |
+| **[Doug Collins (VA Secretary)](./VA.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&official=Doug%20Collins%20%28VA%20Secretary%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Executive Office of the President | 2,464 |
-| White House Counsel, Pardons & Ethics | 130 |
-| U.S. Trade Representative (USTR) & Tariff Policy | 85 |
-| Office of Management and Budget (OMB) | 69 |
-| Council on Environmental Quality (CEQ) | 23 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Executive Office of the President | 2,464 | [View 2,464 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&q=Executive%20Office%20of%20the%20President) |
+| White House Counsel, Pardons & Ethics | 130 | [View 130 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&q=White%20House%20Counsel%2C%20Pardons%20%26%20Ethics) |
+| U.S. Trade Representative (USTR) & Tariff Policy | 85 | [View 85 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&q=U.S.%20Trade%20Representative%20%28USTR%29%20%26%20Tarif) |
+| Office of Management and Budget (OMB) | 69 | [View 69 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&q=Office%20of%20Management%20and%20Budget%20%28OMB%29) |
+| Council on Environmental Quality (CEQ) | 23 | [View 23 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&q=Council%20on%20Environmental%20Quality%20%28CEQ%29) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Executive Action & General Governance:** 915 events
-- **Immigration & Border Enforcement:** 295 events
-- **National Security, Defense & Foreign Policy:** 218 events
-- **Corporate Accountability & Financial Regulation:** 209 events
-- **Environment, Energy & Public Lands:** 206 events
-- **Healthcare, Reproductive Rights & Public Health:** 188 events
-- **Economy & Fiscal Policy:** 175 events
-- **Justice, Civil Rights & Rule of Law:** 164 events
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **915 events** ([Filter 915 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **295 events** ([Filter 295 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **218 events** ([Filter 218 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **209 events** ([Filter 209 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md): **206 events** ([Filter 206 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Environment%2C%20Energy%20%26%20Public%20Lands)) · Platform Solution: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **188 events** ([Filter 188 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **175 events** ([Filter 175 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **164 events** ([Filter 164 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md): **132 events** ([Filter 132 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press)) · Platform Solution: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
+- [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md): **99 events** ([Filter 99 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Democracy%2C%20Elections%20%26%20Ethics)) · Platform Solution: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2025-03-15] Military Strike Casualty Report: AI in warfare
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (1):** Tracked Public Record
-- **Recorded Casualty / Mortality Impact:** Foreign Airstrike Civilian Harm: 0 confirmed deaths (None-None est)
+### [[2025-03-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-15) Military Strike Casualty Report: AI in warfare
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Recorded Casualty / Mortality Impact:** [Foreign Airstrike Civilian Harm: 0 confirmed deaths (None-None est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** How the world regulates and controls artificial intelligence will shape every part of our future. At the sharp end, this includes whether people live or die: the state’s use of lethal force. This page brings together Airwars' disparate work on AI in warfare.
 
-### [2025-05-23] Climate Deregulation: President Trump Directs Agencies to Expand Nuclear Reactor Technologies for Military and National Security
-- **Sub-Agency / Unit:** Council on Environmental Quality (CEQ)
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (9):** Democracy Forward, Just Security Litigation Tracker, Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
+### [[2025-05-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-23) [Climate Deregulation: President Trump Directs Agencies to Expand Nuclear Reactor Technologies for Military and National Security](https://climate.law.columbia.edu/content/president-trump-directs-agencies-expand-nuclear-reactor-technologies-military-and-national)
+- **Sub-Agency:** Council on Environmental Quality (CEQ) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (9):** [Democracy Forward Case Dockets](https://climate.law.columbia.edu/content/president-trump-directs-agencies-expand-nuclear-reactor-technologies-military-and-national), [Just Security Litigation Tracker](https://www.justsecurity.org), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** White House - President Trump issued an executive order directing the Departments of Defense and Energy to advance the use of nuclear energy generation for military and national security purposes, and to rely on categorical NEPA exclusions when doing so.
-- **Reversal Mechanism (Tier 1):** Undo President Trump Directs Agencies to Expand Nuclear Reactor Technologies for Military and National Security: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo President Trump Directs Agencies to Expand Nuclear Reactor Technologies for Military and National Security: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [2025-03-27] Federal Challenge: Radio Free Asia v. United States (D.D.C.)1:25-cv-00907
-- **Sub-Agency / Unit:** Office of Management and Budget (OMB)
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director); Scott Bessent (Treasury Secretary); Kari Lake (USAGM Senior Advisor)
-- **Attributed Sources (6):** ACLU, Democracy Forward, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Radio Free Asia v. United States (D.D.C.)1:25-cv-00907: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-03-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-27) [Federal Challenge: Radio Free Asia v. United States (D.D.C.)1:25-cv-00907](https://www.courtlistener.com/docket/69800762/radio-free-asia-v-united-states-of-america/)
+- **Sub-Agency:** Office of Management and Budget (OMB) | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Related Executive Order Docs:** [EO 14217 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) · [EO 14238 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) · [EO 14290 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md)
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29); [Scott Bessent (Treasury Secretary)](./Treasury.md); [Kari Lake (USAGM Senior Advisor)](../Agencies/Independent_Commissions_and_IC.md)
+- **Attributed Sources (6):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69800762/radio-free-asia-v-united-states-of-america/), [Democracy Forward Case Dockets](https://democracyforward.org), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Radio Free Asia v. United States (D.D.C.)1:25-cv-00907: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-11-03] Ethics/Rule of Law Investigation: Judge blocks Trump administration scheme to disenfranchise voters
-- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (5):** CREW, Democracy Forward
+### [[2026-11-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-11.md#d-2026-11-03) [Ethics/Rule of Law Investigation: Judge blocks Trump administration scheme to disenfranchise voters](https://www.citizensforethics.org/news/press-releases/judge-blocks-trump-administration-scheme-to-disenfranchise-voters/)
+- **Sub-Agency:** White House Counsel, Pardons & Ethics | **Policy Domain:** [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md) *(Platform Reform: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (5):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/judge-blocks-trump-administration-scheme-to-disenfranchise-voters/), [Democracy Forward Case Dockets](https://democracyforward.org)
 - **Summary:** The post Judge blocks Trump administration scheme to &lt;span class="dewidow"&gt;disenfranchise voters&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in Judge blocks Trump administration scheme to disenfranchise voters: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Judge blocks Trump administration scheme to disenfranchise voters: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](./DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-07-21] Ethics/Rule of Law Investigation: Court orders Trump administration to restore public federal spending database
-- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (5):** Democracy Forward
+### [[2025-07-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-21) [Ethics/Rule of Law Investigation: Court orders Trump administration to restore public federal spending database](https://democracyforward.org/news/press-releases/education-funding-withholding/)
+- **Sub-Agency:** White House Counsel, Pardons & Ethics | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (5):** [Democracy Forward Case Dockets](https://democracyforward.org/news/press-releases/education-funding-withholding/)
 - **Summary:** The post Court orders Trump administration to restore public federal &lt;span class="dewidow"&gt;spending database &lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in Court orders Trump administration to restore public federal spending database: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Court orders Trump administration to restore public federal spending database: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](./DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2026-06-22] Ethics/Rule of Law Investigation: Federal judge shuts down Trump-Vance voter purge database
-- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
-- **Named Leadership:** Donald Trump (President); JD Vance (Vice President); Russell Vought (OMB Director)
-- **Attributed Sources (4):** ACLU, CREW, Democracy Forward
+### [[2026-06-22]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-22) [Ethics/Rule of Law Investigation: Federal judge shuts down Trump-Vance voter purge database](https://www.citizensforethics.org/news/press-releases/federal-judge-shuts-down-trump-vance-voter-purge-database/)
+- **Sub-Agency:** White House Counsel, Pardons & Ethics | **Policy Domain:** [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md) *(Platform Reform: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [JD Vance (Vice President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=JD%20Vance%20%28Vice%20President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (4):** [ACLU Detention & Enforcement Raid Investigations](https://www.citizensforethics.org/news/press-releases/federal-judge-shuts-down-trump-vance-voter-purge-database/), [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org), [Democracy Forward Case Dockets](https://democracyforward.org)
 - **Summary:** The post Federal judge shuts down Trump-Vance voter &lt;span class="dewidow"&gt;purge database&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in Federal judge shuts down Trump-Vance voter purge database: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Federal judge shuts down Trump-Vance voter purge database: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](./DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-04-24] Climate Deregulation: President Trump Orders Expedited Review of Offshore Mineral Projects
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (4):** Center for Progressive Reform, Trump Action Tracker (Pagel)
+### [[2025-04-24]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-24) [Climate Deregulation: President Trump Orders Expedited Review of Offshore Mineral Projects](https://www.theguardian.com/world/2025/apr/23/vance-says-us-will-walk-away-unless-ukraine-and-russia-accept-peace-deal)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (4):** [Center for Progressive Reform Executive Action Tracker](https://www.theguardian.com/world/2025/apr/23/vance-says-us-will-walk-away-unless-ukraine-and-russia-accept-peace-deal), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** White House - President Trump issued an executive order directing agencies to expedite the process of reviewing and approving projects for offshore critical mineral exploration and mining.
-- **Reversal Mechanism (Tier 1):** Undo President Trump Orders Expedited Review of Offshore Mineral Projects: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo President Trump Orders Expedited Review of Offshore Mineral Projects: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [2025-04-01] Federal Challenge: League of Women Voters Education Fund v. Trump (D.D.C.)1:25-cv-00955
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (4):** ACLU, Democracy Forward, Just Security Litigation Tracker
+### [[2025-04-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-01) [Federal Challenge: League of Women Voters Education Fund v. Trump (D.D.C.)1:25-cv-00955](https://www.courtlistener.com/docket/69828370/league-of-women-voters-education-fund-v-trump/)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (4):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69828370/league-of-women-voters-education-fund-v-trump/), [Democracy Forward Case Dockets](https://democracyforward.org), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in League of Women Voters Education Fund v. Trump (D.D.C.)1:25-cv-00955: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in League of Women Voters Education Fund v. Trump (D.D.C.)1:25-cv-00955: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-11-02] Tyranny & Foreign Influence Analysis: Ahead of the Midterms: Russia’s Election Attack Playbook and What Americans Should Watch For
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Trump Tyranny Tracker
+### [[2026-11-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-11.md#d-2026-11-02) [Tyranny & Foreign Influence Analysis: Ahead of the Midterms: Russia’s Election Attack Playbook and What Americans Should Watch For](https://olgalautman.substack.com/p/ahead-of-the-midterms-russias-election)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Trump Tyranny Tracker (Olga Lautman)](https://olgalautman.substack.com/p/ahead-of-the-midterms-russias-election)
 - **Summary:** Hi Friends,
-- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in Ahead of the Midterms: Russia’s Election Attack Playbook and What Americans Shou: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Counteract Authoritarian & Foreign Policy Action in Ahead of the Midterms: Russia’s Election Attack Playbook and What Americans Shou: Issue Executive Order directing the DNI, [State Department](./DOS.md), and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
-### [2026-11-02] Tyranny & Foreign Influence Analysis: Ukraine’s Air Raid Alert App Hacked with Fake Nuclear and Chemical Warnings
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Trump Tyranny Tracker
+### [[2026-11-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-11.md#d-2026-11-02) [Tyranny & Foreign Influence Analysis: Ukraine’s Air Raid Alert App Hacked with Fake Nuclear and Chemical Warnings](https://olgalautman.substack.com/p/ukraines-air-raid-alert-app-hacked)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Trump Tyranny Tracker (Olga Lautman)](https://olgalautman.substack.com/p/ukraines-air-raid-alert-app-hacked)
 - **Summary:** It was late Sunday night in Ukraine when air raid warnings began appearing on phones in Kyiv and across the country, but these were not the usual alerts warning Ukrainians of incoming Russian missiles and drones.
-- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in Ukraine’s Air Raid Alert App Hacked with Fake Nuclear and Chemical Warnings: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Counteract Authoritarian & Foreign Policy Action in Ukraine’s Air Raid Alert App Hacked with Fake Nuclear and Chemical Warnings: Issue Executive Order directing the DNI, [State Department](./DOS.md), and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
-### [2026-10-30] Tyranny & Foreign Influence Analysis: Trump’s Russian Blood Diesel Deal Faces Growing Pushback From Congress, States, and American Companies
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Democracy Forward, Trump Tyranny Tracker
+### [[2026-10-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-30) [Tyranny & Foreign Influence Analysis: Trump’s Russian Blood Diesel Deal Faces Growing Pushback From Congress, States, and American Companies](https://olgalautman.substack.com/p/trumps-russian-blood-diesel-deal)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://olgalautman.substack.com/p/trumps-russian-blood-diesel-deal), [Trump Tyranny Tracker (Olga Lautman)](https://trumptyrannytracker.substack.com)
 - **Summary:** Trump thought he had found another way to help his beloved Putin finance Russia’s genocidal war against Ukraine, this time by opening American markets to Russian diesel.
-- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in Trump’s Russian Blood Diesel Deal Faces Growing Pushback From Congress, States, : Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Counteract Authoritarian & Foreign Policy Action in Trump’s Russian Blood Diesel Deal Faces Growing Pushback From Congress, States, : Issue Executive Order directing the DNI, [State Department](./DOS.md), and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
-### [2026-10-28] Tyranny & Foreign Influence Analysis: EXCLUSIVE:  5 White House Insiders Connected To Russian Proxy State in the Balkans
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Trump Tyranny Tracker
+### [[2026-10-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-28) [Tyranny & Foreign Influence Analysis: EXCLUSIVE:  5 White House Insiders Connected To Russian Proxy State in the Balkans](https://olgalautman.substack.com/p/exclusive-5-white-house-insiders)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Trump Tyranny Tracker (Olga Lautman)](https://olgalautman.substack.com/p/exclusive-5-white-house-insiders)
 - **Summary:** A recording from Olga Lautman and Zev Shalev's live video
-- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in EXCLUSIVE:  5 White House Insiders Connected To Russian Proxy State in the Balka: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Counteract Authoritarian & Foreign Policy Action in EXCLUSIVE:  5 White House Insiders Connected To Russian Proxy State in the Balka: Issue Executive Order directing the DNI, [State Department](./DOS.md), and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
-### [2026-10-28] Tyranny & Foreign Influence Analysis: Trump and Putin’s Plan to Carve Up Ukraine
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Trump Tyranny Tracker
+### [[2026-10-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-28) [Tyranny & Foreign Influence Analysis: Trump and Putin’s Plan to Carve Up Ukraine](https://olgalautman.substack.com/p/trump-and-putins-plan-to-carve-up)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Trump Tyranny Tracker (Olga Lautman)](https://olgalautman.substack.com/p/trump-and-putins-plan-to-carve-up)
 - **Summary:** A recording from Olga Lautman and Cliff Schecter's live video
-- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in Trump and Putin’s Plan to Carve Up Ukraine: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Counteract Authoritarian & Foreign Policy Action in Trump and Putin’s Plan to Carve Up Ukraine: Issue Executive Order directing the DNI, [State Department](./DOS.md), and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
-### [2026-10-15] Tyranny & Foreign Influence Analysis: Trump and Musk Betray America for Russia
-- **Sub-Agency / Unit:** Executive Office of the President
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Trump Tyranny Tracker
+### [[2026-10-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-15) [Tyranny & Foreign Influence Analysis: Trump and Musk Betray America for Russia](https://olgalautman.substack.com/p/trump-and-musk-betray-america-for)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Trump Tyranny Tracker (Olga Lautman)](https://olgalautman.substack.com/p/trump-and-musk-betray-america-for)
 - **Summary:** A recording from Olga Lautman and Cliff Schecter's live video
-- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in Trump and Musk Betray America for Russia: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Counteract Authoritarian & Foreign Policy Action in Trump and Musk Betray America for Russia: Issue Executive Order directing the DNI, [State Department](./DOS.md), and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
-### [2026-05-28] Ethics/Rule of Law Investigation: CREW files for restraining order to immediately block Trump’s \$1.8 billion slush fund
-- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** American Oversight, CREW
+### [[2026-05-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-28) [Ethics/Rule of Law Investigation: CREW files for restraining order to immediately block Trump’s \$1.8 billion slush fund](https://www.citizensforethics.org/news/press-releases/crew-files-for-restraining-order-to-immediately-block-trumps-1-8-billion-slush-fund/)
+- **Sub-Agency:** White House Counsel, Pardons & Ethics | **Policy Domain:** [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) *(Platform Reform: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [American Oversight Ethics Investigations](https://www.citizensforethics.org/news/press-releases/crew-files-for-restraining-order-to-immediately-block-trumps-1-8-billion-slush-fund/), [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org)
 - **Summary:** The post CREW files for restraining order to immediately block Trump’s \$1.8 billion &lt;span class="dewidow"&gt;slush fund&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in CREW files for restraining order to immediately block Trump’s \$1.8 billion slush: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW files for restraining order to immediately block Trump’s \$1.8 billion slush: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](./DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2026-04-22] Ethics/Rule of Law Investigation: CREW statement on Southern Poverty Law Center
-- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** American Oversight, CREW
+### [[2026-04-22]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-22) [Ethics/Rule of Law Investigation: CREW statement on Southern Poverty Law Center](https://www.citizensforethics.org/news/press-releases/crew-statement-on-southern-poverty-law-center/)
+- **Sub-Agency:** White House Counsel, Pardons & Ethics | **Policy Domain:** [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) *(Platform Reform: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [American Oversight Ethics Investigations](https://www.citizensforethics.org/news/press-releases/crew-statement-on-southern-poverty-law-center/), [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org)
 - **Summary:** The post CREW statement on Southern Poverty &lt;span class="dewidow"&gt;Law Center&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in CREW statement on Southern Poverty Law Center: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Southern Poverty Law Center: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](./DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2026-04-21] Ethics/Rule of Law Investigation: CREW statement on Cherfilus-McCormick resignation
-- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
-- **Named Leadership:** Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** CREW
+### [[2026-04-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-21) [Ethics/Rule of Law Investigation: CREW statement on Cherfilus-McCormick resignation](https://www.citizensforethics.org/news/press-releases/crew-statement-on-cherfilus-mccormick-resignation/)
+- **Sub-Agency:** White House Counsel, Pardons & Ethics | **Policy Domain:** [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) *(Platform Reform: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-cherfilus-mccormick-resignation/)
 - **Summary:** The post CREW statement on &lt;span class="dewidow"&gt;Cherfilus-McCormick resignation&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in CREW statement on Cherfilus-McCormick resignation: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Cherfilus-McCormick resignation: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](./DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2026-04-02] Ethics/Rule of Law Investigation: CREW statement on Bondi firing
-- **Sub-Agency / Unit:** White House Counsel, Pardons & Ethics
-- **Named Leadership:** Pam Bondi (Attorney General); Donald Trump (President); Russell Vought (OMB Director)
-- **Attributed Sources (3):** CREW, Democracy Forward
+### [[2026-04-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-02) [Ethics/Rule of Law Investigation: CREW statement on Bondi firing](https://www.citizensforethics.org/news/press-releases/crew-statement-on-bondi-firing/)
+- **Sub-Agency:** White House Counsel, Pardons & Ethics | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Pam Bondi (Attorney General)](./DOJ.md); [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-bondi-firing/), [Democracy Forward Case Dockets](https://democracyforward.org)
 - **Summary:** The post CREW statement on &lt;span class="dewidow"&gt;Bondi firing&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in CREW statement on Bondi firing: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Bondi firing: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](./DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2026-03-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-13) [Climate Deregulation: President Trump Issues Executive Order Directing Removal of Regulatory Barriers to Affordable Home Construction](https://climate.law.columbia.edu/content/president-trump-issues-executive-order-directing-removal-regulatory-barriers-affordable)
+- **Sub-Agency:** Council on Environmental Quality (CEQ) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/president-trump-issues-executive-order-directing-removal-regulatory-barriers-affordable), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** White House - President Trump issued an executive order directing several agencies to eliminate, reform, or otherwise reduce regulatory barriers to affordable home construction, including energy requirements and NEPA rules.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo President Trump Issues Executive Order Directing Removal of Regulatory Barriers to Affordable Home Construction: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+
+### [[2025-07-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-23) [Climate Deregulation: President Trump Orders Expedited Permitting for Data Centers](https://climate.law.columbia.edu/content/president-trump-orders-expedited-permitting-data-centers)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/president-trump-orders-expedited-permitting-data-centers), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** White House - President Trump issued an executive order directing relevant agencies to fund development of and fast-track permitting for data centers.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo President Trump Orders Expedited Permitting for Data Centers: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+
+### [[2025-07-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-03) [Climate Deregulation: President Trump Creates "Make America Beautiful Again" Commission](https://climate.law.columbia.edu/content/president-trump-creates-make-america-beautiful-again-commission)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/president-trump-creates-make-america-beautiful-again-commission), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** White House - President Trump issued an executive order creating a "Make America Beautiful Again" Commission to carry out his policy on federal lands, including certain deregulatory measures.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo President Trump Creates "Make America Beautiful Again" Commission: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+
+### [[2025-05-05]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-05) [Federal Challenge: Zaid v. Executive Office of the President (D.D.C.)1:25-cv-01365](https://www.courtlistener.com/docket/70139392/zaid-v-executive-office-of-the-president/)
+- **Sub-Agency:** Executive Office of the President | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Related Executive Order Docs:** [EO 14230 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014230%20As%20CoieLLP.md) · [EO 14246 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014246%20Aer%20%26%20Block.md)
+- **Named Leadership:** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/70139392/zaid-v-executive-office-of-the-president/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Action Against Law Firms and Lawyers ([Executive Order 14230](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014230%20As%20CoieLLP.md) - Perkins Coie) ([Executive Order 14246](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014246%20Aer%20%26%20Block.md) - Jenner & Block) (Executive Order - WilmerHale) (Presidential Memorandum)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Zaid v. Executive Office of the President (D.D.C.)1:25-cv-01365: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Action Against Law Firms and Lawyers ([Executive Order 14230](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014230%20As%20CoieLLP.md) - Perkins Coie) ([Executive Order 14246](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014246%20Aer%20%26%20Block.md) - Jenner & Block) (Executive Order - WilmerHale) (Presidential Memorandum)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
@@ -216,66 +252,75 @@ The entries below represent the most widely corroborated actions recorded for th
 | White House | Executive Order | — | — | Trump Administration Institutes “10-to-1” Deregulation Rule |
 | White House | Memorandum | — | — | President Trump Revives California Water Management Polic... |
 | White House | Memorandum | — | — | President Trump Institutes Hiring Freeze |
+| White House | Executive Order | — | — | President Trump Rescinds Decades-Old Environmental Justic... |
+| White House | Executive Order | — | — | President Trump Establishes Council to Assess FEMA |
+| White House | Executive Order | — | — | President Trump Establishes National Energy Dominance Cou... |
 
-### DOGE Contract & Lease Terminations (41 Recorded)
+### DOGE Contract & Lease Terminations (41 Recorded — see [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md))
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-02-07 | DFS CONSTRUCTION, LLC | contract_cancellation | \$28,000,000 |
-| 2025-02-07 | HASKONINGDHV MOCAMBIQUE, LDA | contract_cancellation | \$5,850,000 |
-| 2025-02-07 | CONSULTEC - CONSULTORES ASSOCIADOS, LDA | contract_cancellation | \$5,000,000 |
-| 2025-02-07 | DORA AND BVI JV | contract_cancellation | \$5,000,000 |
-| 2025-02-07 | EXPEDITEINFOTECH, INC. | contract_cancellation | \$4,498,436 |
-| 2025-02-07 | AKIMA DATA MANAGEMENT LLC | contract_cancellation | \$3,406,477 |
-| 2025-02-07 | CONSTITUENT SERVICES WORLDWIDE PUBLIC BENEFIT CORP | contract_cancellation | \$3,153,440 |
-| 2025-02-07 | THE RAND CORPORATION | contract_cancellation | \$2,584,102 |
-| 2025-02-07 | FRANKLIN COVEY CLIENT SALES INC | contract_cancellation | \$2,264,147 |
-| 2025-02-07 | POLITICO, LLC | contract_cancellation | \$2,000,000 |
-| 2025-02-07 | COLLABRALINK TECHNOLOGIES, INCORPORATED | contract_cancellation | \$1,546,848 |
-| 2025-02-07 | KNOLL, INC. | contract_cancellation | \$1,115,300 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | DFS CONSTRUCTION, LLC | contract_cancellation | \$28,000,000 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | HASKONINGDHV MOCAMBIQUE, LDA | contract_cancellation | \$5,850,000 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | CONSULTEC - CONSULTORES ASSOCIADOS, LDA | contract_cancellation | \$5,000,000 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | DORA AND BVI JV | contract_cancellation | \$5,000,000 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | EXPEDITEINFOTECH, INC. | contract_cancellation | \$4,498,436 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | AKIMA DATA MANAGEMENT LLC | contract_cancellation | \$3,406,477 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | CONSTITUENT SERVICES WORLDWIDE PUBLIC BENEFIT CORP | contract_cancellation | \$3,153,440 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | THE RAND CORPORATION | contract_cancellation | \$2,584,102 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | FRANKLIN COVEY CLIENT SALES INC | contract_cancellation | \$2,264,147 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | POLITICO, LLC | contract_cancellation | \$2,000,000 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | COLLABRALINK TECHNOLOGIES, INCORPORATED | contract_cancellation | \$1,546,848 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | KNOLL, INC. | contract_cancellation | \$1,115,300 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | POLITICO, LLC | contract_cancellation | \$808,620 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | COLLABRALINK TECHNOLOGIES, INCORPORATED | contract_cancellation | \$737,665 |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | THE LDM GROUP LLC | contract_cancellation | \$674,503 |
 
 ---
 
 ## 6. Federal Litigation Dockets (49 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-09-30 | State of California v. Trump (N.D. Cal.)3:26-cv-11185 | N.D. Cal. | Decision Pending |
-| 2026-09-24 | National Iranian American Council Action v. Trump (D.D.C.) 1:26-cv-03331 | D.D.C. | Decision Pending |
-| 2026-08-18 | Knight First Amendment Institute v. Office of Management and Budget (S.D.N. | S.D.N.Y. | Decision Pending |
-| 2026-08-12 | The Intercept Media, Inc. v. Trump (S.D.N.Y.)1:26-cv-06867 | S.D.N.Y. | Decision Pending |
-| 2026-08-11 | State of Oregon v. Office of the Comptroller of the Currency (D. Or.)3:26-c | D. Or. | Decision Pending |
-| 2026-08-05 | American Federation of Government Employees, AFL-CIO v. Transportation Secu | D.D.C. | Decision Pending |
-| 2026-08-03 | Oregon v. Trump (Ct. Int'l Trade)1:26-cv-03467 | Ct. Int'l Trade | Decision Pending |
-| 2026-07-24 | Burlap and Barrel, Inc. v. Greer (Ct. Intl. Trade)1:26-cv-03345 | Ct. Intl. Trade | Decision Pending |
-| 2026-06-30 | National Center for Learning Disabilities v. Office of Management and Budge | D. Mass. | Government Action Blocked |
-| 2026-06-10 | American Academy of HIV Medicine v. Health Resources and Services Administr | D. Mass. | Decision Pending |
-| 2026-04-15 | Democracy Forward Foundation v. U.S. Election Assistance Commission (D.D.C. | D.D.C. | Decision Pending |
-| 2026-04-14 | State of Louisiana v. U.S. Election Assistance Commission (W.D. La.)3:26-cv | W.D. La. | Decision Pending |
-| 2026-04-13 | Center for Biological Diversity v. U.S. Office of Management and Budget (D. | D.D.C. | Decision Pending |
-| 2026-03-05 | Zhaocheng Tan v. Donald Trump (D.C. Cir.) 26-1047 | D.C. Cir. | Decision Pending |
-| 2025-12-17 | Public Employees for Environmental Responsibility v. Office of Management a | D. Md. | Case Closed |
-| 2025-10-23 | O’Hara v. Beck (D.D.C.)1:25-cv-03753 | D.D.C. | Decision Pending |
-| 2025-10-01 | Primus v. Trump (D.D.C.)1:25-cv-03521 | D.D.C. | Block of Government Action Denied |
-| 2025-09-18 | Jones v. U.S. Department of Labor (D. Mass.)1:25-cv-12653 | D. Mass. | Case Closed in Favor of Plaintiff(s) |
-| 2025-09-10 | Civil Servant 1 v. U.S. Office of Special Counsel (D.D.C.)1:25-cv-03107 | D.D.C. | Decision Pending |
-| 2025-09-04 | District of Columbia v. Trump (D.D.C.) 1:25-cv-03005 | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
+| [2026-09-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-30) | [State of California v. Trump (N.D. Cal.)3:26-cv-11185](https://www.courtlistener.com/docket/74894139/state-of-california-v-trump/) | N.D. Cal. | Decision Pending |
+| [2026-09-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-24) | [National Iranian American Council Action v. Trump (D.D.C.) 1:26-cv-03331](https://www.courtlistener.com/docket/74844002/national-iranian-american-council-action-v-trump/) | D.D.C. | Decision Pending |
+| [2026-08-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-18) | [Knight First Amendment Institute v. Office of Management and Budget (S.D.N.](https://www.courtlistener.com/docket/74663721/knight-first-amendment-institute-at-columbia-university-v-office-of/) | S.D.N.Y. | Decision Pending |
+| [2026-08-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-12) | [The Intercept Media, Inc. v. Trump (S.D.N.Y.)1:26-cv-06867](https://www.courtlistener.com/docket/74637796/the-intercept-media-inc-v-trump/) | S.D.N.Y. | Decision Pending |
+| [2026-08-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-11) | [State of Oregon v. Office of the Comptroller of the Currency (D. Or.)3:26-c](https://www.courtlistener.com/docket/74219884/state-of-oregon-v-office-of-the-comptroller-of-the-currency/) | D. Or. | Decision Pending |
+| [2026-08-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-05) | [American Federation of Government Employees, AFL-CIO v. Transportation Secu](https://www.courtlistener.com/docket/73724361/american-federation-of-government-employees-afl-cio-v-transportation/) | D.D.C. | Decision Pending |
+| [2026-08-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-03) | [Oregon v. Trump (Ct. Int'l Trade)1:26-cv-03467](https://www.courtlistener.com/docket/73711779/the-state-of-oregon-v-donald-j-trump/) | Ct. Int'l Trade | Decision Pending |
+| [2026-07-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-24) | [Burlap and Barrel, Inc. v. Greer (Ct. Intl. Trade)1:26-cv-03345](https://www.courtlistener.com/docket/73667352/burlap-and-barrel-inc-v-greer-in-his-official-capacity-as-united-states/) | Ct. Intl. Trade | Decision Pending |
+| [2026-06-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-30) | [National Center for Learning Disabilities v. Office of Management and Budge](https://www.courtlistener.com/docket/73558053/national-center-for-learning-disabilities-v-office-of-management-and/) | D. Mass. | Government Action Blocked |
+| [2026-06-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-10) | [American Academy of HIV Medicine v. Health Resources and Services Administr](https://www.courtlistener.com/docket/73465110/american-academy-of-hiv-medicine-v-health-resources-and-services/) | D. Mass. | Decision Pending |
+| [2026-04-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-15) | [Democracy Forward Foundation v. U.S. Election Assistance Commission (D.D.C.](https://www.courtlistener.com/docket/73193125/democracy-forward-foundation-v-us-election-assistance-commission/) | D.D.C. | Decision Pending |
+| [2026-04-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-14) | [State of Louisiana v. U.S. Election Assistance Commission (W.D. La.)3:26-cv](https://www.courtlistener.com/docket/73190507/state-of-louisiana-v-u-s-election-assistance-commission/) | W.D. La. | Decision Pending |
+| [2026-04-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-13) | [Center for Biological Diversity v. U.S. Office of Management and Budget (D.](https://www.courtlistener.com/docket/73181187/center-for-biological-diversity-v-us-office-of-management-and-budget/) | D.D.C. | Decision Pending |
+| [2026-03-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-05) | [Zhaocheng Tan v. Donald Trump (D.C. Cir.) 26-1047](https://www.courtlistener.com/docket/72369202/zhaocheng-tan-v-donald-trump/) | D.C. Cir. | Decision Pending |
+| [2025-12-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-17) | [Public Employees for Environmental Responsibility v. Office of Management a](https://www.courtlistener.com/docket/72049938/public-employees-for-environmental-responsibility-v-office-of-management/) | D. Md. | Case Closed |
+| [2025-10-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-23) | [O’Hara v. Beck (D.D.C.)1:25-cv-03753](https://www.courtlistener.com/docket/71730267/ohara-v-beck/) | D.D.C. | Decision Pending |
+| [2025-10-01](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-01) | [Primus v. Trump (D.D.C.)1:25-cv-03521](https://www.courtlistener.com/docket/71516044/primus-v-trump/) | D.D.C. | Block of Government Action Denied |
+| [2025-09-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-18) | [Jones v. U.S. Department of Labor (D. Mass.)1:25-cv-12653](https://www.courtlistener.com/docket/71383010/jones-v-us-department-of-labor/) | D. Mass. | Case Closed in Favor of Plaintiff(s) |
+| [2025-09-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-10) | [Civil Servant 1 v. U.S. Office of Special Counsel (D.D.C.)1:25-cv-03107](https://www.courtlistener.com/docket/71308223/civil-servant-1-v-us-office-of-special-counsel/) | D.D.C. | Decision Pending |
+| [2025-09-04](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-04) | [District of Columbia v. Trump (D.D.C.) 1:25-cv-03005](https://www.courtlistener.com/docket/71267525/district-of-columbia-v-trump/) | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
+| [2025-08-26](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-26) | [American Oversight vs. Federal Housing Finance Agency (D.D.C.)1:25-cv-02857](https://www.courtlistener.com/docket/71203082/american-oversight-v-federal-housing-finance-agency/) | D.D.C. | Decision Pending |
+| [2025-08-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-15) | [District of Columbia v. Trump (D.D.C.) 1:25-cv-02678](https://www.courtlistener.com/docket/71116258/district-of-columbia-v-donald-j-trump/) | D.D.C. | Case Closed in Favor of Plaintiff(s) |
+| [2025-06-04](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-04) | [Brown v. Trump (D.D.C.)1:25-cv-01764](https://www.courtlistener.com/docket/70456247/brown-v-trump/) | D.D.C. | Block of Government Action Denied |
+| [2025-05-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-28) | [National Association of the Deaf v. Trump (D.D.C.)1:25-cv-01683](https://www.courtlistener.com/docket/70391563/national-association-of-the-deaf-v-trump/) | D.D.C. | Government Action Temporarily Blocked; Appeal Pending |
+| [2025-05-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-21) | [Boyle v. Trump (D. Md.)8:25-cv-01628](https://www.courtlistener.com/docket/70327649/boyle-v-trump/) | D. Md. | Government Action Temporarily Unblocked by Appellate Court |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 139 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 2,569 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 49 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 3 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 10 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **139** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **2,569** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **49** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **3** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **10** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

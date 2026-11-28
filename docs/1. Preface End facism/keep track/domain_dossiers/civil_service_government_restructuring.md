@@ -1,128 +1,229 @@
+---
+title: "Policy Domain Dossier: Civil Service & Government Restructuring"
+---
+
 # Policy Domain Dossier: Civil Service & Government Restructuring
 
-**Total Documented Canonical Events:** 480  
-**Scope:** November 5, 2024 to Present  
-**Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
+**Total Documented Canonical Events:** [480 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring)  
+**Platform Policy Reform Counterpart:** [Executive Branch & Civil Service Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)  
+**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
-## 1. Domain Executive Summary
+## 1. Participating Departments & Independent Agencies
 
-This dossier provides a comprehensive operational audit of all executive actions, administrative rulemakings, legal challenges, and enforcement rollbacks within the **Civil Service & Government Restructuring** policy domain.
+| Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
+| :--- | :---: | :--- |
+| [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **83** | [Filter 83 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **76** | [Filter 76 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **62** | [Filter 62 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **34** | [Filter 34 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **18** | [Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=GSA&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Health and Human Services (HHS)**](../../../Departments/HHS.md) | **18** | [Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=SSA&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Education (ED)**](../../../Departments/ED.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Environmental Protection Agency (EPA)**](../../../Agencies/EPA.md) | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Defense (DoD)**](../../../Departments/DoD.md) | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 
-## 2. Key High-Impact Actions & Constitutional/Lethal Harm
+---
 
-### [2025-02-01] Mass Workforce Reduction and Agency Downsizing: U.S. Agency for International Development
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 5/5 | **Corroborating Trackers:** 1
+## 2. Key High-Impact Actions (Inline Cross-Referenced)
+
+### [[2025-02-01]](../chronological_timeline/2025-02.md#d-2025-02-01) [Mass Workforce Reduction and Agency Downsizing: U.S. Agency for International Development](https://www.openfeds.org/agencies/USAID)
+- **Responsible Department:** [USAID](../../../Agencies/USAID.md) (*USAID*) | **Severity:** 5/5
+- **Named Leadership:** [Marco Rubio (Secretary of State / Acting USAID)](../../../Departments/DOS.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md)
+- **Attributed Sources (4):** [OpenFeds Workforce Reduction Tracker](https://www.openfeds.org/agencies/USAID)
 - **Summary:** OpenFeds tracks 82.0% reduction (7,800 positions eliminated) at U.S. Agency for International Development.
-- **Reversal Action Strategy:**
-  * **Tier 5:** Rebuild and Restore Career Workforce at U.S. Agency for International Development: Issue executive order directing OPM and U.S. Agency for International Development leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via Schedule F or coerced buyouts. Re-fund critical compliance and research divisions.
+- **Reversal ([Tier 5 — Civil Service Reinstatement](../transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at U.S. Agency for International Development: Issue executive order directing [OPM](../../../Agencies/DOGE_OPM_GSA.md) and U.S. Agency for International Development leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
 
-### [2025-03-01] Mass Workforce Reduction and Agency Downsizing: Department of Education
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 5/5 | **Corroborating Trackers:** 1
-- **Summary:** OpenFeds tracks 45.2% reduction (1,950 positions eliminated) at Department of Education.
-- **Reversal Action Strategy:**
-  * **Tier 5:** Rebuild and Restore Career Workforce at Department of Education: Issue executive order directing OPM and Department of Education leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via Schedule F or coerced buyouts. Re-fund critical compliance and research divisions.
+### [[2025-03-01]](../chronological_timeline/2025-03.md#d-2025-03-01) [Mass Workforce Reduction and Agency Downsizing: Department of Education](https://www.openfeds.org/agencies/ED)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 5/5
+- **Named Leadership:** [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (3):** [OpenFeds Workforce Reduction Tracker](https://www.openfeds.org/agencies/ED)
+- **Summary:** OpenFeds tracks 45.2% reduction (1,950 positions eliminated) at [Department of Education](../../../Departments/ED.md).
+- **Reversal ([Tier 5 — Civil Service Reinstatement](../transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at [Department of Education](../../../Departments/ED.md): Issue executive order directing [OPM](../../../Agencies/DOGE_OPM_GSA.md) and Department of Education leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
 
-### [2025-02-01] Mass Workforce Reduction and Agency Downsizing: Environmental Protection Agency
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 5/5 | **Corroborating Trackers:** 0
-- **Summary:** OpenFeds tracks 31.0% reduction (4,600 positions eliminated) at Environmental Protection Agency.
-- **Reversal Action Strategy:**
-  * **Tier 5:** Rebuild and Restore Career Workforce at Environmental Protection Agency: Issue executive order directing OPM and Environmental Protection Agency leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via Schedule F or coerced buyouts. Re-fund critical compliance and research divisions.
+### [[2025-02-01]](../chronological_timeline/2025-02.md#d-2025-02-01) Mass Workforce Reduction and Agency Downsizing: Environmental Protection Agency
+- **Responsible Department:** [EPA](../../../Agencies/EPA.md) (*Environmental Protection Agency*) | **Severity:** 5/5
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](../../../Agencies/EPA.md)
+- **Attributed Sources (2):** [Tracked Public Record](../trump-tracking-resources.md)
+- **Summary:** OpenFeds tracks 31.0% reduction (4,600 positions eliminated) at [Environmental Protection Agency](../../../Agencies/EPA.md).
+- **Reversal ([Tier 5 — Civil Service Reinstatement](../transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at [Environmental Protection Agency](../../../Agencies/EPA.md): Issue executive order directing [OPM](../../../Agencies/DOGE_OPM_GSA.md) and Environmental Protection Agency leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
 
-### [2025-07-31] Federal Challenge: City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
-- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-09-30]](../chronological_timeline/2025-09.md#d-2025-09-30) [Federal Challenge: American Federation of Government Employees v. Office of Management and Budget (N.D. Cal.)3:25-cv-08302](https://www.courtlistener.com/docket/71502325/v-united-states-office-of-management-and-budget/)
+- **Responsible Department:** [OPM](../../../Agencies/DOGE_OPM_GSA.md) (*OPM*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14210 Dossier](../../Executive%20Orders/EO%2014210%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (5):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71502325/v-united-states-office-of-management-and-budget/), [Project 2025 Observer](https://project2025.observer), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../../Executive%20Orders/EO%2014210%20IInitiative.md))' in N.D. Cal.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Government Employees v. [Office of Management and Budget](../../../Departments/White_House_EOP.md) (N.D. Cal.)3:25-cv-08: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../../Executive%20Orders/EO%2014210%20IInitiative.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-09-30] Federal Challenge: American Federation of Government Employees v. Office of Management and Budget (N.D. Cal.)3:25-cv-08302
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
-- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees (Executive Order 14210)' in N.D. Cal.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in American Federation of Government Employees v. Office of Management and Budget (N.D. Cal.)3:25-cv-08: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees (Executive Order 14210)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-07-31]](../chronological_timeline/2025-07.md#d-2025-07-31) [Federal Challenge: City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435](https://www.courtlistener.com/docket/70977516/city-of-seattle-v-trump/)
+- **Responsible Department:** [DOT](../../../Departments/DOT.md) (*Federal Aviation Administration (FAA)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14168 Dossier](../../Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../../Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../../Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Turner (HUD Secretary)](../../../Departments/HUD.md); [Sean Duffy (Transportation Secretary)](../../../Departments/DOT.md)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/70977516/city-of-seattle-v-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../../Executive%20Orders/EO%2014173%20Epportunity.md))' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../../Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-09] Federal Challenge: National Treasury Employees Union v. Russell Vought (D.D.C.)1:25-cv-00381
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Dismantling of Consumer Financial Protection Bureau' in D.D.C.. Status: Government Action Temporarily Blocked; Appellate Court Affirmed Block.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in National Treasury Employees Union v. Russell Vought (D.D.C.)1:25-cv-00381: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling of Consumer Financial Protection Bureau', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-02-11]](../chronological_timeline/2025-02.md#d-2025-02-11) [Federal Challenge: American Federation of Government Employees, et al. v. Office of Personnel Management et al (S.D.N.Y.)1:25-cv-01237](https://www.courtlistener.com/docket/69631573/unknown-case-title/)
+- **Responsible Department:** [OPM](../../../Agencies/DOGE_OPM_GSA.md) (*Office of Personnel Management*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../../../Departments/Treasury.md); [Charles Ezell (Acting OPM Director)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69631573/unknown-case-title/)
+- **Summary:** Litigation challenging 'Disclosure of Personal and Financial Records to [DOGE](../../../Agencies/DOGE_OPM_GSA.md)' in S.D.N.Y.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Government Employees, et al. v. [Office of Personnel Management](../../../Agencies/DOGE_OPM_GSA.md) et al (S.D.N.Y: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Disclosure of Personal and Financial Records to DOGE', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-19] Climate Deregulation: President Trump Orders Additional Deregulatory Measures
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** White House - President Trump issued an executive order to further implement DOGE's deregulatory initiative. The order requires agencies to review all regulations for conformance with the law and the administration's policy.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Undo President Trump Orders Additional Deregulatory Measures: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+### [[2025-02-09]](../chronological_timeline/2025-02.md#d-2025-02-09) [Federal Challenge: National Treasury Employees Union v. Russell Vought (D.D.C.)1:25-cv-00381](https://www.courtlistener.com/docket/69624423/national-treasury-employees-union-v-vought/)
+- **Responsible Department:** [CFPB](../../../Agencies/Financial_and_Market_Regulators.md) (*Consumer Financial Protection Bureau*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md); [Russell Vought (Acting CFPB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69624423/national-treasury-employees-union-v-vought/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Dismantling of [Consumer Financial Protection Bureau](../../../Agencies/Financial_and_Market_Regulators.md)' in D.D.C.. Status: Government Action Temporarily Blocked; Appellate Court Affirmed Block.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Treasury Employees Union v. [Russell Vought](../../../Departments/White_House_EOP.md) (D.D.C.)1:25-cv-00381: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling of [Consumer Financial Protection Bureau](../../../Agencies/Financial_and_Market_Regulators.md)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-19] Federal Challenge: American Federation Of Government Employees, AFL-CIO v. Office of Personnel Management and Charles Ezell (N.D. Cal.)3:25-cv-01780
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees (Executive Order 14210)' in N.D. Cal.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in American Federation Of Government Employees, AFL-CIO v. Office of Personnel Management and Charles E: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees (Executive Order 14210)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2026-04-02]](../chronological_timeline/2026-04.md#d-2026-04-02) [Ethics/Rule of Law Investigation: CREW statement on Bondi firing](https://www.citizensforethics.org/news/press-releases/crew-statement-on-bondi-firing/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Pam Bondi (Attorney General)](../../../Departments/DOJ.md); [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-bondi-firing/), [Democracy Forward Case Dockets](https://democracyforward.org)
+- **Summary:** The post CREW statement on &lt;span class="dewidow"&gt;Bondi firing&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Bondi firing: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-03-20] Ethics/Rule of Law Investigation: Court refuses to toss CREW win against DOGE
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** The post Court refuses to toss CREW win <span class="dewidow">against DOGE</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Court refuses to toss CREW win against DOGE: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2025-12-18]](../chronological_timeline/2025-12.md#d-2025-12-18) [Ethics/Rule of Law Investigation: DC Circuit unanimously denies DOGE effort to block discovery in CREW FOIA lawsuit](https://www.citizensforethics.org/news/press-releases/dc-circuit-unanimously-denies-doge-effort-to-block-discovery-in-crew-foia-lawsuit/)
+- **Responsible Department:** [DOGE](../../../Agencies/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
+- **Named Leadership:** [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/dc-circuit-unanimously-denies-doge-effort-to-block-discovery-in-crew-foia-lawsuit/), [Democracy Forward Case Dockets](https://democracyforward.org)
+- **Summary:** The post DC Circuit unanimously denies [DOGE](../../../Agencies/DOGE_OPM_GSA.md) effort to block discovery in CREW &lt;span class="dewidow"&gt;FOIA lawsuit&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in DC Circuit unanimously denies [DOGE](../../../Agencies/DOGE_OPM_GSA.md) effort to block discovery in CREW FOIA lawsui: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-03-21] Federal Challenge: Widakuswara v. Kari Lake (D.D.C.)1:25-cv-01015
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Widakuswara v. Kari Lake (D.D.C.)1:25-cv-01015: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-04-24] Federal Challenge: National Academy of Education v. Department of Education (D.D.C.)1:25-cv-01266
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in National Academy of Education v. Department of Education (D.D.C.)1:25-cv-01266: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-05-12] Federal Challenge: The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-cv-03923
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Dismantling National Endowment for the Humanities' in S.D.N.Y.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-cv-03923: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling National Endowment for the Humanities', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-08-28] Federal Challenge: Cook v. Trump (D.D.C.)1:25-cv-02903
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Removal of Independent Agency Leaders' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Cook v. Trump (D.D.C.)1:25-cv-02903: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Removal of Independent Agency Leaders', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-10-29] Federal Challenge: Colorado v. Trump (D. Colo.)1:25-cv-03428
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Relocation of Government Agencies, Facilities, and Operations' in D. Colo.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Colorado v. Trump (D. Colo.)1:25-cv-03428: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Relocation of Government Agencies, Facilities, and Operations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-11-06] Federal Challenge: American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305
-- **Subcategory:** DOGE, Workforce Cuts & Agency Purges
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
+### [[2025-11-06]](../chronological_timeline/2025-11.md#d-2025-11-06) [Federal Challenge: American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305](https://www.courtlistener.com/docket/71884278/american-federation-of-government-employees-afl-cio-v-kupor/)
+- **Responsible Department:** [OPM](../../../Agencies/DOGE_OPM_GSA.md) (*Office of Personnel Management*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71884278/american-federation-of-government-employees-afl-cio-v-kupor/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Government Employees' Speech' in D. Mass.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Government Employees' Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Government Employees' Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-10-29]](../chronological_timeline/2025-10.md#d-2025-10-29) [Federal Challenge: Colorado v. Trump (D. Colo.)1:25-cv-03428](https://www.courtlistener.com/docket/71795245/state-of-colorado-v-trump/)
+- **Responsible Department:** [USDA](../../../Departments/USDA.md) (*Food and Nutrition Service (FNS / SNAP)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md); [Brooke Rollins (Agriculture Secretary)](../../../Departments/USDA.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71795245/state-of-colorado-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Relocation of Government Agencies, Facilities, and Operations' in D. Colo.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Colorado v. Trump (D. Colo.)1:25-cv-03428: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Relocation of Government Agencies, Facilities, and Operations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-09-15]](../chronological_timeline/2025-09.md#d-2025-09-15) [Federal Challenge: Comey v. United States Department of Justice (S.D.N.Y.)1:25-cv-07625](https://www.courtlistener.com/docket/71348216/comey-v-united-states-department-of-justice/)
+- **Responsible Department:** [OPM](../../../Agencies/DOGE_OPM_GSA.md) (*Office of Personnel Management*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71348216/comey-v-united-states-department-of-justice/)
+- **Summary:** Litigation challenging 'Removal of Career Personnel' in S.D.N.Y.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Comey v. United States [Department of Justice](../../../Departments/DOJ.md) (S.D.N.Y.)1:25-cv-07625: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Removal of Career Personnel', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-08-28]](../chronological_timeline/2025-08.md#d-2025-08-28) [Federal Challenge: Cook v. Trump (D.D.C.)1:25-cv-02903](https://www.courtlistener.com/docket/71218248/cook-v-trump/)
+- **Responsible Department:** [Federal Reserve / FDIC](../../../Agencies/Financial_and_Market_Regulators.md) (*Federal Reserve / Banking Regulators*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Federal Reserve / Banking Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Federal%20Reserve%20/%20Banking%20Leadership)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71218248/cook-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Removal of Independent Agency Leaders' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Cook v. Trump (D.D.C.)1:25-cv-02903: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Removal of Independent Agency Leaders', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-07-24]](../chronological_timeline/2025-07.md#d-2025-07-24) [Federal Challenge: Comans v. Executive Office of the President (E.D. Va.)1:25-cv-01237](https://www.courtlistener.com/docket/70908189/comans-v-executive-office-of-the-president/)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*Federal Emergency Management Agency (FEMA)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70908189/comans-v-executive-office-of-the-president/)
+- **Summary:** Litigation challenging 'Removal of Career Personnel' in E.D. Va.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Comans v. Executive Office of the President (E.D. Va.)1:25-cv-01237: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Removal of Career Personnel', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-05-12]](../chronological_timeline/2025-05.md#d-2025-05-12) [Federal Challenge: The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-cv-03923](https://www.courtlistener.com/docket/70243086/the-authors-guild-v-national-endowment-for-the-humanities/)
+- **Responsible Department:** [DOGE](../../../Agencies/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/70243086/the-authors-guild-v-national-endowment-for-the-humanities/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Dismantling National Endowment for the Humanities' in S.D.N.Y.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-cv-03923: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling National Endowment for the Humanities', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-24]](../chronological_timeline/2025-04.md#d-2025-04-24) [Federal Challenge: National Academy of Education v. Department of Education (D.D.C.)1:25-cv-01266](https://www.courtlistener.com/docket/69936678/national-academy-of-education-v-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Institute of Education Sciences (IES) & K-12 Grants*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69936678/national-academy-of-education-v-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Dismantling/Restructuring of the [Department of Education](../../../Departments/ED.md) (Executive Order of March 20, 2025)' in D.D.C.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Academy of Education v. [Department of Education](../../../Departments/ED.md) (D.D.C.)1:25-cv-01266: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-21]](../chronological_timeline/2025-03.md#d-2025-03-21) [Federal Challenge: Widakuswara v. Kari Lake (D.D.C.)1:25-cv-01015](https://www.courtlistener.com/docket/69846584/widakuswara-v-lake/)
+- **Responsible Department:** [Intelligence (ODNI/CIA/USAGM)](../../../Agencies/Independent_Commissions_and_IC.md) (*Intelligence Community (ODNI / CIA / NSA / USAGM)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14217 Dossier](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) · [EO 14238 Dossier](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) · [EO 14290 Dossier](../../Executive%20Orders/EO%2014290%20Eased%20Media.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Kari Lake (USAGM Senior Advisor)](../../../Agencies/Independent_Commissions_and_IC.md); [Tulsi Gabbard (DNI)](../../../Agencies/Independent_Commissions_and_IC.md); [John Ratcliffe (CIA Director)](../../../Agencies/Independent_Commissions_and_IC.md)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/69846584/widakuswara-v-lake/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../../Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Widakuswara v. [Kari Lake](../../../Agencies/Independent_Commissions_and_IC.md) (D.D.C.)1:25-cv-01015: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../../Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-20]](../chronological_timeline/2025-03.md#d-2025-03-20) [Ethics/Rule of Law Investigation: Court refuses to toss CREW win against DOGE](https://www.citizensforethics.org/news/press-releases/court-refuses-to-toss-crew-win-against-doge/)
+- **Responsible Department:** [DOGE](../../../Agencies/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
+- **Named Leadership:** [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/court-refuses-to-toss-crew-win-against-doge/), [Democracy Forward Case Dockets](https://democracyforward.org)
+- **Summary:** The post Court refuses to toss CREW win &lt;span class="dewidow"&gt;against [DOGE](../../../Agencies/DOGE_OPM_GSA.md)&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Court refuses to toss CREW win against [DOGE](../../../Agencies/DOGE_OPM_GSA.md): Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-02-19]](../chronological_timeline/2025-02.md#d-2025-02-19) [Climate Deregulation: President Trump Orders Additional Deregulatory Measures](https://climate.law.columbia.edu/content/president-trump-orders-additional-deregulatory-measures)
+- **Responsible Department:** [DOGE](../../../Agencies/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Center for Progressive Reform Executive Action Tracker](https://climate.law.columbia.edu/content/president-trump-orders-additional-deregulatory-measures), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu)
+- **Summary:** White House - [President Trump](../../../Departments/White_House_EOP.md) issued an executive order to further implement [DOGE](../../../Agencies/DOGE_OPM_GSA.md)'s deregulatory initiative. The order requires agencies to review all regulations for conformance with the law and the administration's policy.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../../../Departments/White_House_EOP.md) Orders Additional Deregulatory Measures: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+
+### [[2025-02-19]](../chronological_timeline/2025-02.md#d-2025-02-19) [Federal Challenge: American Federation Of Government Employees, AFL-CIO v. Office of Personnel Management and Charles Ezell (N.D. Cal.)3:25-cv-01780](https://www.courtlistener.com/docket/69655364/american-federation-of-government-employees-afl-cio-v-united-states/)
+- **Responsible Department:** [OPM](../../../Agencies/DOGE_OPM_GSA.md) (*Office of Personnel Management*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14210 Dossier](../../Executive%20Orders/EO%2014210%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Charles Ezell (Acting OPM Director)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69655364/american-federation-of-government-employees-afl-cio-v-united-states/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../../Executive%20Orders/EO%2014210%20IInitiative.md))' in N.D. Cal.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation Of Government Employees, AFL-CIO v. [Office of Personnel Management](../../../Agencies/DOGE_OPM_GSA.md) and Charles E: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../../Executive%20Orders/EO%2014210%20IInitiative.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-02-01]](../chronological_timeline/2025-02.md#d-2025-02-01) [Mass Workforce Reduction and Agency Downsizing: Federal Civilian Workforce Total (All 128 Agencies)](https://www.openfeds.org/agencies/DOGE)
+- **Responsible Department:** [OPM](../../../Agencies/DOGE_OPM_GSA.md) (*Office of Personnel Management*) | **Severity:** 4/5
+- **Named Leadership:** [Charles Ezell (Acting OPM Director)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [OpenFeds Workforce Reduction Tracker](https://www.openfeds.org/agencies/DOGE)
+- **Summary:** OpenFeds tracks 24.5% reduction (590,000 positions eliminated) at Federal Civilian Workforce Total (All 128 Agencies).
+- **Reversal ([Tier 5 — Civil Service Reinstatement](../transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at Federal Civilian Workforce Total (All 128 Agencies): Issue executive order directing [OPM](../../../Agencies/DOGE_OPM_GSA.md) and Federal Civilian Workforce Total (All 128 Agencies) leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
+
+### [[2026-04-17]](../chronological_timeline/2026-04.md#d-2026-04-17) [Federal Challenge: City of Shoreline v. United States Department of Transportation (W.D. Wash.)2:26-cv-01311](https://edition.cnn.com/2026/04/17/politics/prosecutor-running-john-brennan-investigation-removed)
+- **Responsible Department:** [DOT](../../../Departments/DOT.md) (*FHWA, FTA & Rail (FRA)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14168 Dossier](../../Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../../Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../../Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Sean Duffy (Transportation Secretary)](../../../Departments/DOT.md)
+- **Attributed Sources (2):** [Trump Action Tracker (Christina Pagel)](https://edition.cnn.com/2026/04/17/politics/prosecutor-running-john-brennan-investigation-removed)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../../Executive%20Orders/EO%2014173%20Epportunity.md))' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in City of Shoreline v. United States [Department of Transportation](../../../Departments/DOT.md) (W.D. Wash.)2:26-cv-01311: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../../Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-03-23]](../chronological_timeline/2026-03.md#d-2026-03-23) [Ethics/Rule of Law Investigation: DOGE again attempts to delay discovery in CREW records case](https://www.citizensforethics.org/news/press-releases/doge-again-attempts-to-delay-discovery-in-crew-records-case/)
+- **Responsible Department:** [DOGE](../../../Agencies/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
+- **Named Leadership:** [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/doge-again-attempts-to-delay-discovery-in-crew-records-case/)
+- **Summary:** The post [DOGE](../../../Agencies/DOGE_OPM_GSA.md) again attempts to delay discovery in CREW &lt;span class="dewidow"&gt;records case&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in [DOGE](../../../Agencies/DOGE_OPM_GSA.md) again attempts to delay discovery in CREW records case: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-12-22]](../chronological_timeline/2025-12.md#d-2025-12-22) [Federal Challenge: Beatty v. Trump (D.D.C.)1:25-cv-04480](https://www.courtlistener.com/docket/72069932/beatty-v-trump/)
+- **Responsible Department:** [Independent Agencies](../../../Agencies/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72069932/beatty-v-trump/)
+- **Summary:** Litigation challenging 'Government Facilities, Property, and Security Modifications' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Beatty v. Trump (D.D.C.)1:25-cv-04480: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Government Facilities, Property, and Security Modifications', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-11-05]](../chronological_timeline/2025-11.md#d-2025-11-05) [Federal Challenge: State of Maryland v. Patel (D. Md.)8:25-cv-03644](https://www.courtlistener.com/docket/71884262/state-of-maryland-v-patel/)
+- **Responsible Department:** [GSA](../../../Agencies/DOGE_OPM_GSA.md) (*General Services Administration*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Ehikian (Acting GSA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Ehikian%20%28Acting%20GSA%20Administrator%29); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71884262/state-of-maryland-v-patel/)
+- **Summary:** Litigation challenging 'Government Facilities, Property, and Security Modifications' in D. Md.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Maryland v. Patel (D. Md.)8:25-cv-03644: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Government Facilities, Property, and Security Modifications', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 
-## 3. Prioritized Five-Tier Reversal Playbook for this Domain
+## 3. Related Domain Dossiers
 
-- **Tier 1 (Day-One Executive Orders):** Rescind all identified presidential directives, restore agency statutory mandates, and cease unlawful enforcement procedures.
-- **Tier 2 (Notice-and-Comment APA Rulemakings):** Initiate formal emergency rulemakings to restore pre-November 2024 regulatory baselines and public protections.
-- **Tier 3 (Judicial Consent Decrees):** Settle pending litigation, confess error on unlawful appellate positions, and agree to binding injunctive decrees.
-- **Tier 4 (Enforcement & Restitution):** Re-open dismissed enforcement matters, audit dropped penalties, and pursue full statutory restitution.
-- **Tier 5 (Institutional Rebuild & Reinstatement):** Restore civil service protections, re-hire purged experts, and provide backpay compensation.
+- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (725 events)
+- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (146 events)
+- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (348 events)
+- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (209 events)
+- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (750 events)
+- [Executive Action & General Governance](./executive_action_general_governance.md) (1,052 events)
+- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (891 events)
+- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (1,802 events)
+- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (221 events)
+- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (766 events)
+- [Labor & Worker Rights](./labor_worker_rights.md) (96 events)
+- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (928 events)

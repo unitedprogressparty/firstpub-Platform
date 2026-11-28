@@ -4,216 +4,254 @@ title: "Department of Justice (DOJ)"
 
 # Department of Justice (DOJ)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `DOJ`  
-**Primary Leadership & Named Officials:** Pam Bondi (Attorney General); Todd Blanche (Deputy Attorney General); Emil Bove (Principal Associate Deputy Attorney General); Kash Patel (FBI Director); John Sauer (Solicitor General); Harmeet Dhillon (Assistant AG for Civil Rights)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `DOJ` | **[Search All 725 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ)**  
+**Primary Leadership & Named Officials:** [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29); [Todd Blanche (Deputy Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Todd%20Blanche%20%28Deputy%20Attorney%20General%29); [Emil Bove (Principal Associate Deputy Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Emil%20Bove%20%28Principal%20Associate%20Deputy%20Attorney%20General%29); [Kash Patel (FBI Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kash%20Patel%20%28FBI%20Director%29); [John Sauer (Solicitor General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Sauer%20%28Solicitor%20General%29); [Harmeet Dhillon (Assistant AG for Civil Rights)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Harmeet%20Dhillon%20%28Assistant%20AG%20for%20Civil%20Rights%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **725** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **17** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
-| **Dropped Corporate Penalties / Fines** | **\$931,553,017** | Public Citizen Corporate Enforcement Tracker |
-| **Linked Federal Lawsuits** | **118 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**725 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ)** | [Interactive Public Explorer (DOJ)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ) |
+| **DOGE Terminated Contracts / Leases** | **17** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Dropped Corporate Penalties / Fines** | **\$931,553,017** | [Corporate Accountability Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) · [Financial Watchdogs](../Agencies/Financial_and_Market_Regulators.md) |
+| **Linked Federal Lawsuits** | **118 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Pam Bondi (Attorney General)** | 715 |
-| **Donald Trump (President)** | 545 |
-| **Todd Blanche (Deputy Attorney General)** | 81 |
-| **Kash Patel (FBI Director)** | 66 |
-| **JD Vance (Vice President)** | 46 |
-| **Pete Hegseth (Defense Secretary)** | 17 |
-| **Elon Musk (DOGE)** | 14 |
-| **Emil Bove (Principal Associate DAG)** | 12 |
-| **Ed Martin (DOJ / U.S. Attorney)** | 10 |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 8 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)** | **715** | [Filter 715 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Pam%20Bondi%20%28Attorney%20General%29) |
+| **[Donald Trump (President)](./White_House_EOP.md)** | **545** | [Filter 545 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Donald%20Trump%20%28President%29) |
+| **[Todd Blanche (Deputy Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Todd%20Blanche%20%28Deputy%20Attorney%20General%29)** | **81** | [Filter 81 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Todd%20Blanche%20%28Deputy%20Attorney%20General%29) |
+| **[Kash Patel (FBI Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kash%20Patel%20%28FBI%20Director%29)** | **66** | [Filter 66 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Kash%20Patel%20%28FBI%20Director%29) |
+| **[JD Vance (Vice President)](./White_House_EOP.md)** | **46** | [Filter 46 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Pete Hegseth (Defense Secretary)](./DoD.md)** | **17** | [Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
+| **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Elon%20Musk%20%28DOGE%29) |
+| **[Emil Bove (Principal Associate DAG)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Emil%20Bove%20%28Principal%20Associate%20DAG%29)** | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Emil%20Bove%20%28Principal%20Associate%20DAG%29) |
+| **[Ed Martin (DOJ / U.S. Attorney)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Ed%20Martin%20%28DOJ%20/%20U.S.%20Attorney%29)** | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Ed%20Martin%20%28DOJ%20/%20U.S.%20Attorney%29) |
+| **[Marco Rubio (Secretary of State / Acting USAID)](./DOS.md)** | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29) |
+| **[Susie Wiles (White House Chief of Staff)](./White_House_EOP.md)** | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Susie%20Wiles%20%28White%20House%20Chief%20of%20Staff%29) |
+| **[Scott Bessent (Treasury Secretary)](./Treasury.md)** | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&official=Scott%20Bessent%20%28Treasury%20Secretary%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Federal Bureau of Investigation (FBI) | 202 |
-| Office of the Solicitor General & Civil Division | 148 |
-| Civil Rights Division | 145 |
-| Criminal Division & U.S. Attorneys | 117 |
-| Department of Justice / FBI / Civil Rights | 79 |
-| Antitrust Division | 12 |
-| DOJ Main Justice | 9 |
-| Federal Bureau of Prisons (BOP) | 8 |
-| ATF & DEA | 2 |
-| Drug Enforcement Administration (DEA) | 1 |
-| Executive Office for Immigration Review (EOIR) | 1 |
-| Criminal & Fraud Enforcement | 1 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Federal Bureau of Investigation (FBI) | 202 | [View 202 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Federal%20Bureau%20of%20Investigation%20%28FBI%29) |
+| Office of the Solicitor General & Civil Division | 148 | [View 148 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Office%20of%20the%20Solicitor%20General%20%26%20Civil%20) |
+| Civil Rights Division | 145 | [View 145 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Civil%20Rights%20Division) |
+| Criminal Division & U.S. Attorneys | 117 | [View 117 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Criminal%20Division%20%26%20U.S.%20Attorneys) |
+| Department of Justice / FBI / Civil Rights | 79 | [View 79 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Department%20of%20Justice%20/%20FBI%20/%20Civil%20Righ) |
+| Antitrust Division | 12 | [View 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Antitrust%20Division) |
+| DOJ Main Justice | 9 | [View 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=DOJ%20Main%20Justice) |
+| Federal Bureau of Prisons (BOP) | 8 | [View 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Federal%20Bureau%20of%20Prisons%20%28BOP%29) |
+| ATF & DEA | 2 | [View 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=ATF%20%26%20DEA) |
+| Drug Enforcement Administration (DEA) | 1 | [View 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Drug%20Enforcement%20Administration%20%28DEA%29) |
+| Executive Office for Immigration Review (EOIR) | 1 | [View 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Executive%20Office%20for%20Immigration%20Review%20) |
+| Criminal & Fraud Enforcement | 1 | [View 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=Criminal%20%26%20Fraud%20Enforcement) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Justice, Civil Rights & Rule of Law:** 438 events
-- **Corporate Accountability & Financial Regulation:** 111 events
-- **Immigration & Border Enforcement:** 40 events
-- **Civil Service & Government Restructuring:** 34 events
-- **National Security, Defense & Foreign Policy:** 27 events
-- **Economy & Fiscal Policy:** 17 events
-- **Education & Civil Rights in Schools:** 15 events
-- **Healthcare, Reproductive Rights & Public Health:** 13 events
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **438 events** ([Filter 438 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **111 events** ([Filter 111 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **40 events** ([Filter 40 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **34 events** ([Filter 34 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **27 events** ([Filter 27 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **17 events** ([Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
+- [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md): **15 events** ([Filter 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Education%20%26%20Civil%20Rights%20in%20Schools)) · Platform Solution: [Department of Education Protection & Reform](./ED.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **13 events** ([Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **11 events** ([Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md): **10 events** ([Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press)) · Platform Solution: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2026-07-03] Corporate Leniency / Enforcement Halted: Abbott Laboratories (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (8):** Public Citizen Corporate Enforcement Tracker
+### [[2026-07-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-03) [Corporate Leniency / Enforcement Halted: Abbott Laboratories (DOJ)](https://www.politico.com/news/2023/01/20/abbott-criminal-investigation-doj-00078869)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (8):** [Public Citizen Corporate Enforcement Tracker](https://www.politico.com/news/2023/01/20/abbott-criminal-investigation-doj-00078869)
 - **Summary:** DOJ enforcement against Abbott Laboratories (Pharmaceuticals) halted: Criminal investigation closed. Category: Criminal investigation closed. Documented Trump ties: Abbott Labs donated \$500,000 toward Trump's inaugural fund..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Abbott Laboratories: Direct DOJ leadership to reopen the inquiry into Abbott Laboratories regarding 'Misconduct connected with tainted baby formula' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Abbott Laboratories: Direct DOJ leadership to reopen the inquiry into Abbott Laboratories regarding 'Misconduct connected with tainted baby formula' and restore rigorous supervisory oversight.
 
-### [2026-05-01] Corporate Leniency / Enforcement Halted: Deutsche Bank (DOJ)
-- **Sub-Agency / Unit:** Office of the Solicitor General & Civil Division
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (6):** Public Citizen Corporate Enforcement Tracker
+### [[2026-05-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-01) [Corporate Leniency / Enforcement Halted: Deutsche Bank (DOJ)](https://www.msn.com/en-us/money/companies/doj-said-to-beef-up-scrutiny-of-banks-hit-by-archegos-collapse/ar-AA1qIe0d)
+- **Sub-Agency:** Office of the Solicitor General & Civil Division | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (6):** [Public Citizen Corporate Enforcement Tracker](https://www.msn.com/en-us/money/companies/doj-said-to-beef-up-scrutiny-of-banks-hit-by-archegos-collapse/ar-AA1qIe0d)
 - **Summary:** DOJ enforcement against Deutsche Bank (Banking / Consumer Finance) halted: Criminal antitrust investigation closed. Category: Criminal investigation closed. Documented Trump ties: Deutsche Bank historically loaned Trump's businesses hundreds of millions of dollars..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Deutsche Bank: Direct DOJ leadership to reopen the inquiry into Deutsche Bank regarding 'Whether there was collusion or a conspiracy to collude to control prices during urgent meetings banks held to limit exposure to the Archegos Capital M' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Deutsche Bank: Direct DOJ leadership to reopen the inquiry into Deutsche Bank regarding 'Whether there was collusion or a conspiracy to collude to control prices during urgent meetings banks held to limit exposure to the Archegos Capital M' and restore rigorous supervisory oversight.
 
-### [2025-09-30] Corporate Leniency / Enforcement Halted: Cardinal Health (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (4):** Public Citizen Corporate Enforcement Tracker
+### [[2025-09-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-30) [Corporate Leniency / Enforcement Halted: Cardinal Health (DOJ)](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000721371/57478088-6ddc-43f6-b549-633de7cf6e4a.pdf)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (4):** [Public Citizen Corporate Enforcement Tracker](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000721371/57478088-6ddc-43f6-b549-633de7cf6e4a.pdf)
 - **Summary:** DOJ enforcement against Cardinal Health (Healthcare Misc) halted: Criminal investigation apparently closed. Category: Criminal investigation closed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Cardinal Health: Direct DOJ leadership to reopen the inquiry into Cardinal Health regarding 'Operation of Cardinal's anti-diversion program, anti-diversion policies and procedures, and distribution of certain controlled substances.' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Cardinal Health: Direct DOJ leadership to reopen the inquiry into Cardinal Health regarding 'Operation of Cardinal's anti-diversion program, anti-diversion policies and procedures, and distribution of certain controlled substances.' and restore rigorous supervisory oversight.
 
-### [2025-06-18] Corporate Leniency / Enforcement Halted: ABB (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (4):** Public Citizen Corporate Enforcement Tracker
+### [[2025-06-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-18) [Corporate Leniency / Enforcement Halted: ABB (DOJ)](https://globalinvestigationsreview.com/just-anti-corruption/article/abb-gets-early-dpa-dismissal)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (4):** [Public Citizen Corporate Enforcement Tracker](https://globalinvestigationsreview.com/just-anti-corruption/article/abb-gets-early-dpa-dismissal)
 - **Summary:** DOJ enforcement against ABB (Technology) halted: The Trump administration terminated the three-year DPA the corporation entered in 2022 early. Category: Prior penalty or consequences canceled (criminal).
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against ABB: Direct DOJ leadership to reopen the inquiry into ABB regarding 'Violations of the Foreign Corrupt Practices Act stemming from the bribery of a high-ranking official at South Africa’s state-owned energy company' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against ABB: Direct DOJ leadership to reopen the inquiry into ABB regarding 'Violations of the Foreign Corrupt Practices Act stemming from the bribery of a high-ranking official at South Africa’s state-owned energy company' and restore rigorous supervisory oversight.
 
-### [2025-03-28] Corporate Leniency / Enforcement Halted: Nikola Corporation (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (3):** Public Citizen Corporate Enforcement Tracker
+### [[2025-03-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-28) [Corporate Leniency / Enforcement Halted: Nikola Corporation (DOJ)](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2025-06-17.dem-memo-re-%241.3b-cost-of-trump-pardons.pdf)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (3):** [Public Citizen Corporate Enforcement Tracker](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2025-06-17.dem-memo-re-%241.3b-cost-of-trump-pardons.pdf)
 - **Summary:** DOJ enforcement against Nikola Corporation (Technology) halted: CEO pardoned. Category: Pardoned. Unpaid penalty/restitution: \$676,000,000. Documented Trump ties: Milton and his wife donated more than \$1.8 million to a Trump reelection campaign fund.
 
 Milton also was represented by two lawyers with Trump connections: Brad Bondi, brother of Attorney General Pam .
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Nikola Corporation: Direct the Inspector General and Special Review Task Force at DOJ to audit the dismissal of charges against Nikola Corporation. If political bias or improper White House interference is found, reinstate civil proceedings, refile criminal charges within the statute of limitations, and demand payment of the \$676,000,000 penalty.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Nikola Corporation: Direct the Inspector General and Special Review Task Force at DOJ to audit the dismissal of charges against Nikola Corporation. If political bias or improper White House interference is found, reinstate civil proceedings, refile criminal charges within the statute of limitations, and demand payment of the \$676,000,000 penalty.
 
-### [2025-03-27] Corporate Leniency / Enforcement Halted: BitMEX (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (3):** Public Citizen Corporate Enforcement Tracker
+### [[2025-03-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-27) [Corporate Leniency / Enforcement Halted: BitMEX (DOJ)](https://www.law360.com/articles/2317566/trump-pardons-bitmex-crypto-co-four-ex-executives)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (3):** [Public Citizen Corporate Enforcement Tracker](https://www.law360.com/articles/2317566/trump-pardons-bitmex-crypto-co-four-ex-executives)
 - **Summary:** DOJ enforcement against BitMEX (Crypto / FinTech) halted: Pardoned. Category: Pardoned. Unpaid penalty/restitution: \$130,000,000. Documented Trump ties: Trump's \$TRUMP “meme coin” crypto was bought and sold on the BitMEX crypto exchange platform.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against BitMEX: Direct the Inspector General and Special Review Task Force at DOJ to audit the dismissal of charges against BitMEX. If political bias or improper White House interference is found, reinstate civil proceedings, refile criminal charges within the statute of limitations, and demand payment of the \$130,000,000 penalty.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against BitMEX: Direct the Inspector General and Special Review Task Force at DOJ to audit the dismissal of charges against BitMEX. If political bias or improper White House interference is found, reinstate civil proceedings, refile criminal charges within the statute of limitations, and demand payment of the \$130,000,000 penalty.
 
-### [2026-06-08] Corporate Leniency / Enforcement Halted: A&G Coal et al. (13 coal companies owned or operated by James "Jay" Justice III) (DOJ)
-- **Sub-Agency / Unit:** Office of the Solicitor General & Civil Division
-- **Named Leadership:** Donald Trump (President); Todd Blanche (Deputy Attorney General); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2026-06-08]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-08) [Corporate Leniency / Enforcement Halted: A&G Coal et al. (13 coal companies owned or operated by James "Jay" Justice III) (DOJ)](https://www.justice.gov/opa/pr/united-states-files-civil-action-collect-unpaid-civil-penalties-and-reclamation-fee-debts)
+- **Sub-Agency:** Office of the Solicitor General & Civil Division | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Todd Blanche (Deputy Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Todd%20Blanche%20%28Deputy%20Attorney%20General%29); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.justice.gov/opa/pr/united-states-files-civil-action-collect-unpaid-civil-penalties-and-reclamation-fee-debts)
 - **Summary:** DOJ enforcement against A&G Coal et al. (13 coal companies owned or operated by James "Jay" Justice III) (Fossil Fuels / Energy) halted: Criminal investigation closed, civil suit ongoing. Category: Criminal investigation closed. Documented Trump ties: Jay Justice's father is Sen. Jim Justice II (R-WV), former governor who switched his party affiliation from Democrat to Republican at a Trump rally in 2017. Trump endorsed Justice in the Republican pr.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against A&G Coal et al. (13 coal companies owned or operated by James "Jay" Justice III): Direct DOJ leadership to reopen the inquiry into A&G Coal et al. (13 coal companies owned or operated by James "Jay" Justice III) regarding 'To collect \$7.6 million in unpaid civil penalties previously assessed by the Department of the Interior (DOI) Office of Surface Mining Reclamation and' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against A&G Coal et al. (13 coal companies owned or operated by James "Jay" Justice III): Direct DOJ leadership to reopen the inquiry into A&G Coal et al. (13 coal companies owned or operated by James "Jay" Justice III) regarding 'To collect \$7.6 million in unpaid civil penalties previously assessed by the [Department of the Interior](./DOI.md) (DOI) Office of Surface Mining Reclamation and' and restore rigorous supervisory oversight.
 
-### [2026-05-18] Corporate Leniency / Enforcement Halted: Adani Green Energy Ltd and Azure Power Global (DOJ, SEC)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** DOJ, SEC enforcement against Adani Green Energy Ltd and Azure Power Global (Utilities / Energy) halted: Dismissed. Category: Criminal and civil cases dismissed. Documented Trump ties: Billionaire executive Gautam Adnani, also indicted, congratulated Trump on X and pledged to invest \$10 billion in the US, creating 15,000 jobs. Adnani is reportedly an ally of Indian Prime Minister Mo.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Adani Green Energy Ltd and Azure Power Global: Direct DOJ, SEC leadership to reopen the inquiry into Adani Green Energy Ltd and Azure Power Global regarding 'Whistleblower complaints allege FCPA misconduct' and restore rigorous supervisory oversight.
+### [[2026-05-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-18) [Corporate Leniency / Enforcement Halted: Adani Green Energy Ltd and Azure Power Global (DOJ, SEC)](https://fcpa.stanford.edu/investigation.html?id=455)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://fcpa.stanford.edu/investigation.html?id=455)
+- **Summary:** DOJ, [SEC](../Agencies/Financial_and_Market_Regulators.md) enforcement against Adani Green Energy Ltd and Azure Power Global (Utilities / Energy) halted: Dismissed. Category: Criminal and civil cases dismissed. Documented Trump ties: Billionaire executive Gautam Adnani, also indicted, congratulated Trump on X and pledged to invest \$10 billion in the US, creating 15,000 jobs. Adnani is reportedly an ally of Indian Prime Minister Mo.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Adani Green Energy Ltd and Azure Power Global: Direct DOJ, [SEC](../Agencies/Financial_and_Market_Regulators.md) leadership to reopen the inquiry into Adani Green Energy Ltd and Azure Power Global regarding 'Whistleblower complaints allege FCPA misconduct' and restore rigorous supervisory oversight.
 
-### [2026-03-10] Corporate Leniency / Enforcement Halted: Halkbank (DOJ)
-- **Sub-Agency / Unit:** Office of the Solicitor General & Civil Division
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2026-03-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-10) [Corporate Leniency / Enforcement Halted: Halkbank (DOJ)](https://www.wsj.com/articles/turkeys-halkbank-must-face-u-s-prosecution-over-iran-sanctions-charges-cc53a799)
+- **Sub-Agency:** Office of the Solicitor General & Civil Division | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.wsj.com/articles/turkeys-halkbank-must-face-u-s-prosecution-over-iran-sanctions-charges-cc53a799)
 - **Summary:** DOJ enforcement against Halkbank (Banking / Consumer Finance) halted: Criminal case dismissed, resolved with DPA and no monetary penalties. Turkish officials had proposed settling the case for \$100 million in a September meeting between Trump and Turkish President Erdogan.. Category: Criminal case dismissed. Documented Trump ties: Trump has a close relationship with Turkey's President Erdogan, who lobbied against the bank's prosecution..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Halkbank: Direct DOJ leadership to reopen the inquiry into Halkbank regarding 'Iran sanctions violations involving the transference of \$20 billion in restricted funds.' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Halkbank: Direct DOJ leadership to reopen the inquiry into Halkbank regarding 'Iran sanctions violations involving the transference of \$20 billion in restricted funds.' and restore rigorous supervisory oversight.
 
-### [2026-03-03] Corporate Leniency / Enforcement Halted: RPM Motors and Sales (DOJ)
-- **Sub-Agency / Unit:** Office of the Solicitor General & Civil Division
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2026-03-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-03) [Corporate Leniency / Enforcement Halted: RPM Motors and Sales (DOJ)](https://www.columbian.com/news/2026/mar/03/la-center-womans-federal-charges-dismissed-after-appeal/)
+- **Sub-Agency:** Office of the Solicitor General & Civil Division | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.columbian.com/news/2026/mar/03/la-center-womans-federal-charges-dismissed-after-appeal/)
 - **Summary:** DOJ enforcement against RPM Motors and Sales (Auto Sales / Parts / Maintenance / Repair) halted: Dismissed. Category: Criminal case dismissed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against RPM Motors and Sales: Direct DOJ leadership to reopen the inquiry into RPM Motors and Sales regarding 'Owners sentenced in 2024 for conspiracy and felony violations of the federal Clean Air Act for tampering with diesel trucks’ emissions monitoring syst' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against RPM Motors and Sales: Direct DOJ leadership to reopen the inquiry into RPM Motors and Sales regarding 'Owners sentenced in 2024 for conspiracy and felony violations of the federal Clean Air Act for tampering with diesel trucks’ emissions monitoring syst' and restore rigorous supervisory oversight.
 
-### [2026-02-19] Corporate Leniency / Enforcement Halted: Filana Therapeutics (Cassava Sciences) (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2026-02-19]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-19) [Corporate Leniency / Enforcement Halted: Filana Therapeutics (Cassava Sciences) (DOJ)](https://storage.courtlistener.com/recap/gov.uscourts.mdd.562688/gov.uscourts.mdd.562688.1.0_1.pdf)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://storage.courtlistener.com/recap/gov.uscourts.mdd.562688/gov.uscourts.mdd.562688.1.0_1.pdf)
 - **Summary:** DOJ enforcement against Filana Therapeutics (Cassava Sciences) (Pharmaceuticals) halted: Investigation closed. Category: Criminal case dismissed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Filana Therapeutics (Cassava Sciences): Direct DOJ leadership to reopen the inquiry into Filana Therapeutics (Cassava Sciences) regarding 'Submission of NIH grant proposals allegedly containing materially false, fraudulent, and misleading statements resulting in \$16 million in awards' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Filana Therapeutics (Cassava Sciences): Direct DOJ leadership to reopen the inquiry into Filana Therapeutics (Cassava Sciences) regarding 'Submission of [NIH](./HHS.md) grant proposals allegedly containing materially false, fraudulent, and misleading statements resulting in \$16 million in awards' and restore rigorous supervisory oversight.
 
-### [2026-02-05] Corporate Leniency / Enforcement Halted: International Flavors & Fragrances Inc (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2026-02-05]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-05) [Corporate Leniency / Enforcement Halted: International Flavors & Fragrances Inc (DOJ)](https://ir.iff.com/static-files/39153b20-2754-4c58-be68-daeccc4944ca)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://ir.iff.com/static-files/39153b20-2754-4c58-be68-daeccc4944ca)
 - **Summary:** DOJ enforcement against International Flavors & Fragrances Inc (Chemicals) halted: Criminal antitrust investigation closed. Category: Criminal investigation closed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against International Flavors & Fragrances Inc: Direct DOJ leadership to reopen the inquiry into International Flavors & Fragrances Inc regarding 'Potential anticompetitive conduct' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against International Flavors & Fragrances Inc: Direct DOJ leadership to reopen the inquiry into International Flavors & Fragrances Inc regarding 'Potential anticompetitive conduct' and restore rigorous supervisory oversight.
 
-### [2026-01-27] Corporate Leniency / Enforcement Halted: Archer-Daniels-Midland (DOJ)
-- **Sub-Agency / Unit:** Federal Bureau of Investigation (FBI)
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** DOJ enforcement against Archer-Daniels-Midland (Food / Agribusiness) halted: Criminal investigation into ADM and executives closed (SEC settlement reached). Category: Criminal investigation closed. Documented Trump ties: Trump's USDA chief of staff appointee, Kailee Tkacz Buller, is a former policy director for the Corn Refiners Association, which lobbies on behalf of member corporations, including ADM..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Archer-Daniels-Midland: Direct DOJ leadership to reopen the inquiry into Archer-Daniels-Midland regarding 'Accounting misconduct' and restore rigorous supervisory oversight.
+### [[2026-01-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-27) [Corporate Leniency / Enforcement Halted: Archer-Daniels-Midland (DOJ)](https://www.reuters.com/world/us/us-justice-department-is-also-probing-adms-ethanol-trading-desk-sources-say-2024-03-13/)
+- **Sub-Agency:** Federal Bureau of Investigation (FBI) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.reuters.com/world/us/us-justice-department-is-also-probing-adms-ethanol-trading-desk-sources-say-2024-03-13/)
+- **Summary:** DOJ enforcement against Archer-Daniels-Midland (Food / Agribusiness) halted: Criminal investigation into ADM and executives closed ([SEC](../Agencies/Financial_and_Market_Regulators.md) settlement reached). Category: Criminal investigation closed. Documented Trump ties: Trump's [USDA](./USDA.md) chief of staff appointee, Kailee Tkacz Buller, is a former policy director for the Corn Refiners Association, which lobbies on behalf of member corporations, including ADM..
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Archer-Daniels-Midland: Direct DOJ leadership to reopen the inquiry into Archer-Daniels-Midland regarding 'Accounting misconduct' and restore rigorous supervisory oversight.
 
-### [2025-12-10] Corporate Leniency / Enforcement Halted: Full Play Group (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2025-12-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-10) [Corporate Leniency / Enforcement Halted: Full Play Group (DOJ)](https://www.nytimes.com/2025/12/10/nyregion/soccer-corruption-charges-fox-employee.html)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.nytimes.com/2025/12/10/nyregion/soccer-corruption-charges-fox-employee.html)
 - **Summary:** DOJ enforcement against Full Play Group (Entertainment / Hospitality) halted: Dismissal filed. Category: Criminal case dismissed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Full Play Group: Direct DOJ leadership to reopen the inquiry into Full Play Group regarding 'Wire fraud and money laundering conspiracies for their participation in schemes to bribe soccer executives' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Full Play Group: Direct DOJ leadership to reopen the inquiry into Full Play Group regarding 'Wire fraud and money laundering conspiracies for their participation in schemes to bribe soccer executives' and restore rigorous supervisory oversight.
 
-### [2025-09-05] Corporate Leniency / Enforcement Halted: NatWest (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2025-09-05]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-05) [Corporate Leniency / Enforcement Halted: NatWest (DOJ)](https://news.bloomberglaw.com/white-collar-and-criminal-law/doj-weighs-getting-rid-of-a-punishment-that-companies-despise)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://news.bloomberglaw.com/white-collar-and-criminal-law/doj-weighs-getting-rid-of-a-punishment-that-companies-despise)
 - **Summary:** DOJ enforcement against NatWest (Banking / Consumer Finance) halted: Corporate monitorship terminated early, probation extended. Category: Prior penalty or consequences canceled (criminal).
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against NatWest: Direct DOJ leadership to reopen the inquiry into NatWest regarding 'NatWest pleaded guilty in 2021 to one count of wire fraud and one count of securities fraud' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against NatWest: Direct DOJ leadership to reopen the inquiry into NatWest regarding 'NatWest pleaded guilty in 2021 to one count of wire fraud and one count of securities fraud' and restore rigorous supervisory oversight.
 
-### [2025-04-21] Corporate Leniency / Enforcement Halted: Stericycle (Waste Management) (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2025-04-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-21) [Corporate Leniency / Enforcement Halted: Stericycle (Waste Management) (DOJ)](https://globalinvestigationsreview.com/just-anti-corruption/article/doj-moves-dismiss-stericycle-fcpa-charges-early)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://globalinvestigationsreview.com/just-anti-corruption/article/doj-moves-dismiss-stericycle-fcpa-charges-early)
 - **Summary:** DOJ enforcement against Stericycle (Waste Management) (Healthcare Misc) halted: The Trump administration terminated the three-year DPA the corporation entered in 2022 early. Category: Prior penalty or consequences canceled (criminal).
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Stericycle (Waste Management): Direct DOJ leadership to reopen the inquiry into Stericycle (Waste Management) regarding 'Stericycle entered a three-year leniency agreement to resolve allegations of Foreign Corrupt Practices Act violations' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Stericycle (Waste Management): Direct DOJ leadership to reopen the inquiry into Stericycle (Waste Management) regarding 'Stericycle entered a three-year leniency agreement to resolve allegations of Foreign Corrupt Practices Act violations' and restore rigorous supervisory oversight.
 
-### [2026-05-01] Corporate Leniency / Enforcement Halted: Goldman Sachs (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (1):** Tracked Public Record
+### [[2026-05-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-01) Corporate Leniency / Enforcement Halted: Goldman Sachs (DOJ)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
 - **Summary:** DOJ enforcement against Goldman Sachs (Finance / Investments) halted: Criminal antitrust investigation closed. Category: Criminal investigation closed. Unpaid penalty/restitution: \$1,000,000. Documented Trump ties: Goldman Sachs is listed among sponsors of the federal government's official 250th Anniversary celebration.
 
 Goldman Sachs donated \$1 million to Trump's 2024 inaugural fund..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Goldman Sachs: Direct the Inspector General and Special Review Task Force at DOJ to audit the dismissal of charges against Goldman Sachs. If political bias or improper White House interference is found, reinstate civil proceedings, refile criminal charges within the statute of limitations, and demand payment of the \$1,000,000 penalty.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Goldman Sachs: Direct the Inspector General and Special Review Task Force at DOJ to audit the dismissal of charges against Goldman Sachs. If political bias or improper White House interference is found, reinstate civil proceedings, refile criminal charges within the statute of limitations, and demand payment of the \$1,000,000 penalty.
 
-### [2026-05-01] Corporate Leniency / Enforcement Halted: Morgan Stanley (DOJ)
-- **Sub-Agency / Unit:** Criminal Division & U.S. Attorneys
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General)
-- **Attributed Sources (1):** Tracked Public Record
+### [[2026-05-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-01) Corporate Leniency / Enforcement Halted: Morgan Stanley (DOJ)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
 - **Summary:** DOJ enforcement against Morgan Stanley (Banking / Consumer Finance) halted: Criminal antitrust investigation closed. Category: Criminal investigation closed. Documented Trump ties: Morgan Stanley hired Miller Strategies, a lobbying firm founded by Trump Inauguration finance chair Jeff Miller..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Morgan Stanley: Direct DOJ leadership to reopen the inquiry into Morgan Stanley regarding 'Whether there was collusion or a conspiracy to collude to control prices during urgent meetings banks held to limit exposure to the Archegos Capital M' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Morgan Stanley: Direct DOJ leadership to reopen the inquiry into Morgan Stanley regarding 'Whether there was collusion or a conspiracy to collude to control prices during urgent meetings banks held to limit exposure to the Archegos Capital M' and restore rigorous supervisory oversight.
+
+### [[2026-05-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-01) Corporate Leniency / Enforcement Halted: Nomura (DOJ)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** DOJ enforcement against Nomura (Finance / Investments) halted: Criminal antitrust investigation closed. Category: Criminal investigation closed.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Nomura: Direct DOJ leadership to reopen the inquiry into Nomura regarding 'Whether there was collusion or a conspiracy to collude to control prices during urgent meetings banks held to limit exposure to the Archegos Capital M' and restore rigorous supervisory oversight.
+
+### [[2026-05-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-01) Corporate Leniency / Enforcement Halted: UBS (DOJ)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** DOJ enforcement against UBS (Banking / Consumer Finance) halted: Criminal antitrust investigation closed. Category: Criminal investigation closed. Documented Trump ties: UBS is among the banks that manage Trump's personal investments.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against UBS: Direct DOJ leadership to reopen the inquiry into UBS regarding 'Whether there was collusion or a conspiracy to collude to control prices during urgent meetings banks held to limit exposure to the Archegos Capital M' and restore rigorous supervisory oversight.
+
+### [[2025-07-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-29) Corporate Leniency / Enforcement Halted: Fat Brands (DOJ)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** DOJ enforcement against Fat Brands (Restaurants) halted: Dismissed. Category: Criminal case dismissed. Documented Trump ties: Fat Brands donated \$100,000 to Trump's inaugural fund.
+
+Wiederhorn donated \$3,300 to Trump's presidential campaign..
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Fat Brands: Direct DOJ leadership to reopen the inquiry into Fat Brands regarding 'Fat Brands is charged with two counts of extension and maintenance of credit in the form of personal loan from issuer to executive officer. 
+
+Former C' and restore rigorous supervisory oversight.
+
+### [[2025-04-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-30) Corporate Leniency / Enforcement Halted: Albemarle (DOJ)
+- **Sub-Agency:** Criminal Division & U.S. Attorneys | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** DOJ enforcement against Albemarle (Chemicals) halted: The Trump administration terminated the three-year NPA the corporation entered in 2023 early. Category: Prior penalty or consequences canceled (criminal).
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Albemarle: Direct DOJ leadership to reopen the inquiry into Albemarle regarding 'Albemarle entered a three-year leniency agreement to resolve allegations of Foreign Corrupt Practices Act violations' and restore rigorous supervisory oversight.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
 | DOJ | Corporate Enforcement Rollback (Pardoned) | — | \$676,000,000 | CEO Trevor Milton sentenced in 2023 to four years in pris... |
 | DOJ | Corporate Enforcement Rollback (Pardoned) | — | \$130,000,000 | The corporate entity underlying BitMEX, HDR Global Tradin... |
-| DOJ, HHS | Corporate Enforcement Rollback (Pardoned) | — | \$87,533,863 | Owner Lawrence S. Duran was sentenced in 2011 to 50 years... |
+| DOJ, [HHS](./HHS.md) | Corporate Enforcement Rollback (Pardoned) | — | \$87,533,863 | Owner Lawrence S. Duran was sentenced in 2011 to 50 years... |
 | DOJ | Corporate Enforcement Rollback (Pardoned) | — | \$36,769,154 | Ozy Media was convicted along with CEO Carlos Watson for ... |
 | DOJ | Corporate Enforcement Rollback (Criminal investigation closed) | — | \$1,000,000 | Whether there was collusion or a conspiracy to collude to... |
 | DOJ | Corporate Enforcement Rollback (Pardoned) | — | \$250,000 | Alleged to be a "functionary for aspects of Live Nation’s... |
@@ -226,66 +264,75 @@ Goldman Sachs donated \$1 million to Trump's 2024 inaugural fund..
 | Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | CREW statement on Blanche’s confirmation as attorney gene... |
 | Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | 6 potential reforms to protect against government weaponi... |
 | Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | CREW statement on Trump’s firing of Election Assistance C... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | CREW statement on DHS SAVE database stay denial |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | Trump’s corruption is ruining 250th celebrations. We won’... |
+| Ethics & Civil Rights Division | Ethics / Hatch Act / Voting Rights Challenge | — | — | CREW statement on NRSC v FEC |
 
-### DOGE Contract & Lease Terminations (17 Recorded)
+### DOGE Contract & Lease Terminations (17 Recorded — see [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md))
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-01-20 | FEDERAL INTEGRATED SYSTEMS CORPORATION | contract_cancellation | \$969,052 |
-| 2025-01-20 | PINNACLE FEDERAL ADVISORY LLC | contract_cancellation | \$965,072 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$446,286 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$115,664 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$108,966 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$81,059 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$67,317 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$51,045 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$43,365 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$43,207 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$30,612 |
-| 2025-02-06 | Federal Contractor | lease_termination | \$29,010 |
+| [2025-01-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-20) | FEDERAL INTEGRATED SYSTEMS CORPORATION | contract_cancellation | \$969,052 |
+| [2025-01-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-20) | PINNACLE FEDERAL ADVISORY LLC | contract_cancellation | \$965,072 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$446,286 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$115,664 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$108,966 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$81,059 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$67,317 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$51,045 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$43,365 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$43,207 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$30,612 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$29,010 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$24,000 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$22,050 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | Federal Contractor | lease_termination | \$11,096 |
 
 ---
 
 ## 6. Federal Litigation Dockets (118 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-11-18 | Khalil v. Executive Office for Immigration Review (S.D.N.Y.)1:26-cv-10119 | S.D.N.Y. | Decision Pending |
-| 2026-11-02 | DePodesta v. Boutros (N.D. Ill.)1:26-cv-13506 | N.D. Ill. | Decision Pending |
-| 2026-10-30 | OneAmerica Votes v. Trump (W.D. Wash.)2:26-cv-04223 | W.D. Wash. | Government Action Temporarily Blocked |
-| 2026-10-29 | Service Employees International Union, AFL-CIO v. United States Department | N.D. Cal. | Government Action Temporarily Blocked; Appeal Pending |
-| 2026-10-20 | DSCC v. Trump (D.D.C.)1:26-cv-03674 | D.D.C. | Temporary Block of Government Action Denied |
-| 2026-10-16 | National Association for the Advancement of Colored People v. Blanche (D.D. | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2026-10-15 | Bacon v. Patel (D.D.C.)1:26-cv-03604 | D.D.C. | Decision Pending |
-| 2026-09-10 | League of United Latin American Citizens v. U.S. Department of Homeland Sec | D.D.C. | Decision Pending |
-| 2026-09-10 | Common Cause v. Mullin (D.D.C.)1:26-cv-03172 | D.D.C. | Decision Pending |
-| 2026-09-03 | Oyer v. Blanche (D.D.C.)1:26-cv-03092 | D.D.C. | Decision Pending |
-| 2026-09-02 | Trujillo v. DHS (D.D.C)1:26-cv-03072 | D.D.C | Government Action Temporarily Blocked |
-| 2026-08-28 | State of California v. Department of the Interior (N.D. Cal.)3:26-cv-09123 | N.D. Cal. | Decision Pending |
-| 2026-08-20 | Democratic National Committee v. U.S. Department of Justice (D.D.C.)1:26-cv | D.D.C. | Decision Pending |
-| 2026-08-17 | Doddamani v. Blanche (D.D.C.)1:26-cv-02885 | D.D.C. | Decision Pending |
-| 2026-08-07 | Rosenzweig v. Blanche (S.D. Fla.)1:26-cv-25321 | S.D. Fla. | Decision Pending |
-| 2026-08-05 | Rahman Petit v. Blanche (D.D.C.)1:26-cv-02765 | D.D.C. | Decision Pending |
-| 2026-08-05 | State of New Mexico v. U.S. Department of Justice (D.D.C.)1:26-cv-02762 | D.D.C. | Decision Pending |
-| 2026-08-04 | Democracy Forward Foundation v. United States Citizenship and Immigration S | D. Md. | Decision Pending |
-| 2026-07-21 | Rogoff v. Trump (W.D. Wash.)2:26-cv-02566 | W.D. Wash. | Government Action Temporarily Unblocked by Appellate Court |
-| 2026-07-17 | Democracy Forward Foundation v. Office of the Director of National Intellig | D.D.C. | Decision Pending |
+| [2026-11-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-11.md#d-2026-11-18) | [Khalil v. Executive Office for Immigration Review (S.D.N.Y.)1:26-cv-10119](https://www.courtlistener.com/docket/75137454/khalil-v-united-states-executive-office-for-immigration-review/) | S.D.N.Y. | Decision Pending |
+| [2026-11-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-11.md#d-2026-11-02) | [DePodesta v. Boutros (N.D. Ill.)1:26-cv-13506](https://www.courtlistener.com/docket/75056492/depodesta-v-boutros/) | N.D. Ill. | Decision Pending |
+| [2026-10-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-30) | [OneAmerica Votes v. Trump (W.D. Wash.)2:26-cv-04223](https://www.courtlistener.com/docket/75053712/oneamerica-votes-v-trump/) | W.D. Wash. | Government Action Temporarily Blocked |
+| [2026-10-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-29) | [Service Employees International Union, AFL-CIO v. United States Department](https://www.courtlistener.com/docket/75045414/service-employees-international-union-afl-cio-v-united-states-department/) | N.D. Cal. | Government Action Temporarily Blocked; Appeal Pending |
+| [2026-10-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-20) | [DSCC v. Trump (D.D.C.)1:26-cv-03674](https://www.courtlistener.com/docket/74994590/dscc-v-trump/) | D.D.C. | Temporary Block of Government Action Denied |
+| [2026-10-16](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-16) | [National Association for the Advancement of Colored People v. Blanche (D.D.](https://www.courtlistener.com/docket/74978078/naacp/) | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2026-10-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-15) | [Bacon v. Patel (D.D.C.)1:26-cv-03604](https://www.courtlistener.com/docket/74968984/bacon-v-patel/) | D.D.C. | Decision Pending |
+| [2026-09-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-10) | [League of United Latin American Citizens v. U.S. Department of Homeland Sec](https://www.courtlistener.com/docket/74770115/league-of-united-latin-american-citizens-v-us-department-of-homeland/) | D.D.C. | Decision Pending |
+| [2026-09-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-10) | [Common Cause v. Mullin (D.D.C.)1:26-cv-03172](https://www.courtlistener.com/docket/74772933/common-cause-v-mullin/) | D.D.C. | Decision Pending |
+| [2026-09-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-03) | [Oyer v. Blanche (D.D.C.)1:26-cv-03092](https://www.courtlistener.com/docket/74744771/oyer-v-blanche/) | D.D.C. | Decision Pending |
+| [2026-09-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-02) | [Trujillo v. DHS (D.D.C)1:26-cv-03072](https://www.courtlistener.com/docket/74737644/trujillo-v-us-department-of-homeland-security/) | D.D.C | Government Action Temporarily Blocked |
+| [2026-08-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-28) | [State of California v. Department of the Interior (N.D. Cal.)3:26-cv-09123](https://www.courtlistener.com/docket/74715527/state-of-california-v-department-of-the-interior/) | N.D. Cal. | Decision Pending |
+| [2026-08-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-20) | [Democratic National Committee v. U.S. Department of Justice (D.D.C.)1:26-cv](https://www.courtlistener.com/docket/74675703/democratic-national-committee-v-us-department-of-justice/) | D.D.C. | Decision Pending |
+| [2026-08-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-17) | [Doddamani v. Blanche (D.D.C.)1:26-cv-02885](https://www.courtlistener.com/docket/74657384/doddamani-v-blanche/) | D.D.C. | Decision Pending |
+| [2026-08-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-07) | [Rosenzweig v. Blanche (S.D. Fla.)1:26-cv-25321](https://www.courtlistener.com/docket/73734036/rosenzweig-v-blanche/) | S.D. Fla. | Decision Pending |
+| [2026-08-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-05) | [Rahman Petit v. Blanche (D.D.C.)1:26-cv-02765](https://www.courtlistener.com/docket/73722115/rahman-petit-v-blanche/) | D.D.C. | Decision Pending |
+| [2026-08-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-05) | [State of New Mexico v. U.S. Department of Justice (D.D.C.)1:26-cv-02762](https://www.courtlistener.com/docket/73721948/state-of-new-mexico-v-us-department-of-justice/) | D.D.C. | Decision Pending |
+| [2026-08-04](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-04) | [Democracy Forward Foundation v. United States Citizenship and Immigration S](https://www.courtlistener.com/docket/73715552/democracy-forward-foundation-v-united-states-citizenship-and-immigration/) | D. Md. | Decision Pending |
+| [2026-07-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-21) | [Rogoff v. Trump (W.D. Wash.)2:26-cv-02566](https://www.courtlistener.com/docket/73647676/rogoff-v-trump/) | W.D. Wash. | Government Action Temporarily Unblocked by Appellate Court |
+| [2026-07-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-17) | [Democracy Forward Foundation v. Office of the Director of National Intellig](https://www.courtlistener.com/docket/73632528/democracy-forward-foundation-v-office-of-the-director-of-national/) | D.D.C. | Decision Pending |
+| [2026-06-25](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-25) | [Brennan Center for Justice at New York University School of Law v. U.S. Dep](https://www.courtlistener.com/docket/73531333/brennan-center-for-justice-at-new-york-university-school-of-law-v-us/) | S.D.N.Y. | Decision Pending |
+| [2026-06-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-11) | [Democracy Forward Foundation v. Federal Bureau of Investigation (D.D.C.) 1:](https://www.courtlistener.com/docket/73472005/democracy-forward-foundation-v-federal-bureau-of-investigation/) | D.D.C. | Decision Pending |
+| [2026-06-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-10) | [State of Maryland v. Hegseth (D. Md.)1:26-cv-02322](https://www.courtlistener.com/docket/73465602/state-of-maryland-v-hegseth/) | D. Md. | Decision Pending |
+| [2026-06-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-05) | [City and County of San Francisco v. Department of Energy (N.D. Cal.)3:26-cv](https://www.courtlistener.com/docket/73449176/city-and-county-of-san-francisco-v-department-of-energy/) | N.D. Cal. | Decision Pending |
+| [2026-06-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-03) | [Panian v. Blanche (E.D. Va.)1:26-cv-01537](https://www.courtlistener.com/docket/73438118/panian-v-blanche/) | E.D. Va. | Government Action Temporarily Blocked |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 7 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 531 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 118 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 69 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **7** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **531** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **118** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **69** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **0** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

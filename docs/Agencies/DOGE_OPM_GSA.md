@@ -4,200 +4,238 @@ title: "DOGE, Office of Personnel Management (OPM) & GSA"
 
 # DOGE, Office of Personnel Management (OPM) & GSA
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `DOGE, OPM, GSA`  
-**Primary Leadership & Named Officials:** Elon Musk (DOGE); Amy Gleason (Acting DOGE Administrator); Russell Vought (OMB Director); Charles Ezell (Acting OPM Director); Stephen Ehikian (Acting GSA Administrator)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `DOGE, OPM, GSA` | **[Search All 216 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE)**  
+**Primary Leadership & Named Officials:** [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Amy Gleason (Acting DOGE Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Amy%20Gleason%20%28Acting%20DOGE%20Administrator%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Stephen Ehikian (Acting GSA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Ehikian%20%28Acting%20GSA%20Administrator%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](../Departments/index.md) · [Independent Agencies](./2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **216** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **620** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | **590,000** | OpenFeds / Partnership for Public Service |
-| **Regulatory & Enforcement Rollbacks** | **14 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **59 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**216 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE)** | [Interactive Public Explorer (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE) |
+| **DOGE Terminated Contracts / Leases** | **620** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | **590,000** | [Civil Service Restructuring Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) |
+| **Regulatory & Enforcement Rollbacks** | **14 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **59 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Russell Vought (OMB Director)** | 180 |
-| **Elon Musk (DOGE)** | 154 |
-| **Donald Trump (President)** | 145 |
-| **Charles Ezell (Acting OPM Director)** | 70 |
-| **Stephen Ehikian (Acting GSA Administrator)** | 29 |
-| **JD Vance (Vice President)** | 16 |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 7 |
-| **Scott Bessent (Treasury Secretary)** | 4 |
-| **Pete Hegseth (Defense Secretary)** | 4 |
-| **Howard Lutnick (Commerce Secretary)** | 2 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Russell Vought (OMB Director)](../Departments/White_House_EOP.md)** | **180** | [Filter 180 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Russell%20Vought%20%28OMB%20Director%29) |
+| **[Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29)** | **154** | [Filter 154 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Elon%20Musk%20%28DOGE%29) |
+| **[Donald Trump (President)](../Departments/White_House_EOP.md)** | **145** | [Filter 145 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Donald%20Trump%20%28President%29) |
+| **[Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29)** | **70** | [Filter 70 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Charles%20Ezell%20%28Acting%20OPM%20Director%29) |
+| **[Stephen Ehikian (Acting GSA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Ehikian%20%28Acting%20GSA%20Administrator%29)** | **29** | [Filter 29 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Stephen%20Ehikian%20%28Acting%20GSA%20Administrator%29) |
+| **[JD Vance (Vice President)](../Departments/White_House_EOP.md)** | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Marco Rubio (Secretary of State / Acting USAID)](../Departments/DOS.md)** | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29) |
+| **[Scott Bessent (Treasury Secretary)](../Departments/Treasury.md)** | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Scott%20Bessent%20%28Treasury%20Secretary%29) |
+| **[Pete Hegseth (Defense Secretary)](../Departments/DoD.md)** | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
+| **[Howard Lutnick (Commerce Secretary)](../Departments/Commerce.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Howard%20Lutnick%20%28Commerce%20Secretary%29) |
+| **[Linda McMahon (Education Secretary)](../Departments/ED.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Linda%20McMahon%20%28Education%20Secretary%29) |
+| **[Tulsi Gabbard (DNI)](./Independent_Commissions_and_IC.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&official=Tulsi%20Gabbard%20%28DNI%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Department of Government Efficiency (DOGE) | 111 |
-| Office of Personnel Management | 64 |
-| GSA | 20 |
-| General Services Administration | 10 |
-| OPM | 7 |
-| DOGE Cross-Agency Operations | 4 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Department of Government Efficiency (DOGE) | 111 | [View 111 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&q=Department%20of%20Government%20Efficiency%20%28DOG) |
+| Office of Personnel Management | 64 | [View 64 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&q=Office%20of%20Personnel%20Management) |
+| GSA | 20 | [View 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&q=GSA) |
+| General Services Administration | 10 | [View 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&q=General%20Services%20Administration) |
+| OPM | 7 | [View 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&q=OPM) |
+| DOGE Cross-Agency Operations | 4 | [View 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&q=DOGE%20Cross-Agency%20Operations) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Civil Service & Government Restructuring:** 163 events
-- **Executive Action & General Governance:** 8 events
-- **Economy & Fiscal Policy:** 8 events
-- **Labor & Worker Rights:** 7 events
-- **Environment, Energy & Public Lands:** 6 events
-- **Corporate Accountability & Financial Regulation:** 5 events
-- **National Security, Defense & Foreign Policy:** 5 events
-- **Justice, Civil Rights & Rule of Law:** 4 events
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **163 events** ([Filter 163 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **8 events** ([Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **8 events** ([Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
+- [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md): **7 events** ([Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Labor%20%26%20Worker%20Rights)) · Platform Solution: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)
+- [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md): **6 events** ([Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Environment%2C%20Energy%20%26%20Public%20Lands)) · Platform Solution: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md): **3 events** ([Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Democracy%2C%20Elections%20%26%20Ethics)) · Platform Solution: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **3 events** ([Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2025-09-30] Federal Challenge: American Federation of Government Employees v. Office of Management and Budget (N.D. Cal.)3:25-cv-08302
-- **Sub-Agency / Unit:** OPM
-- **Named Leadership:** Donald Trump (President); Charles Ezell (Acting OPM Director); Russell Vought (OMB Director)
-- **Attributed Sources (5):** Just Security Litigation Tracker, Project 2025 Observer, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees (Executive Order 14210)' in N.D. Cal.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Government Employees v. Office of Management and Budget (N.D. Cal.)3:25-cv-08: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees (Executive Order 14210)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-09-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-30) [Federal Challenge: American Federation of Government Employees v. Office of Management and Budget (N.D. Cal.)3:25-cv-08302](https://www.courtlistener.com/docket/71502325/v-united-states-office-of-management-and-budget/)
+- **Sub-Agency:** OPM | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14210 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (5):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71502325/v-united-states-office-of-management-and-budget/), [Project 2025 Observer](https://project2025.observer), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md))' in N.D. Cal.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Government Employees v. [Office of Management and Budget](../Departments/White_House_EOP.md) (N.D. Cal.)3:25-cv-08: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-11] Federal Challenge: American Federation of Government Employees, et al. v. Office of Personnel Management et al (S.D.N.Y.)1:25-cv-01237
-- **Sub-Agency / Unit:** Office of Personnel Management
-- **Named Leadership:** Donald Trump (President); Scott Bessent (Treasury Secretary); Charles Ezell (Acting OPM Director); Russell Vought (OMB Director)
-- **Attributed Sources (4):** Just Security Litigation Tracker
+### [[2025-02-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) [Federal Challenge: American Federation of Government Employees, et al. v. Office of Personnel Management et al (S.D.N.Y.)1:25-cv-01237](https://www.courtlistener.com/docket/69631573/unknown-case-title/)
+- **Sub-Agency:** Office of Personnel Management | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../Departments/Treasury.md); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69631573/unknown-case-title/)
 - **Summary:** Litigation challenging 'Disclosure of Personal and Financial Records to DOGE' in S.D.N.Y.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Government Employees, et al. v. Office of Personnel Management et al (S.D.N.Y: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Disclosure of Personal and Financial Records to DOGE', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Government Employees, et al. v. Office of Personnel Management et al (S.D.N.Y: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Disclosure of Personal and Financial Records to DOGE', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-01-28] Federal Challenge: National Council of Nonprofits v. Office of Management and Budget (D.D.C.)1:25-cv-00239
-- **Sub-Agency / Unit:** OPM
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Charles Ezell (Acting OPM Director); Russell Vought (OMB Director)
-- **Attributed Sources (4):** DOGE Official Portal, Just Security Litigation Tracker
+### [[2025-01-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-28) [Federal Challenge: National Council of Nonprofits v. Office of Management and Budget (D.D.C.)1:25-cv-00239](https://www.courtlistener.com/docket/69583571/national-council-of-nonprofits-v-office-of-management-and-budget/)
+- **Sub-Agency:** OPM | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (4):** [DOGE Official Dashboard](https://www.courtlistener.com/docket/69583571/national-council-of-nonprofits-v-office-of-management-and-budget/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in D.D.C.. Status: Government Action Temporarily Unblocked by Appellate Court.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Council of Nonprofits v. Office of Management and Budget (D.D.C.)1:25-cv-00239: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Council of Nonprofits v. [Office of Management and Budget](../Departments/White_House_EOP.md) (D.D.C.)1:25-cv-00239: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-12-18] Ethics/Rule of Law Investigation: DC Circuit unanimously denies DOGE effort to block discovery in CREW FOIA lawsuit
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (3):** CREW, Democracy Forward
+### [[2025-12-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-18) [Ethics/Rule of Law Investigation: DC Circuit unanimously denies DOGE effort to block discovery in CREW FOIA lawsuit](https://www.citizensforethics.org/news/press-releases/dc-circuit-unanimously-denies-doge-effort-to-block-discovery-in-crew-foia-lawsuit/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/dc-circuit-unanimously-denies-doge-effort-to-block-discovery-in-crew-foia-lawsuit/), [Democracy Forward Case Dockets](https://democracyforward.org)
 - **Summary:** The post DC Circuit unanimously denies DOGE effort to block discovery in CREW &lt;span class="dewidow"&gt;FOIA lawsuit&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in DC Circuit unanimously denies DOGE effort to block discovery in CREW FOIA lawsui: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in DC Circuit unanimously denies DOGE effort to block discovery in CREW FOIA lawsui: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-11-06] Federal Challenge: American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305
-- **Sub-Agency / Unit:** Office of Personnel Management
-- **Named Leadership:** Donald Trump (President); Charles Ezell (Acting OPM Director); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2025-11-06]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-06) [Federal Challenge: American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305](https://www.courtlistener.com/docket/71884278/american-federation-of-government-employees-afl-cio-v-kupor/)
+- **Sub-Agency:** Office of Personnel Management | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71884278/american-federation-of-government-employees-afl-cio-v-kupor/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Government Employees' Speech' in D. Mass.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Government Employees' Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Government Employees' Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-09-15] Federal Challenge: Comey v. United States Department of Justice (S.D.N.Y.)1:25-cv-07625
-- **Sub-Agency / Unit:** Office of Personnel Management
-- **Named Leadership:** Donald Trump (President); Charles Ezell (Acting OPM Director); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Just Security Litigation Tracker
+### [[2025-09-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-15) [Federal Challenge: Comey v. United States Department of Justice (S.D.N.Y.)1:25-cv-07625](https://www.courtlistener.com/docket/71348216/comey-v-united-states-department-of-justice/)
+- **Sub-Agency:** Office of Personnel Management | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71348216/comey-v-united-states-department-of-justice/)
 - **Summary:** Litigation challenging 'Removal of Career Personnel' in S.D.N.Y.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Comey v. United States Department of Justice (S.D.N.Y.)1:25-cv-07625: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Removal of Career Personnel', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Comey v. United States [Department of Justice](../Departments/DOJ.md) (S.D.N.Y.)1:25-cv-07625: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Removal of Career Personnel', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-07-29] Federal Challenge: American Federation of Labor and Congress of Industrial Organizations v. Trump (D.D.C.)1:25-cv-02445
-- **Sub-Agency / Unit:** Office of Personnel Management
-- **Named Leadership:** Donald Trump (President); Charles Ezell (Acting OPM Director); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Rescission of Collective Bargaining (Sec. Noem Memorandum Feb. 27, 2025) (DHS Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Labor and Congress of Industrial Organizations v. Trump (D.D.C.)1:25-cv-02445: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Rescission of Collective Bargaining (Sec. Noem Memorandum Feb. 27, 2025) (DHS Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-07-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-29) [Federal Challenge: American Federation of Labor and Congress of Industrial Organizations v. Trump (D.D.C.)1:25-cv-02445](https://www.courtlistener.com/docket/70951028/american-federation-of-labor-and-congress-of-industrial-organizations-v/)
+- **Sub-Agency:** Office of Personnel Management | **Policy Domain:** [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md) *(Platform Reform: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70951028/american-federation-of-labor-and-congress-of-industrial-organizations-v/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Rescission of Collective Bargaining ([Sec](./Financial_and_Market_Regulators.md). Noem Memorandum Feb. 27, 2025) ([DHS](../Departments/DHS.md) Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Labor and Congress of Industrial Organizations v. Trump (D.D.C.)1:25-cv-02445: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Rescission of Collective Bargaining ([Sec](./Financial_and_Market_Regulators.md). Noem Memorandum Feb. 27, 2025) ([DHS](../Departments/DHS.md) Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-12] Federal Challenge: The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-cv-03923
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary); Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (3):** ACLU, Just Security Litigation Tracker
+### [[2025-05-12]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-12) [Federal Challenge: The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-cv-03923](https://www.courtlistener.com/docket/70243086/the-authors-guild-v-national-endowment-for-the-humanities/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../Departments/ED.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/70243086/the-authors-guild-v-national-endowment-for-the-humanities/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Dismantling National Endowment for the Humanities' in S.D.N.Y.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-cv-03923: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling National Endowment for the Humanities', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-cv-03923: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling National Endowment for the Humanities', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-03-31] Federal Challenge: Democratic National Committee v. Trump (D.D.C.)1:25-cv-00952
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Just Security Litigation Tracker
+### [[2025-03-31]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-31) [Federal Challenge: Democratic National Committee v. Trump (D.D.C.)1:25-cv-00952](https://www.courtlistener.com/docket/69826986/democratic-national-committee-v-trump/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69826986/democratic-national-committee-v-trump/)
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Democratic National Committee v. Trump (D.D.C.)1:25-cv-00952: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Democratic National Committee v. Trump (D.D.C.)1:25-cv-00952: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-03-20] Ethics/Rule of Law Investigation: Court refuses to toss CREW win against DOGE
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (3):** CREW, Democracy Forward
+### [[2025-03-20]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-20) [Ethics/Rule of Law Investigation: Court refuses to toss CREW win against DOGE](https://www.citizensforethics.org/news/press-releases/court-refuses-to-toss-crew-win-against-doge/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/court-refuses-to-toss-crew-win-against-doge/), [Democracy Forward Case Dockets](https://democracyforward.org)
 - **Summary:** The post Court refuses to toss CREW win &lt;span class="dewidow"&gt;against DOGE&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in Court refuses to toss CREW win against DOGE: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Court refuses to toss CREW win against DOGE: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-02-19] Climate Deregulation: President Trump Orders Additional Deregulatory Measures
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Center for Progressive Reform, Sabin Center Climate Backtracker
-- **Summary:** White House - President Trump issued an executive order to further implement DOGE's deregulatory initiative. The order requires agencies to review all regulations for conformance with the law and the administration's policy.
-- **Reversal Mechanism (Tier 1):** Undo President Trump Orders Additional Deregulatory Measures: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+### [[2025-02-19]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-19) [Climate Deregulation: President Trump Orders Additional Deregulatory Measures](https://climate.law.columbia.edu/content/president-trump-orders-additional-deregulatory-measures)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Center for Progressive Reform Executive Action Tracker](https://climate.law.columbia.edu/content/president-trump-orders-additional-deregulatory-measures), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu)
+- **Summary:** White House - [President Trump](../Departments/White_House_EOP.md) issued an executive order to further implement DOGE's deregulatory initiative. The order requires agencies to review all regulations for conformance with the law and the administration's policy.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../Departments/White_House_EOP.md) Orders Additional Deregulatory Measures: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [2025-02-19] Federal Challenge: American Federation Of Government Employees, AFL-CIO v. Office of Personnel Management and Charles Ezell (N.D. Cal.)3:25-cv-01780
-- **Sub-Agency / Unit:** Office of Personnel Management
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Charles Ezell (Acting OPM Director); Russell Vought (OMB Director)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees (Executive Order 14210)' in N.D. Cal.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation Of Government Employees, AFL-CIO v. Office of Personnel Management and Charles E: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees (Executive Order 14210)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-02-19]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-19) [Federal Challenge: American Federation Of Government Employees, AFL-CIO v. Office of Personnel Management and Charles Ezell (N.D. Cal.)3:25-cv-01780](https://www.courtlistener.com/docket/69655364/american-federation-of-government-employees-afl-cio-v-united-states/)
+- **Sub-Agency:** Office of Personnel Management | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14210 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69655364/american-federation-of-government-employees-afl-cio-v-united-states/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md))' in N.D. Cal.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation Of Government Employees, AFL-CIO v. Office of Personnel Management and Charles E: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-01] Mass Workforce Reduction and Agency Downsizing: Federal Civilian Workforce Total (All 128 Agencies)
-- **Sub-Agency / Unit:** Office of Personnel Management
-- **Named Leadership:** Charles Ezell (Acting OPM Director); Russell Vought (OMB Director)
-- **Attributed Sources (3):** OpenFeds Workforce Tracker
+### [[2025-02-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-01) [Mass Workforce Reduction and Agency Downsizing: Federal Civilian Workforce Total (All 128 Agencies)](https://www.openfeds.org/agencies/DOGE)
+- **Sub-Agency:** Office of Personnel Management | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [OpenFeds Workforce Reduction Tracker](https://www.openfeds.org/agencies/DOGE)
 - **Summary:** OpenFeds tracks 24.5% reduction (590,000 positions eliminated) at Federal Civilian Workforce Total (All 128 Agencies).
-- **Reversal Mechanism (Tier 5):** Rebuild and Restore Career Workforce at Federal Civilian Workforce Total (All 128 Agencies): Issue executive order directing OPM and Federal Civilian Workforce Total (All 128 Agencies) leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via Schedule F or coerced buyouts. Re-fund critical compliance and research divisions.
+- **Reversal ([Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at Federal Civilian Workforce Total (All 128 Agencies): Issue executive order directing OPM and Federal Civilian Workforce Total (All 128 Agencies) leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
 
-### [2026-03-23] Ethics/Rule of Law Investigation: DOGE again attempts to delay discovery in CREW records case
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (2):** CREW
+### [[2026-03-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-23) [Ethics/Rule of Law Investigation: DOGE again attempts to delay discovery in CREW records case](https://www.citizensforethics.org/news/press-releases/doge-again-attempts-to-delay-discovery-in-crew-records-case/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/doge-again-attempts-to-delay-discovery-in-crew-records-case/)
 - **Summary:** The post DOGE again attempts to delay discovery in CREW &lt;span class="dewidow"&gt;records case&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in DOGE again attempts to delay discovery in CREW records case: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in DOGE again attempts to delay discovery in CREW records case: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-11-05] Federal Challenge: State of Maryland v. Patel (D. Md.)8:25-cv-03644
-- **Sub-Agency / Unit:** General Services Administration
-- **Named Leadership:** Donald Trump (President); Stephen Ehikian (Acting GSA Administrator); Elon Musk (DOGE)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-11-05]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-05) [Federal Challenge: State of Maryland v. Patel (D. Md.)8:25-cv-03644](https://www.courtlistener.com/docket/71884262/state-of-maryland-v-patel/)
+- **Sub-Agency:** General Services Administration | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Stephen Ehikian (Acting GSA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Ehikian%20%28Acting%20GSA%20Administrator%29); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71884262/state-of-maryland-v-patel/)
 - **Summary:** Litigation challenging 'Government Facilities, Property, and Security Modifications' in D. Md.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of Maryland v. Patel (D. Md.)8:25-cv-03644: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Government Facilities, Property, and Security Modifications', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Maryland v. Patel (D. Md.)8:25-cv-03644: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Government Facilities, Property, and Security Modifications', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-21] Federal Challenge: Rural Development Innovations Limited v. Marocco (D.D.C.)1:25-cv-01631
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (2):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Dismantling the U.S. African Development Foundation (Executive Order 14217)' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Rural Development Innovations Limited v. Marocco (D.D.C.)1:25-cv-01631: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling the U.S. African Development Foundation (Executive Order 14217)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-05-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-21) [Federal Challenge: Rural Development Innovations Limited v. Marocco (D.D.C.)1:25-cv-01631](https://www.courtlistener.com/docket/70330112/rural-development-innovations-limited-v-marocco/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14217 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md)
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70330112/rural-development-innovations-limited-v-marocco/)
+- **Summary:** Litigation challenging 'Dismantling the U.S. African Development Foundation ([Executive Order 14217](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md))' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Rural Development Innovations Limited v. Marocco (D.D.C.)1:25-cv-01631: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling the U.S. African Development Foundation ([Executive Order 14217](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-15] Federal Challenge: Oregon Council for the Humanities v. United States DOGE Service (D. Or.)3:25-cv-00829
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-05-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-15) [Federal Challenge: Oregon Council for the Humanities v. United States DOGE Service (D. Or.)3:25-cv-00829](https://www.courtlistener.com/docket/70275737/oregon-council-for-the-humanities-v-united-states-doge-service/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70275737/oregon-council-for-the-humanities-v-united-states-doge-service/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Or.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Oregon Council for the Humanities v. United States DOGE Service (D. Or.)3:25-cv-00829: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Oregon Council for the Humanities v. United States DOGE Service (D. Or.)3:25-cv-00829: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-01] Federal Challenge: American Council of Learned Societies v. McDonald (S.D.N.Y.)1:25-cv-03657
-- **Sub-Agency / Unit:** Department of Government Efficiency (DOGE)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary); Elon Musk (DOGE); Russell Vought (OMB Director)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-05-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-01) [Federal Challenge: American Council of Learned Societies v. McDonald (S.D.N.Y.)1:25-cv-03657](https://www.courtlistener.com/docket/70035052/american-council-of-learned-societies-v-mcdonald/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../Departments/ED.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70035052/american-council-of-learned-societies-v-mcdonald/)
 - **Summary:** Litigation challenging 'Dismantling National Endowment for the Humanities' in S.D.N.Y.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Council of Learned Societies v. McDonald (S.D.N.Y.)1:25-cv-03657: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling National Endowment for the Humanities', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Council of Learned Societies v. McDonald (S.D.N.Y.)1:25-cv-03657: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling National Endowment for the Humanities', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-28) [Federal Challenge: American Federation Of Government Employees, AFL-CIO v. Trump (N.D. Cal.)3:25-cv-03698](https://www.courtlistener.com/docket/69961059/american-federation-of-government-employees-afl-cio-v-trump/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14210 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69961059/american-federation-of-government-employees-afl-cio-v-trump/)
+- **Summary:** Litigation challenging 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md))' in N.D. Cal.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation Of Government Employees, AFL-CIO v. Trump (N.D. Cal.)3:25-cv-03698: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Large-Scale Reductions in Force / Termination of Probationary Employees ([Executive Order 14210](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014210%20IInitiative.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-16) [Federal Challenge: Porwancher v. National Endowment for the Humanities (D.D.C.)1:25-cv-01180](https://www.courtlistener.com/docket/69911708/porwancher-v-national-endowment-for-the-humanities/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69911708/porwancher-v-national-endowment-for-the-humanities/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Porwancher v. National Endowment for the Humanities (D.D.C.)1:25-cv-01180: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-16) [Ethics/Rule of Law Investigation: Judge grants CREW discovery in DOGE FOIA suit](https://www.citizensforethics.org/news/press-releases/judge-grants-crew-discovery-in-doge-foia-suit/)
+- **Sub-Agency:** Department of Government Efficiency (DOGE) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Russell Vought (OMB Director)](../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/judge-grants-crew-discovery-in-doge-foia-suit/)
+- **Summary:** The post Judge grants CREW discovery in DOGE &lt;span class="dewidow"&gt;FOIA suit&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Judge grants CREW discovery in DOGE FOIA suit: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-04-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-16) [Climate Deregulation: GSA to Rescind Rule Facilitating Shipment of Relocating Employees' EVs](https://climate.law.columbia.edu/content/gsa-rescind-rule-facilitating-shipment-relocating-employees-evs)
+- **Sub-Agency:** GSA | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Stephen Ehikian (Acting GSA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Ehikian%20%28Acting%20GSA%20Administrator%29); [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/gsa-rescind-rule-facilitating-shipment-relocating-employees-evs)
+- **Summary:** GSA - GSA issued a notice that it will rescind a Biden-era amendment to the Federal Travel Regulation which made the agency's relocation policies accommodating of alternative fuel vehicles.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo GSA to Rescind Rule Facilitating Shipment of Relocating Employees' EVs: Initiate expedited notice-and-comment rulemaking at GSA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
@@ -216,65 +254,71 @@ The entries below represent the most widely corroborated actions recorded for th
 | GSA | Memorandum | — | — | GSA Takes First Step to Eliminate EV Charging Stations at... |
 | GSA | Agency Announcement, Notice | — | — | GSA to Rescind Rule Facilitating Shipment of Relocating E... |
 
-### DOGE Contract & Lease Terminations (620 Recorded)
+### DOGE Contract & Lease Terminations (620 Recorded — see [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md))
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-02-05 | DELOITTE CONSULTING LLP | contract_cancellation | \$222,821,284 |
-| 2025-02-12 | TETRA TECH ES, INC. | contract_cancellation | \$144,785,130 |
-| 2025-02-12 | DAI GLOBAL LLC | contract_cancellation | \$115,874,054 |
-| 2025-01-24 | DELOITTE CONSULTING LLP | contract_cancellation | \$99,078,584 |
-| 2025-02-12 | TETRA TECH, INC. | contract_cancellation | \$95,490,240 |
-| 2025-02-12 | DAI GLOBAL LLC | contract_cancellation | \$93,300,000 |
-| 2025-02-12 | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$88,993,687 |
-| 2025-02-12 | TETRA TECH ES, INC. | contract_cancellation | \$83,132,725 |
-| 2025-02-12 | EDUCATION DEVELOPMENT CENTER, INC. | contract_cancellation | \$79,477,408 |
-| 2025-02-12 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$74,988,869 |
-| 2025-02-12 | TETRA TECH ES, INC. | contract_cancellation | \$73,048,710 |
-| 2025-02-12 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$72,904,539 |
+| [2025-02-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-05) | DELOITTE CONSULTING LLP | contract_cancellation | \$222,821,284 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | TETRA TECH ES, INC. | contract_cancellation | \$144,785,130 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | DAI GLOBAL LLC | contract_cancellation | \$115,874,054 |
+| [2025-01-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-24) | DELOITTE CONSULTING LLP | contract_cancellation | \$99,078,584 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | TETRA TECH, INC. | contract_cancellation | \$95,490,240 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | DAI GLOBAL LLC | contract_cancellation | \$93,300,000 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | RESEARCH TRIANGLE INSTITUTE | contract_cancellation | \$88,993,687 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | TETRA TECH ES, INC. | contract_cancellation | \$83,132,725 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | EDUCATION DEVELOPMENT CENTER, INC. | contract_cancellation | \$79,477,408 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$74,988,869 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | TETRA TECH ES, INC. | contract_cancellation | \$73,048,710 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$72,904,539 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | DAI GLOBAL LLC | contract_cancellation | \$70,212,510 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | GLOBAL SOLUTIONS VENTURES, LLC | contract_cancellation | \$67,033,810 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$60,524,597 |
 
 ---
 
 ## 6. Federal Litigation Dockets (59 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2025-10-16 | Norman v. Trump (D. Md.)1:25-cv-03414 | D. Md. | Case Closed/Dismissed in Favor of Government |
-| 2025-05-21 | Rural Development Innovations Limited v. Marocco (D.D.C.)1:25-cv-01631 | D.D.C. | Government Action Blocked in Part; Block Denied in Part |
-| 2025-05-15 | Oregon Council for the Humanities v. United States DOGE Service (D. Or.)3:2 | D. Or. | Government Action Temporarily Blocked |
-| 2025-05-12 | The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-c | S.D.N.Y. | Government Action Blocked; Appeal Pending |
-| 2025-05-01 | American Council of Learned Societies v. McDonald (S.D.N.Y.)1:25-cv-03657 | S.D.N.Y. | Government Action Blocked; Appeal Pending |
-| 2025-04-28 | American Federation Of Government Employees, AFL-CIO v. Trump (N.D. Cal.)3: | N.D. Cal. | Government Action Blocked |
-| 2025-04-23 | American Oversight v. U.S. Department Of Government Efficiency (D.D.C.)1:25 | D.D.C. | Decision Pending |
-| 2025-04-16 | Porwancher v. National Endowment for the Humanities (D.D.C.)1:25-cv-01180 | D.D.C. | Government Action Temporarily Blocked |
-| 2025-04-14 | American Federation of Teachers, AFL-CIO v. Goldstein (S.D.N.Y.)1:25-cv-030 | S.D.N.Y. | Case Closed in Favor of Plaintiff(s) |
-| 2025-04-07 | American Library Association v. Sonderling et al. (D.D.C.)1:25-cv-01050 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2025-04-03 | State of California v. Trump (D. Mass.)1:25-cv-10810 | D. Mass. | Government Action Blocked |
-| 2025-03-31 | Democratic National Committee v. Trump (D.D.C.)1:25-cv-00952 | D.D.C. | Government Action Blocked in Part; Block Denied in Part; Appeal P |
-| 2025-03-24 | The Intercept v. DOGE (S.D.N.Y.)1:25-cv-02404 | S.D.N.Y. | Decision Pending |
-| 2025-03-20 | The New York Times Company v. United States Defense Counterintelligence and | S.D.N.Y. | Government Action Blocked |
-| 2025-03-18 | U.S. Institute of Peace v. Jackson (D.D.C.)1:25-cv-00804 | D.D.C. | Government Action Blocked; Appeal Pending |
-| 2025-03-17 | Aviel v. Gor et al (D.D.C.)1:25-cv-00778 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2025-03-14 | Democracy Forward Foundation v. U.S. Marshals Service (D.D.C.)1:25-cv-00749 | D.D.C. | Decision Pending |
-| 2025-03-06 | Brehm v. Marocco (D.D.C.)1:25-cv-00660 | D.D.C. | Case Closed/Dismissed in Favor of Government |
-| 2025-03-05 | Japanese American Citizens League v. Musk (D.D.C.)1:25-cv-00643 | D.D.C. | Temporary Block of Government Action Denied |
-| 2025-02-21 | Project on Government Oversight, Inc. v. Trump (D.D.C.)1:25-cv-00527 | D.D.C. | Temporary Block of Government Action Denied |
+| [2025-10-16](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-16) | [Norman v. Trump (D. Md.)1:25-cv-03414](https://www.courtlistener.com/docket/71658061/norman-v-trump/) | D. Md. | Case Closed/Dismissed in Favor of Government |
+| [2025-05-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-21) | [Rural Development Innovations Limited v. Marocco (D.D.C.)1:25-cv-01631](https://www.courtlistener.com/docket/70330112/rural-development-innovations-limited-v-marocco/) | D.D.C. | Government Action Blocked in Part; Block Denied in Part |
+| [2025-05-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-15) | [Oregon Council for the Humanities v. United States DOGE Service (D. Or.)3:2](https://www.courtlistener.com/docket/70275737/oregon-council-for-the-humanities-v-united-states-doge-service/) | D. Or. | Government Action Temporarily Blocked |
+| [2025-05-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-12) | [The Authors Guild v. National Endowment for the Humanities (S.D.N.Y.)1:25-c](https://www.courtlistener.com/docket/70243086/the-authors-guild-v-national-endowment-for-the-humanities/) | S.D.N.Y. | Government Action Blocked; Appeal Pending |
+| [2025-05-01](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-01) | [American Council of Learned Societies v. McDonald (S.D.N.Y.)1:25-cv-03657](https://www.courtlistener.com/docket/70035052/american-council-of-learned-societies-v-mcdonald/) | S.D.N.Y. | Government Action Blocked; Appeal Pending |
+| [2025-04-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-28) | [American Federation Of Government Employees, AFL-CIO v. Trump (N.D. Cal.)3:](https://www.courtlistener.com/docket/69961059/american-federation-of-government-employees-afl-cio-v-trump/) | N.D. Cal. | Government Action Blocked |
+| [2025-04-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-23) | [American Oversight v. U.S. Department Of Government Efficiency (D.D.C.)1:25](https://www.courtlistener.com/docket/69930055/american-oversight-v-us-department-of-government-efficiency/) | D.D.C. | Decision Pending |
+| [2025-04-16](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-16) | [Porwancher v. National Endowment for the Humanities (D.D.C.)1:25-cv-01180](https://www.courtlistener.com/docket/69911708/porwancher-v-national-endowment-for-the-humanities/) | D.D.C. | Government Action Temporarily Blocked |
+| [2025-04-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-14) | [American Federation of Teachers, AFL-CIO v. Goldstein (S.D.N.Y.)1:25-cv-030](https://www.courtlistener.com/docket/69889765/american-federation-of-teachers-afl-cio-v-goldstein/) | S.D.N.Y. | Case Closed in Favor of Plaintiff(s) |
+| [2025-04-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-07) | [American Library Association v. Sonderling et al. (D.D.C.)1:25-cv-01050](https://www.courtlistener.com/docket/69856318/american-library-association-v-sonderling/) | D.D.C. | Case Closed in Favor of Plaintiff(s) |
+| [2025-04-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-03) | [State of California v. Trump (D. Mass.)1:25-cv-10810](https://www.courtlistener.com/docket/69841778/state-of-california-v-trump/) | D. Mass. | Government Action Blocked |
+| [2025-03-31](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-31) | [Democratic National Committee v. Trump (D.D.C.)1:25-cv-00952](https://www.courtlistener.com/docket/69826986/democratic-national-committee-v-trump/) | D.D.C. | Government Action Blocked in Part; Block Denied in Part; Appeal P |
+| [2025-03-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-24) | [The Intercept v. DOGE (S.D.N.Y.)1:25-cv-02404](https://www.courtlistener.com/docket/69780037/the-intercept-media-inc-v-united-states-department-of-government/) | S.D.N.Y. | Decision Pending |
+| [2025-03-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-20) | [The New York Times Company v. United States Defense Counterintelligence and](https://www.courtlistener.com/docket/69765157/the-new-york-times-company-v-united-states-defense-counterintelligence-and/) | S.D.N.Y. | Government Action Blocked |
+| [2025-03-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-18) | [U.S. Institute of Peace v. Jackson (D.D.C.)1:25-cv-00804](https://www.courtlistener.com/docket/69754533/united-states-institute-of-peace-v-jackson/) | D.D.C. | Government Action Blocked; Appeal Pending |
+| [2025-03-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-17) | [Aviel v. Gor et al (D.D.C.)1:25-cv-00778](https://www.courtlistener.com/docket/69746961/aviel-v-gor/) | D.D.C. | Case Closed in Favor of Plaintiff(s) |
+| [2025-03-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-14) | [Democracy Forward Foundation v. U.S. Marshals Service (D.D.C.)1:25-cv-00749](https://www.courtlistener.com/docket/69737989/democracy-forward-foundation-v-us-marshals-service/) | D.D.C. | Decision Pending |
+| [2025-03-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-06) | [Brehm v. Marocco (D.D.C.)1:25-cv-00660](https://www.courtlistener.com/docket/69711562/brehm-v-marocco/) | D.D.C. | Case Closed/Dismissed in Favor of Government |
+| [2025-03-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-05) | [Japanese American Citizens League v. Musk (D.D.C.)1:25-cv-00643](https://www.courtlistener.com/docket/69706944/japanese-american-citizens-league-v-musk/) | D.D.C. | Temporary Block of Government Action Denied |
+| [2025-02-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-21) | [Project on Government Oversight, Inc. v. Trump (D.D.C.)1:25-cv-00527](https://www.courtlistener.com/docket/69661712/project-on-government-oversight-inc-v-trump/) | D.D.C. | Temporary Block of Government Action Denied |
+| [2025-02-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-20) | [CREW v. DOGE (D.D.C.)1:25-cv-00511](https://www.courtlistener.com/docket/69658871/citizens-for-responsibility-and-ethics-in-washington-v-us-doge-service/) | D.D.C. | Decision Pending |
+| [2025-02-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-13) | [J. Doe 4 v. Musk (D. Md.)8:25-cv-00462](https://www.courtlistener.com/docket/69636722/does-1-26-v-musk/) | D. Md. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2025-02-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-13) | [New Mexico et al. v. Musk (D.D.C.)1.25-cv-00429](https://www.courtlistener.com/docket/69638651/new-mexico-state-of-v-musk/) | D.D.C. | Case Closed |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | [Gribbon et al. v. Musk (D.D.C.)1:25-cv-00422](https://www.courtlistener.com/docket/69635650/gribbon-v-musk/) | D.D.C. | Case Closed |
+| [2025-01-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-20) | [Lentini v. Department of Government Efficiency (D.D.C.)1:25-cv-00164](https://www.courtlistener.com/docket/69559444/public-citizen-inc-v-trump/) | D.D.C. | Decision Pending |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 9 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 147 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 59 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 0 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **9** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **147** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **59** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **0** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **1** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

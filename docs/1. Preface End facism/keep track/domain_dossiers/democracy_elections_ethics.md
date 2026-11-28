@@ -1,128 +1,224 @@
+---
+title: "Policy Domain Dossier: Democracy, Elections & Ethics"
+---
+
 # Policy Domain Dossier: Democracy, Elections & Ethics
 
-**Total Documented Canonical Events:** 146  
-**Scope:** November 5, 2024 to Present  
-**Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
+**Total Documented Canonical Events:** [146 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Democracy%2C%20Elections%20%26%20Ethics)  
+**Platform Policy Reform Counterpart:** [Campaign Finance, Voting Rights & Ethics Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)  
+**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
-## 1. Domain Executive Summary
+## 1. Participating Departments & Independent Agencies
 
-This dossier provides a comprehensive operational audit of all executive actions, administrative rulemakings, legal challenges, and enforcement rollbacks within the **Democracy, Elections & Ethics** policy domain.
+| Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
+| :--- | :---: | :--- |
+| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **99** | [Filter 99 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **15** | [Filter 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of State (DOS)**](../../../Departments/DOS.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../../../Agencies/Financial_and_Market_Regulators.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FTC&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**U.S. Agency for International Development (USAID)**](../../../Agencies/USAID.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FCC&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of Agriculture (USDA)**](../../../Departments/USDA.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of the Treasury**](../../../Departments/Treasury.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Democracy%2C%20Elections%20%26%20Ethics) |
 
-## 2. Key High-Impact Actions & Constitutional/Lethal Harm
+---
 
-### [2026-04-01] Federal Challenge: DSCC v. Trump (D.D.C.)1:26-cv-01114
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
+## 2. Key High-Impact Actions (Inline Cross-Referenced)
+
+### [[2026-11-03]](../chronological_timeline/2026-11.md#d-2026-11-03) [Ethics/Rule of Law Investigation: Judge blocks Trump administration scheme to disenfranchise voters](https://www.citizensforethics.org/news/press-releases/judge-blocks-trump-administration-scheme-to-disenfranchise-voters/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (5):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/judge-blocks-trump-administration-scheme-to-disenfranchise-voters/), [Democracy Forward Case Dockets](https://democracyforward.org)
+- **Summary:** The post Judge blocks Trump administration scheme to &lt;span class="dewidow"&gt;disenfranchise voters&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Judge blocks Trump administration scheme to disenfranchise voters: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2026-10-09]](../chronological_timeline/2026-10.md#d-2026-10-09) [Ethics/Rule of Law Investigation: Federal court sides with Common Cause and voters, ruling DOJ data demands violate voter privacy, states’ election author](https://www.citizensforethics.org/news/press-releases/federal-court-sides-with-common-cause-and-voters-ruling-doj-data-demands-violate-voter-privacy-states-election-authority/)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Office of the Solicitor General & Civil Division*) | **Severity:** 4/5
+- **Named Leadership:** [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
+- **Attributed Sources (4):** [ACLU Detention & Enforcement Raid Investigations](https://www.citizensforethics.org/news/press-releases/federal-court-sides-with-common-cause-and-voters-ruling-doj-data-demands-violate-voter-privacy-states-election-authority/), [American Oversight Ethics Investigations](https://www.americanoversight.org), [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org)
+- **Summary:** The post Federal court sides with Common Cause and voters, ruling [DOJ](../../../Departments/DOJ.md) data demands violate voter privacy, states’ &lt;span class="dewidow"&gt;election authority&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Federal court sides with Common Cause and voters, ruling [DOJ](../../../Departments/DOJ.md) data demands violat: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2026-06-22]](../chronological_timeline/2026-06.md#d-2026-06-22) [Ethics/Rule of Law Investigation: Federal judge shuts down Trump-Vance voter purge database](https://www.citizensforethics.org/news/press-releases/federal-judge-shuts-down-trump-vance-voter-purge-database/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [JD Vance (Vice President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (4):** [ACLU Detention & Enforcement Raid Investigations](https://www.citizensforethics.org/news/press-releases/federal-judge-shuts-down-trump-vance-voter-purge-database/), [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org), [Democracy Forward Case Dockets](https://democracyforward.org)
+- **Summary:** The post Federal judge shuts down Trump-Vance voter &lt;span class="dewidow"&gt;purge database&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Federal judge shuts down Trump-Vance voter purge database: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2026-04-01]](../chronological_timeline/2026-04.md#d-2026-04-01) [Federal Challenge: DSCC v. Trump (D.D.C.)1:26-cv-01114](https://www.courtlistener.com/docket/73131864/dscc-v-trump/)
+- **Responsible Department:** [SSA](../../../Agencies/Independent_Commissions_and_IC.md) (*Social Security Administration*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Frank Bisignano / Leland Dudek (SSA Leadership)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29)
+- **Attributed Sources (4):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/73131864/dscc-v-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in DSCC v. Trump (D.D.C.)1:26-cv-01114: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in DSCC v. Trump (D.D.C.)1:26-cv-01114: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-06-22] Ethics/Rule of Law Investigation: Federal judge shuts down Trump-Vance voter purge database
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
-- **Summary:** The post Federal judge shuts down Trump-Vance voter <span class="dewidow">purge database</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Federal judge shuts down Trump-Vance voter purge database: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
-
-### [2026-10-09] Ethics/Rule of Law Investigation: Federal court sides with Common Cause and voters, ruling DOJ data demands violate voter privacy, states’ election author
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
-- **Summary:** The post Federal court sides with Common Cause and voters, ruling DOJ data demands violate voter privacy, states’ <span class="dewidow">election authority</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Federal court sides with Common Cause and voters, ruling DOJ data demands violat: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
-
-### [2026-02-17] Ethics/Rule of Law Investigation: Trump is suing the IRS for $10 billion. Here’s what that actually means.
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** The post Trump is suing the IRS for $10 billion. Here’s what that <span class="dewidow">actually means.</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Trump is suing the IRS for $10 billion. Here’s what that actually means.: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
-
-### [2026-04-24] Federal Challenge: Freedom of the Press Foundation v. Trump (D.D.C.)1:26-cv-01402
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
+### [[2026-04-24]](../chronological_timeline/2026-04.md#d-2026-04-24) [Federal Challenge: Freedom of the Press Foundation v. Trump (D.D.C.)1:26-cv-01402](https://www.courtlistener.com/docket/73240660/freedom-of-the-press-foundation-v-donald-j-trump/)
+- **Responsible Department:** [Independent Agencies](../../../Agencies/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [JD Vance (Vice President)](../../../Departments/White_House_EOP.md); [Susie Wiles (White House Chief of Staff)](../../../Departments/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/73240660/freedom-of-the-press-foundation-v-donald-j-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Freedom of the Press Foundation v. Trump (D.D.C.)1:26-cv-01402: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Freedom of the Press Foundation v. Trump (D.D.C.)1:26-cv-01402: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-11-03] Ethics/Rule of Law Investigation: Judge blocks Trump administration scheme to disenfranchise voters
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** The post Judge blocks Trump administration scheme to <span class="dewidow">disenfranchise voters</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Judge blocks Trump administration scheme to disenfranchise voters: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2026-02-17]](../chronological_timeline/2026-02.md#d-2026-02-17) [Ethics/Rule of Law Investigation: Trump is suing the IRS for \$10 billion. Here’s what that actually means.](https://www.citizensforethics.org/news/analysis/trump-is-suing-the-irs-for-10-billion-heres-what-that-actually-means/)
+- **Responsible Department:** [Treasury](../../../Departments/Treasury.md) (*Internal Revenue Service (IRS)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../../../Departments/Treasury.md)
+- **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/trump-is-suing-the-irs-for-10-billion-heres-what-that-actually-means/), [Project On Government Oversight (POGO)](https://www.pogo.org)
+- **Summary:** The post Trump is suing the [IRS](../../../Departments/Treasury.md) for \$10 billion. Here’s what that &lt;span class="dewidow"&gt;actually means.&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Trump is suing the [IRS](../../../Departments/Treasury.md) for \$10 billion. Here’s what that actually means.: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-02-18] Ethics/Rule of Law Investigation: Trump’s politicization of the U.S. Marshals Service is a threat to our democracy
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** The post Trump’s politicization of the U.S. Marshals Service is a threat to <span class="dewidow">our democracy</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Trump’s politicization of the U.S. Marshals Service is a threat to our democracy: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2026-08-26]](../chronological_timeline/2026-08.md#d-2026-08-26) [Federal Challenge: State of California v. United States Postal Service (D. Mass.)1:26-cv-13917](https://www.courtlistener.com/docket/74701505/state-of-california-v-united-states-postal-service/)
+- **Responsible Department:** [Independent Agencies](../../../Agencies/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74701505/state-of-california-v-united-states-postal-service/)
+- **Summary:** Litigation challenging 'Election Law' in D. Mass.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. United States Postal Service (D. Mass.)1:26-cv-13917: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-21] Ethics/Rule of Law Investigation: Trump’s interference in DC is making the case for DC statehood
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** The post Trump’s interference in DC is making the case for <span class="dewidow">DC statehood</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Trump’s interference in DC is making the case for DC statehood: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2026-07-28]](../chronological_timeline/2026-07.md#d-2026-07-28) [Ethics/Rule of Law Investigation: 6 potential reforms to protect against government weaponization](https://www.citizensforethics.org/news/analysis/6-potential-reforms-to-protect-against-government-weaponization/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/6-potential-reforms-to-protect-against-government-weaponization/)
+- **Summary:** The post 6 potential reforms to protect against &lt;span class="dewidow"&gt;government weaponization&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in 6 potential reforms to protect against government weaponization: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-03-03] Ethics/Rule of Law Investigation: Marco Rubio is simultaneously serving in three government roles. Here’s why that’s a problem.
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** The post Marco Rubio is simultaneously serving in three government roles. Here’s why that’s <span class="dewidow">a problem.</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Marco Rubio is simultaneously serving in three government roles. Here’s why that: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2026-07-10]](../chronological_timeline/2026-07.md#d-2026-07-10) [Ethics/Rule of Law Investigation: CREW statement on Trump’s firing of Election Assistance Commission](https://www.citizensforethics.org/news/press-releases/crew-statement-on-trumps-firing-of-election-assistance-commission/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-trumps-firing-of-election-assistance-commission/)
+- **Summary:** The post CREW statement on Trump’s firing of Election &lt;span class="dewidow"&gt;Assistance Commission&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Trump’s firing of Election Assistance Commission: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-04-03] Federal Challenge: State of California v. Trump (D. Mass.)1:25-cv-10810
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
+### [[2026-07-01]](../chronological_timeline/2026-07.md#d-2026-07-01) [Ethics/Rule of Law Investigation: Trump’s corruption is ruining 250th celebrations. We won’t let it ruin the next 250 years.](https://www.citizensforethics.org/news/analysis/trumps-corruption-is-ruining-250th-celebrations-we-wont-let-it-ruin-the-next-250-years/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/trumps-corruption-is-ruining-250th-celebrations-we-wont-let-it-ruin-the-next-250-years/)
+- **Summary:** The post Trump’s corruption is ruining 250th celebrations. We won’t let it ruin the next &lt;span class="dewidow"&gt;250 years.&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Trump’s corruption is ruining 250th celebrations. We won’t let it ruin the next : Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2026-05-20]](../chronological_timeline/2026-05.md#d-2026-05-20) [Ethics/Rule of Law Investigation: Judge rules Trump White House must comply with Presidential Records Act](https://www.citizensforethics.org/news/press-releases/judge-rules-trump-white-house-must-comply-with-presidential-records-act/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/judge-rules-trump-white-house-must-comply-with-presidential-records-act/)
+- **Summary:** The post Judge rules Trump White House must comply with Presidential &lt;span class="dewidow"&gt;Records Act&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Judge rules Trump White House must comply with Presidential Records Act: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2026-02-06]](../chronological_timeline/2026-02.md#d-2026-02-06) [Ethics/Rule of Law Investigation: When DHS operates without oversight, democracy itself is at risk](https://www.citizensforethics.org/news/analysis/when-dhs-operates-without-oversight-democracy-itself-is-at-risk/)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*DHS / USCIS / FEMA / CISA*) | **Severity:** 4/5
+- **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/when-dhs-operates-without-oversight-democracy-itself-is-at-risk/)
+- **Summary:** The post When [DHS](../../../Departments/DHS.md) operates without oversight, democracy itself is &lt;span class="dewidow"&gt;at risk&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in When [DHS](../../../Departments/DHS.md) operates without oversight, democracy itself is at risk: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2026-01-30]](../chronological_timeline/2026-01.md#d-2026-01-30) [Ethics/Rule of Law Investigation: The First Amendment turned upside down: Buckley at 50](https://www.citizensforethics.org/news/analysis/the-first-amendment-turned-upside-down-buckley-at-50/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/the-first-amendment-turned-upside-down-buckley-at-50/)
+- **Summary:** The post The First Amendment turned upside down: Buckley &lt;span class="dewidow"&gt;at 50&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in The First Amendment turned upside down: Buckley at 50: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2026-01-09]](../chronological_timeline/2026-01.md#d-2026-01-09) [Ethics/Rule of Law Investigation: The changing of GAO’s guard: What comes next for Congress’s watchdog?](https://www.citizensforethics.org/news/analysis/the-changing-of-gaos-guard-what-comes-next-for-congresss-watchdog/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/the-changing-of-gaos-guard-what-comes-next-for-congresss-watchdog/)
+- **Summary:** The post The changing of GAO’s guard: What comes next for &lt;span class="dewidow"&gt;Congress’s watchdog?&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in The changing of GAO’s guard: What comes next for Congress’s watchdog?: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-12-17]](../chronological_timeline/2025-12.md#d-2025-12-17) [Ethics/Rule of Law Investigation: One of the last remaining checks on presidential power is leaving office by the end of the month](https://www.citizensforethics.org/news/analysis/one-of-the-last-remaining-checks-on-presidential-power-is-leaving-office-by-the-end-of-the-month/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/one-of-the-last-remaining-checks-on-presidential-power-is-leaving-office-by-the-end-of-the-month/)
+- **Summary:** The post One of the last remaining checks on presidential power is leaving office by the end of &lt;span class="dewidow"&gt;the month&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in One of the last remaining checks on presidential power is leaving office by the : Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-08-25]](../chronological_timeline/2025-08.md#d-2025-08-25) [Ethics/Rule of Law Investigation: What is the Trump administration hiding?](https://www.pogo.org/investigates/gold-rush-top-trump-officials-silicon-valley-ties)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Project On Government Oversight (POGO)](https://www.pogo.org/investigates/gold-rush-top-trump-officials-silicon-valley-ties)
+- **Summary:** The post What is the Trump &lt;span class="dewidow"&gt;administration hiding?&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in What is the Trump administration hiding?: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-08-22]](../chronological_timeline/2025-08.md#d-2025-08-22) [Ethics/Rule of Law Investigation: The endgame of Trump’s war on the judiciary](https://www.citizensforethics.org/news/analysis/the-endgame-of-trumps-war-on-the-judiciary/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/the-endgame-of-trumps-war-on-the-judiciary/)
+- **Summary:** The post The endgame of Trump’s war on &lt;span class="dewidow"&gt;the judiciary&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in The endgame of Trump’s war on the judiciary: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-08-18]](../chronological_timeline/2025-08.md#d-2025-08-18) [Ethics/Rule of Law Investigation: DC is a frequent target of Trump’s strongman actions. Our democracy could be collateral damage.](https://www.citizensforethics.org/news/analysis/dc-is-a-frequent-target-of-trumps-strongman-actions-our-democracy-could-be-collateral-damage/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/dc-is-a-frequent-target-of-trumps-strongman-actions-our-democracy-could-be-collateral-damage/)
+- **Summary:** The post DC is a frequent target of Trump’s strongman actions. Our democracy could be &lt;span class="dewidow"&gt;collateral damage.&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in DC is a frequent target of Trump’s strongman actions. Our democracy could be col: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-06-09]](../chronological_timeline/2025-06.md#d-2025-06-09) [Ethics/Rule of Law Investigation: Five Supreme Court Justices recused from the same case, showing both progress and work still to be done](https://www.citizensforethics.org/news/analysis/five-supreme-court-justices-recused-from-the-same-case-showing-both-progress-and-work-still-to-be-done/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/five-supreme-court-justices-recused-from-the-same-case-showing-both-progress-and-work-still-to-be-done/)
+- **Summary:** The post Five Supreme Court Justices recused from the same case, showing both progress and work still to &lt;span class="dewidow"&gt;be done&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Five Supreme Court Justices recused from the same case, showing both progress an: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-05-30]](../chronological_timeline/2025-05.md#d-2025-05-30) [Ethics/Rule of Law Investigation: Under temporary leadership, OSC reverses progress on Hatch Act](https://www.citizensforethics.org/news/analysis/under-temporary-leadership-osc-reverses-progress-on-hatch-act/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/under-temporary-leadership-osc-reverses-progress-on-hatch-act/)
+- **Summary:** The post Under temporary leadership, OSC reverses progress on &lt;span class="dewidow"&gt;Hatch Act&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Under temporary leadership, OSC reverses progress on Hatch Act: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-05-05]](../chronological_timeline/2025-05.md#d-2025-05-05) [Ethics/Rule of Law Investigation: There’s a silver lining to a paralyzed FEC](https://www.citizensforethics.org/news/analysis/theres-a-silver-lining-to-a-paralyzed-fec/)
+- **Responsible Department:** [Independent Agencies](../../../Agencies/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
+- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/theres-a-silver-lining-to-a-paralyzed-fec/)
+- **Summary:** The post There’s a silver lining to a &lt;span class="dewidow"&gt;paralyzed FEC&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in There’s a silver lining to a paralyzed FEC: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-04-03]](../chronological_timeline/2025-04.md#d-2025-04-03) [Federal Challenge: State of California v. Trump (D. Mass.)1:25-cv-10810](https://www.courtlistener.com/docket/69841778/state-of-california-v-trump/)
+- **Responsible Department:** [DOGE](../../../Agencies/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69841778/state-of-california-v-trump/)
 - **Summary:** Litigation challenging 'Election Law' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in State of California v. Trump (D. Mass.)1:25-cv-10810: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. Trump (D. Mass.)1:25-cv-10810: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-05] Ethics/Rule of Law Investigation: There’s a silver lining to a paralyzed FEC
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** The post There’s a silver lining to a <span class="dewidow">paralyzed FEC</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in There’s a silver lining to a paralyzed FEC: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2025-03-03]](../chronological_timeline/2025-03.md#d-2025-03-03) [Ethics/Rule of Law Investigation: Marco Rubio is simultaneously serving in three government roles. Here’s why that’s a problem.](https://www.citizensforethics.org/news/analysis/marco-rubio-is-simultaneously-serving-in-three-government-roles-heres-why-thats-a-problem/)
+- **Responsible Department:** [State Dept.](../../../Departments/DOS.md) (*Department of State / Diplomatic Corps*) | **Severity:** 4/5
+- **Named Leadership:** [Marco Rubio (Secretary of State / Acting USAID)](../../../Departments/DOS.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/marco-rubio-is-simultaneously-serving-in-three-government-roles-heres-why-thats-a-problem/)
+- **Summary:** The post [Marco Rubio](../../../Departments/DOS.md) is simultaneously serving in three government roles. Here’s why that’s &lt;span class="dewidow"&gt;a problem.&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in [Marco Rubio](../../../Departments/DOS.md) is simultaneously serving in three government roles. Here’s why that: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-05-30] Ethics/Rule of Law Investigation: Under temporary leadership, OSC reverses progress on Hatch Act
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** The post Under temporary leadership, OSC reverses progress on <span class="dewidow">Hatch Act</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Under temporary leadership, OSC reverses progress on Hatch Act: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2025-02-21]](../chronological_timeline/2025-02.md#d-2025-02-21) [Ethics/Rule of Law Investigation: Trump’s interference in DC is making the case for DC statehood](https://www.citizensforethics.org/news/analysis/trumps-interference-in-dc-is-making-the-case-for-dc-statehood/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/trumps-interference-in-dc-is-making-the-case-for-dc-statehood/)
+- **Summary:** The post Trump’s interference in DC is making the case for &lt;span class="dewidow"&gt;DC statehood&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Trump’s interference in DC is making the case for DC statehood: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-06-09] Ethics/Rule of Law Investigation: Five Supreme Court Justices recused from the same case, showing both progress and work still to be done
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** The post Five Supreme Court Justices recused from the same case, showing both progress and work still to <span class="dewidow">be done</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in Five Supreme Court Justices recused from the same case, showing both progress an: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
-
-### [2025-08-18] Ethics/Rule of Law Investigation: DC is a frequent target of Trump’s strongman actions. Our democracy could be collateral damage.
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** The post DC is a frequent target of Trump’s strongman actions. Our democracy could be <span class="dewidow">collateral damage.</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in DC is a frequent target of Trump’s strongman actions. Our democracy could be col: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
-
-### [2025-08-22] Ethics/Rule of Law Investigation: The endgame of Trump’s war on the judiciary
-- **Subcategory:** Elections, Ethics & Democratic Norms
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** The post The endgame of Trump’s war on <span class="dewidow">the judiciary</span> appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Action Strategy:**
-  * **Tier 1:** Address Ethics Misconduct in The endgame of Trump’s war on the judiciary: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2025-02-18]](../chronological_timeline/2025-02.md#d-2025-02-18) [Ethics/Rule of Law Investigation: Trump’s politicization of the U.S. Marshals Service is a threat to our democracy](https://www.citizensforethics.org/news/analysis/trumps-politicization-of-the-u-s-marshals-service-is-a-threat-to-our-democracy/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/trumps-politicization-of-the-u-s-marshals-service-is-a-threat-to-our-democracy/)
+- **Summary:** The post Trump’s politicization of the U.S. Marshals Service is a threat to &lt;span class="dewidow"&gt;our democracy&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Trump’s politicization of the U.S. Marshals Service is a threat to our democracy: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ---
 
-## 3. Prioritized Five-Tier Reversal Playbook for this Domain
+## 3. Related Domain Dossiers
 
-- **Tier 1 (Day-One Executive Orders):** Rescind all identified presidential directives, restore agency statutory mandates, and cease unlawful enforcement procedures.
-- **Tier 2 (Notice-and-Comment APA Rulemakings):** Initiate formal emergency rulemakings to restore pre-November 2024 regulatory baselines and public protections.
-- **Tier 3 (Judicial Consent Decrees):** Settle pending litigation, confess error on unlawful appellate positions, and agree to binding injunctive decrees.
-- **Tier 4 (Enforcement & Restitution):** Re-open dismissed enforcement matters, audit dropped penalties, and pursue full statutory restitution.
-- **Tier 5 (Institutional Rebuild & Reinstatement):** Restore civil service protections, re-hire purged experts, and provide backpay compensation.
+- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (480 events)
+- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (725 events)
+- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (348 events)
+- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (209 events)
+- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (750 events)
+- [Executive Action & General Governance](./executive_action_general_governance.md) (1,052 events)
+- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (891 events)
+- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (1,802 events)
+- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (221 events)
+- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (766 events)
+- [Labor & Worker Rights](./labor_worker_rights.md) (96 events)
+- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (928 events)

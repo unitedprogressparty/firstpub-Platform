@@ -1,128 +1,230 @@
+---
+title: "Policy Domain Dossier: Economy & Fiscal Policy"
+---
+
 # Policy Domain Dossier: Economy & Fiscal Policy
 
-**Total Documented Canonical Events:** 348  
-**Scope:** November 5, 2024 to Present  
-**Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
+**Total Documented Canonical Events:** [348 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy)  
+**Platform Policy Reform Counterpart:** [Federal Budget & Progressive Taxation](../../../Federal%20budget.md)  
+**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
-## 1. Domain Executive Summary
+## 1. Participating Departments & Independent Agencies
 
-This dossier provides a comprehensive operational audit of all executive actions, administrative rulemakings, legal challenges, and enforcement rollbacks within the **Economy & Fiscal Policy** policy domain.
+| Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
+| :--- | :---: | :--- |
+| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **175** | [Filter 175 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of the Treasury**](../../../Departments/Treasury.md) | **34** | [Filter 34 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../../../Agencies/Financial_and_Market_Regulators.md) | **31** | [Filter 31 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FED&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **17** | [Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Defense (DoD)**](../../../Departments/DoD.md) | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Education (ED)**](../../../Departments/ED.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Housing and Urban Development (HUD)**](../../../Departments/HUD.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Agriculture (USDA)**](../../../Departments/USDA.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Economy%20%26%20Fiscal%20Policy) |
 
-## 2. Key High-Impact Actions & Constitutional/Lethal Harm
+---
 
-### [2025-03-27] Federal Challenge: Radio Free Asia v. United States (D.D.C.)1:25-cv-00907
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 4
-- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Radio Free Asia v. United States (D.D.C.)1:25-cv-00907: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+## 2. Key High-Impact Actions (Inline Cross-Referenced)
 
-### [2025-05-21] Federal Challenge: VERA Institute of Justice v. U.S. Department of Justice (D.D.C.)1:25-cv-01643
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
-- **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in VERA Institute of Justice v. U.S. Department of Justice (D.D.C.)1:25-cv-01643: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-03-27]](../chronological_timeline/2025-03.md#d-2025-03-27) [Federal Challenge: Radio Free Asia v. United States (D.D.C.)1:25-cv-00907](https://www.courtlistener.com/docket/69800762/radio-free-asia-v-united-states-of-america/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14217 Dossier](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) · [EO 14238 Dossier](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) · [EO 14290 Dossier](../../Executive%20Orders/EO%2014290%20Eased%20Media.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../../../Departments/Treasury.md); [Kari Lake (USAGM Senior Advisor)](../../../Agencies/Independent_Commissions_and_IC.md)
+- **Attributed Sources (6):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69800762/radio-free-asia-v-united-states-of-america/), [Democracy Forward Case Dockets](https://democracyforward.org), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../../Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Radio Free Asia v. United States (D.D.C.)1:25-cv-00907: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../../Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-06-29] Federal Challenge: Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-cv-07056
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
+### [[2026-06-29]](../chronological_timeline/2026-06.md#d-2026-06-29) [Federal Challenge: Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-cv-07056](https://www.courtlistener.com/docket/73547366/los-angeles-homeless-services-authority-v-donald-j-trump/)
+- **Responsible Department:** [HUD](../../../Departments/HUD.md) (*FHA, Ginnie Mae & Homelessness Programs*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Turner (HUD Secretary)](../../../Departments/HUD.md)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73547366/los-angeles-homeless-services-authority-v-donald-j-trump/), [Project On Government Oversight (POGO)](https://www.pogo.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in C.D. Cal.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-cv-07056: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-cv-07056: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-01-28] Federal Challenge: National Council of Nonprofits v. Office of Management and Budget (D.D.C.)1:25-cv-00239
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
+### [[2025-07-07]](../chronological_timeline/2025-07.md#d-2025-07-07) [Climate Deregulation: President Trump Orders Swift Implementation of Budget Bill to End Renewable Tax Credits](https://climate.law.columbia.edu/content/president-trump-orders-swift-implementation-budget-bill-end-renewable-tax-credits)
+- **Responsible Department:** [EPA](../../../Agencies/EPA.md) (*EPA Headquarters*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](../../../Agencies/EPA.md)
+- **Attributed Sources (4):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/president-trump-orders-swift-implementation-budget-bill-end-renewable-tax-credits)
+- **Summary:** White House - [President Trump](../../../Departments/White_House_EOP.md) issued an executive order directing the Departments of Treasury and the Interior to swiftly implement the One Big Beautiful Bill Act to ensure the immediate halt of support for wind and solar development.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../../../Departments/White_House_EOP.md) Orders Swift Implementation of Budget Bill to End Renewable Tax Credits: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+
+### [[2025-05-21]](../chronological_timeline/2025-05.md#d-2025-05-21) [Federal Challenge: VERA Institute of Justice v. U.S. Department of Justice (D.D.C.)1:25-cv-01643](https://www.courtlistener.com/docket/70336266/vera-institute-of-justice-v-us-department-of-justice/)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Office of the Solicitor General & Civil Division*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
+- **Attributed Sources (4):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/70336266/vera-institute-of-justice-v-us-department-of-justice/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in VERA Institute of Justice v. U.S. [Department of Justice](../../../Departments/DOJ.md) (D.D.C.)1:25-cv-01643: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-01-28]](../chronological_timeline/2025-01.md#d-2025-01-28) [Federal Challenge: National Council of Nonprofits v. Office of Management and Budget (D.D.C.)1:25-cv-00239](https://www.courtlistener.com/docket/69583571/national-council-of-nonprofits-v-office-of-management-and-budget/)
+- **Responsible Department:** [OPM](../../../Agencies/DOGE_OPM_GSA.md) (*OPM*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Charles Ezell (Acting OPM Director)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (4):** [DOGE Official Dashboard](https://www.courtlistener.com/docket/69583571/national-council-of-nonprofits-v-office-of-management-and-budget/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in D.D.C.. Status: Government Action Temporarily Unblocked by Appellate Court.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in National Council of Nonprofits v. Office of Management and Budget (D.D.C.)1:25-cv-00239: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Council of Nonprofits v. [Office of Management and Budget](../../../Departments/White_House_EOP.md) (D.D.C.)1:25-cv-00239: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-03-05] Federal Challenge: National Endowment for Democracy v. United States (D.D.C.)1:25-cv-00648
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Denial of State Department Funds' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in National Endowment for Democracy v. United States (D.D.C.)1:25-cv-00648: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of State Department Funds', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-03-19] Federal Challenge: Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)' in D.S.C.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-04-01] Federal Challenge: Middle East Broadcasting Networks v. United States (D.D.C.)1:25-cv-00966
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Middle East Broadcasting Networks v. United States (D.D.C.)1:25-cv-00966: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-04-10] Federal Challenge: State of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-02990
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Denial of Federal Grants' in S.D.N.Y.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in State of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-02990: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-04-11] Federal Challenge: Smith v. Trump (D. Me.)1:25-cv-00158
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Actions Toward International Criminal Court (Executive Order 14203 Imposing Sanctions on the International Criminal Court)' in D. Me.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Smith v. Trump (D. Me.)1:25-cv-00158: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Actions Toward International Criminal Court (Executive Order 14203 Imposing Sanctions on the International Criminal Court)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-06-24] Federal Challenge: State of New Jersey v. U.S. Office of Management and Budget (D. Mass.)1:25-cv-11816
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in State of New Jersey v. U.S. Office of Management and Budget (D. Mass.)1:25-cv-11816: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2026-07-02] Federal Challenge: National Alliance to End Homelessness v. United States Department of Housing and Urban Development (D.R.I.)1:26-cv-00436
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
-- **Summary:** Litigation challenging 'Denial of Federal Grants' in D.R.I.. Status: Government Action Unblocked by Appellate Court.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in National Alliance to End Homelessness v. United States Department of Housing and Urban Development (: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2026-10-07] Federal Challenge: Common Cause v. Department of Homeland Security (S.D.N.Y.)1:26-cv-08882
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 2
+### [[2026-10-07]](../chronological_timeline/2026-10.md#d-2026-10-07) [Federal Challenge: Common Cause v. Department of Homeland Security (S.D.N.Y.)1:26-cv-08882](https://www.courtlistener.com/docket/74934579/common-cause-v-department-of-homeland-security/)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md); [Susie Wiles (White House Chief of Staff)](../../../Departments/White_House_EOP.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/74934579/common-cause-v-department-of-homeland-security/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Election Law' in S.D.N.Y.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Common Cause v. Department of Homeland Security (S.D.N.Y.)1:26-cv-08882: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Common Cause v. [Department of Homeland Security](../../../Departments/DHS.md) (S.D.N.Y.)1:26-cv-08882: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-01-28] Federal Challenge: State of New York v. Trump (D.R.I.)1:25-cv-00039
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in D.R.I.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in State of New York v. Trump (D.R.I.)1:25-cv-00039: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2026-07-02]](../chronological_timeline/2026-07.md#d-2026-07-02) [Federal Challenge: National Alliance to End Homelessness v. United States Department of Housing and Urban Development (D.R.I.)1:26-cv-00436](https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/)
+- **Responsible Department:** [HUD](../../../Departments/HUD.md) (*FHA, Ginnie Mae & Homelessness Programs*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Turner (HUD Secretary)](../../../Departments/HUD.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D.R.I.. Status: Government Action Unblocked by Appellate Court.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Alliance to End Homelessness v. United States Department of [Housing and Urban Development](../../../Departments/HUD.md) (: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-26] Federal Challenge: Chicago Women in Trades v. Trump (N.D. Ill.)1:25-cv-02005
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)' in N.D. Ill.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Chicago Women in Trades v. Trump (N.D. Ill.)1:25-cv-02005: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-06-24]](../chronological_timeline/2025-06.md#d-2025-06-24) [Federal Challenge: State of New Jersey v. U.S. Office of Management and Budget (D. Mass.)1:25-cv-11816](https://www.courtlistener.com/docket/70622367/state-of-new-jersey-v-us-office-of-management-and-budget/)
+- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Department of the Interior / BLM / NPS*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Doug Burgum (Interior Secretary)](../../../Departments/DOI.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70622367/state-of-new-jersey-v-us-office-of-management-and-budget/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of New Jersey v. U.S. [Office of Management and Budget](../../../Departments/White_House_EOP.md) (D. Mass.)1:25-cv-11816: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-03-13] Federal Challenge: Woonasquatucket River Watershed Council v. Department of Agriculture (D.R.I.)1:25-cv-00097
-- **Subcategory:** Tariffs, Budget Impoundment & Fiscal Policy
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)' in D.R.I.. Status: Government Action Temporarily Blocked; Appellate Court Affirmed Block.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Woonasquatucket River Watershed Council v. Department of Agriculture (D.R.I.)1:25-cv-00097: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-04-11]](../chronological_timeline/2025-04.md#d-2025-04-11) [Federal Challenge: Smith v. Trump (D. Me.)1:25-cv-00158](https://www.courtlistener.com/docket/69879872/smith-v-trump/)
+- **Responsible Department:** [Treasury](../../../Departments/Treasury.md) (*OFAC & FinCEN*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14203 Dossier](../../Executive%20Orders/EO%2014203%20Iinal%20Court.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../../../Departments/Treasury.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69879872/smith-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Actions Toward International Criminal Court ([Executive Order 14203](../../Executive%20Orders/EO%2014203%20Iinal%20Court.md) Imposing Sanctions on the International Criminal Court)' in D. Me.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Smith v. Trump (D. Me.)1:25-cv-00158: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Actions Toward International Criminal Court ([Executive Order 14203](../../Executive%20Orders/EO%2014203%20Iinal%20Court.md) Imposing Sanctions on the International Criminal Court)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-10]](../chronological_timeline/2025-04.md#d-2025-04-10) [Federal Challenge: State of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-02990](https://www.courtlistener.com/docket/69874014/state-of-new-york-v-united-states-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Department of Education / FSA / OCR*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69874014/state-of-new-york-v-united-states-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in S.D.N.Y.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of New York v. United States [Department of Education](../../../Departments/ED.md) (S.D.N.Y.)1:25-cv-02990: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-01]](../chronological_timeline/2025-04.md#d-2025-04-01) [Federal Challenge: Middle East Broadcasting Networks v. United States (D.D.C.)1:25-cv-00966](https://www.courtlistener.com/docket/69832711/middle-east-broadcasting-networks-inc-v-united-states-of-america/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14217 Dossier](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) · [EO 14238 Dossier](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) · [EO 14290 Dossier](../../Executive%20Orders/EO%2014290%20Eased%20Media.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../../../Departments/Treasury.md); [Kari Lake (USAGM Senior Advisor)](../../../Agencies/Independent_Commissions_and_IC.md)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/69832711/middle-east-broadcasting-networks-inc-v-united-states-of-america/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../../Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Middle East Broadcasting Networks v. United States (D.D.C.)1:25-cv-00966: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../../Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../../Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../../Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-19]](../chronological_timeline/2025-03.md#d-2025-03-19) [Federal Challenge: Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152](https://www.courtlistener.com/docket/69762768/the-sustainability-institute-v-trump/)
+- **Responsible Department:** [EPA](../../../Agencies/EPA.md) (*Environmental Protection Agency*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14151 Dossier](../../Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14222 Dossier](../../Executive%20Orders/EO%2014222%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Chris Wright (Energy Secretary)](../../../Departments/DOE.md); [Lee Zeldin (EPA Administrator)](../../../Agencies/EPA.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69762768/the-sustainability-institute-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing ([Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md)); Implementing the President’s “[Department of Government Efficiency](../../../Agencies/DOGE_OPM_GSA.md)” Cost Efficiency Initiative ([Executive Order 14222](../../Executive%20Orders/EO%2014222%20IInitiative.md))' in D.S.C.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154)
+
+### [[2025-03-13]](../chronological_timeline/2025-03.md#d-2025-03-13) [Federal Challenge: Woonasquatucket River Watershed Council v. Department of Agriculture (D.R.I.)1:25-cv-00097](https://www.courtlistener.com/docket/69736976/woonasquatucket-river-watershed-council-v-department-of-agriculture/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14151 Dossier](../../Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14222 Dossier](../../Executive%20Orders/EO%2014222%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69736976/woonasquatucket-river-watershed-council-v-department-of-agriculture/)
+- **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing ([Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md)); Implementing the President’s “[Department of Government Efficiency](../../../Agencies/DOGE_OPM_GSA.md)” Cost Efficiency Initiative ([Executive Order 14222](../../Executive%20Orders/EO%2014222%20IInitiative.md))' in D.R.I.. Status: Government Action Temporarily Blocked; Appellate Court Affirmed Block.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Woonasquatucket River Watershed Council v. [Department of Agriculture](../../../Departments/USDA.md) (D.R.I.)1:25-cv-00097: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154)
+
+### [[2025-03-05]](../chronological_timeline/2025-03.md#d-2025-03-05) [Federal Challenge: National Endowment for Democracy v. United States (D.D.C.)1:25-cv-00648](https://www.courtlistener.com/docket/69708462/national-endowment-for-democracy-v-united-states-of-america/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/69708462/national-endowment-for-democracy-v-united-states-of-america/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Denial of [State Department](../../../Departments/DOS.md) Funds' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Endowment for Democracy v. United States (D.D.C.)1:25-cv-00648: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of [State Department](../../../Departments/DOS.md) Funds', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-09-29]](../chronological_timeline/2026-09.md#d-2026-09-29) [Federal Challenge: National Urban League v. Trump (D.D.C.)1:26-cv-03401](https://www.courtlistener.com/docket/74870053/national-urban-league-v-trump/)
+- **Responsible Department:** [HUD](../../../Departments/HUD.md) (*Office of Fair Housing and Equal Opportunity (FHEO)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Turner (HUD Secretary)](../../../Departments/HUD.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74870053/national-urban-league-v-trump/)
+- **Summary:** Litigation challenging 'Pocket Rescissions of Government Grants, Loans, and Assistance' in D.D.C.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Urban League v. Trump (D.D.C.)1:26-cv-03401: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Pocket Rescissions of Government Grants, Loans, and Assistance', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-07-23]](../chronological_timeline/2026-07.md#d-2026-07-23) [Federal Challenge: Massachusetts Fair Housing Center v. The Department of Housing and Urban Development (D. Mass.)3:26-cv-30117](https://www.courtlistener.com/docket/73658908/massachusetts-fair-housing-center-v-the-department-of-housing-and-urban/)
+- **Responsible Department:** [HUD](../../../Departments/HUD.md) (*Office of Fair Housing and Equal Opportunity (FHEO)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Turner (HUD Secretary)](../../../Departments/HUD.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73658908/massachusetts-fair-housing-center-v-the-department-of-housing-and-urban/)
+- **Summary:** Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in D. Mass.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Massachusetts Fair Housing Center v. The Department of [Housing and Urban Development](../../../Departments/HUD.md) (D. Mass.)3:26-: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-06-30]](../chronological_timeline/2026-06.md#d-2026-06-30) [Federal Challenge: National Center for Learning Disabilities v. Office of Management and Budget (D. Mass.)1:26-cv-13019](https://www.courtlistener.com/docket/73558053/national-center-for-learning-disabilities-v-office-of-management-and/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73558053/national-center-for-learning-disabilities-v-office-of-management-and/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Mass.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Center for Learning Disabilities v. [Office of Management and Budget](../../../Departments/White_House_EOP.md) (D. Mass.)1:26-cv-13019: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-03-16]](../chronological_timeline/2026-03.md#d-2026-03-16) [Federal Challenge: University Corporation for Atmospheric Research v. National Science Foundation (D. Colo.) 1:26-cv-01061](https://www.courtlistener.com/docket/72496922/university-corporation-for-atmospheric-research-v-national-science/)
+- **Responsible Department:** [Commerce](../../../Departments/Commerce.md) (*NOAA & National Weather Service*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Howard Lutnick (Commerce Secretary)](../../../Departments/Commerce.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72496922/university-corporation-for-atmospheric-research-v-national-science/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Colo.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in University Corporation for Atmospheric Research v. National Science Foundation (D. Colo.) 1:26-cv-01: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-12-18]](../chronological_timeline/2025-12.md#d-2025-12-18) [Federal Challenge: Oregon Environmental Council v. Internal Revenue Service (D.D.C.)1:25-cv-04400](https://www.courtlistener.com/docket/72054098/oregon-environmental-council-v-internal-revenue-service/)
+- **Responsible Department:** [Treasury](../../../Departments/Treasury.md) (*Internal Revenue Service (IRS)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../../../Departments/Treasury.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72054098/oregon-environmental-council-v-internal-revenue-service/)
+- **Summary:** Litigation challenging 'Rescission of Federal Tax Credits for Solar and Wind Facilities' in D.D.C.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Oregon Environmental Council v. [Internal Revenue Service](../../../Departments/Treasury.md) (D.D.C.)1:25-cv-04400: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Rescission of Federal Tax Credits for Solar and Wind Facilities', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-07-16]](../chronological_timeline/2025-07.md#d-2025-07-16) [Federal Challenge: State of Washington v. Federal Emergency Management Agency (D. Mass.)1:25-cv-12006](https://www.courtlistener.com/docket/70807946/state-of-washington-v-federal-emergency-management-agency/)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*Federal Emergency Management Agency (FEMA)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70807946/state-of-washington-v-federal-emergency-management-agency/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Mass.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington v. Federal Emergency Management Agency (D. Mass.)1:25-cv-12006: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-05-15]](../chronological_timeline/2025-05.md#d-2025-05-15) [Federal Challenge: Oregon Council for the Humanities v. United States DOGE Service (D. Or.)3:25-cv-00829](https://www.courtlistener.com/docket/70275737/oregon-council-for-the-humanities-v-united-states-doge-service/)
+- **Responsible Department:** [DOGE](../../../Agencies/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70275737/oregon-council-for-the-humanities-v-united-states-doge-service/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Or.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Oregon Council for the Humanities v. United States [DOGE](../../../Agencies/DOGE_OPM_GSA.md) Service (D. Or.)3:25-cv-00829: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-05-05]](../chronological_timeline/2025-05.md#d-2025-05-05) [Federal Challenge: Elev8 Baltimore, Inc. v. Corporation for National and Community Service (D. Md.)1:25-cv-01458](https://www.courtlistener.com/docket/70156635/elev8-baltimore-inc-v-americorps/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14222 Dossier](../../Executive%20Orders/EO%2014222%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70156635/elev8-baltimore-inc-v-americorps/)
+- **Summary:** Litigation challenging 'Dismantling AmeriCorps ([Executive Order 14222](../../Executive%20Orders/EO%2014222%20IInitiative.md) - Implementing the President's "[Department of Government Efficiency](../../../Agencies/DOGE_OPM_GSA.md)" Cost Efficiency Initiative) (Goodson Memorandum and Cover Note April 15, 2025)' in D. Md.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Elev8 Baltimore, Inc. v. Corporation for National and Community Service (D. Md.)1:25-cv-01458: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling AmeriCorps ([Executive Order 14222](../../Executive%20Orders/EO%2014222%20IInitiative.md) - Implementing the President's "[Department of Government Efficiency](../../../Agencies/DOGE_OPM_GSA.md)" Cost Efficiency Initiative) (Goodson Memorandum and Cover Note April 15, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-23]](../chronological_timeline/2025-04.md#d-2025-04-23) [Federal Challenge: Oregon v. U.S. Department of Homeland Security (Ct. Intl. Trade)1:25-cv-00077](https://www.courtlistener.com/docket/69931546/the-state-of-oregon-v-trump/)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*DHS / USCIS / FEMA / CISA*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69931546/the-state-of-oregon-v-trump/)
+- **Summary:** Litigation challenging 'Tariffs' in Ct. Intl. Trade. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Oregon v. U.S. [Department of Homeland Security](../../../Departments/DHS.md) (Ct. Intl. Trade)1:25-cv-00077: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Tariffs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-14]](../chronological_timeline/2025-04.md#d-2025-04-14) [Federal Challenge: Protect Democracy Project v. OMB (D.D.C.)1:25-cv-01111](https://www.courtlistener.com/docket/69887699/protect-democracy-project-v-us-office-of-management-and-budget/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69887699/protect-democracy-project-v-us-office-of-management-and-budget/)
+- **Summary:** Litigation challenging 'Removal of Apportionment Information From [OMB](../../../Departments/White_House_EOP.md) Website' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Protect Democracy Project v. [OMB](../../../Departments/White_House_EOP.md) (D.D.C.)1:25-cv-01111: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Removal of Apportionment Information From OMB Website', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-14]](../chronological_timeline/2025-04.md#d-2025-04-14) [Federal Challenge: V.O.S. Selections Inc. v. Trump (Ct. Intl. Trade)1:25-cv-00066](https://www.courtlistener.com/docket/69888953/vos-selections-inc-v-donald-j-trump/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*U.S. Trade Representative (USTR) & Tariff Policy*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69888953/vos-selections-inc-v-donald-j-trump/)
+- **Summary:** Litigation challenging 'Tariffs' in Ct. Intl. Trade. Status: Government Action Blocked; Appellate Court Affirmed Block.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in V.O.S. Selections Inc. v. Trump (Ct. Intl. Trade)1:25-cv-00066: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Tariffs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 
-## 3. Prioritized Five-Tier Reversal Playbook for this Domain
+## 3. Related Domain Dossiers
 
-- **Tier 1 (Day-One Executive Orders):** Rescind all identified presidential directives, restore agency statutory mandates, and cease unlawful enforcement procedures.
-- **Tier 2 (Notice-and-Comment APA Rulemakings):** Initiate formal emergency rulemakings to restore pre-November 2024 regulatory baselines and public protections.
-- **Tier 3 (Judicial Consent Decrees):** Settle pending litigation, confess error on unlawful appellate positions, and agree to binding injunctive decrees.
-- **Tier 4 (Enforcement & Restitution):** Re-open dismissed enforcement matters, audit dropped penalties, and pursue full statutory restitution.
-- **Tier 5 (Institutional Rebuild & Reinstatement):** Restore civil service protections, re-hire purged experts, and provide backpay compensation.
+- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (480 events)
+- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (725 events)
+- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (146 events)
+- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (209 events)
+- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (750 events)
+- [Executive Action & General Governance](./executive_action_general_governance.md) (1,052 events)
+- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (891 events)
+- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (1,802 events)
+- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (221 events)
+- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (766 events)
+- [Labor & Worker Rights](./labor_worker_rights.md) (96 events)
+- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (928 events)

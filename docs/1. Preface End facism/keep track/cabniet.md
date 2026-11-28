@@ -5,79 +5,98 @@ sidebar_label: "Cabinet, Agencies & Officials"
 
 # Cabinet, Independent Agencies & Named Leadership Accountability Index
 
-All **8,414 canonical events** documented since November 5, 2024 across **40 external accountability trackers** are organized across three cross-linked axes:
-1. **By Department, Agency & Named Leadership** *(this index, [`docs/Departments/`](../../Departments/index.md), and [`docs/Agencies/`](../../Agencies/2.%20Independent%20Agencies.md))*
-2. **By Policy Topic / Domain** *([13 Policy Domain Dossiers](./domain_dossiers/immigration_border_enforcement.md))*
-3. **By Chronological Date** *([Day-by-Day Chronological Timeline](./chronological_timeline/index.md) & [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/))*
+All **8,414 canonical events** documented since November 5, 2024 across [40 external trackers](./trump-tracking-resources.md) are cross-referenced inline across every axis of the platform:
+1. **By Department, Agency & Named Official:** [Executive Departments](../../Departments/index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
+2. **By Policy Topic & Platform Counterpart:** [13 Policy Domain Dossiers](./domain_dossiers/immigration_border_enforcement.md) · [Domestic Policy Agenda](../../4.%20Domestic%20Agenda/index.md)
+3. **By Chronological Date & Presidential Directive:** [Day-by-Day Chronological Timeline](./chronological_timeline/index.md) · [All 240 Executive Order Dossiers](./every%20eo.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
+4. **By Transition Reversal Mechanism:** [Day-One Omnibus Executive Orders](./transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](./transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Department & Independent Agency Ledger (100% Coverage)
 
-| Category | Department / Agency Dossier | Primary Leadership | Documented Events | DOGE Contract Cuts | Federal Lawsuits |
-| :--- | :--- | :--- | :---: | :---: | :---: |
-| Cabinet / EOP | [**Executive Office of the President (White House & OMB)**](../../Departments/White_House_EOP.md) | Donald Trump (President) | **2,771** | 41 | 49 |
-| Cabinet / EOP | [**Department of Homeland Security (DHS)**](../../Departments/DHS.md) | Kristi Noem (Secretary of Homeland Security) | **1,589** | 9 | 318 |
-| Cabinet / EOP | [**Department of Justice (DOJ)**](../../Departments/DOJ.md) | Pam Bondi (Attorney General) | **725** | 17 | 118 |
-| Cabinet / EOP | [**Department of Defense (DoD)**](../../Departments/DoD.md) | Pete Hegseth (Secretary of Defense) | **704** | 5 | 35 |
-| Cabinet / EOP | [**Department of Health and Human Services (HHS)**](../../Departments/HHS.md) | Robert F. Kennedy Jr. (Secretary of Health and Human Services) | **661** | 9 | 66 |
-| Independent Agency | [**Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies**](../../Agencies/Independent_Commissions_and_IC.md) | Tulsi Gabbard (DNI) | **321** | 298 | 48 |
-| Independent Agency | [**Environmental Protection Agency (EPA)**](../../Agencies/EPA.md) | Lee Zeldin (EPA Administrator) | **245** | 17 | 52 |
-| Independent Agency | [**Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)**](../../Agencies/Financial_and_Market_Regulators.md) | Russell Vought (Acting CFPB Director) | **241** | 6 | 18 |
-| Independent Agency | [**DOGE, Office of Personnel Management (OPM) & GSA**](../../Agencies/DOGE_OPM_GSA.md) | Elon Musk (DOGE) | **216** | 620 | 59 |
-| Cabinet / EOP | [**Department of the Interior (DOI)**](../../Departments/DOI.md) | Doug Burgum (Secretary of the Interior & Chair of National Energy Dominance Council) | **187** | 0 | 64 |
-| Cabinet / EOP | [**Department of State (DOS)**](../../Departments/DOS.md) | Marco Rubio (Secretary of State & Acting USAID Administrator) | **131** | 7 | 16 |
-| Cabinet / EOP | [**Department of the Treasury**](../../Departments/Treasury.md) | Scott Bessent (Secretary of the Treasury) | **109** | 0 | 18 |
-| Cabinet / EOP | [**Department of Education (ED)**](../../Departments/ED.md) | Linda McMahon (Secretary of Education) | **108** | 36 | 54 |
-| Cabinet / EOP | [**Department of Agriculture (USDA)**](../../Departments/USDA.md) | Brooke Rollins (Secretary of Agriculture) | **83** | 0 | 20 |
-| Cabinet / EOP | [**Department of Energy (DOE)**](../../Departments/DOE.md) | Chris Wright (Secretary of Energy) | **80** | 1 | 5 |
-| Cabinet / EOP | [**Department of Transportation (DOT)**](../../Departments/DOT.md) | Sean Duffy (Secretary of Transportation) | **67** | 0 | 18 |
-| Cabinet / EOP | [**Department of Commerce (DOC)**](../../Departments/Commerce.md) | Howard Lutnick (Secretary of Commerce) | **56** | 0 | 10 |
-| Independent Agency | [**U.S. Agency for International Development (USAID)**](../../Agencies/USAID.md) | Marco Rubio (Acting USAID Administrator) | **42** | 147 | 7 |
-| Cabinet / EOP | [**Department of Housing and Urban Development (HUD)**](../../Departments/HUD.md) | Scott Turner (Secretary of Housing and Urban Development) | **39** | 0 | 24 |
-| Cabinet / EOP | [**Department of Labor (DOL)**](../../Departments/DOL.md) | Lori Chavez-DeRemer (Secretary of Labor) | **33** | 3 | 8 |
-| Cabinet / EOP | [**Department of Veterans Affairs (VA)**](../../Departments/VA.md) | Doug Collins (Secretary of Veterans Affairs) | **6** | 0 | 1 |
+| Category | Department / Agency Dossier | Primary Leadership | Events | DOGE Cuts | Lawsuits | Explorer |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| Cabinet / EOP | [**Executive Office of the President (White House & OMB)**](../../Departments/White_House_EOP.md) | [Donald Trump (President)](../../Departments/White_House_EOP.md) | **2,771** | 41 | 49 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE) |
+| Cabinet / EOP | [**Department of Homeland Security (DHS)**](../../Departments/DHS.md) | [Kristi Noem (Secretary of Homeland Security)](../../Departments/DHS.md) | **1,589** | 9 | 318 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS) |
+| Cabinet / EOP | [**Department of Justice (DOJ)**](../../Departments/DOJ.md) | [Pam Bondi (Attorney General)](../../Departments/DOJ.md) | **725** | 17 | 118 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ) |
+| Cabinet / EOP | [**Department of Defense (DoD)**](../../Departments/DoD.md) | [Pete Hegseth (Secretary of Defense)](../../Departments/DoD.md) | **704** | 5 | 35 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD) |
+| Cabinet / EOP | [**Department of Health and Human Services (HHS)**](../../Departments/HHS.md) | [Robert F. Kennedy Jr. (Secretary of Health and Human Services)](../../Departments/HHS.md) | **661** | 9 | 66 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS) |
+| Independent Agency | [**Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies**](../../Agencies/Independent_Commissions_and_IC.md) | [Tulsi Gabbard (DNI)](../../Agencies/Independent_Commissions_and_IC.md) | **321** | 298 | 48 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB) |
+| Independent Agency | [**Environmental Protection Agency (EPA)**](../../Agencies/EPA.md) | [Lee Zeldin (EPA Administrator)](../../Agencies/EPA.md) | **245** | 17 | 52 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA) |
+| Independent Agency | [**Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)**](../../Agencies/Financial_and_Market_Regulators.md) | [Russell Vought (Acting CFPB Director)](../../Departments/White_House_EOP.md) | **241** | 6 | 18 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB) |
+| Independent Agency | [**DOGE, Office of Personnel Management (OPM) & GSA**](../../Agencies/DOGE_OPM_GSA.md) | [Elon Musk (DOGE)](../../Agencies/DOGE_OPM_GSA.md) | **216** | 620 | 59 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE) |
+| Cabinet / EOP | [**Department of the Interior (DOI)**](../../Departments/DOI.md) | [Doug Burgum (Secretary of the Interior & Chair of National Energy Dominance Council)](../../Departments/DOI.md) | **187** | 0 | 64 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR) |
+| Cabinet / EOP | [**Department of State (DOS)**](../../Departments/DOS.md) | [Marco Rubio (Secretary of State & Acting USAID Administrator)](../../Departments/DOS.md) | **131** | 7 | 16 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE) |
+| Cabinet / EOP | [**Department of the Treasury**](../../Departments/Treasury.md) | [Scott Bessent (Secretary of the Treasury)](../../Departments/Treasury.md) | **109** | 0 | 18 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY) |
+| Cabinet / EOP | [**Department of Education (ED)**](../../Departments/ED.md) | [Linda McMahon (Secretary of Education)](../../Departments/ED.md) | **108** | 36 | 54 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED) |
+| Cabinet / EOP | [**Department of Agriculture (USDA)**](../../Departments/USDA.md) | [Brooke Rollins (Secretary of Agriculture)](../../Departments/USDA.md) | **83** | 0 | 20 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA) |
+| Cabinet / EOP | [**Department of Energy (DOE)**](../../Departments/DOE.md) | [Chris Wright (Secretary of Energy)](../../Departments/DOE.md) | **80** | 1 | 5 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY) |
+| Cabinet / EOP | [**Department of Transportation (DOT)**](../../Departments/DOT.md) | [Sean Duffy (Secretary of Transportation)](../../Departments/DOT.md) | **67** | 0 | 18 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT) |
+| Cabinet / EOP | [**Department of Commerce (DOC)**](../../Departments/Commerce.md) | [Howard Lutnick (Secretary of Commerce)](../../Departments/Commerce.md) | **56** | 0 | 10 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE) |
+| Independent Agency | [**U.S. Agency for International Development (USAID)**](../../Agencies/USAID.md) | [Marco Rubio (Acting USAID Administrator)](../../Departments/DOS.md) | **42** | 147 | 7 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID) |
+| Cabinet / EOP | [**Department of Housing and Urban Development (HUD)**](../../Departments/HUD.md) | [Scott Turner (Secretary of Housing and Urban Development)](../../Departments/HUD.md) | **39** | 0 | 24 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD) |
+| Cabinet / EOP | [**Department of Labor (DOL)**](../../Departments/DOL.md) | [Lori Chavez-DeRemer (Secretary of Labor)](../../Departments/DOL.md) | **33** | 3 | 8 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL) |
+| Cabinet / EOP | [**Department of Veterans Affairs (VA)**](../../Departments/VA.md) | [Doug Collins (Secretary of Veterans Affairs)](../../Departments/VA.md) | **6** | 0 | 1 | [Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=VA) |
 
 ---
 
 ## 2. Named Administration Officials & Leadership Roster
 
-Every canonical event is linked to both explicitly named officials in source reporting and the responsible department leadership:
+| Named Official & Role | Linked Events | Primary Department / Agency Dossier | Live Explorer Filter |
+| :--- | :---: | :--- | :--- |
+| [**Donald Trump (President)**](../../Departments/White_House_EOP.md) | **5,903** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 5,903 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29) |
+| [**Russell Vought (OMB Director)**](../../Departments/White_House_EOP.md) | **2,985** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 2,985 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29) |
+| [**Kristi Noem (DHS Secretary)**](../../Departments/DHS.md) | **1,586** | [Department of Homeland Security (DHS)](../../Departments/DHS.md) | [View 1,586 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kristi%20Noem%20%28DHS%20Secretary%29) |
+| [**Tom Homan (Border Czar)**](../../Departments/DHS.md) | **1,550** | [Department of Homeland Security (DHS)](../../Departments/DHS.md) | [View 1,550 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tom%20Homan%20%28Border%20Czar%29) |
+| [**Pete Hegseth (Defense Secretary)**](../../Departments/DoD.md) | **780** | [Department of Defense (DoD)](../../Departments/DoD.md) | [View 780 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
+| [**Pam Bondi (Attorney General)**](../../Departments/DOJ.md) | **775** | [Department of Justice (DOJ)](../../Departments/DOJ.md) | [View 775 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29) |
+| [**Robert F. Kennedy Jr. (HHS Secretary)**](../../Departments/HHS.md) | **676** | [Department of Health and Human Services (HHS)](../../Departments/HHS.md) | [View 676 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29) |
+| [**Elon Musk (DOGE)**](../../Agencies/DOGE_OPM_GSA.md) | **344** | [DOGE, OPM & GSA](../../Agencies/DOGE_OPM_GSA.md) | [View 344 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29) |
+| [**JD Vance (Vice President)**](../../Departments/White_House_EOP.md) | **273** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 273 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=JD%20Vance%20%28Vice%20President%29) |
+| [**Lee Zeldin (EPA Administrator)**](../../Agencies/EPA.md) | **245** | [Environmental Protection Agency (EPA)](../../Agencies/EPA.md) | [View 245 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29) |
+| [**Marco Rubio (Secretary of State / Acting USAID)**](../../Departments/DOS.md) | **240** | [Department of State (DOS)](../../Departments/DOS.md) | [View 240 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29) |
+| [**Doug Burgum (Interior Secretary)**](../../Departments/DOI.md) | **192** | [Department of the Interior (DOI)](../../Departments/DOI.md) | [View 192 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29) |
+| [**Scott Bessent (Treasury Secretary)**](../../Departments/Treasury.md) | **168** | [Department of the Treasury](../../Departments/Treasury.md) | [View 168 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Bessent%20%28Treasury%20Secretary%29) |
+| [**Linda McMahon (Education Secretary)**](../../Departments/ED.md) | **114** | [Department of Education (ED)](../../Departments/ED.md) | [View 114 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29) |
+| [**Appointed Agency Leadership**](../../Departments/White_House_EOP.md) | **109** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 109 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership) |
+| [**Todd Blanche (Deputy Attorney General)**](../../Departments/DOJ.md) | **101** | [Department of Justice (DOJ)](../../Departments/DOJ.md) | [View 101 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Todd%20Blanche%20%28Deputy%20Attorney%20General%29) |
+| [**Chris Wright (Energy Secretary)**](../../Departments/DOE.md) | **89** | [Department of Energy (DOE)](../../Departments/DOE.md) | [View 89 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Chris%20Wright%20%28Energy%20Secretary%29) |
+| [**Brooke Rollins (Agriculture Secretary)**](../../Departments/USDA.md) | **88** | [Department of Agriculture (USDA)](../../Departments/USDA.md) | [View 88 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29) |
+| [**Tulsi Gabbard (DNI)**](../../Agencies/Independent_Commissions_and_IC.md) | **84** | [Labor, Civil Rights, SSA, Intelligence & Commissions](../../Agencies/Independent_Commissions_and_IC.md) | [View 84 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tulsi%20Gabbard%20%28DNI%29) |
+| [**Kash Patel (FBI Director)**](../../Departments/DOJ.md) | **81** | [Department of Justice (DOJ)](../../Departments/DOJ.md) | [View 81 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kash%20Patel%20%28FBI%20Director%29) |
+| [**Russell Vought (Acting CFPB Director)**](../../Departments/White_House_EOP.md) | **79** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 79 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28Acting%20CFPB%20Director%29) |
+| [**Paul Atkins (SEC Chair)**](../../Agencies/Financial_and_Market_Regulators.md) | **78** | [Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)](../../Agencies/Financial_and_Market_Regulators.md) | [View 78 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Paul%20Atkins%20%28SEC%20Chair%29) |
+| [**Howard Lutnick (Commerce Secretary)**](../../Departments/Commerce.md) | **72** | [Department of Commerce (DOC)](../../Departments/Commerce.md) | [View 72 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Howard%20Lutnick%20%28Commerce%20Secretary%29) |
+| [**Charles Ezell (Acting OPM Director)**](../../Agencies/DOGE_OPM_GSA.md) | **72** | [DOGE, OPM & GSA](../../Agencies/DOGE_OPM_GSA.md) | [View 72 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29) |
+| [**Sean Duffy (Transportation Secretary)**](../../Departments/DOT.md) | **72** | [Department of Transportation (DOT)](../../Departments/DOT.md) | [View 72 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29) |
+| [**John Ratcliffe (CIA Director)**](../../Agencies/Independent_Commissions_and_IC.md) | **68** | [Labor, Civil Rights, SSA, Intelligence & Commissions](../../Agencies/Independent_Commissions_and_IC.md) | [View 68 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Ratcliffe%20%28CIA%20Director%29) |
+| [**Brendan Carr (FCC Chair)**](../../Agencies/Independent_Commissions_and_IC.md) | **43** | [Labor, Civil Rights, SSA, Intelligence & Commissions](../../Agencies/Independent_Commissions_and_IC.md) | [View 43 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brendan%20Carr%20%28FCC%20Chair%29) |
+| [**Andrew Ferguson (FTC Chair)**](../../Agencies/Financial_and_Market_Regulators.md) | **43** | [Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)](../../Agencies/Financial_and_Market_Regulators.md) | [View 43 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrew%20Ferguson%20%28FTC%20Chair%29) |
+| [**Scott Turner (HUD Secretary)**](../../Departments/HUD.md) | **42** | [Department of Housing and Urban Development (HUD)](../../Departments/HUD.md) | [View 42 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29) |
+| [**Federal Reserve / Banking Leadership**](../../Departments/White_House_EOP.md) | **40** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 40 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Federal%20Reserve%20/%20Banking%20Leadership) |
+| [**Stephen Miller (White House Deputy Chief of Staff)**](../../Departments/White_House_EOP.md) | **39** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 39 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Miller%20%28White%20House%20Deputy%20Chief%20of%20Staff%29) |
+| [**Frank Bisignano / Leland Dudek (SSA Leadership)**](../../Departments/White_House_EOP.md) | **36** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 36 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29) |
+| [**Andrea Lucas (Acting EEOC Chair)**](../../Departments/White_House_EOP.md) | **34** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 34 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29) |
+| [**Lori Chavez-DeRemer (Labor Secretary)**](../../Departments/DOL.md) | **33** | [Department of Labor (DOL)](../../Departments/DOL.md) | [View 33 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lori%20Chavez-DeRemer%20%28Labor%20Secretary%29) |
+| [**Susie Wiles (White House Chief of Staff)**](../../Departments/White_House_EOP.md) | **30** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) | [View 30 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Susie%20Wiles%20%28White%20House%20Chief%20of%20Staff%29) |
 
-| Named Official & Role | Linked Canonical Events | Primary Department / Agency Dossier |
-| :--- | :---: | :--- |
-| **Donald Trump (President)** | **5,903** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) |
-| **Russell Vought (OMB Director)** | **2,985** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) |
-| **Kristi Noem (DHS Secretary)** | **1,586** | [Department of Homeland Security (DHS)](../../Departments/DHS.md) |
-| **Tom Homan (Border Czar)** | **1,550** | [Department of Homeland Security (DHS)](../../Departments/DHS.md) |
-| **Pete Hegseth (Defense Secretary)** | **780** | [Department of Defense (DoD)](../../Departments/DoD.md) |
-| **Pam Bondi (Attorney General)** | **775** | [Department of Justice (DOJ)](../../Departments/DOJ.md) |
-| **Robert F. Kennedy Jr. (HHS Secretary)** | **676** | [Department of Health and Human Services (HHS)](../../Departments/HHS.md) |
-| **Elon Musk (DOGE)** | **344** | [DOGE, Office of Personnel Management (OPM) & GSA](../../Agencies/DOGE_OPM_GSA.md) |
-| **JD Vance (Vice President)** | **273** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) |
-| **Lee Zeldin (EPA Administrator)** | **245** | [Environmental Protection Agency (EPA)](../../Agencies/EPA.md) |
-| **Marco Rubio (Secretary of State / Acting USAID)** | **240** | [Department of State (DOS)](../../Departments/DOS.md) |
-| **Doug Burgum (Interior Secretary)** | **192** | [Department of the Interior (DOI)](../../Departments/DOI.md) |
-| **Scott Bessent (Treasury Secretary)** | **168** | [Department of the Treasury](../../Departments/Treasury.md) |
-| **Linda McMahon (Education Secretary)** | **114** | [Department of Education (ED)](../../Departments/ED.md) |
-| **Appointed Agency Leadership** | **109** | [Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies](../../Agencies/Independent_Commissions_and_IC.md) |
-| **Todd Blanche (Deputy Attorney General)** | **101** | [Department of Justice (DOJ)](../../Departments/DOJ.md) |
-| **Chris Wright (Energy Secretary)** | **89** | [Department of Energy (DOE)](../../Departments/DOE.md) |
-| **Brooke Rollins (Agriculture Secretary)** | **88** | [Department of Agriculture (USDA)](../../Departments/USDA.md) |
-| **Tulsi Gabbard (DNI)** | **84** | [Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies](../../Agencies/Independent_Commissions_and_IC.md) |
-| **Kash Patel (FBI Director)** | **81** | [Department of Justice (DOJ)](../../Departments/DOJ.md) |
-| **Russell Vought (Acting CFPB Director)** | **79** | [Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)](../../Agencies/Financial_and_Market_Regulators.md) |
-| **Paul Atkins (SEC Chair)** | **78** | [Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)](../../Agencies/Financial_and_Market_Regulators.md) |
-| **Howard Lutnick (Commerce Secretary)** | **72** | [Department of Commerce (DOC)](../../Departments/Commerce.md) |
-| **Charles Ezell (Acting OPM Director)** | **72** | [DOGE, Office of Personnel Management (OPM) & GSA](../../Agencies/DOGE_OPM_GSA.md) |
-| **Sean Duffy (Transportation Secretary)** | **72** | [Department of Transportation (DOT)](../../Departments/DOT.md) |
-| **John Ratcliffe (CIA Director)** | **68** | [Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies](../../Agencies/Independent_Commissions_and_IC.md) |
-| **Brendan Carr (FCC Chair)** | **43** | [Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies](../../Agencies/Independent_Commissions_and_IC.md) |
-| **Andrew Ferguson (FTC Chair)** | **43** | [Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)](../../Agencies/Financial_and_Market_Regulators.md) |
-| **Scott Turner (HUD Secretary)** | **42** | [Department of Housing and Urban Development (HUD)](../../Departments/HUD.md) |
-| **Federal Reserve / Banking Leadership** | **40** | [Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)](../../Agencies/Financial_and_Market_Regulators.md) |
-| **Stephen Miller (White House Deputy Chief of Staff)** | **39** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) |
-| **Frank Bisignano / Leland Dudek (SSA Leadership)** | **36** | [Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies](../../Agencies/Independent_Commissions_and_IC.md) |
-| **Andrea Lucas (Acting EEOC Chair)** | **34** | [Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies](../../Agencies/Independent_Commissions_and_IC.md) |
-| **Lori Chavez-DeRemer (Labor Secretary)** | **33** | [Department of Labor (DOL)](../../Departments/DOL.md) |
-| **Susie Wiles (White House Chief of Staff)** | **30** | [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md) |
+---
+
+## 3. Policy Topic Dossiers & Platform Reform Counterparts
+
+| Policy Domain Dossier | Platform Reform Counterpart |
+| :--- | :--- |
+| [**Civil Service & Government Restructuring**](./domain_dossiers/civil_service_government_restructuring.md) | [Executive Branch & Civil Service Reform](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) |
+| [**Corporate Accountability & Financial Regulation**](./domain_dossiers/corporate_accountability_financial_regulation.md) | [Anti-Monopoly & Corporate Accountability Agenda](../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) |
+| [**Democracy, Elections & Ethics**](./domain_dossiers/democracy_elections_ethics.md) | [Campaign Finance, Voting Rights & Ethics Reform](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md) |
+| [**Economy & Fiscal Policy**](./domain_dossiers/economy_fiscal_policy.md) | [Federal Budget & Progressive Taxation](../../Federal%20budget.md) |
+| [**Education & Civil Rights in Schools**](./domain_dossiers/education_civil_rights_in_schools.md) | [Department of Education Protection & Reform](../../Departments/ED.md) |
+| [**Environment, Energy & Public Lands**](./domain_dossiers/environment_energy_public_lands.md) | [Environmental Protection & Climate Mitigation](../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md) |
+| [**Executive Action & General Governance**](./domain_dossiers/executive_action_general_governance.md) | [Top Urgent Post-Sweep Structural Priorities](../4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md) |
+| [**Healthcare, Reproductive Rights & Public Health**](./domain_dossiers/healthcare_reproductive_rights_public_health.md) | [Universal Healthcare & Public Health Agenda](../../4.%20Domestic%20Agenda/6.%20Healthcare/index.md) |
+| [**Immigration & Border Enforcement**](./domain_dossiers/immigration_border_enforcement.md) | [Blue-State Bulwarks & Safe Haven Compacts](../3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md) |
+| [**Intelligence, Surveillance & Freedom of the Press**](./domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) | [Digital Privacy & Anti-Surveillance Platform](../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md) |
+| [**Justice, Civil Rights & Rule of Law**](./domain_dossiers/justice_civil_rights_rule_of_law.md) | [Supreme Court & Judicial Accountability Reform](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) |
+| [**Labor & Worker Rights**](./domain_dossiers/labor_worker_rights.md) | [Worker Rights, Unions & Employment Agenda](../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md) |
+| [**National Security, Defense & Foreign Policy**](./domain_dossiers/national_security_defense_foreign_policy.md) | [Foreign Policy & International Law Platform](../../5.%20Foreign%20Policy/index.md) |

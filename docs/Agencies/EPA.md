@@ -4,202 +4,239 @@ title: "Environmental Protection Agency (EPA)"
 
 # Environmental Protection Agency (EPA)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `EPA`  
-**Primary Leadership & Named Officials:** Lee Zeldin (EPA Administrator)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `EPA` | **[Search All 245 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA)**  
+**Primary Leadership & Named Officials:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](../Departments/index.md) · [Independent Agencies](./2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **245** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **17** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | **4,600** | OpenFeds / Partnership for Public Service |
-| **Regulatory & Enforcement Rollbacks** | **87 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **52 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**245 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA)** | [Interactive Public Explorer (EPA)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA) |
+| **DOGE Terminated Contracts / Leases** | **17** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | **4,600** | [Civil Service Restructuring Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) |
+| **Regulatory & Enforcement Rollbacks** | **87 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **52 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Lee Zeldin (EPA Administrator)** | 244 |
-| **Donald Trump (President)** | 123 |
-| **Elon Musk (DOGE)** | 4 |
-| **Howard Lutnick (Commerce Secretary)** | 4 |
-| **Chris Wright (Energy Secretary)** | 3 |
-| **Tulsi Gabbard (DNI)** | 2 |
-| **Pam Bondi (Attorney General)** | 2 |
-| **Todd Blanche (Deputy Attorney General)** | 2 |
-| **Kristi Noem (DHS Secretary)** | 1 |
-| **Linda McMahon (Education Secretary)** | 1 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)** | **244** | [Filter 244 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Lee%20Zeldin%20%28EPA%20Administrator%29) |
+| **[Donald Trump (President)](../Departments/White_House_EOP.md)** | **123** | [Filter 123 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Donald%20Trump%20%28President%29) |
+| **[Elon Musk (DOGE)](./DOGE_OPM_GSA.md)** | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Elon%20Musk%20%28DOGE%29) |
+| **[Howard Lutnick (Commerce Secretary)](../Departments/Commerce.md)** | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Howard%20Lutnick%20%28Commerce%20Secretary%29) |
+| **[Chris Wright (Energy Secretary)](../Departments/DOE.md)** | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Chris%20Wright%20%28Energy%20Secretary%29) |
+| **[Tulsi Gabbard (DNI)](./Independent_Commissions_and_IC.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Tulsi%20Gabbard%20%28DNI%29) |
+| **[Pam Bondi (Attorney General)](../Departments/DOJ.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Pam%20Bondi%20%28Attorney%20General%29) |
+| **[Todd Blanche (Deputy Attorney General)](../Departments/DOJ.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Todd%20Blanche%20%28Deputy%20Attorney%20General%29) |
+| **[Kristi Noem (DHS Secretary)](../Departments/DHS.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Kristi%20Noem%20%28DHS%20Secretary%29) |
+| **[Linda McMahon (Education Secretary)](../Departments/ED.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Linda%20McMahon%20%28Education%20Secretary%29) |
+| **[Emil Bove (Principal Associate DAG)](../Departments/DOJ.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=Emil%20Bove%20%28Principal%20Associate%20DAG%29) |
+| **[JD Vance (Vice President)](../Departments/White_House_EOP.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&official=JD%20Vance%20%28Vice%20President%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Environmental Protection Agency | 162 |
-| EPA Headquarters | 80 |
-| Office of Enforcement and Compliance Assurance | 3 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Environmental Protection Agency | 162 | [View 162 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&q=Environmental%20Protection%20Agency) |
+| EPA Headquarters | 80 | [View 80 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&q=EPA%20Headquarters) |
+| Office of Enforcement and Compliance Assurance | 3 | [View 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&q=Office%20of%20Enforcement%20and%20Compliance%20Ass) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Environment, Energy & Public Lands:** 202 events
-- **Civil Service & Government Restructuring:** 14 events
-- **Corporate Accountability & Financial Regulation:** 11 events
-- **Executive Action & General Governance:** 3 events
-- **Justice, Civil Rights & Rule of Law:** 3 events
-- **Economy & Fiscal Policy:** 3 events
-- **Labor & Worker Rights:** 2 events
-- **Immigration & Border Enforcement:** 2 events
+- [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md): **202 events** ([Filter 202 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Environment%2C%20Energy%20%26%20Public%20Lands)) · Platform Solution: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **14 events** ([Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **11 events** ([Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **3 events** ([Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **3 events** ([Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **3 events** ([Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
+- [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Labor%20%26%20Worker%20Rights)) · Platform Solution: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2026-02-18] Corporate Leniency / Enforcement Halted: Diesel Truck Products, Inc., DPF Delete Shop Inc. and Fulfillment Solutions & More, LLC (EPA, DOJ)
-- **Sub-Agency / Unit:** Office of Enforcement and Compliance Assurance
-- **Named Leadership:** Donald Trump (President); Lee Zeldin (EPA Administrator)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** EPA, DOJ enforcement against Diesel Truck Products, Inc., DPF Delete Shop Inc. and Fulfillment Solutions & More, LLC (Auto Sales / Parts / Maintenance / Repair) halted: Dismissed. Category: Criminal case dismissed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Diesel Truck Products, Inc., DPF Delete Shop Inc. and Fulfillment Solutions & More, LLC: Direct EPA, DOJ leadership to reopen the inquiry into Diesel Truck Products, Inc., DPF Delete Shop Inc. and Fulfillment Solutions & More, LLC regarding 'Allegedly smuggling illegal devices meant to skirt federal emissions standards across the border and distributing them across the U.S., in violation o' and restore rigorous supervisory oversight.
+### [[2026-02-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-18) [Corporate Leniency / Enforcement Halted: Diesel Truck Products, Inc., DPF Delete Shop Inc. and Fulfillment Solutions & More, LLC (EPA, DOJ)](https://www.spokesman.com/stories/2024/nov/19/washington-man-among-four-business-owners-federall/)
+- **Sub-Agency:** Office of Enforcement and Compliance Assurance | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.spokesman.com/stories/2024/nov/19/washington-man-among-four-business-owners-federall/)
+- **Summary:** EPA, [DOJ](../Departments/DOJ.md) enforcement against Diesel Truck Products, Inc., DPF Delete Shop Inc. and Fulfillment Solutions & More, LLC (Auto Sales / Parts / Maintenance / Repair) halted: Dismissed. Category: Criminal case dismissed.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Diesel Truck Products, Inc., DPF Delete Shop Inc. and Fulfillment Solutions & More, LLC: Direct EPA, [DOJ](../Departments/DOJ.md) leadership to reopen the inquiry into Diesel Truck Products, Inc., DPF Delete Shop Inc. and Fulfillment Solutions & More, LLC regarding 'Allegedly smuggling illegal devices meant to skirt federal emissions standards across the border and distributing them across the U.S., in violation o' and restore rigorous supervisory oversight.
 
-### [2025-02-01] Mass Workforce Reduction and Agency Downsizing: Environmental Protection Agency
-- **Sub-Agency / Unit:** Environmental Protection Agency
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (2):** Tracked Public Record
+### [[2025-02-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-01) Mass Workforce Reduction and Agency Downsizing: Environmental Protection Agency
+- **Sub-Agency:** Environmental Protection Agency | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
 - **Summary:** OpenFeds tracks 31.0% reduction (4,600 positions eliminated) at Environmental Protection Agency.
-- **Reversal Mechanism (Tier 5):** Rebuild and Restore Career Workforce at Environmental Protection Agency: Issue executive order directing OPM and Environmental Protection Agency leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via Schedule F or coerced buyouts. Re-fund critical compliance and research divisions.
+- **Reversal ([Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at Environmental Protection Agency: Issue executive order directing [OPM](./DOGE_OPM_GSA.md) and Environmental Protection Agency leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
 
-### [2025-03-14] Climate Deregulation: President Trump Issues Executive Order Rescinding Additional Biden-Era Presidential Actions
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Donald Trump (President); Lee Zeldin (EPA Administrator)
-- **Attributed Sources (7):** ACLU, Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
+### [[2025-03-14]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-14) [Climate Deregulation: President Trump Issues Executive Order Rescinding Additional Biden-Era Presidential Actions](https://climate.law.columbia.edu/content/president-trump-issues-executive-order-rescinding-additional-biden-era-presidential-actions)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (7):** [ACLU Detention & Enforcement Raid Investigations](https://climate.law.columbia.edu/content/president-trump-issues-executive-order-rescinding-additional-biden-era-presidential-actions), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** White House - This Order rescinds, among other memoranda issued by President Biden, two determinations invoking the Defense Production Act to encourage manufacturing electric heat pumps and solar panel components.
-- **Reversal Mechanism (Tier 1):** Undo President Trump Issues Executive Order Rescinding Additional Biden-Era Presidential Actions: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../Departments/White_House_EOP.md) Issues Executive Order Rescinding Additional Biden-Era Presidential Actions: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [2026-02-12] Climate Deregulation: EPA Repeals Greenhouse Gas Endangerment Finding
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (6):** Center for Progressive Reform, Project 2025 Observer, Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
+### [[2026-02-12]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-12) [Climate Deregulation: EPA Repeals Greenhouse Gas Endangerment Finding](https://climate.law.columbia.edu/content/epa-repeals-greenhouse-gas-endangerment-finding)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (6):** [Center for Progressive Reform Executive Action Tracker](https://climate.law.columbia.edu/content/epa-repeals-greenhouse-gas-endangerment-finding), [Project 2025 Observer](https://project2025.observer), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** EPA - EPA repealed its 2009 GHG endangerment finding, which the agency had used to justify regulating GHG emissions under the Clean Air Act.
-- **Reversal Mechanism (Tier 2):** Undo EPA Repeals Greenhouse Gas Endangerment Finding: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Repeals Greenhouse Gas Endangerment Finding: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-03-03] Corporate Leniency / Enforcement Halted: Denka Performance Elastomer and DuPont (EPA, DOJ)
-- **Sub-Agency / Unit:** Office of Enforcement and Compliance Assurance
-- **Named Leadership:** Donald Trump (President); Lee Zeldin (EPA Administrator)
-- **Attributed Sources (5):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** EPA, DOJ enforcement against Denka Performance Elastomer and DuPont (Chemicals) halted: Dismissed. Category: Civil case dismissed. Documented Trump ties: Lynn Ann Dekleva, who Trump nominated to serve as deputy assistant EPA administrator, reportedly worked for DuPont for over 30 years..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Denka Performance Elastomer and DuPont: Direct EPA, DOJ leadership to reopen the inquiry into Denka Performance Elastomer and DuPont regarding 'The complaint asserts that the LaPlace plant’s operations present an imminent and substantial endangerment to public health and welfare due to the can' and restore rigorous supervisory oversight.
+### [[2025-03-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-03) [Corporate Leniency / Enforcement Halted: Denka Performance Elastomer and DuPont (EPA, DOJ)](https://www.justice.gov/opa/pr/justice-department-files-complaint-alleging-public-health-endangerment-caused-denka)
+- **Sub-Agency:** Office of Enforcement and Compliance Assurance | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (5):** [Public Citizen Corporate Enforcement Tracker](https://www.justice.gov/opa/pr/justice-department-files-complaint-alleging-public-health-endangerment-caused-denka)
+- **Summary:** EPA, [DOJ](../Departments/DOJ.md) enforcement against Denka Performance Elastomer and DuPont (Chemicals) halted: Dismissed. Category: Civil case dismissed. Documented Trump ties: Lynn Ann Dekleva, who Trump nominated to serve as deputy assistant EPA administrator, reportedly worked for DuPont for over 30 years..
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Denka Performance Elastomer and DuPont: Direct EPA, [DOJ](../Departments/DOJ.md) leadership to reopen the inquiry into Denka Performance Elastomer and DuPont regarding 'The complaint asserts that the LaPlace plant’s operations present an imminent and substantial endangerment to public health and welfare due to the can' and restore rigorous supervisory oversight.
 
-### [2026-10-27] Climate Deregulation: EPA Releases New Vehicle Emissions Model Incorporating Repeal of Federal Vehicle GHG Standards and Reduced EV Adoption Projections
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (4):** Democracy Forward, Sabin Center Climate Backtracker
+### [[2026-10-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-27) [Climate Deregulation: EPA Releases New Vehicle Emissions Model Incorporating Repeal of Federal Vehicle GHG Standards and Reduced EV Adoption Projections](https://www.federalregister.gov/documents/2026/10/27/2026-21843/official-release-of-the-moves6-motor-vehicle-emissions-model-for-sips-and-transportation-conformity)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://www.federalregister.gov/documents/2026/10/27/2026-21843/official-release-of-the-moves6-motor-vehicle-emissions-model-for-sips-and-transportation-conformity), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu)
 - **Summary:** EPA - EPA released MOVES6, its updated motor vehicle emissions model for use in state implementation plans (SIPs) and transportation conformity analyses. The model incorporates the repeal of federal vehicle GHG emissions standards, congressional disapproval of California's Advanced Clean Trucks waiver, an
-- **Reversal Mechanism (Tier 2):** Undo EPA Releases New Vehicle Emissions Model Incorporating Repeal of Federal Vehicle GHG Standards and Reduced EV Adoption P: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Releases New Vehicle Emissions Model Incorporating Repeal of Federal Vehicle GHG Standards and Reduced EV Adoption P: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-07-07] Climate Deregulation: President Trump Orders Swift Implementation of Budget Bill to End Renewable Tax Credits
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Donald Trump (President); Lee Zeldin (EPA Administrator)
-- **Attributed Sources (4):** Sabin Center Climate Backtracker
-- **Summary:** White House - President Trump issued an executive order directing the Departments of Treasury and the Interior to swiftly implement the One Big Beautiful Bill Act to ensure the immediate halt of support for wind and solar development.
-- **Reversal Mechanism (Tier 1):** Undo President Trump Orders Swift Implementation of Budget Bill to End Renewable Tax Credits: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+### [[2025-07-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-07) [Climate Deregulation: President Trump Orders Swift Implementation of Budget Bill to End Renewable Tax Credits](https://climate.law.columbia.edu/content/president-trump-orders-swift-implementation-budget-bill-end-renewable-tax-credits)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (4):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/president-trump-orders-swift-implementation-budget-bill-end-renewable-tax-credits)
+- **Summary:** White House - [President Trump](../Departments/White_House_EOP.md) issued an executive order directing the Departments of Treasury and the Interior to swiftly implement the One Big Beautiful Bill Act to ensure the immediate halt of support for wind and solar development.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../Departments/White_House_EOP.md) Orders Swift Implementation of Budget Bill to End Renewable Tax Credits: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [2025-06-11] Climate Deregulation: EPA Proposes to Repeal Greenhouse Gas Emissions Standards for Section 111 of the Clean Air Act
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (4):** Sabin Center Climate Backtracker
+### [[2025-06-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-11) [Climate Deregulation: EPA Proposes to Repeal Greenhouse Gas Emissions Standards for Section 111 of the Clean Air Act](https://climate.law.columbia.edu/content/epa-proposes-repeal-greenhouse-gas-emissions-standards-section-111-clean-air-act)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (4):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-proposes-repeal-greenhouse-gas-emissions-standards-section-111-clean-air-act)
 - **Summary:** EPA - EPA proposed to repeal the 2015 emissions standards for new fossil fuel-fired power plants issued during the Obama Administration, and the 2024 rule for new and existing fossil fuel-fired power plants issued during the Biden Administration.
-- **Reversal Mechanism (Tier 2):** Undo EPA Proposes to Repeal Greenhouse Gas Emissions Standards for Section 111 of the Clean Air Act: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Proposes to Repeal Greenhouse Gas Emissions Standards for Section 111 of the Clean Air Act: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-01-27] Climate Deregulation: EPA Announces Final Disapproval of California’s Heavy-Duty Vehicle Rule for Out-of-State and Out-of-Country Vehicles
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (3):** Sabin Center Climate Backtracker
+### [[2026-01-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-27) [Climate Deregulation: EPA Announces Final Disapproval of California’s Heavy-Duty Vehicle Rule for Out-of-State and Out-of-Country Vehicles](https://climate.law.columbia.edu/content/epa-announces-final-disapproval-californias-heavy-duty-vehicle-rule-out-state-and-out)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-announces-final-disapproval-californias-heavy-duty-vehicle-rule-out-state-and-out)
 - **Summary:** EPA - EPA announced final disapproval of California’s Heavy-Duty Inspection and Maintenance Regulation for out-of-state and out-of-country vehicles.
-- **Reversal Mechanism (Tier 2):** Undo EPA Announces Final Disapproval of California’s Heavy-Duty Vehicle Rule for Out-of-State and Out-of-Country Vehicles: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Announces Final Disapproval of California’s Heavy-Duty Vehicle Rule for Out-of-State and Out-of-Country Vehicles: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-01-15] Federal Challenge: Vineyard Wind 1 LLC v. United States Department of the Interior (D. Mass.)1:26-cv-10156
-- **Sub-Agency / Unit:** Environmental Protection Agency
-- **Named Leadership:** Donald Trump (President); Lee Zeldin (EPA Administrator)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2026-01-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-15) [Federal Challenge: Vineyard Wind 1 LLC v. United States Department of the Interior (D. Mass.)1:26-cv-10156](https://www.courtlistener.com/docket/72147673/vineyard-wind-1-llc-v-united-states-department-of-the-interior/)
+- **Sub-Agency:** Environmental Protection Agency | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72147673/vineyard-wind-1-llc-v-united-states-department-of-the-interior/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Halting Wind Energy Approvals' in D. Mass.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Vineyard Wind 1 LLC v. United States Department of the Interior (D. Mass.)1:26-cv-10156: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Vineyard Wind 1 LLC v. United States [Department of the Interior](../Departments/DOI.md) (D. Mass.)1:26-cv-10156: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-01-07] Federal Challenge: Asbestos Disease Awareness Organization v. National Park Service (D.D.C.) 1:26-cv-00029
-- **Sub-Agency / Unit:** Environmental Protection Agency
-- **Named Leadership:** Donald Trump (President); Lee Zeldin (EPA Administrator)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2026-01-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-07) [Federal Challenge: Asbestos Disease Awareness Organization v. National Park Service (D.D.C.) 1:26-cv-00029](https://www.courtlistener.com/docket/72112184/asbestos-disease-awareness-association-v-national-park-service/)
+- **Sub-Agency:** Environmental Protection Agency | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72112184/asbestos-disease-awareness-association-v-national-park-service/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Asbestos Disease Awareness Organization v. National Park Service (D.D.C.) 1:26-cv-00029: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Asbestos Disease Awareness Organization v. [National Park Service](../Departments/DOI.md) (D.D.C.) 1:26-cv-00029: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-09-16] Climate Deregulation: EPA Proposes to Remove Most Source Categories from Greenhouse Gas Reporting Program
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (3):** Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
+### [[2025-09-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-16) [Climate Deregulation: EPA Proposes to Remove Most Source Categories from Greenhouse Gas Reporting Program](https://climate.law.columbia.edu/content/epa-proposes-remove-most-source-categories-greenhouse-gas-reporting-program)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-proposes-remove-most-source-categories-greenhouse-gas-reporting-program), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** EPA - EPA proposed to amend the Greenhouse Gas Reporting Program to remove program obligations for most source categories, including the distribution segment of the petroleum and natural gas systems source category.
-- **Reversal Mechanism (Tier 2):** Undo EPA Proposes to Remove Most Source Categories from Greenhouse Gas Reporting Program: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Proposes to Remove Most Source Categories from Greenhouse Gas Reporting Program: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-07-29] Climate Deregulation: EPA Proposes to Rescind GHG Endangerment Finding
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (3):** Sabin Center Climate Backtracker
+### [[2025-07-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-29) [Climate Deregulation: EPA Proposes to Rescind GHG Endangerment Finding](https://climate.law.columbia.edu/content/epa-proposes-rescind-ghg-endangerment-finding)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-proposes-rescind-ghg-endangerment-finding)
 - **Summary:** EPA - EPA announced its intent to rescind its 2009 Endangerment Finding on greenhouse gases. Absent this finding, EPA would lack statutory authority under Section 202(a) of the Clean Air Act (CAA) to prescribe standards for greenhouse gas emissions.
-- **Reversal Mechanism (Tier 2):** Undo EPA Proposes to Rescind GHG Endangerment Finding: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Proposes to Rescind GHG Endangerment Finding: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-04-25] Corporate Leniency / Enforcement Halted: EBay (EPA, DOJ)
-- **Sub-Agency / Unit:** Office of Enforcement and Compliance Assurance
-- **Named Leadership:** Donald Trump (President); Lee Zeldin (EPA Administrator)
-- **Attributed Sources (3):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** EPA, DOJ enforcement against EBay (Technology) halted: Dismissed. Category: Civil case dismissed. Documented Trump ties: eBay hired Miller Strategies, a lobbying firm founded by Trump Inauguration finance chair Jeff Miller, to lobby federal agencies and Congress..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against EBay: Direct EPA, DOJ leadership to reopen the inquiry into EBay regarding 'Alleged eBay is liable for sales of products banned by EPA
+### [[2025-04-25]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-25) [Corporate Leniency / Enforcement Halted: EBay (EPA, DOJ)](https://arstechnica.com/tech-policy/2024/10/ebay-defeats-doj-lawsuit-fighting-sale-of-toxic-pesticides-deadly-chemicals/)
+- **Sub-Agency:** Office of Enforcement and Compliance Assurance | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (3):** [Public Citizen Corporate Enforcement Tracker](https://arstechnica.com/tech-policy/2024/10/ebay-defeats-doj-lawsuit-fighting-sale-of-toxic-pesticides-deadly-chemicals/)
+- **Summary:** EPA, [DOJ](../Departments/DOJ.md) enforcement against EBay (Technology) halted: Dismissed. Category: Civil case dismissed. Documented Trump ties: eBay hired Miller Strategies, a lobbying firm founded by Trump Inauguration finance chair Jeff Miller, to lobby federal agencies and Congress..
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against EBay: Direct EPA, [DOJ](../Departments/DOJ.md) leadership to reopen the inquiry into EBay regarding 'Alleged eBay is liable for sales of products banned by EPA
 
-### [2025-03-19] Federal Challenge: Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152
-- **Sub-Agency / Unit:** Environmental Protection Agency
-- **Named Leadership:** Donald Trump (President); Chris Wright (Energy Secretary); Lee Zeldin (EPA Administrator)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing (Executive Order 14151); Implementing the President’s “Department of Government Efficiency” Cost Efficiency Initiative (Executive Order 14222)' in D.S.C.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154)
+### [[2025-03-19]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-19) [Federal Challenge: Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152](https://www.courtlistener.com/docket/69762768/the-sustainability-institute-v-trump/)
+- **Sub-Agency:** Environmental Protection Agency | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Related Executive Order Docs:** [EO 14151 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14222 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014222%20IInitiative.md)
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Chris Wright (Energy Secretary)](../Departments/DOE.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69762768/the-sustainability-institute-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Unleashing American Energy (Executive Order No. 14154); Ending Radical and Wasteful Government DEI Programs and Preferencing ([Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md)); Implementing the President’s “[Department of Government Efficiency](./DOGE_OPM_GSA.md)” Cost Efficiency Initiative ([Executive Order 14222](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014222%20IInitiative.md))' in D.S.C.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Sustainability Institute v. Trump (D.S.C.)2:25-cv-02152: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Unleashing American Energy (Executive Order No. 14154)
 
-### [2026-10-14] Climate Deregulation: EPA Further Delays Deadline for Reporting 2025 Data Under the Greenhouse Gas Reporting Program
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2026-10-14]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-14) [Climate Deregulation: EPA Further Delays Deadline for Reporting 2025 Data Under the Greenhouse Gas Reporting Program](https://www.federalregister.gov/documents/2026/10/14/2026-20982/extending-the-reporting-deadline-under-the-greenhouse-gas-reporting-rule-for-reporting-year-2025-to)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://www.federalregister.gov/documents/2026/10/14/2026-20982/extending-the-reporting-deadline-under-the-greenhouse-gas-reporting-rule-for-reporting-year-2025-to)
 - **Summary:** EPA - EPA extended the deadline for submitting 2025 data under the Greenhouse Gas Reporting Program (GHGRP) from October 30, 2026 to March 10, 2027.
-- **Reversal Mechanism (Tier 2):** Undo EPA Further Delays Deadline for Reporting 2025 Data Under the Greenhouse Gas Reporting Program: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Further Delays Deadline for Reporting 2025 Data Under the Greenhouse Gas Reporting Program: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-10-13] Climate Deregulation: EPA Finalizes Rule Delaying Compliance and Removing Climate Change Considerations from Hazardous Substance Facility Response Planning
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2026-10-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-13) [Climate Deregulation: EPA Finalizes Rule Delaying Compliance and Removing Climate Change Considerations from Hazardous Substance Facility Response Planning](https://climate.law.columbia.edu/content/epa-finalizes-rule-delaying-compliance-and-removing-climate-change-considerations-hazardous)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-finalizes-rule-delaying-compliance-and-removing-climate-change-considerations-hazardous)
 - **Summary:** EPA - EPA delayed the initial compliance deadline for the Clean Water Act's Hazardous Substance Facility Response Plans by three years, to June 1, 2030, and removed explicit climate-change considerations from the regulations, including required hazard evaluations. The rule retains adverse-weather planning
-- **Reversal Mechanism (Tier 2):** Undo EPA Finalizes Rule Delaying Compliance and Removing Climate Change Considerations from Hazardous Substance Facility Resp: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Finalizes Rule Delaying Compliance and Removing Climate Change Considerations from Hazardous Substance Facility Resp: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-09-14] Climate Deregulation: EPA Repeals Most 2024 Carbon Pollution Standards for Fossil Fuel Power Plants
-- **Sub-Agency / Unit:** EPA Headquarters
-- **Named Leadership:** Lee Zeldin (EPA Administrator)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2026-09-14]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-14) [Climate Deregulation: EPA Repeals Most 2024 Carbon Pollution Standards for Fossil Fuel Power Plants](https://climate.law.columbia.edu/content/epa-repeals-most-2024-carbon-pollution-standards-fossil-fuel-power-plants)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-repeals-most-2024-carbon-pollution-standards-fossil-fuel-power-plants)
 - **Summary:** EPA - EPA repealed provisions of the 2024 Carbon Pollution Standards for: existing fossil fuel-fired steam-generating units; coal-fired steam generating units undertaking a large modification; and new base load stationary combustion turbines.
-- **Reversal Mechanism (Tier 2):** Undo EPA Repeals Most 2024 Carbon Pollution Standards for Fossil Fuel Power Plants: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Repeals Most 2024 Carbon Pollution Standards for Fossil Fuel Power Plants: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+
+### [[2026-08-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-18) [Federal Challenge: Fa'asao Amerika Samoa v. National Marine Fisheries Service (D. Haw.) 1:26-cv-00438](https://www.courtlistener.com/docket/74662745/faasao-amerika-samoa-v-national-marine-fisheries-service/)
+- **Sub-Agency:** Environmental Protection Agency | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Howard Lutnick (Commerce Secretary)](../Departments/Commerce.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74662745/faasao-amerika-samoa-v-national-marine-fisheries-service/)
+- **Summary:** Litigation challenging 'Noncompliance with Endangered Species Act' in D. Haw.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Fa'asao Amerika Samoa v. National Marine Fisheries Service (D. Haw.) 1:26-cv-00438: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Noncompliance with Endangered Species Act', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-06-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-16) [Corporate Leniency / Enforcement Halted: xAI (SpaceX) (EPA)](https://www.commercialappeal.com/story/money/business/development/2024/10/10/xai-environmental-concerns-in-memphis/75610432007/)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](./DOGE_OPM_GSA.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.commercialappeal.com/story/money/business/development/2024/10/10/xai-environmental-concerns-in-memphis/75610432007/)
+- **Summary:** EPA enforcement against xAI (SpaceX) (Technology) halted: Investigation presumably closed. Category: Civil investigation closed. Documented Trump ties: Trump's EPA administrator Lee Zeldin reportedly met with xAI as EPA officials consider granting a permit to the data center.
+
+CEO is [Elon Musk](./DOGE_OPM_GSA.md), who spent more than \$290 million in 2024 to help elect T.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against xAI (SpaceX): Direct EPA leadership to reopen the inquiry into xAI (SpaceX) regarding '"EPA is aware of concerns that have been raised about air quality and regulatory applicability regarding the xAI facility in Memphis. EPA Region 4 is ' and restore rigorous supervisory oversight.
+
+### [[2026-06-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-01) [Climate Deregulation: EPA Restores Emergency Related Affirmative Defense for Exceeding Emissions Limits](https://climate.law.columbia.edu/content/epa-restores-emergency-related-affirmative-defense-exceeding-emissions-limits)
+- **Sub-Agency:** EPA Headquarters | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-restores-emergency-related-affirmative-defense-exceeding-emissions-limits)
+- **Summary:** EPA - EPA rescinded its 2023 rule which had removed emergency-related affirmative defense provisions for manufacturers, energy producers, and other facilities that exceed emissions limits due to events such as equipment malfunctions or natural disasters.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo EPA Restores Emergency Related Affirmative Defense for Exceeding Emissions Limits: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+
+### [[2026-04-24]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-24) [Federal Challenge: State of California v. Zeldin (N.D. Cal.)4:26-cv-03500](https://www.courtlistener.com/docket/73241489/state-of-california-v-zeldin-in-his-official-capacity-as-epa/)
+- **Sub-Agency:** Environmental Protection Agency | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73241489/state-of-california-v-zeldin-in-his-official-capacity-as-epa/)
+- **Summary:** Litigation challenging 'Clean Air Act Enforcement' in N.D. Cal.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. Zeldin (N.D. Cal.)4:26-cv-03500: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Clean Air Act Enforcement', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
 | Environmental Protection Agency | Mass Layoff / RIF & Deferred Resignation (DRP) | 4,600 | — | Agency Record |
-| FDIC | Agency Announcement | — | — | FDIC Withdraws from Network of Central Banks and Supervis... |
+| [FDIC](./Financial_and_Market_Regulators.md) | Agency Announcement | — | — | FDIC Withdraws from Network of Central Banks and Supervis... |
 | EPA | Agency Announcement | — | — | EPA Announces "Powering the Great American Comeback" Init... |
 | EPA | Congressional Action | — | — | House Republican Introduces Joint Resolution to Disapprov... |
 | EPA | Congressional Action | — | — | House Republican Introduces Joint Resolution to Disapprov... |
@@ -213,66 +250,75 @@ The entries below represent the most widely corroborated actions recorded for th
 | EPA | Agency Announcement | — | — | EPA Invites Regulated Industries to Apply for Exemption f... |
 | EPA | Congressional Action | — | — | House Republican Introduces Joint Resolution to Disapprov... |
 | EPA | Congressional Action | — | — | House Republican Introduces Joint Resolution to Disapprov... |
+| EPA | Memorandum | — | — | EPA Expands Construction General Permit to All Lands of E... |
+| EPA | Agency Plan | — | — | EPA Releases Strategy to Provide Pesticide Users with Fle... |
+| EPA | Agency Announcement | — | — | EPA Issues Emergency Fuel Waiver for Ongoing Nationwide E... |
 
-### DOGE Contract & Lease Terminations (17 Recorded)
+### DOGE Contract & Lease Terminations (17 Recorded — see [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md))
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-02-06 | ENVIRONMENTAL INCENTIVES, INC. | contract_cancellation | \$79,792,188 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$399,091 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$328,561 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$281,786 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$184,915 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$165,768 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$115,180 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$98,665 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$59,475 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$50,274 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$43,560 |
-| 2025-02-06 | POLITICO, LLC | contract_cancellation | \$40,499 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | ENVIRONMENTAL INCENTIVES, INC. | contract_cancellation | \$79,792,188 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$399,091 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$328,561 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$281,786 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$184,915 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$165,768 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$115,180 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$98,665 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$59,475 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$50,274 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$43,560 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$40,499 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$29,239 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$29,040 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | POLITICO, LLC | contract_cancellation | \$25,800 |
 
 ---
 
 ## 6. Federal Litigation Dockets (52 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-11-17 | Oasis Earth v. National Marine Fisheries Service (N.D. Cal.)3:26-cv-13925 | N.D. Cal. | Decision Pending |
-| 2026-09-29 | American Federation of Government Employees Local 3428 v. Zeldin (D. Mass.) | D. Mass. | Decision Pending |
-| 2026-08-18 | Fa'asao Amerika Samoa v. National Marine Fisheries Service (D. Haw.) 1:26-c | D. Haw. | Government Action Blocked |
-| 2026-07-27 | Alabama Rivers Alliance v. United States Army Corps of Engineers (D.D.C.) 1 | D.D.C. | Decision Pending |
-| 2026-07-08 | City of Salem v. United States of America (D. Or.)6:26-cv-01381 | D. Or. | Temporary Block of Government Action Denied; Appeal Pending |
-| 2026-06-30 | Balani v. U.S. Environmental Protection Agency (D.D.C.)1:26-cv-02316 | D.D.C. | Decision Pending |
-| 2026-06-30 | Harris v. U.S. Environmental Protection Agency (N.D. Ill.)1:26-cv-07640 | N.D. Ill. | Decision Pending |
-| 2026-06-22 | Betanzo v. United States Environmental Protection Agency (E.D. Mich.)2:26-c | E.D. Mich. | Decision Pending |
-| 2026-06-22 | California v. U.S. Environmental Protection Agency (D.D.C.)1:26-cv-02185 | D.D.C. | Government Action Temporarily Blocked; Appeal Pending |
-| 2026-06-08 | Grand Traverse Band of Ottawa and Chippewa Indians v. National Indian Gamin | D.C.C. | Decision Pending |
-| 2026-05-04 | Conservation Law Foundation v. Trump (D.D.C.)1:26-cv-01528 | D.D.C. | Decision Pending |
-| 2026-04-24 | State of California v. Zeldin (N.D. Cal.)4:26-cv-03500 | N.D. Cal. | Government Action Blocked; Appeal Pending |
-| 2026-04-21 | In Re Environmental Working Group (D.C. Cir.)26-1094 | D.C. Cir. | Decision Pending |
-| 2026-04-20 | Healthy Gulf v. U.S. Department of the Interior (11th Cir.)26-11284 | 11th Cir. | Decision Pending |
-| 2026-04-13 | Alliance of Nurses for Healthy Environments v. Zeldin (N.D. Cal.)4:26-cv-03 | N.D. Cal. | Government Action Blocked; Appeal Pending |
-| 2026-04-06 | Greater Hells Canyon Council v. United States Forest Service (D. Or.)2:26-c | D. Or. | Decision Pending |
-| 2026-03-31 | State of Illinois v. EPA (D.C. Cir.)26-1072 | D.C. Cir. | Decision Pending |
-| 2026-03-30 | Air Alliance Houston v. EPA (D.C. Cir.)26-1070 | D.C. Cir. | Decision Pending |
-| 2026-03-19 | Massachusetts v. EPA (D.C. Cir.)26-1061 | D.C. Cir. | Decision Pending |
-| 2026-03-17 | Environmental Defense Fund v. Wright (D.D.C.)1:26-cv-00928 | D.D.C. | Decision Pending |
+| [2026-11-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-11.md#d-2026-11-17) | [Oasis Earth v. National Marine Fisheries Service (N.D. Cal.)3:26-cv-13925](https://www.courtlistener.com/docket/75128901/oasis-earth-v-national-marine-fisheries-service/) | N.D. Cal. | Decision Pending |
+| [2026-09-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-29) | [American Federation of Government Employees Local 3428 v. Zeldin (D. Mass.)](https://www.courtlistener.com/docket/74865697/american-federation-of-government-employees-local-3428-v-zeldin/) | D. Mass. | Decision Pending |
+| [2026-08-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-18) | [Fa'asao Amerika Samoa v. National Marine Fisheries Service (D. Haw.) 1:26-c](https://www.courtlistener.com/docket/74662745/faasao-amerika-samoa-v-national-marine-fisheries-service/) | D. Haw. | Government Action Blocked |
+| [2026-07-27](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-27) | [Alabama Rivers Alliance v. United States Army Corps of Engineers (D.D.C.) 1](https://www.courtlistener.com/docket/73673426/alabama-rivers-alliance-v-united-states-army-corps-of-engineers/) | D.D.C. | Decision Pending |
+| [2026-07-08](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-08) | [City of Salem v. United States of America (D. Or.)6:26-cv-01381](https://www.courtlistener.com/docket/73588855/city-of-salem-v-united-states-of-america/) | D. Or. | Temporary Block of Government Action Denied; Appeal Pending |
+| [2026-06-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-30) | [Balani v. U.S. Environmental Protection Agency (D.D.C.)1:26-cv-02316](https://www.courtlistener.com/docket/73554341/balani-v-us-environmental-protection-agency/) | D.D.C. | Decision Pending |
+| [2026-06-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-30) | [Harris v. U.S. Environmental Protection Agency (N.D. Ill.)1:26-cv-07640](https://www.courtlistener.com/docket/73554105/harris-v-us-environmental-protection-agency/) | N.D. Ill. | Decision Pending |
+| [2026-06-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-22) | [Betanzo v. United States Environmental Protection Agency (E.D. Mich.)2:26-c](https://www.courtlistener.com/docket/73512020/betanzo-v-united-states-environmental-protection-agency/) | E.D. Mich. | Decision Pending |
+| [2026-06-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-22) | [California v. U.S. Environmental Protection Agency (D.D.C.)1:26-cv-02185](https://www.courtlistener.com/docket/73511973/california-v-united-states-environmental-protection-agency/) | D.D.C. | Government Action Temporarily Blocked; Appeal Pending |
+| [2026-06-08](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-08) | [Grand Traverse Band of Ottawa and Chippewa Indians v. National Indian Gamin](https://www.courtlistener.com/docket/73458112/grand-traverse-band-of-ottawa-and-chippewa-indians-v-national-indian/) | D.C.C. | Decision Pending |
+| [2026-05-04](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-04) | [Conservation Law Foundation v. Trump (D.D.C.)1:26-cv-01528](https://www.courtlistener.com/docket/73292266/conservation-law-foundation-v-trump/) | D.D.C. | Decision Pending |
+| [2026-04-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-24) | [State of California v. Zeldin (N.D. Cal.)4:26-cv-03500](https://www.courtlistener.com/docket/73241489/state-of-california-v-zeldin-in-his-official-capacity-as-epa/) | N.D. Cal. | Government Action Blocked; Appeal Pending |
+| [2026-04-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-21) | [In Re Environmental Working Group (D.C. Cir.)26-1094](https://www.courtlistener.com/docket/73238668/in-re-environmental-working-group/) | D.C. Cir. | Decision Pending |
+| [2026-04-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-20) | [Healthy Gulf v. U.S. Department of the Interior (11th Cir.)26-11284](https://www.courtlistener.com/docket/73214680/healthy-gulf-v-us-department-of-the-interior/) | 11th Cir. | Decision Pending |
+| [2026-04-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-13) | [Alliance of Nurses for Healthy Environments v. Zeldin (N.D. Cal.)4:26-cv-03](https://www.courtlistener.com/docket/73182483/alliance-of-nurses-for-healthy-environments-v-zeldin/) | N.D. Cal. | Government Action Blocked; Appeal Pending |
+| [2026-04-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-06) | [Greater Hells Canyon Council v. United States Forest Service (D. Or.)2:26-c](https://www.courtlistener.com/docket/73151195/greater-hells-canyon-council-v-united-states-forest-service/) | D. Or. | Decision Pending |
+| [2026-03-31](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-31) | [State of Illinois v. EPA (D.C. Cir.)26-1072](https://www.courtlistener.com/docket/73127793/state-of-illinois-v-epa/) | D.C. Cir. | Decision Pending |
+| [2026-03-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-30) | [Air Alliance Houston v. EPA (D.C. Cir.)26-1070](https://www.courtlistener.com/docket/73127792/air-alliance-houston-v-epa/) | D.C. Cir. | Decision Pending |
+| [2026-03-19](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-19) | [Massachusetts v. EPA (D.C. Cir.)26-1061](https://www.courtlistener.com/docket/72520673/commonwealth-of-massachusetts-v-epa/) | D.C. Cir. | Decision Pending |
+| [2026-03-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-17) | [Environmental Defense Fund v. Wright (D.D.C.)1:26-cv-00928](https://www.courtlistener.com/docket/72502935/environmental-defense-fund-v-wright/) | D.D.C. | Decision Pending |
+| [2026-02-19](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-19) | [Lemmon v. Trump (D.D.C.)1:26-cv-00544](https://www.courtlistener.com/docket/72301112/lemmon-v-trump/) | D.D.C. | Government Action Temporarily Blocked |
+| [2026-02-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-18) | [American Public Health Association v. EPA (D.C. Cir.)26-1037](https://www.courtlistener.com/docket/72292285/american-public-health-association-v-epa/) | D.C. Cir. | Decision Pending |
+| [2026-01-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-28) | [CleanAIRE NC v. Trump (D.D.C.)1:26-cv-00233](https://www.courtlistener.com/docket/72197186/cleanaire-nc-v-trump/) | D.D.C. | Decision Pending |
+| [2026-01-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-23) | [State of California v. Pipeline and Hazardous Materials Safety Administrati](https://www.courtlistener.com/docket/72241676/state-of-california-v-pipeline-and-hazardous-materials-safety/) | 9th Cir. | Decision Pending |
+| [2026-01-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-15) | [Vineyard Wind 1 LLC v. United States Department of the Interior (D. Mass.)1](https://www.courtlistener.com/docket/72147673/vineyard-wind-1-llc-v-united-states-department-of-the-interior/) | D. Mass. | Government Action Temporarily Blocked |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 7 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 175 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 52 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 10 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **7** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **175** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **52** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **10** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **1** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

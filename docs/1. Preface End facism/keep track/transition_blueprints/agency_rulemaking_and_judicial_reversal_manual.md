@@ -1,5 +1,10 @@
 # Presidential Transition Blueprint: Agency Rulemaking & Judicial Reversal Manual
 
+<!-- CROSSLINK_BANNER_START -->
+> **Linked Department & Agency Dossiers:** [DHS](../../../Departments/DHS.md) · [HHS](../../../Departments/HHS.md) · [DOJ](../../../Departments/DOJ.md) · [DoD](../../../Departments/DoD.md) · [EPA](../../../Agencies/EPA.md) · [Interior](../../../Departments/DOI.md) · [Treasury](../../../Departments/Treasury.md) · [Education](../../../Departments/ED.md) · [DOL](../../../Departments/DOL.md) · [USDA](../../../Departments/USDA.md) · [CFPB](../../../Agencies/Financial_and_Market_Regulators.md) · [DOGE](../../../Agencies/DOGE_OPM_GSA.md)  
+> **Full Catalogs:** [Master Cabinet & Officials Roster](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [13 Policy Domain Dossiers](../domain_dossiers/executive_action_general_governance.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
+<!-- CROSSLINK_BANNER_END -->
+
 **Operational Document:** Administrative Procedure Act (APA) Rulemaking Timelines, Solicitor General Litigation Strategy, and Corporate Restitution Protocols  
 **Classification:** Ready-to-Execute Transition Playbook  
 **Target Window:** Days 1 through 180 of the Transition Administration  

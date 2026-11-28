@@ -1,128 +1,230 @@
+---
+title: "Policy Domain Dossier: Education & Civil Rights in Schools"
+---
+
 # Policy Domain Dossier: Education & Civil Rights in Schools
 
-**Total Documented Canonical Events:** 209  
-**Scope:** November 5, 2024 to Present  
-**Database Reference:** `damage_ledger.db` / `consolidated_damage_catalog.db`  
+**Total Documented Canonical Events:** [209 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools)  
+**Platform Policy Reform Counterpart:** [Department of Education Protection & Reform](../../../Departments/ED.md)  
+**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
-## 1. Domain Executive Summary
+## 1. Participating Departments & Independent Agencies
 
-This dossier provides a comprehensive operational audit of all executive actions, administrative rulemakings, legal challenges, and enforcement rollbacks within the **Education & Civil Rights in Schools** policy domain.
+| Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
+| :--- | :---: | :--- |
+| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **77** | [Filter 77 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Education (ED)**](../../../Departments/ED.md) | **55** | [Filter 55 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **23** | [Filter 23 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **15** | [Filter 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of State (DOS)**](../../../Departments/DOS.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Agriculture (USDA)**](../../../Departments/USDA.md) | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Health and Human Services (HHS)**](../../../Departments/HHS.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Defense (DoD)**](../../../Departments/DoD.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of the Treasury**](../../../Departments/Treasury.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of the Interior (DOI)**](../../../Departments/DOI.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
 
-## 2. Key High-Impact Actions & Constitutional/Lethal Harm
+---
 
-### [2025-04-15] Federal Challenge: E.K. v. Department of Defense Education Activity (E.D. Va.)1:25-cv-00637
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
-- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)' in E.D. Va.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in E.K. v. Department of Defense Education Activity (E.D. Va.)1:25-cv-00637: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+## 2. Key High-Impact Actions (Inline Cross-Referenced)
 
-### [2026-07-10] Federal Challenge: State of Washington v. United States Department of Education (W.D. Wash.)2:26-cv-02409
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 3
+### [[2025-04-15]](../chronological_timeline/2025-04.md#d-2025-04-15) [Federal Challenge: E.K. v. Department of Defense Education Activity (E.D. Va.)1:25-cv-00637](https://www.courtlistener.com/docket/69899129/ek-v-department-of-defense-education-activity/)
+- **Responsible Department:** [DoD](../../../Departments/DoD.md) (*Department of Defense / Combatant Commands*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14168 Dossier](../../Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../../Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../../Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
+- **Attributed Sources (6):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69899129/ek-v-department-of-defense-education-activity/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../../Executive%20Orders/EO%2014173%20Epportunity.md))' in E.D. Va.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in E.K. v. [Department of Defense](../../../Departments/DoD.md) Education Activity (E.D. Va.)1:25-cv-00637: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../../Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-07-10]](../chronological_timeline/2026-07.md#d-2026-07-10) [Federal Challenge: State of Washington v. United States Department of Education (W.D. Wash.)2:26-cv-02409](https://www.courtlistener.com/docket/73599929/state-of-washington-v-united-states-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (5):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/73599929/state-of-washington-v-united-states-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in State of Washington v. United States Department of Education (W.D. Wash.)2:26-cv-02409: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington v. United States [Department of Education](../../../Departments/ED.md) (W.D. Wash.)2:26-cv-02409: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-04] Federal Challenge: PFLAG, Inc. v. Trump (D. Md.)8:25-cv-00337
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 (Executive Order 14168; Executive Order 14187)' in D. Md.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in PFLAG, Inc. v. Trump (D. Md.)8:25-cv-00337: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 (Executive Order 14168; Executive Order 14187)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-03-06] Federal Challenge: State of California v. U.S. Department of Education (D. Mass.)1:25-cv-10548
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)' in D. Mass.. Status: Government Action Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in State of California v. U.S. Department of Education (D. Mass.)1:25-cv-10548: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-03-18] Federal Challenge: American Federation of Teachers v. Department of Education (D.D.C.)1:25-cv-00802
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in American Federation of Teachers v. Department of Education (D.D.C.)1:25-cv-00802: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-03-25] Federal Challenge: American Association of University Professors v. Rubio (D. Mass.)1:25-cv-10685
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Habeas Corpus and Removal of Protestors (Protecting the United States from Foreign Terrorists and Other National Security and Public Safety Threats Executive Order 14161) (Additional Measures to Combat Anti-Semitism (Executive Order 14188))' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in American Association of University Professors v. Rubio (D. Mass.)1:25-cv-10685: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Habeas Corpus and Removal of Protestors (Protecting the United States from Foreign Terrorists and Other National Security and Public Safety Threats Executive Order 14161) (Additional Measures to Combat Anti-Semitism (Executive Order 14188))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-04-21] Federal Challenge: President and Fellows of Harvard College v. US Department of Health and Human Services (D. Mass.)1:25-cv-11048
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Actions Toward Universities (Executive Order 14188, Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in President and Fellows of Harvard College v. US Department of Health and Human Services (D. Mass.)1:2: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Actions Toward Universities (Executive Order 14188, Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-05-23] Federal Challenge: President and Fellows of Harvard College v. Department of Homeland Security (D. Mass.)1:25-cv-11472
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Actions Toward Universities (Executive Order 14188, Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)' in D. Mass.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in President and Fellows of Harvard College v. Department of Homeland Security (D. Mass.)1:25-cv-11472: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Actions Toward Universities (Executive Order 14188, Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-06-30] Federal Challenge: State of Washington v. United States Department of Education (W.D. Wash.)2:25-cv-01228
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Denial of Federal Grants' in W.D. Wash.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in State of Washington v. United States Department of Education (W.D. Wash.)2:25-cv-01228: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2025-10-15] Federal Challenge: The Board of Education of The City School District of The City of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-08547
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
+### [[2025-10-15]](../chronological_timeline/2025-10.md#d-2025-10-15) [Federal Challenge: The Board of Education of The City School District of The City of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-08547](https://www.courtlistener.com/docket/71659617/the-board-of-education-of-the-city-school-district-of-the-city-of-new-york/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71659617/the-board-of-education-of-the-city-school-district-of-the-city-of-new-york/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in S.D.N.Y.. Status: Government Action Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in The Board of Education of The City School District of The City of New York v. United States Departme: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in The Board of Education of The City School District of The City of New York v. United States Departme: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-11-03] Federal Challenge: Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Regulating the Public Service Loan Forgiveness (PSLF) Program' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-04-21]](../chronological_timeline/2025-04.md#d-2025-04-21) [Federal Challenge: President and Fellows of Harvard College v. US Department of Health and Human Services (D. Mass.)1:25-cv-11048](https://www.courtlistener.com/docket/69921962/president-and-fellows-of-harvard-college-v-us-department-of-health-and/)
+- **Responsible Department:** [HUD](../../../Departments/HUD.md) (*Department of Housing and Urban Development*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14188 Dossier](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Turner (HUD Secretary)](../../../Departments/HUD.md)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69921962/president-and-fellows-of-harvard-college-v-us-department-of-health-and/)
+- **Summary:** Litigation challenging 'Actions Toward Universities ([Executive Order 14188](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md), Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in President and Fellows of Harvard College v. US [Department of Health and Human Services](../../../Departments/HHS.md) (D. Mass.)1:2: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Actions Toward Universities ([Executive Order 14188](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md), Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-11-04] Federal Challenge: Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:25-cv-03860
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Regulating the Public Service Loan Forgiveness (PSLF) Program' in D.D.C.. Status: Government Action Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:25-cv-03860: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2026-03-11] Federal Challenge: Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
-- **Summary:** Litigation challenging 'Data Collection Requirements for Education Institutions' in D. Mass.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Data Collection Requirements for Education Institutions', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
-### [2026-07-31] Federal Challenge: Board of Education of the City School District of The City of New York v. United States Department of Education (S.D.N.Y.)1:26-cv-06584
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 4/5 | **Corroborating Trackers:** 1
+### [[2026-07-31]](../chronological_timeline/2026-07.md#d-2026-07-31) [Federal Challenge: Board of Education of the City School District of The City of New York v. United States Department of Education (S.D.N.Y.)1:26-cv-06584](https://www.courtlistener.com/docket/73707530/board-of-education-of-the-city-school-district-of-the-city-of-new-york-v/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73707530/board-of-education-of-the-city-school-district-of-the-city-of-new-york-v/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in S.D.N.Y.. Status: Government Action Temporarily Blocked.
-- **Reversal Action Strategy:**
-  * **Tier 3:** Settle / Withdraw Appeals in Board of Education of the City School District of The City of New York v. United States Department o: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Board of Education of the City School District of The City of New York v. United States Department o: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-10] TAT #238: The Trump administration considers placing Columbia University under a consent decree for "not behaving" (quote from Tru...
-- **Subcategory:** Education Dismantling & Academic Freedom
-- **Severity Level:** 3/5 | **Corroborating Trackers:** 3
+### [[2026-03-11]](../chronological_timeline/2026-03.md#d-2026-03-11) [Federal Challenge: Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229](https://www.courtlistener.com/docket/72415687/massachusetts-v-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72415687/massachusetts-v-department-of-education/)
+- **Summary:** Litigation challenging 'Data Collection Requirements for Education Institutions' in D. Mass.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Massachusetts v. [Department of Education](../../../Departments/ED.md) (D. Mass.)1:26-cv-11229: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Data Collection Requirements for Education Institutions', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-11-04]](../chronological_timeline/2025-11.md#d-2025-11-04) [Federal Challenge: Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:25-cv-03860](https://www.courtlistener.com/docket/71872572/robert-f-kennedy-center-for-justice-and-human-rights-v-mcmahon/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Department of Education / FSA / OCR*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71872572/robert-f-kennedy-center-for-justice-and-human-rights-v-mcmahon/)
+- **Summary:** Litigation challenging 'Regulating the Public Service Loan Forgiveness (PSLF) Program' in D.D.C.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:25-cv-03860: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-11-03]](../chronological_timeline/2025-11.md#d-2025-11-03) [Federal Challenge: Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244](https://www.courtlistener.com/docket/71865482/commonwealth-of-massachusetts-v-us-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Department of Education / FSA / OCR*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71865482/commonwealth-of-massachusetts-v-us-department-of-education/)
+- **Summary:** Litigation challenging 'Regulating the Public Service Loan Forgiveness (PSLF) Program' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Massachusetts v. [Department of Education](../../../Departments/ED.md) (D. Mass.)1:25-cv-13244: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-06-30]](../chronological_timeline/2025-06.md#d-2025-06-30) [Federal Challenge: State of Washington v. United States Department of Education (W.D. Wash.)2:25-cv-01228](https://www.courtlistener.com/docket/70679500/state-of-washington-v-united-states-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Department of Education / FSA / OCR*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70679500/state-of-washington-v-united-states-department-of-education/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in W.D. Wash.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington v. United States [Department of Education](../../../Departments/ED.md) (W.D. Wash.)2:25-cv-01228: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-05-23]](../chronological_timeline/2025-05.md#d-2025-05-23) [Federal Challenge: President and Fellows of Harvard College v. Department of Homeland Security (D. Mass.)1:25-cv-11472](https://democracyforward.org/news/press-releases/dhs-civil-rights-offices/)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Citizenship and Immigration Services (USCIS)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14188 Dossier](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
+- **Attributed Sources (2):** [Democracy Forward Case Dockets](https://democracyforward.org/news/press-releases/dhs-civil-rights-offices/)
+- **Summary:** Litigation challenging 'Actions Toward Universities ([Executive Order 14188](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md), Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)' in D. Mass.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in President and Fellows of Harvard College v. [Department of Homeland Security](../../../Departments/DHS.md) (D. Mass.)1:25-cv-11472: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Actions Toward Universities ([Executive Order 14188](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md), Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-25]](../chronological_timeline/2025-03.md#d-2025-03-25) [Federal Challenge: American Association of University Professors v. Rubio (D. Mass.)1:25-cv-10685](https://americanoversight.org/litigation/american-oversight-v-hegseth-gabbard-ratcliffe-bessent-rubio-and-nara-regarding-military-actions-planned-on-signal-messaging-app/)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Immigration and Customs Enforcement (ICE)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14161 Dossier](../../Executive%20Orders/EO%2014161%20Pty%20Threats.md) · [EO 14188 Dossier](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](../../../Departments/DOS.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
+- **Attributed Sources (2):** [American Oversight Ethics Investigations](https://americanoversight.org/litigation/american-oversight-v-hegseth-gabbard-ratcliffe-bessent-rubio-and-nara-regarding-military-actions-planned-on-signal-messaging-app/)
+- **Summary:** Litigation challenging 'Habeas Corpus and Removal of Protestors (Protecting the United States from Foreign Terrorists and Other National Security and Public Safety Threats [Executive Order 14161](../../Executive%20Orders/EO%2014161%20Pty%20Threats.md)) (Additional Measures to Combat Anti-Semitism ([Executive Order 14188](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md)))' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Association of University Professors v. Rubio (D. Mass.)1:25-cv-10685: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Habeas Corpus and Removal of Protestors (Protecting the United States from Foreign Terrorists and Other National Security and Public Safety Threats [Executive Order 14161](../../Executive%20Orders/EO%2014161%20Pty%20Threats.md)) (Additional Measures to Combat Anti-Semitism ([Executive Order 14188](../../Executive%20Orders/EO%2014188%20Ai-Semitism.md)))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-18]](../chronological_timeline/2025-03.md#d-2025-03-18) [Federal Challenge: American Federation of Teachers v. Department of Education (D.D.C.)1:25-cv-00802](https://www.courtlistener.com/docket/69753739/american-federation-of-teachers-v-us-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Federal Student Aid (FSA)*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69753739/american-federation-of-teachers-v-us-department-of-education/)
+- **Summary:** Litigation challenging 'Dismantling/Restructuring of the [Department of Education](../../../Departments/ED.md) (Executive Order of March 20, 2025)' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Teachers v. [Department of Education](../../../Departments/ED.md) (D.D.C.)1:25-cv-00802: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-06]](../chronological_timeline/2025-03.md#d-2025-03-06) [Federal Challenge: State of California v. U.S. Department of Education (D. Mass.)1:25-cv-10548](https://www.courtlistener.com/docket/69711499/state-of-california-v-us-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14168 Dossier](../../Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../../Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../../Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69711499/state-of-california-v-us-department-of-education/)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../../Executive%20Orders/EO%2014173%20Epportunity.md))' in D. Mass.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. U.S. [Department of Education](../../../Departments/ED.md) (D. Mass.)1:25-cv-10548: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../../Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../../Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-02-04]](../chronological_timeline/2025-02.md#d-2025-02-04) [Federal Challenge: PFLAG, Inc. v. Trump (D. Md.)8:25-cv-00337](https://www.courtlistener.com/docket/69614668/pflag-inc-v-donald-j-trump/)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Civil Rights Division*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14168 Dossier](../../Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14187 Dossier](../../Executive%20Orders/EO%2014187%20PMutilation.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69614668/pflag-inc-v-donald-j-trump/)
+- **Summary:** Litigation challenging 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md); [Executive Order 14187](../../Executive%20Orders/EO%2014187%20PMutilation.md))' in D. Md.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in PFLAG, Inc. v. Trump (D. Md.)8:25-cv-00337: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 ([Executive Order 14168](../../Executive%20Orders/EO%2014168%20DGovernment.md)
+
+### [[2026-06-08]](../chronological_timeline/2026-06.md#d-2026-06-08) [Democracy Forward [LEGAL]: Protecting Access to Affordable Higher Education in Nebraska](https://democracyforward.org/work/legal/protecting-access-to-affordable-higher-education-in-nebraska/)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Civil Rights Division*) | **Severity:** 3/5
+- **Named Leadership:** [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
+- **Attributed Sources (14):** [Democracy Forward Case Dockets](https://democracyforward.org/work/legal/protecting-access-to-affordable-higher-education-in-nebraska/)
+- **Summary:** Protecting Access to Affordable Higher Education in Nebraska
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [LEGAL]: Protecting Access to Affordable Higher Education in N: Issue immediate revocation directive targeting Democracy Forward [LEGAL]: Protecting Access to Affordable Higher Education in Nebraska. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-01-20]](../chronological_timeline/2025-01.md#d-2025-01-20) [[COMPLETED] Dept. of Education: Rescind Biden-era guidance that added a "non-binary" option in civil rights data collected from schools.](https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 3/5
+- **Named Leadership:** [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (14):** [Project 2025 Observer](https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/)
+- **Summary:** [Project 2025](../trump-damage-db-master-report.md) Mandate Implementation (COMPLETED). Agency: Dept. of Education. Page: 332. Notes: Achieved by issuing an executive order declaring it is federal policy that there are only two genders: male and female..
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: [COMPLETED] Dept. of Education: Rescind Biden-era guidance that added a "non-bin: Issue immediate revocation directive targeting [COMPLETED] Dept. of Education: Rescind Biden-era guidance that added a "non-binary" option in civil rights data collected from schools.. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-12-23]](../chronological_timeline/2025-12.md#d-2025-12-23) [Democracy Forward [LEGAL]: Educators, School Districts, and Workers Sue to Stop Trump’s Plan to Dismantle the Department of Education](https://democracyforward.org/work/legal/educators-school-districts-and-workers-sue-to-stop-trumps-plan-to-dismantle-the-department-of-education/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (11):** [Democracy Forward Case Dockets](https://democracyforward.org/work/legal/educators-school-districts-and-workers-sue-to-stop-trumps-plan-to-dismantle-the-department-of-education/)
+- **Summary:** Educators, School Districts, and Workers Sue to Stop Trump’s Plan to Dismantle the [Department of Education](../../../Departments/ED.md)
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [LEGAL]: Educators, School Districts, and Workers Sue to Stop : Issue immediate revocation directive targeting Democracy Forward [LEGAL]: Educators, School Districts, and Workers Sue to Stop Trump’s Plan to Dismantle the [Department of Education](../../../Departments/ED.md). Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2026-02-02]](../chronological_timeline/2026-02.md#d-2026-02-02) [Democracy Forward [LEGAL]: Challenging State Bans on Transgender Student Athletes](https://democracyforward.org/news/press-releases/democracy-forward-highlights-setbacks-in-trump-vance-administrations-attempts-to-erase-black-history-equity-initiatives/)
+- **Responsible Department:** [Education](../../../Departments/ED.md) (*Office for Civil Rights (OCR)*) | **Severity:** 3/5
+- **Named Leadership:** [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
+- **Attributed Sources (8):** [Democracy Forward Case Dockets](https://democracyforward.org/news/press-releases/democracy-forward-highlights-setbacks-in-trump-vance-administrations-attempts-to-erase-black-history-equity-initiatives/)
+- **Summary:** Challenging State Bans on Transgender Student Athletes
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [LEGAL]: Challenging State Bans on Transgender Student Athlete: Issue immediate revocation directive targeting Democracy Forward [LEGAL]: Challenging State Bans on Transgender Student Athletes. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2026-07-23]](../chronological_timeline/2026-07.md#d-2026-07-23) [TAT #3619: The Trump administration finalised a rule that will make academic programmes ineligible for federal student loans if gra...](https://newrepublic.com/post/213446/trump-litmus-tests-student-loans-degrees-income)
+- **Responsible Department:** [Treasury](../../../Departments/Treasury.md) (*Internal Revenue Service (IRS)*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../../../Departments/Treasury.md)
+- **Attributed Sources (5):** [ACLU Detention & Enforcement Raid Investigations](https://newrepublic.com/post/213446/trump-litmus-tests-student-loans-degrees-income), [STAT News Biomedical & FDA Tracker](https://www.statnews.com), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** The Trump administration finalised a rule that will make academic programmes ineligible for federal student loans if graduates' earnings, measured using [IRS](../../../Departments/Treasury.md) data four years after graduation, fall below those of comparable high-school graduates. The policy is expected to disproportionately affect dis
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #3619: The Trump administration finalised a rule that will make academic pro: Issue immediate revocation directive targeting TAT #3619: The Trump administration finalised a rule that will make academic programmes ineligible for federal student loans if gra.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-12-19]](../chronological_timeline/2025-12.md#d-2025-12-19) [TAT #2097: U.S. President Donald Trump's administration has appealed a judge's ruling holding that it unlawfully terminated more th...](https://www.reuters.com/legal/government/us-appeals-harvard-court-victory-2-billion-funding-freeze-2025-12-19/)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (5):** [American Oversight Ethics Investigations](https://www.reuters.com/legal/government/us-appeals-harvard-court-victory-2-billion-funding-freeze-2025-12-19/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** U.S. President [Donald Trump](../../../Departments/White_House_EOP.md)'s administration has appealed a judge's ruling holding that it unlawfully terminated more than \$2 billion in grants awarded to Harvard University and can no longer cut off research funding to Harvard. Harvard has been a central focus of the administration's broad campaign
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #2097: U.S. President [Donald Trump](../../../Departments/White_House_EOP.md)'s administration has appealed a judge's r: Issue immediate revocation directive targeting TAT #2097: U.S. President Donald Trump's administration has appealed a judge's ruling holding that it unlawfully terminated more th.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-04-10]](../chronological_timeline/2025-04.md#d-2025-04-10) [TAT #238: The Trump administration considers placing Columbia University under a consent decree for "not behaving" (quote from Tru...](https://www.theguardian.com/us-news/2025/apr/10/trump-columbia-consent-decree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Civil Rights Division*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
+- **Attributed Sources (5):** [ACLU Detention & Enforcement Raid Investigations](https://www.theguardian.com/us-news/2025/apr/10/trump-columbia-consent-decree), [Democracy Forward Case Dockets](https://democracyforward.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** The Trump administration considers placing Columbia University under a consent decree for "not behaving" (quote from Trump). It appears the Trump administration is using Columbia as an example or other universities, forcing them to fall in line with their demands or face dire consequences.
-- **Reversal Action Strategy:**
-  * **Tier 2:** Rescind and Reverse: TAT #238: The Trump administration considers placing Columbia University under a: Issue immediate revocation directive targeting TAT #238: The Trump administration considers placing Columbia University under a consent decree for "not behaving" (quote from Tru.... Restore regulatory baselines and civil service protections in effect prior to action.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #238: The Trump administration considers placing Columbia University under a: Issue immediate revocation directive targeting TAT #238: The Trump administration considers placing Columbia University under a consent decree for "not behaving" (quote from Tru.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2026-07-16]](../chronological_timeline/2026-07.md#d-2026-07-16) [TAT #3584: The Trump administration has given final notice of plans to implement stricter rules on foreign students, including prev...](https://www.bbc.co.uk/news/articles/czdmp87rpv1o)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Citizenship and Immigration Services (USCIS)*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://www.bbc.co.uk/news/articles/czdmp87rpv1o), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** The Trump administration has given final notice of plans to implement stricter rules on foreign students, including preventing them from staying in the US for more than four years unless they get permission from the federal government. The ability to switch programmes and transfer between universiti
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #3584: The Trump administration has given final notice of plans to implement: Issue immediate revocation directive targeting TAT #3584: The Trump administration has given final notice of plans to implement stricter rules on foreign students, including prev.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-12-02]](../chronological_timeline/2025-12.md#d-2025-12-02) [TAT #1961: Trump administration planning to further shrink operations and close several Voice of America offices. The closures seem...](https://www.nytimes.com/2025/12/02/us/politics/trump-voice-of-america-overseas-offices.html?smid=url-share)
+- **Responsible Department:** [Intelligence (ODNI/CIA/USAGM)](../../../Agencies/Independent_Commissions_and_IC.md) (*Intelligence Community (ODNI / CIA / NSA / USAGM)*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Tulsi Gabbard (DNI)](../../../Agencies/Independent_Commissions_and_IC.md); [John Ratcliffe (CIA Director)](../../../Agencies/Independent_Commissions_and_IC.md)
+- **Attributed Sources (4):** [Trump Action Tracker (Christina Pagel)](https://www.nytimes.com/2025/12/02/us/politics/trump-voice-of-america-overseas-offices.html?smid=url-share)
+- **Summary:** Trump administration planning to further shrink operations and close several Voice of America offices. The closures seem to contradict a federal judge's order from April which required operations to resume.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #1961: Trump administration planning to further shrink operations and close : Issue immediate revocation directive targeting TAT #1961: Trump administration planning to further shrink operations and close several Voice of America offices. The closures seem.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-11-11]](../chronological_timeline/2025-11.md#d-2025-11-11) [TAT #1787: One third of US museums have lost funding since Trump took office, according to the American Alliance of Museums. Their ...](https://www.theguardian.com/us-news/2025/nov/11/museum-grants-contracts-trump)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (4):** [Trump Action Tracker (Christina Pagel)](https://www.theguardian.com/us-news/2025/nov/11/museum-grants-contracts-trump)
+- **Summary:** One third of US museums have lost funding since Trump took office, according to the American Alliance of Museums. Their report based on survey responses from more than 500 museum directors across the US.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #1787: One third of US museums have lost funding since Trump took office, ac: Issue immediate revocation directive targeting TAT #1787: One third of US museums have lost funding since Trump took office, according to the American Alliance of Museums. Their .... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2026-10-01]](../chronological_timeline/2026-10.md#d-2026-10-01) [Democracy Forward [PRESS-RELEASES]: Democracy Forward Unveils “People’s Guide to the 2026-27 Supreme Court Term”](https://democracyforward.org/news/press-releases/democracy-forward-unveils-peoples-guide-to-the-2026-27-supreme-court-term/)
+- **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Immigration and Customs Enforcement (ICE)*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [JD Vance (Vice President)](../../../Departments/White_House_EOP.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://democracyforward.org/news/press-releases/democracy-forward-unveils-peoples-guide-to-the-2026-27-supreme-court-term/), [Democracy Forward Case Dockets](https://democracyforward.org)
+- **Summary:** Democracy Forward Unveils “People’s Guide to the 2026-27 Supreme Court Term”
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [PRESS-RELEASES]: Democracy Forward Unveils “People’s Guide to: Issue immediate revocation directive targeting Democracy Forward [PRESS-RELEASES]: Democracy Forward Unveils “People’s Guide to the 2026-27 Supreme Court Term”. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ---
 
-## 3. Prioritized Five-Tier Reversal Playbook for this Domain
+## 3. Related Domain Dossiers
 
-- **Tier 1 (Day-One Executive Orders):** Rescind all identified presidential directives, restore agency statutory mandates, and cease unlawful enforcement procedures.
-- **Tier 2 (Notice-and-Comment APA Rulemakings):** Initiate formal emergency rulemakings to restore pre-November 2024 regulatory baselines and public protections.
-- **Tier 3 (Judicial Consent Decrees):** Settle pending litigation, confess error on unlawful appellate positions, and agree to binding injunctive decrees.
-- **Tier 4 (Enforcement & Restitution):** Re-open dismissed enforcement matters, audit dropped penalties, and pursue full statutory restitution.
-- **Tier 5 (Institutional Rebuild & Reinstatement):** Restore civil service protections, re-hire purged experts, and provide backpay compensation.
+- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (480 events)
+- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (725 events)
+- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (146 events)
+- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (348 events)
+- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (750 events)
+- [Executive Action & General Governance](./executive_action_general_governance.md) (1,052 events)
+- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (891 events)
+- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (1,802 events)
+- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (221 events)
+- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (766 events)
+- [Labor & Worker Rights](./labor_worker_rights.md) (96 events)
+- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (928 events)

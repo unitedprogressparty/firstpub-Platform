@@ -4,263 +4,301 @@ title: "Department of Education (ED)"
 
 # Department of Education (ED)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `ED`  
-**Primary Leadership & Named Officials:** Linda McMahon (Secretary of Education)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `ED` | **[Search All 108 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED)**  
+**Primary Leadership & Named Officials:** [Linda McMahon (Secretary of Education)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Secretary%20of%20Education%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **108** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **36** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | **1,950** | OpenFeds / Partnership for Public Service |
-| **Regulatory & Enforcement Rollbacks** | **1 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **54 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**108 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED)** | [Interactive Public Explorer (ED)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED) |
+| **DOGE Terminated Contracts / Leases** | **36** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | **1,950** | [Civil Service Restructuring Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) |
+| **Regulatory & Enforcement Rollbacks** | **1 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **54 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Linda McMahon (Education Secretary)** | 108 |
-| **Donald Trump (President)** | 86 |
-| **JD Vance (Vice President)** | 10 |
-| **Elon Musk (DOGE)** | 6 |
-| **Pete Hegseth (Defense Secretary)** | 2 |
-| **Scott Bessent (Treasury Secretary)** | 1 |
-| **Robert F. Kennedy Jr. (HHS Secretary)** | 1 |
-| **Pam Bondi (Attorney General)** | 1 |
-| **Brendan Carr (FCC Chair)** | 1 |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 1 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)** | **108** | [Filter 108 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Linda%20McMahon%20%28Education%20Secretary%29) |
+| **[Donald Trump (President)](./White_House_EOP.md)** | **86** | [Filter 86 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Donald%20Trump%20%28President%29) |
+| **[JD Vance (Vice President)](./White_House_EOP.md)** | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Elon%20Musk%20%28DOGE%29) |
+| **[Pete Hegseth (Defense Secretary)](./DoD.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
+| **[Scott Bessent (Treasury Secretary)](./Treasury.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Scott%20Bessent%20%28Treasury%20Secretary%29) |
+| **[Robert F. Kennedy Jr. (HHS Secretary)](./HHS.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29) |
+| **[Pam Bondi (Attorney General)](./DOJ.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Pam%20Bondi%20%28Attorney%20General%29) |
+| **[Brendan Carr (FCC Chair)](../Agencies/Independent_Commissions_and_IC.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Brendan%20Carr%20%28FCC%20Chair%29) |
+| **[Marco Rubio (Secretary of State / Acting USAID)](./DOS.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Office for Civil Rights (OCR) | 57 |
-| Department of Education / FSA / OCR | 29 |
-| Federal Student Aid (FSA) | 16 |
-| Institute of Education Sciences (IES) & K-12 Grants | 4 |
-| Office of the Secretary of Education | 2 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Office for Civil Rights (OCR) | 57 | [View 57 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&q=Office%20for%20Civil%20Rights%20%28OCR%29) |
+| Department of Education / FSA / OCR | 29 | [View 29 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&q=Department%20of%20Education%20/%20FSA%20/%20OCR) |
+| Federal Student Aid (FSA) | 16 | [View 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&q=Federal%20Student%20Aid%20%28FSA%29) |
+| Institute of Education Sciences (IES) & K-12 Grants | 4 | [View 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&q=Institute%20of%20Education%20Sciences%20%28IES%29%20%26%20) |
+| Office of the Secretary of Education | 2 | [View 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&q=Office%20of%20the%20Secretary%20of%20Education) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Education & Civil Rights in Schools:** 55 events
-- **Civil Service & Government Restructuring:** 16 events
-- **Justice, Civil Rights & Rule of Law:** 11 events
-- **Economy & Fiscal Policy:** 7 events
-- **Healthcare, Reproductive Rights & Public Health:** 5 events
-- **Corporate Accountability & Financial Regulation:** 4 events
-- **Labor & Worker Rights:** 4 events
-- **Immigration & Border Enforcement:** 4 events
+- [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md): **55 events** ([Filter 55 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Education%20%26%20Civil%20Rights%20in%20Schools))
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **16 events** ([Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **11 events** ([Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **7 events** ([Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Labor%20%26%20Worker%20Rights)) · Platform Solution: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2025-03-01] Mass Workforce Reduction and Agency Downsizing: Department of Education
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Linda McMahon (Education Secretary)
-- **Attributed Sources (3):** OpenFeds Workforce Tracker
+### [[2025-03-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-01) [Mass Workforce Reduction and Agency Downsizing: Department of Education](https://www.openfeds.org/agencies/ED)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (3):** [OpenFeds Workforce Reduction Tracker](https://www.openfeds.org/agencies/ED)
 - **Summary:** OpenFeds tracks 45.2% reduction (1,950 positions eliminated) at Department of Education.
-- **Reversal Mechanism (Tier 5):** Rebuild and Restore Career Workforce at Department of Education: Issue executive order directing OPM and Department of Education leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via Schedule F or coerced buyouts. Re-fund critical compliance and research divisions.
+- **Reversal ([Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at Department of Education: Issue executive order directing [OPM](../Agencies/DOGE_OPM_GSA.md) and Department of Education leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
 
-### [2025-02-10] Federal Challenge: Association of American Universities, et al. v. Department of Health and Human Services, et al. (D. Mass.)1:25-cv-10346
-- **Sub-Agency / Unit:** Office of the Secretary of Education
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Linda McMahon (Education Secretary)
-- **Attributed Sources (57):** DOGE Official Portal
-- **Summary:** Litigation challenging 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)' in D. Mass.. Status: Government Action Blocked; Appellate Court Affirmed Block.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Association of American Universities, et al. v. Department of Health and Human Services, et al. (D. : Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-02-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) [Federal Challenge: Association of American Universities, et al. v. Department of Health and Human Services, et al. (D. Mass.)1:25-cv-10346](https://www.fpds.gov/ezsearch/jsp/viewLinkController.jsp?agencyID=9100&PIID=91990019C0078&modNumber=P00009&idvAgencyID=&idvPIID=&contractType=AWARD)
+- **Sub-Agency:** Office of the Secretary of Education | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (57):** [DOGE Official Dashboard](https://www.fpds.gov/ezsearch/jsp/viewLinkController.jsp?agencyID=9100&PIID=91990019C0078&modNumber=P00009&idvAgencyID=&idvPIID=&contractType=AWARD)
+- **Summary:** Litigation challenging 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions ([NIH](./HHS.md) Guidance) (DOE Rate Cap Policy, April 11, 2025)' in D. Mass.. Status: Government Action Blocked; Appellate Court Affirmed Block.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Association of American Universities, et al. v. [Department of Health and Human Services](./HHS.md), et al. (D. : Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-07-10] Federal Challenge: State of Washington v. United States Department of Education (W.D. Wash.)2:26-cv-02409
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (5):** Democracy Forward, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2026-07-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-10) [Federal Challenge: State of Washington v. United States Department of Education (W.D. Wash.)2:26-cv-02409](https://www.courtlistener.com/docket/73599929/state-of-washington-v-united-states-department-of-education/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (5):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/73599929/state-of-washington-v-united-states-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of Washington v. United States Department of Education (W.D. Wash.)2:26-cv-02409: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington v. United States Department of Education (W.D. Wash.)2:26-cv-02409: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-09-30] Federal Challenge: Council for Opportunity in Education v. U.S. Department of Education (D.D.C.)1:25-cv-03514
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (4):** Just Security Litigation Tracker, Project On Government Oversight (POGO), Trump Action Tracker (Pagel)
+### [[2025-09-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-30) [Federal Challenge: Council for Opportunity in Education v. U.S. Department of Education (D.D.C.)1:25-cv-03514](https://www.courtlistener.com/docket/71506962/council-for-opportunity-in-education-v-us-department-of-education/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71506962/council-for-opportunity-in-education-v-us-department-of-education/), [Project On Government Oversight (POGO)](https://www.pogo.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Council for Opportunity in Education v. U.S. Department of Education (D.D.C.)1:25-cv-03514: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Council for Opportunity in Education v. U.S. Department of Education (D.D.C.)1:25-cv-03514: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-02-11] Federal Challenge: State of California v. U.S. Department of Education (N.D. Cal.)3:26-cv-01259
-- **Sub-Agency / Unit:** Department of Education / FSA / OCR
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (3):** Democracy Forward, Just Security Litigation Tracker
+### [[2026-02-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-11) [Federal Challenge: State of California v. U.S. Department of Education (N.D. Cal.)3:26-cv-01259](https://www.courtlistener.com/docket/72264974/state-of-california-v-us-department-of-education/)
+- **Sub-Agency:** Department of Education / FSA / OCR | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/72264974/state-of-california-v-us-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in N.D. Cal.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of California v. U.S. Department of Education (N.D. Cal.)3:26-cv-01259: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. U.S. Department of Education (N.D. Cal.)3:26-cv-01259: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-10-15] Federal Challenge: The Board of Education of The City School District of The City of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-08547
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker
+### [[2025-10-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-15) [Federal Challenge: The Board of Education of The City School District of The City of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-08547](https://www.courtlistener.com/docket/71659617/the-board-of-education-of-the-city-school-district-of-the-city-of-new-york/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71659617/the-board-of-education-of-the-city-school-district-of-the-city-of-new-york/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in S.D.N.Y.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in The Board of Education of The City School District of The City of New York v. United States Departme: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in The Board of Education of The City School District of The City of New York v. United States Departme: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-16] Corporate Leniency / Enforcement Halted: Grand Canyon University (ED)
-- **Sub-Agency / Unit:** Office of the Secretary of Education
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (3):** Public Citizen Corporate Enforcement Tracker
+### [[2025-05-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-16) [Corporate Leniency / Enforcement Halted: Grand Canyon University (ED)](https://www.nbcnews.com/business/business-news/grand-canyon-university-fined-37-million-doctoral-program-disclosures-rcna123050)
+- **Sub-Agency:** Office of the Secretary of Education | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (3):** [Public Citizen Corporate Enforcement Tracker](https://www.nbcnews.com/business/business-news/grand-canyon-university-fined-37-million-doctoral-program-disclosures-rcna123050)
 - **Summary:** ED enforcement against Grand Canyon University (Education) halted: Dismissed. Category: Civil case dismissed. Unpaid penalty/restitution: \$37,000,000.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Grand Canyon University: Direct the Inspector General and Special Review Task Force at ED to audit the dismissal of charges against Grand Canyon University. If political bias or improper White House interference is found, reinstate civil proceedings, refile criminal charges within the statute of limitations, and demand payment of the \$37,000,000 penalty.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Grand Canyon University: Direct the Inspector General and Special Review Task Force at ED to audit the dismissal of charges against Grand Canyon University. If political bias or improper White House interference is found, reinstate civil proceedings, refile criminal charges within the statute of limitations, and demand payment of the \$37,000,000 penalty.
 
-### [2025-04-24] Federal Challenge: National Academy of Education v. Department of Education (D.D.C.)1:25-cv-01266
-- **Sub-Agency / Unit:** Institute of Education Sciences (IES) & K-12 Grants
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (3):** ACLU, Just Security Litigation Tracker
+### [[2025-04-24]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-24) [Federal Challenge: National Academy of Education v. Department of Education (D.D.C.)1:25-cv-01266](https://www.courtlistener.com/docket/69936678/national-academy-of-education-v-department-of-education/)
+- **Sub-Agency:** Institute of Education Sciences (IES) & K-12 Grants | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69936678/national-academy-of-education-v-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Academy of Education v. Department of Education (D.D.C.)1:25-cv-01266: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Academy of Education v. Department of Education (D.D.C.)1:25-cv-01266: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-10] Federal Challenge: State of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-02990
-- **Sub-Agency / Unit:** Department of Education / FSA / OCR
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (3):** ACLU, Just Security Litigation Tracker
+### [[2025-04-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-10) [Federal Challenge: State of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-02990](https://www.courtlistener.com/docket/69874014/state-of-new-york-v-united-states-department-of-education/)
+- **Sub-Agency:** Department of Education / FSA / OCR | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69874014/state-of-new-york-v-united-states-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in S.D.N.Y.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-02990: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of New York v. United States Department of Education (S.D.N.Y.)1:25-cv-02990: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-07-31] Federal Challenge: Board of Education of the City School District of The City of New York v. United States Department of Education (S.D.N.Y.)1:26-cv-06584
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-07-31]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-31) [Federal Challenge: Board of Education of the City School District of The City of New York v. United States Department of Education (S.D.N.Y.)1:26-cv-06584](https://www.courtlistener.com/docket/73707530/board-of-education-of-the-city-school-district-of-the-city-of-new-york-v/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73707530/board-of-education-of-the-city-school-district-of-the-city-of-new-york-v/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in S.D.N.Y.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Board of Education of the City School District of The City of New York v. United States Department o: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Board of Education of the City School District of The City of New York v. United States Department o: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-05-21] Federal Challenge: American Association of Nurse Practitioners v. McMahon (D.D.C.)1:26-cv-01780
-- **Sub-Agency / Unit:** Federal Student Aid (FSA)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-05-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-21) [Federal Challenge: American Association of Nurse Practitioners v. McMahon (D.D.C.)1:26-cv-01780](https://www.courtlistener.com/docket/73379341/american-association-of-nurse-practitioners-v-mcmahon/)
+- **Sub-Agency:** Federal Student Aid (FSA) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73379341/american-association-of-nurse-practitioners-v-mcmahon/)
 - **Summary:** Litigation challenging 'Federal Student Loan Limits for Graduate and Professional Students (Department of Education Final Rule Implementing H.R. 1)' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Association of Nurse Practitioners v. McMahon (D.D.C.)1:26-cv-01780: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Federal Student Loan Limits for Graduate and Professional Students (Department of Education Final Rule Implementing H.R. 1)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Association of Nurse Practitioners v. McMahon (D.D.C.)1:26-cv-01780: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Federal Student Loan Limits for Graduate and Professional Students (Department of Education Final Rule Implementing H.R. 1)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-03-11] Federal Challenge: Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-03-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-11) [Federal Challenge: Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229](https://www.courtlistener.com/docket/72415687/massachusetts-v-department-of-education/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72415687/massachusetts-v-department-of-education/)
 - **Summary:** Litigation challenging 'Data Collection Requirements for Education Institutions' in D. Mass.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Data Collection Requirements for Education Institutions', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Data Collection Requirements for Education Institutions', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-11-04] Federal Challenge: Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:25-cv-03860
-- **Sub-Agency / Unit:** Department of Education / FSA / OCR
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-11-04]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-04) [Federal Challenge: Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:25-cv-03860](https://www.courtlistener.com/docket/71872572/robert-f-kennedy-center-for-justice-and-human-rights-v-mcmahon/)
+- **Sub-Agency:** Department of Education / FSA / OCR | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](./HHS.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71872572/robert-f-kennedy-center-for-justice-and-human-rights-v-mcmahon/)
 - **Summary:** Litigation challenging 'Regulating the Public Service Loan Forgiveness (PSLF) Program' in D.D.C.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:25-cv-03860: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:25-cv-03860: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-11-03] Federal Challenge: National Council of Nonprofits v. McMahon (D. Mass.)1:25-cv-13242
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-11-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-03) [Federal Challenge: National Council of Nonprofits v. McMahon (D. Mass.)1:25-cv-13242](https://www.courtlistener.com/docket/71865156/national-council-of-nonprofits-v-mcmahon/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md) *(Platform Reform: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71865156/national-council-of-nonprofits-v-mcmahon/)
 - **Summary:** Litigation challenging 'Regulating the Public Service Loan Forgiveness (PSLF) Program' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Council of Nonprofits v. McMahon (D. Mass.)1:25-cv-13242: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Council of Nonprofits v. McMahon (D. Mass.)1:25-cv-13242: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-11-03] Federal Challenge: Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244
-- **Sub-Agency / Unit:** Department of Education / FSA / OCR
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-11-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-03) [Federal Challenge: Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244](https://www.courtlistener.com/docket/71865482/commonwealth-of-massachusetts-v-us-department-of-education/)
+- **Sub-Agency:** Department of Education / FSA / OCR | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71865482/commonwealth-of-massachusetts-v-us-department-of-education/)
 - **Summary:** Litigation challenging 'Regulating the Public Service Loan Forgiveness (PSLF) Program' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Regulating the Public Service Loan Forgiveness (PSLF) Program', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-09-29] Federal Challenge: Council for Opportunity in Education v. U.S. Department of Education (D.D.C.)1:25-cv-03491
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-09-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-29) [Federal Challenge: Council for Opportunity in Education v. U.S. Department of Education (D.D.C.)1:25-cv-03491](https://www.courtlistener.com/docket/71495173/council-for-opportunity-in-education-v-us-department-of-education/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71495173/council-for-opportunity-in-education-v-us-department-of-education/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Council for Opportunity in Education v. U.S. Department of Education (D.D.C.)1:25-cv-03491: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Council for Opportunity in Education v. U.S. Department of Education (D.D.C.)1:25-cv-03491: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-06-30] Federal Challenge: State of Washington v. United States Department of Education (W.D. Wash.)2:25-cv-01228
-- **Sub-Agency / Unit:** Department of Education / FSA / OCR
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-06-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-30) [Federal Challenge: State of Washington v. United States Department of Education (W.D. Wash.)2:25-cv-01228](https://www.courtlistener.com/docket/70679500/state-of-washington-v-united-states-department-of-education/)
+- **Sub-Agency:** Department of Education / FSA / OCR | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70679500/state-of-washington-v-united-states-department-of-education/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in W.D. Wash.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of Washington v. United States Department of Education (W.D. Wash.)2:25-cv-01228: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington v. United States Department of Education (W.D. Wash.)2:25-cv-01228: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-21] Federal Challenge: Victim Rights Law Center v. United States Department of Education (D. Mass.)1:25-cv-11042
-- **Sub-Agency / Unit:** Office for Civil Rights (OCR)
-- **Named Leadership:** Donald Trump (President); Linda McMahon (Education Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-04-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-21) [Federal Challenge: Victim Rights Law Center v. United States Department of Education (D. Mass.)1:25-cv-11042](https://www.courtlistener.com/docket/69920138/american-civil-liberties-union-v-united-states-social-security/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69920138/american-civil-liberties-union-v-united-states-social-security/)
 - **Summary:** Litigation challenging 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)' in D. Mass.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Victim Rights Law Center v. United States Department of Education (D. Mass.)1:25-cv-11042: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Victim Rights Law Center v. United States Department of Education (D. Mass.)1:25-cv-11042: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-18) [Federal Challenge: American Federation of Teachers v. Department of Education (D.D.C.)1:25-cv-00802](https://www.courtlistener.com/docket/69753739/american-federation-of-teachers-v-us-department-of-education/)
+- **Sub-Agency:** Federal Student Aid (FSA) | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69753739/american-federation-of-teachers-v-us-department-of-education/)
+- **Summary:** Litigation challenging 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Teachers v. Department of Education (D.D.C.)1:25-cv-00802: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling/Restructuring of the Department of Education (Executive Order of March 20, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-06]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-06) [Federal Challenge: State of California v. U.S. Department of Education (D. Mass.)1:25-cv-10548](https://www.courtlistener.com/docket/69711499/state-of-california-v-us-department-of-education/)
+- **Sub-Agency:** Office for Civil Rights (OCR) | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md)
+- **Related Executive Order Docs:** [EO 14168 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69711499/state-of-california-v-us-department-of-education/)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))' in D. Mass.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. U.S. Department of Education (D. Mass.)1:25-cv-10548: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-06-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-03) Federal Challenge: PA Education Association v. United States Department of Education (D.D.C.)1:26-cv-01941
+- **Sub-Agency:** Federal Student Aid (FSA) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** Litigation challenging 'Student Loan Repayment Policy' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in PA Education Association v. United States Department of Education (D.D.C.)1:26-cv-01941: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Student Loan Repayment Policy', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-04-25]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-25) Corporate Leniency / Enforcement Halted: National Collegiate Student Loan Trusts (CFPB)
+- **Sub-Agency:** Federal Student Aid (FSA) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Linda McMahon (Education Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Education%20Secretary%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** [CFPB](../Agencies/Financial_and_Market_Regulators.md) enforcement against National Collegiate Student Loan Trusts (Student Loans) halted: Dismissed. Category: Civil case dismissed.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against National Collegiate Student Loan Trusts: Direct [CFPB](../Agencies/Financial_and_Market_Regulators.md) leadership to reopen the inquiry into National Collegiate Student Loan Trusts regarding 'For illegal student loan debt collection lawsuits' and restore rigorous supervisory oversight.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
 | Department of Education | Mass Layoff / RIF & Deferred Resignation (DRP) | 1,950 | — | Agency Record |
 
-### DOGE Contract & Lease Terminations (36 Recorded)
+### DOGE Contract & Lease Terminations (36 Recorded — see [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md))
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-02-10 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$54,271,412 |
-| 2025-02-10 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$40,947,225 |
-| 2025-02-10 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$23,184,927 |
-| 2025-02-03 | PEOPLES TELEVISION INC | contract_cancellation | \$20,000,000 |
-| 2025-02-10 | ACCENTURE FEDERAL SERVICES LLC | contract_cancellation | \$14,791,490 |
-| 2025-02-10 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$14,513,387 |
-| 2025-02-10 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$10,973,208 |
-| 2025-02-10 | SEBA PROFESSIONAL SERVICES LLC | contract_cancellation | \$8,992,469 |
-| 2025-02-10 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$6,619,035 |
-| 2025-02-10 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$6,454,598 |
-| 2025-02-10 | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$5,842,394 |
-| 2025-02-03 | STEMISED INC | contract_cancellation | \$4,125,438 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$54,271,412 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$40,947,225 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$23,184,927 |
+| [2025-02-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-03) | PEOPLES TELEVISION INC | contract_cancellation | \$20,000,000 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | ACCENTURE FEDERAL SERVICES LLC | contract_cancellation | \$14,791,490 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$14,513,387 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$10,973,208 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | SEBA PROFESSIONAL SERVICES LLC | contract_cancellation | \$8,992,469 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$6,619,035 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$6,454,598 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$5,842,394 |
+| [2025-02-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-03) | STEMISED INC | contract_cancellation | \$4,125,438 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$3,711,302 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL | contract_cancellation | \$3,688,070 |
+| [2025-02-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-03) | CREATIVE MARKETING RESOURCES INC | contract_cancellation | \$3,430,745 |
 
 ---
 
 ## 6. Federal Litigation Dockets (54 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-08-11 | American Federation of Labor and Congress of Industrial Organizations v. Un | D.D.C. | Decision Pending |
-| 2026-07-31 | Board of Education of the City School District of The City of New York v. U | S.D.N.Y. | Government Action Temporarily Blocked |
-| 2026-07-28 | Board of Education of Jefferson County School District v. McMahon (D. Colo. | D. Colo. | Decision Pending |
-| 2026-07-10 | State of Washington v. United States Department of Education (W.D. Wash.)2: | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
-| 2026-06-09 | State of California v. United States Department of Education (N.D. Cal.)3:2 | N.D. Cal. | Decision Pending |
-| 2026-06-03 | PA Education Association v. United States Department of Education (D.D.C.)1 | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2026-05-29 | American Nurses Association et al. v. United States Dept. of Education (D. | D. Mass | Temporary Block of Government Action Denied |
-| 2026-05-21 | American Association of Nurse Practitioners v. McMahon (D.D.C.)1:26-cv-0178 | D.D.C. | Government Action Blocked in Part; Block Denied in Part |
-| 2026-05-19 | State of Maryland v. United States Department of Education (D. Md.)1:26-cv- | D. Md. | Decision Pending |
-| 2026-03-11 | Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229 | D. Mass. | Government Action Temporarily Blocked |
-| 2026-03-09 | Havens v. U.S. Department of Education (D.D.C.)1:26-cv-00816 | D.D.C. | Decision Pending |
-| 2026-03-06 | Board of Trustees of the California State University v. United States Depar | N.D. Cal | Decision Pending |
-| 2026-02-25 | ProPublica v. United States Department of Education (S.D.N.Y.)1:26-cv-01576 | S.D.N.Y. | Decision Pending |
-| 2026-02-11 | State of California v. U.S. Department of Education (N.D. Cal.)3:26-cv-0125 | N.D. Cal. | Government Action Temporarily Blocked |
-| 2025-12-30 | State of Maryland v. United States Department of Education (D. Md.)1:25-cv- | D. Md. | Decision Pending |
-| 2025-12-29 | Brighton Park Neighborhood Council v. McMahon (D.D.C.)1:25-cv-04523 | D.D.C. | Decision Pending |
-| 2025-12-29 | Afterschool for Children and Teens (ACT) Now v. United States Department of | ACT | Temporary Block of Government Action Denied |
-| 2025-11-04 | Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1: | D.D.C. | Government Action Blocked |
-| 2025-11-03 | National Council of Nonprofits v. McMahon (D. Mass.)1:25-cv-13242 | D. Mass. | Government Action Blocked; Appeal Pending |
-| 2025-11-03 | Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244 | D. Mass. | Government Action Blocked; Appeal Pending |
+| [2026-08-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-11) | [American Federation of Labor and Congress of Industrial Organizations v. Un](https://www.courtlistener.com/docket/74219096/american-federation-of-labor-and-congress-of-industrial-organizations-v/) | D.D.C. | Decision Pending |
+| [2026-07-31](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-31) | [Board of Education of the City School District of The City of New York v. U](https://www.courtlistener.com/docket/73707530/board-of-education-of-the-city-school-district-of-the-city-of-new-york-v/) | S.D.N.Y. | Government Action Temporarily Blocked |
+| [2026-07-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-28) | [Board of Education of Jefferson County School District v. McMahon (D. Colo.](https://www.courtlistener.com/docket/73684732/board-of-education-of-jefferson-county-school-district-re-1-v-mcmahon/) | D. Colo. | Decision Pending |
+| [2026-07-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-10) | [State of Washington v. United States Department of Education (W.D. Wash.)2:](https://www.courtlistener.com/docket/73599929/state-of-washington-v-united-states-department-of-education/) | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
+| [2026-06-09](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-09) | [State of California v. United States Department of Education (N.D. Cal.)3:2](https://www.courtlistener.com/docket/73460233/state-of-california-v-united-states-department-of-education/) | N.D. Cal. | Decision Pending |
+| [2026-06-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-03) | [PA Education Association v. United States Department of Education (D.D.C.)1](https://www.courtlistener.com/docket/73432914/pa-education-association-v-united-states-department-of-education/) | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2026-05-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-29) | [American Nurses Association et al. v. United States Dept. of Education (D.](https://www.courtlistener.com/docket/73416522/american-nurses-association-v-united-states-department-of-education/) | D. Mass | Temporary Block of Government Action Denied |
+| [2026-05-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-21) | [American Association of Nurse Practitioners v. McMahon (D.D.C.)1:26-cv-0178](https://www.courtlistener.com/docket/73379341/american-association-of-nurse-practitioners-v-mcmahon/) | D.D.C. | Government Action Blocked in Part; Block Denied in Part |
+| [2026-05-19](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-19) | [State of Maryland v. United States Department of Education (D. Md.)1:26-cv-](https://www.courtlistener.com/docket/73360678/state-of-maryland-v-united-states-department-of-education/) | D. Md. | Decision Pending |
+| [2026-03-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-11) | [Massachusetts v. Department of Education (D. Mass.)1:26-cv-11229](https://www.courtlistener.com/docket/72415687/massachusetts-v-department-of-education/) | D. Mass. | Government Action Temporarily Blocked |
+| [2026-03-09](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-09) | [Havens v. U.S. Department of Education (D.D.C.)1:26-cv-00816](https://www.courtlistener.com/docket/72379585/havens-v-us-department-of-education/) | D.D.C. | Decision Pending |
+| [2026-03-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-06) | [Board of Trustees of the California State University v. United States Depar](https://www.courtlistener.com/docket/72376094/board-of-trustees-of-the-california-state-university-v-united-states/) | N.D. Cal | Decision Pending |
+| [2026-02-25](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-25) | [ProPublica v. United States Department of Education (S.D.N.Y.)1:26-cv-01576](https://www.courtlistener.com/docket/72329095/pro-publica-inc-v-united-states-department-of-education/) | S.D.N.Y. | Decision Pending |
+| [2026-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-11) | [State of California v. U.S. Department of Education (N.D. Cal.)3:26-cv-0125](https://www.courtlistener.com/docket/72264974/state-of-california-v-us-department-of-education/) | N.D. Cal. | Government Action Temporarily Blocked |
+| [2025-12-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-30) | [State of Maryland v. United States Department of Education (D. Md.)1:25-cv-](https://www.courtlistener.com/docket/72092158/state-of-maryland-v-united-states-department-of-education/) | D. Md. | Decision Pending |
+| [2025-12-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-29) | [Brighton Park Neighborhood Council v. McMahon (D.D.C.)1:25-cv-04523](https://www.courtlistener.com/docket/72085355/brighton-park-neighborhood-council-v-mcmahon/) | D.D.C. | Decision Pending |
+| [2025-12-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-29) | [Afterschool for Children and Teens (ACT) Now v. United States Department of](https://www.courtlistener.com/docket/72083484/afterschool-for-children-and-teens-act-now-v-united-states-department-of/) | ACT | Temporary Block of Government Action Denied |
+| [2025-11-04](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-04) | [Robert F. Kennedy Center for Justice and Human Rights v. McMahon (D.D.C.)1:](https://www.courtlistener.com/docket/71872572/robert-f-kennedy-center-for-justice-and-human-rights-v-mcmahon/) | D.D.C. | Government Action Blocked |
+| [2025-11-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-03) | [National Council of Nonprofits v. McMahon (D. Mass.)1:25-cv-13242](https://www.courtlistener.com/docket/71865156/national-council-of-nonprofits-v-mcmahon/) | D. Mass. | Government Action Blocked; Appeal Pending |
+| [2025-11-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-03) | [Massachusetts v. Department of Education (D. Mass.)1:25-cv-13244](https://www.courtlistener.com/docket/71865482/commonwealth-of-massachusetts-v-us-department-of-education/) | D. Mass. | Government Action Blocked; Appeal Pending |
+| [2025-10-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-22) | [McKinleyville Union School District v. U.S. Department of Education (N.D. C](https://www.courtlistener.com/docket/71727525/mckinleyville-union-school-district-v-us-department-of-education/) | N.D. Cal. | Temporary Block of Government Action Denied |
+| [2025-10-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-15) | [The Board of Education of The City School District of The City of New York](https://www.courtlistener.com/docket/71659617/the-board-of-education-of-the-city-school-district-of-the-city-of-new-york/) | S.D.N.Y. | Government Action Blocked |
+| [2025-10-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-03) | [American Federation of Government Employees v. Department of Education (D.D](https://www.courtlistener.com/docket/71544779/american-federation-of-government-employees-v-us-department-of-education/) | D.D.C. | Case Closed in Favor of Plaintiff(s) |
+| [2025-09-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-30) | [Council for Opportunity in Education v. U.S. Department of Education (D.D.C](https://www.courtlistener.com/docket/71506962/council-for-opportunity-in-education-v-us-department-of-education/) | D.D.C. | Government Action Temporarily Blocked |
+| [2025-09-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-29) | [Council for Opportunity in Education v. U.S. Department of Education (D.D.C](https://www.courtlistener.com/docket/71495173/council-for-opportunity-in-education-v-us-department-of-education/) | D.D.C. | Government Action Temporarily Blocked |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 0 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 51 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 54 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 2 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **0** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **51** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **54** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **2** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **1** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

@@ -4,197 +4,232 @@ title: "Department of State (DOS)"
 
 # Department of State (DOS)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `STATE`  
-**Primary Leadership & Named Officials:** Marco Rubio (Secretary of State & Acting USAID Administrator); Christopher Landau (Deputy Secretary of State)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `STATE` | **[Search All 131 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE)**  
+**Primary Leadership & Named Officials:** [Marco Rubio (Secretary of State & Acting USAID Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20%26%20Acting%20USAID%20Administrator%29); [Christopher Landau (Deputy Secretary of State)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Christopher%20Landau%20%28Deputy%20Secretary%20of%20State%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **131** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **7** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
-| **Regulatory & Enforcement Rollbacks** | **4 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **16 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**131 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE)** | [Interactive Public Explorer (STATE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE) |
+| **DOGE Terminated Contracts / Leases** | **7** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Regulatory & Enforcement Rollbacks** | **4 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **16 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 131 |
-| **Donald Trump (President)** | 84 |
-| **JD Vance (Vice President)** | 10 |
-| **Elon Musk (DOGE)** | 8 |
-| **Charles Ezell (Acting OPM Director)** | 1 |
-| **Robert F. Kennedy Jr. (HHS Secretary)** | 1 |
-| **Chris Wright (Energy Secretary)** | 1 |
-| **Pam Bondi (Attorney General)** | 1 |
-| **Scott Bessent (Treasury Secretary)** | 1 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)** | **131** | [Filter 131 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29) |
+| **[Donald Trump (President)](./White_House_EOP.md)** | **84** | [Filter 84 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=Donald%20Trump%20%28President%29) |
+| **[JD Vance (Vice President)](./White_House_EOP.md)** | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=Elon%20Musk%20%28DOGE%29) |
+| **[Charles Ezell (Acting OPM Director)](../Agencies/DOGE_OPM_GSA.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=Charles%20Ezell%20%28Acting%20OPM%20Director%29) |
+| **[Robert F. Kennedy Jr. (HHS Secretary)](./HHS.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29) |
+| **[Chris Wright (Energy Secretary)](./DOE.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=Chris%20Wright%20%28Energy%20Secretary%29) |
+| **[Pam Bondi (Attorney General)](./DOJ.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=Pam%20Bondi%20%28Attorney%20General%29) |
+| **[Scott Bessent (Treasury Secretary)](./Treasury.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&official=Scott%20Bessent%20%28Treasury%20Secretary%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Department of State / Diplomatic Corps | 118 |
-| Office of the Secretary of State | 11 |
-| UNITED STATES TRUSTEES | 1 |
-| DHS UNITED STATES SECRET SERVICE | 1 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Department of State / Diplomatic Corps | 118 | [View 118 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&q=Department%20of%20State%20/%20Diplomatic%20Corps) |
+| Office of the Secretary of State | 11 | [View 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&q=Office%20of%20the%20Secretary%20of%20State) |
+| UNITED STATES TRUSTEES | 1 | [View 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&q=UNITED%20STATES%20TRUSTEES) |
+| DHS UNITED STATES SECRET SERVICE | 1 | [View 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&q=DHS%20UNITED%20STATES%20SECRET%20SERVICE) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Corporate Accountability & Financial Regulation:** 25 events
-- **Immigration & Border Enforcement:** 22 events
-- **National Security, Defense & Foreign Policy:** 22 events
-- **Executive Action & General Governance:** 13 events
-- **Civil Service & Government Restructuring:** 8 events
-- **Democracy, Elections & Ethics:** 7 events
-- **Healthcare, Reproductive Rights & Public Health:** 6 events
-- **Environment, Energy & Public Lands:** 6 events
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **25 events** ([Filter 25 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **22 events** ([Filter 22 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **22 events** ([Filter 22 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **13 events** ([Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **8 events** ([Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md): **7 events** ([Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Democracy%2C%20Elections%20%26%20Ethics)) · Platform Solution: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **6 events** ([Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md): **6 events** ([Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Environment%2C%20Energy%20%26%20Public%20Lands)) · Platform Solution: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md): **6 events** ([Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press)) · Platform Solution: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2026-02-02] Federal Challenge: Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (8):** Democracy Forward, Just Security Litigation Tracker
+### [[2026-02-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-02) [Federal Challenge: Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858](https://www.courtlistener.com/docket/72218277/catholic-legal-immigration-network-inc-v-rubio/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (8):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/72218277/catholic-legal-immigration-network-inc-v-rubio/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Visa Policy' in S.D.N.Y.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Visa Policy', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Visa Policy', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-10-22] Tyranny & Foreign Influence Analysis: As Putin Personally Orders Attacks Against NATO, Trump Rewards Him
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (2):** Trump Tyranny Tracker
+### [[2026-10-22]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-22) [Tyranny & Foreign Influence Analysis: As Putin Personally Orders Attacks Against NATO, Trump Rewards Him](https://olgalautman.substack.com/p/as-putin-personally-orders-attacks)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (2):** [Trump Tyranny Tracker (Olga Lautman)](https://olgalautman.substack.com/p/as-putin-personally-orders-attacks)
 - **Summary:** Earlier this week in Denmark, two young men were charged with allegedly spying on a defense company, with prosecutors accusing them of gathering information for Russian intelligence.
-- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in As Putin Personally Orders Attacks Against NATO, Trump Rewards Him: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Counteract Authoritarian & Foreign Policy Action in As Putin Personally Orders Attacks Against NATO, Trump Rewards Him: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
-### [2026-10-15] Tyranny & Foreign Influence Analysis: Russian Drones Strike Tanker in NATO Territorial Waters as Deadly Attacks Escalate
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (2):** Trump Tyranny Tracker
+### [[2026-10-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-15) [Tyranny & Foreign Influence Analysis: Russian Drones Strike Tanker in NATO Territorial Waters as Deadly Attacks Escalate](https://olgalautman.substack.com/p/russian-drones-strike-tanker-in-nato)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (2):** [Trump Tyranny Tracker (Olga Lautman)](https://olgalautman.substack.com/p/russian-drones-strike-tanker-in-nato)
 - **Summary:** Just days after commercial ships were attacked by drones near Bulgaria, with one sinking and eleven sailors missing, more ships have been hit in the Black Sea, this time near Romania, where eight people have been killed, according to the country’s foreign minister.
-- **Reversal Mechanism (Tier 1):** Counteract Authoritarian & Foreign Policy Action in Russian Drones Strike Tanker in NATO Territorial Waters as Deadly Attacks Escala: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Counteract Authoritarian & Foreign Policy Action in Russian Drones Strike Tanker in NATO Territorial Waters as Deadly Attacks Escala: Issue Executive Order directing the DNI, State Department, and Treasury (OFAC) to conduct a comprehensive counterintelligence audit of bilateral concessions, reinstate multilateral sanctions enforcement, and restore robust democratic alliance frameworks.
 
-### [2026-03-09] Federal Challenge: Coalition for Independent Technology Research v. Rubio (D.D.C.)1:26-cv-00815
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-03-09]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-09) [Federal Challenge: Coalition for Independent Technology Research v. Rubio (D.D.C.)1:26-cv-00815](https://www.courtlistener.com/docket/72379411/coalition-for-independent-technology-research-v-rubio/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72379411/coalition-for-independent-technology-research-v-rubio/)
 - **Summary:** Litigation challenging 'Retaliation Against Protected Speech' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Coalition for Independent Technology Research v. Rubio (D.D.C.)1:26-cv-00815: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Retaliation Against Protected Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Coalition for Independent Technology Research v. Rubio (D.D.C.)1:26-cv-00815: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Retaliation Against Protected Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-02-25] Federal Challenge: L.C. v. Trump (D.D.C.)1:26-cv-00688
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General); Marco Rubio (Secretary of State / Acting USAID); Scott Bessent (Treasury Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Actions Toward International Criminal Court (Executive Order 14203 Imposing Sanctions on the International Criminal Court)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in L.C. v. Trump (D.D.C.)1:26-cv-00688: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Actions Toward International Criminal Court (Executive Order 14203 Imposing Sanctions on the International Criminal Court)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2026-02-25]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-25) [Federal Challenge: L.C. v. Trump (D.D.C.)1:26-cv-00688](https://www.courtlistener.com/docket/72331356/lc-v-trump/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Related Executive Order Docs:** [EO 14203 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014203%20Iinal%20Court.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pam Bondi (Attorney General)](./DOJ.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29); [Scott Bessent (Treasury Secretary)](./Treasury.md)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72331356/lc-v-trump/)
+- **Summary:** Litigation challenging 'Actions Toward International Criminal Court ([Executive Order 14203](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014203%20Iinal%20Court.md) Imposing Sanctions on the International Criminal Court)' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in L.C. v. Trump (D.D.C.)1:26-cv-00688: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Actions Toward International Criminal Court ([Executive Order 14203](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014203%20Iinal%20Court.md) Imposing Sanctions on the International Criminal Court)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-03-03] Ethics/Rule of Law Investigation: Marco Rubio is simultaneously serving in three government roles. Here’s why that’s a problem.
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (2):** CREW
+### [[2025-03-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-03) [Ethics/Rule of Law Investigation: Marco Rubio is simultaneously serving in three government roles. Here’s why that’s a problem.](https://www.citizensforethics.org/news/analysis/marco-rubio-is-simultaneously-serving-in-three-government-roles-heres-why-thats-a-problem/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md) *(Platform Reform: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md))*
+- **Named Leadership:** [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/marco-rubio-is-simultaneously-serving-in-three-government-roles-heres-why-thats-a-problem/)
 - **Summary:** The post Marco Rubio is simultaneously serving in three government roles. Here’s why that’s &lt;span class="dewidow"&gt;a problem.&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in Marco Rubio is simultaneously serving in three government roles. Here’s why that: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Marco Rubio is simultaneously serving in three government roles. Here’s why that: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](./DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2025-02-07] Federal Challenge: Orr v. Trump (D. Mass.)1:25-cv-10313
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (2):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Passport Policy Targeting Transgender Individuals (Executive Order 14168)' in D. Mass.. Status: Government Action Temporarily Unblocked by Appellate Court.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Orr v. Trump (D. Mass.)1:25-cv-10313: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Passport Policy Targeting Transgender Individuals (Executive Order 14168)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-02-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) [Federal Challenge: Orr v. Trump (D. Mass.)1:25-cv-10313](https://www.courtlistener.com/docket/69623342/orr-v-trump-president-of-the-united-states/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Related Executive Order Docs:** [EO 14168 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69623342/orr-v-trump-president-of-the-united-states/)
+- **Summary:** Litigation challenging 'Passport Policy Targeting Transgender Individuals ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md))' in D. Mass.. Status: Government Action Temporarily Unblocked by Appellate Court.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Orr v. Trump (D. Mass.)1:25-cv-10313: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Passport Policy Targeting Transgender Individuals ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-01-05] TAT #2171: The Justice Department has backed off a dubious claim about President Maduro that the Trump administration promoted last...
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (12):** Democracy Forward, Trump Action Tracker (Pagel)
-- **Summary:** The Justice Department has backed off a dubious claim about President Maduro that the Trump administration promoted last year in laying the groundwork to remove him from power in Venezuela: accusing him of leading a drug cartel called Cartel de los Soles. In July 2025, copying language from it, the
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #2171: The Justice Department has backed off a dubious claim about President: Issue immediate revocation directive targeting TAT #2171: The Justice Department has backed off a dubious claim about President Maduro that the Trump administration promoted last.... Restore regulatory baselines and civil service protections in effect prior to action.
+### [[2026-01-05]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-05) [TAT #2171: The Justice Department has backed off a dubious claim about President Maduro that the Trump administration promoted last...](https://www.nytimes.com/2026/01/05/us/trump-venezuela-drug-cartel-de-los-soles.html)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (12):** [Democracy Forward Case Dockets](https://www.nytimes.com/2026/01/05/us/trump-venezuela-drug-cartel-de-los-soles.html), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** The [Justice Department](./DOJ.md) has backed off a dubious claim about President Maduro that the Trump administration promoted last year in laying the groundwork to remove him from power in Venezuela: accusing him of leading a drug cartel called Cartel de los Soles. In July 2025, copying language from it, the
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #2171: The [Justice Department](./DOJ.md) has backed off a dubious claim about President: Issue immediate revocation directive targeting TAT #2171: The Justice Department has backed off a dubious claim about President Maduro that the Trump administration promoted last.... Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2025-01-20] TAT #21: EO (Executive Order) withdraws the U.S. from the WHO (World Health Organization), stopping funding and assigning personn...
-- **Sub-Agency / Unit:** Office of the Secretary of State
-- **Named Leadership:** Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (11):** Project 2025 Observer, Trump Action Tracker (Pagel)
+### [[2025-01-20]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-20) [TAT #21: EO (Executive Order) withdraws the U.S. from the WHO (World Health Organization), stopping funding and assigning personn...](https://www.nbcnews.com/data-graphics/tracking-trumps-executive-orders-rcna189571)
+- **Sub-Agency:** Office of the Secretary of State | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (11):** [Project 2025 Observer](https://www.nbcnews.com/data-graphics/tracking-trumps-executive-orders-rcna189571), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** EO (Executive Order) withdraws the U.S. from the WHO (World Health Organization), stopping funding and assigning personnel. The WHO was established in 1948, following the 1945 formation of the UN (United Nations), to coordinate global responses to epidemics and improvements to mortality rates.
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #21: EO (Executive Order) withdraws the U.S. from the WHO (World Health Orga: Issue immediate revocation directive targeting TAT #21: EO (Executive Order) withdraws the U.S. from the WHO (World Health Organization), stopping funding and assigning personn.... Restore regulatory baselines and civil service protections in effect prior to action.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #21: EO (Executive Order) withdraws the U.S. from the WHO (World Health Orga: Issue immediate revocation directive targeting TAT #21: EO (Executive Order) withdraws the U.S. from the WHO (World Health Organization), stopping funding and assigning personn.... Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2026-01-07] Climate Deregulation: White House and State Department Announce Withdrawals from International Organizations
-- **Sub-Agency / Unit:** Office of the Secretary of State
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (5):** Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
-- **Summary:** White House, State - President Trump and the State Department announced the withdrawal of the United States from 66 international organizations.
-- **Reversal Mechanism (Tier 1):** Undo White House and State Department Announce Withdrawals from International Organizations: Incoming Secretary of White House issues immediate administrative rescission of the guidance or secretarial order.
+### [[2026-01-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-07) [Climate Deregulation: White House and State Department Announce Withdrawals from International Organizations](https://climate.law.columbia.edu/content/white-house-and-state-department-announce-withdrawals-international-organizations)
+- **Sub-Agency:** Office of the Secretary of State | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (5):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/white-house-and-state-department-announce-withdrawals-international-organizations), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** White House, State - [President Trump](./White_House_EOP.md) and the State Department announced the withdrawal of the United States from 66 international organizations.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo White House and State Department Announce Withdrawals from International Organizations: Incoming Secretary of White House issues immediate administrative rescission of the guidance or secretarial order.
 
-### [2026-01-07] TAT #2185: Energy Secretary Chris Wright, saying that the US intends to maintain significant control over Venezuela’s oil industry,...
-- **Sub-Agency / Unit:** Office of the Secretary of State
-- **Named Leadership:** Chris Wright (Energy Secretary); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (5):** Democracy Forward, Project 2025 Observer, Trump Action Tracker (Pagel)
-- **Summary:** Energy Secretary Chris Wright, saying that the US intends to maintain significant control over Venezuela’s oil industry, including by overseeing the sale of the country’s production “indefinitely.”
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #2185: Energy Secretary Chris Wright, saying that the US intends to maintain: Issue immediate revocation directive targeting TAT #2185: Energy Secretary Chris Wright, saying that the US intends to maintain significant control over Venezuela’s oil industry,.... Restore regulatory baselines and civil service protections in effect prior to action.
+### [[2026-01-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-07) [TAT #2185: Energy Secretary Chris Wright, saying that the US intends to maintain significant control over Venezuela’s oil industry,...](https://www.nytimes.com/2026/01/07/business/energy-environment/us-venezuela-oil-control.html)
+- **Sub-Agency:** Office of the Secretary of State | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Chris Wright (Energy Secretary)](./DOE.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (5):** [Democracy Forward Case Dockets](https://www.nytimes.com/2026/01/07/business/energy-environment/us-venezuela-oil-control.html), [Project 2025 Observer](https://project2025.observer), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Energy Secretary [Chris Wright](./DOE.md), saying that the US intends to maintain significant control over Venezuela’s oil industry, including by overseeing the sale of the country’s production “indefinitely.”
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #2185: Energy Secretary [Chris Wright](./DOE.md), saying that the US intends to maintain: Issue immediate revocation directive targeting TAT #2185: Energy Secretary Chris Wright, saying that the US intends to maintain significant control over Venezuela’s oil industry,.... Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2025-01-29] Federal Challenge: American Federation of Government Employees, AFL-CIO and American Federation of State, County And Municipal Employees, AFL-CIO v. Donald Trump et al (D.D.C.)1:25-cv-00264
-- **Sub-Agency / Unit:** Office of the Secretary of State
-- **Named Leadership:** Donald Trump (President); Charles Ezell (Acting OPM Director); Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (5):** DOGE Official Portal, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Reinstatement of Schedule F for Policy/Career Employees (Executive Order 14171)' in D.D.C.. Status: Case Closed.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO and American Federation of State, County And Mu: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Reinstatement of Schedule F for Policy/Career Employees (Executive Order 14171)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-01-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-29) [Federal Challenge: American Federation of Government Employees, AFL-CIO and American Federation of State, County And Municipal Employees, AFL-CIO v. Donald Trump et al (D.D.C.)1:25-cv-00264](https://www.courtlistener.com/docket/69588089/american-federation-of-government-employees-afl-cio-v-trump/)
+- **Sub-Agency:** Office of the Secretary of State | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14171 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014171%20R%20Workforce.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Charles Ezell (Acting OPM Director)](../Agencies/DOGE_OPM_GSA.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (5):** [DOGE Official Dashboard](https://www.courtlistener.com/docket/69588089/american-federation-of-government-employees-afl-cio-v-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Reinstatement of [Schedule F](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) for Policy/Career Employees ([Executive Order 14171](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014171%20R%20Workforce.md))' in D.D.C.. Status: Case Closed.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO and American Federation of State, County And Mu: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Reinstatement of [Schedule F](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) for Policy/Career Employees ([Executive Order 14171](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014171%20R%20Workforce.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-03-17] TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape and ⁠that ​the country ​was speaking with U.S. Secret...
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (4):** Democracy Forward, Trump Action Tracker (Pagel)
+### [[2026-03-17]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-17) [TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape and ⁠that ​the country ​was speaking with U.S. Secret...](https://www.reuters.com/world/americas/trump-says-cuba-talking-with-rubio-us-will-do-something-soon-2026-03-17)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://www.reuters.com/world/americas/trump-says-cuba-talking-with-rubio-us-will-do-something-soon-2026-03-17), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape and ⁠that ​the country ​was speaking with U.S. Secretary ​of State ​Marco Rubio. Washington would ‌be ⁠doing "something with Cuba" very soon, ​he ​said ⁠in comments to ​reporters in ​the ⁠Oval Office
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape an: Issue immediate revocation directive targeting TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape and ⁠that ​the country ​was speaking with U.S. Secret.... Restore regulatory baselines and civil service protections in effect prior to action.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape an: Issue immediate revocation directive targeting TAT #2799: President Donald ​Trump on ‌Tuesday said Cuba was ​in ​a bad shape and ⁠that ​the country ​was speaking with U.S. Secret.... Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2026-02-13] TAT #2550: Trump’s nominee for a senior State Department post Jeremy Carl told the Senate Foreign Relations Committee that a loss o...
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (4):** Trump Action Tracker (Pagel)
+### [[2026-02-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-13) [TAT #2550: Trump’s nominee for a senior State Department post Jeremy Carl told the Senate Foreign Relations Committee that a loss o...](https://www.nytimes.com/2026/02/13/us/politics/jeremy-carl-claremont-institute-senate-hearing.html)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (4):** [Trump Action Tracker (Christina Pagel)](https://www.nytimes.com/2026/02/13/us/politics/jeremy-carl-claremont-institute-senate-hearing.html)
 - **Summary:** Trump’s nominee for a senior State Department post Jeremy Carl told the Senate Foreign Relations Committee that a loss of a dominant white culture is weakening the country.
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #2550: Trump’s nominee for a senior State Department post Jeremy Carl told t: Issue immediate revocation directive targeting TAT #2550: Trump’s nominee for a senior State Department post Jeremy Carl told the Senate Foreign Relations Committee that a loss o.... Restore regulatory baselines and civil service protections in effect prior to action.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #2550: Trump’s nominee for a senior State Department post Jeremy Carl told t: Issue immediate revocation directive targeting TAT #2550: Trump’s nominee for a senior State Department post Jeremy Carl told the Senate Foreign Relations Committee that a loss o.... Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2026-01-11] Federal Challenge: Citizens Against Donald Trump, Inc. v. Donald J. Trump (E.D. Mo.)4:26-cv-00037
-- **Sub-Agency / Unit:** Department of State / Diplomatic Corps
-- **Named Leadership:** Donald Trump (President); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (4):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2026-01-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-11) [Federal Challenge: Citizens Against Donald Trump, Inc. v. Donald J. Trump (E.D. Mo.)4:26-cv-00037](https://www.courtlistener.com/docket/72129588/citizens-against-donald-trump-inc-v-donald-j-trump/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md) *(Platform Reform: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72129588/citizens-against-donald-trump-inc-v-donald-j-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Attempt to Acquire Greenland' in E.D. Mo.. Status: Case Closed.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Citizens Against Donald Trump, Inc. v. Donald J. Trump (E.D. Mo.)4:26-cv-00037: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Attempt to Acquire Greenland', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Citizens Against [Donald Trump](./White_House_EOP.md), Inc. v. Donald J. Trump (E.D. Mo.)4:26-cv-00037: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Attempt to Acquire Greenland', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-12] DOGE Terminated Lease: Multiple (WASHINGTON, DC) - 2,061 sq ft
-- **Sub-Agency / Unit:** DHS UNITED STATES SECRET SERVICE
-- **Named Leadership:** Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (4):** DOGE Official Portal
-- **Summary:** DOGE lease termination for Multiple in WASHINGTON, DC. Square feet: 2,061. Ceiling Value: \$71,820.00. Details: True Termination- Agency Closed Office
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: DOGE Terminated Lease: Multiple (WASHINGTON, DC) - 2,061 sq ft: Issue immediate revocation directive targeting DOGE Terminated Lease: Multiple (WASHINGTON, DC) - 2,061 sq ft. Restore regulatory baselines and civil service protections in effect prior to action.
+### [[2025-02-12]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) [DOGE Terminated Lease: Multiple (WASHINGTON, DC) - 2,061 sq ft](https://doge.gov/savings)
+- **Sub-Agency:** DHS UNITED STATES SECRET SERVICE | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (4):** [DOGE Official Dashboard](https://doge.gov/savings)
+- **Summary:** [DOGE](../Agencies/DOGE_OPM_GSA.md) lease termination for Multiple in WASHINGTON, DC. Square feet: 2,061. Ceiling Value: \$71,820.00. Details: True Termination- Agency Closed Office
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: [DOGE](../Agencies/DOGE_OPM_GSA.md) Terminated Lease: Multiple (WASHINGTON, DC) - 2,061 sq ft: Issue immediate revocation directive targeting DOGE Terminated Lease: Multiple (WASHINGTON, DC) - 2,061 sq ft. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2025-02-04] TAT #62: Executive Order (EO) "Withdrawing The United States From And Ending Funding To Certain United Nations Organizations And ...
-- **Sub-Agency / Unit:** UNITED STATES TRUSTEES
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (4):** Center for Progressive Reform, DOGE Official Portal, Trump Action Tracker (Pagel)
+### [[2025-02-04]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-04) [TAT #62: Executive Order (EO) "Withdrawing The United States From And Ending Funding To Certain United Nations Organizations And ...](https://www.npr.org/2025/02/03/nx-s1-5285696/trump-un-human-rights-council-withdrawal)
+- **Sub-Agency:** UNITED STATES TRUSTEES | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (4):** [Center for Progressive Reform Executive Action Tracker](https://www.npr.org/2025/02/03/nx-s1-5285696/trump-un-human-rights-council-withdrawal), [DOGE Official Dashboard](https://doge.gov), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Executive Order (EO) "Withdrawing The United States From And Ending Funding To Certain United Nations Organizations And Reviewing United States Support To All International Organizations" that the U.S. will not participate in the United Nations Human Rights Council (UNHRC), and will conduct a review
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #62: Executive Order (EO) "Withdrawing The United States From And Ending Fun: Issue immediate revocation directive targeting TAT #62: Executive Order (EO) "Withdrawing The United States From And Ending Funding To Certain United Nations Organizations And .... Restore regulatory baselines and civil service protections in effect prior to action.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #62: Executive Order (EO) "Withdrawing The United States From And Ending Fun: Issue immediate revocation directive targeting TAT #62: Executive Order (EO) "Withdrawing The United States From And Ending Funding To Certain United Nations Organizations And .... Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2026-05-01] Climate Deregulation: State Department Delays Adoption of IMO Global Shipping Carbon Tax Negotiations
-- **Sub-Agency / Unit:** Office of the Secretary of State
-- **Named Leadership:** Marco Rubio (Secretary of State / Acting USAID)
-- **Attributed Sources (3):** Sabin Center Climate Backtracker
+### [[2026-05-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-01) [Climate Deregulation: State Department Delays Adoption of IMO Global Shipping Carbon Tax Negotiations](https://climate.law.columbia.edu/content/state-department-delays-adoption-imo-global-shipping-carbon-tax-negotiations)
+- **Sub-Agency:** Office of the Secretary of State | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/state-department-delays-adoption-imo-global-shipping-carbon-tax-negotiations)
 - **Summary:** State - The State Department announced its success in delaying adoption of a Net-Zero Framework for curbing global carbon emissions at a recent meeting of the International Maritime Organization.
-- **Reversal Mechanism (Tier 2):** Undo State Department Delays Adoption of IMO Global Shipping Carbon Tax Negotiations: Initiate expedited notice-and-comment rulemaking at State under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo State Department Delays Adoption of IMO Global Shipping Carbon Tax Negotiations: Initiate expedited notice-and-comment rulemaking at State under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+
+### [[2026-03-26]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-26) [Federal Challenge: Campaign Legal Center v. U.S. Department of State (D.D.C.)1:26-cv-01034](https://www.courtlistener.com/docket/73000019/campaign-legal-center-v-us-department-of-state/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (3):** [American Oversight Ethics Investigations](https://www.courtlistener.com/docket/73000019/campaign-legal-center-v-us-department-of-state/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Visa Policy' in D.D.C.. Status: Case Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Campaign Legal Center v. U.S. Department of State (D.D.C.)1:26-cv-01034: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Visa Policy', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-09-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-02) [Democracy Forward [PRESS-RELEASES]: Democracy Forward Secures Preservation of Key National Security Records](https://democracyforward.org/news/press-releases/signalgate-foia/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) *(Platform Reform: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [JD Vance (Vice President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://democracyforward.org/news/press-releases/signalgate-foia/)
+- **Summary:** Democracy Forward Secures Preservation of Key National Security Records
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [PRESS-RELEASES]: Democracy Forward Secures Preservation of Ke: Issue immediate revocation directive targeting Democracy Forward [PRESS-RELEASES]: Democracy Forward Secures Preservation of Key National Security Records. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-08-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-21) [Federal Challenge: Citizens For Responsibility and Ethics In Washington v. Department of State (D.D.C.)1:25-cv-02792](https://www.courtlistener.com/docket/71168733/citizens-for-responsibility-and-ethics-in-washington-v-department-of-state/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md) *(Platform Reform: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71168733/citizens-for-responsibility-and-ethics-in-washington-v-department-of-state/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in D.D.C.. Status: Case Closed.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Citizens For Responsibility and Ethics In Washington v. Department of State (D.D.C.)1:25-cv-02792: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-06-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-27) [Democracy Forward [PRESS-RELEASES]: Democracy Forward Investigates Government Use of Artificial Intelligence to Rewrite Rules, Monitor Employees, and Target Visa Holders](https://democracyforward.org/news/press-releases/foia-ai-lawsuit/)
+- **Sub-Agency:** Department of State / Diplomatic Corps | **Policy Domain:** [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) *(Platform Reform: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [JD Vance (Vice President)](./White_House_EOP.md); [Marco Rubio (Secretary of State / Acting USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://democracyforward.org/news/press-releases/foia-ai-lawsuit/)
+- **Summary:** Democracy Forward Investigates Government Use of Artificial Intelligence to Rewrite Rules, Monitor Employees, and Target Visa Holders
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [PRESS-RELEASES]: Democracy Forward Investigates Government Us: Issue immediate revocation directive targeting Democracy Forward [PRESS-RELEASES]: Democracy Forward Investigates Government Use of Artificial Intelligence to Rewrite Rules, Monitor Employees, and Target Visa Holders. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
@@ -203,56 +238,54 @@ The entries below represent the most widely corroborated actions recorded for th
 | State | Agency Announcement | — | — | State Department Blocks Global Carbon Tax from Internatio... |
 | State | Agency Announcement | — | — | State Department Delays Adoption of IMO Global Shipping C... |
 
-### DOGE Contract & Lease Terminations (7 Recorded)
+### DOGE Contract & Lease Terminations (7 Recorded — see [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md))
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-01-29 | FEDERAL MANAGEMENT PARTNERS, LLC | contract_cancellation | \$636,456 |
-| 2025-02-12 | Federal Contractor | lease_termination | \$71,820 |
-| 2025-02-12 | Federal Contractor | lease_termination | \$67,411 |
-| 2025-02-12 | Federal Contractor | lease_termination | \$65,406 |
-| 2025-02-04 | Federal Contractor | lease_termination | \$58,142 |
-| 2025-02-12 | Federal Contractor | lease_termination | \$42,000 |
-| 2025-02-04 | Federal Contractor | lease_termination | \$33,574 |
+| [2025-01-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-29) | FEDERAL MANAGEMENT PARTNERS, LLC | contract_cancellation | \$636,456 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | Federal Contractor | lease_termination | \$71,820 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | Federal Contractor | lease_termination | \$67,411 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | Federal Contractor | lease_termination | \$65,406 |
+| [2025-02-04](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-04) | Federal Contractor | lease_termination | \$58,142 |
+| [2025-02-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-12) | Federal Contractor | lease_termination | \$42,000 |
+| [2025-02-04](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-04) | Federal Contractor | lease_termination | \$33,574 |
 
 ---
 
 ## 6. Federal Litigation Dockets (16 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-10-14 | CREW v. Kushner (D.D.C.) 1:26-cv-03580 | D.D.C. | Decision Pending |
-| 2026-06-24 | Prost v. Trump (S.D.N.Y.)1:26-cv-05305 | S.D.N.Y. | Decision Pending |
-| 2026-03-26 | Campaign Legal Center v. U.S. Department of State (D.D.C.)1:26-cv-01034 | D.D.C. | Decision Pending |
-| 2026-03-09 | Coalition for Independent Technology Research v. Rubio (D.D.C.)1:26-cv-0081 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-02-25 | L.C. v. Trump (D.D.C.)1:26-cv-00688 | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2026-02-02 | Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858 | S.D.N.Y. | Government Action Blocked; Appeal Pending |
-| 2026-01-11 | Citizens Against Donald Trump, Inc. v. Donald J. Trump (E.D. Mo.)4:26-cv-00 | E.D. Mo. | Case Closed |
-| 2025-08-21 | Citizens For Responsibility and Ethics In Washington v. Department of State | D.D.C. | Case Closed |
-| 2025-08-11 | Council for Global Equality v. U.S. Department of State (D.D.C.)1:25-cv-026 | D.D.C. | Decision Pending |
-| 2025-06-05 | Robert F. Kennedy Human Rights v. Department of State (D.D.C.)1:25-cv-01774 | D.D.C. | Case Closed/Dismissed in Favor of Government |
-| 2025-05-05 | Iverson v. Trump (D.D.C.)1:25-cv-01353 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2025-04-25 | Schlacter v. U.S. Department of State (D. Md.)1:25-cv-01344 | D. Md. | Government Action Temporarily Blocked; Appeal Pending |
-| 2025-04-22 | Learning Resources v. Trump (D.D.C.)1:25-cv-01248 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2025-02-18 | United States Conference of Catholic Bishops v. Department of State et al. | D.D.C. | Case Closed |
-| 2025-02-07 | Orr v. Trump (D. Mass.)1:25-cv-10313 | D. Mass. | Government Action Temporarily Unblocked by Appellate Court |
-| 2025-01-29 | American Federation of Government Employees, AFL-CIO and American Federatio | D.D.C. | Case Closed |
+| [2026-10-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-14) | [CREW v. Kushner (D.D.C.) 1:26-cv-03580](https://www.courtlistener.com/docket/74960799/citizens-for-responsibility-and-ethics-in-washington-v-kushner/) | D.D.C. | Decision Pending |
+| [2026-06-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-24) | [Prost v. Trump (S.D.N.Y.)1:26-cv-05305](https://www.courtlistener.com/docket/73525122/prost-v-trump/) | S.D.N.Y. | Decision Pending |
+| [2026-03-26](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-26) | [Campaign Legal Center v. U.S. Department of State (D.D.C.)1:26-cv-01034](https://www.courtlistener.com/docket/73000019/campaign-legal-center-v-us-department-of-state/) | D.D.C. | Decision Pending |
+| [2026-03-09](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-09) | [Coalition for Independent Technology Research v. Rubio (D.D.C.)1:26-cv-0081](https://www.courtlistener.com/docket/72379411/coalition-for-independent-technology-research-v-rubio/) | D.D.C. | Government Action Temporarily Blocked |
+| [2026-02-25](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-25) | [L.C. v. Trump (D.D.C.)1:26-cv-00688](https://www.courtlistener.com/docket/72331356/lc-v-trump/) | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2026-02-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-02) | [Catholic Legal Immigration Network, Inc. v. Rubio (S.D.N.Y.)1:26-cv-00858](https://www.courtlistener.com/docket/72218277/catholic-legal-immigration-network-inc-v-rubio/) | S.D.N.Y. | Government Action Blocked; Appeal Pending |
+| [2026-01-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-11) | [Citizens Against Donald Trump, Inc. v. Donald J. Trump (E.D. Mo.)4:26-cv-00](https://www.courtlistener.com/docket/72129588/citizens-against-donald-trump-inc-v-donald-j-trump/) | E.D. Mo. | Case Closed |
+| [2025-08-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-21) | [Citizens For Responsibility and Ethics In Washington v. Department of State](https://www.courtlistener.com/docket/71168733/citizens-for-responsibility-and-ethics-in-washington-v-department-of-state/) | D.D.C. | Case Closed |
+| [2025-08-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-11) | [Council for Global Equality v. U.S. Department of State (D.D.C.)1:25-cv-026](https://www.courtlistener.com/docket/71082695/council-for-global-equality-v-us-department-of-state/) | D.D.C. | Decision Pending |
+| [2025-06-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-05) | [Robert F. Kennedy Human Rights v. Department of State (D.D.C.)1:25-cv-01774](https://www.courtlistener.com/docket/70464280/robert-f-kennedy-human-rights-v-department-of-state/) | D.D.C. | Case Closed/Dismissed in Favor of Government |
+| [2025-05-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-05) | [Iverson v. Trump (D.D.C.)1:25-cv-01353](https://www.courtlistener.com/docket/70131495/iverson-v-trump/) | D.D.C. | Case Closed in Favor of Plaintiff(s) |
+| [2025-04-25](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-25) | [Schlacter v. U.S. Department of State (D. Md.)1:25-cv-01344](https://www.courtlistener.com/docket/69950221/schlacter-v-us-department-of-state/) | D. Md. | Government Action Temporarily Blocked; Appeal Pending |
+| [2025-04-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-22) | [Learning Resources v. Trump (D.D.C.)1:25-cv-01248](https://www.courtlistener.com/docket/69927142/learning-resources-inc-v-trump/) | D.D.C. | Case Closed in Favor of Plaintiff(s) |
+| [2025-02-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-18) | [United States Conference of Catholic Bishops v. Department of State et al.](https://www.courtlistener.com/docket/69649820/united-states-conference-of-catholic-bishops-v-united-states-department-of/) | D.D.C. | Case Closed |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | [Orr v. Trump (D. Mass.)1:25-cv-10313](https://www.courtlistener.com/docket/69623342/orr-v-trump-president-of-the-united-states/) | D. Mass. | Government Action Temporarily Unblocked by Appellate Court |
+| [2025-01-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-29) | [American Federation of Government Employees, AFL-CIO and American Federatio](https://www.courtlistener.com/docket/69588089/american-federation-of-government-employees-afl-cio-v-trump/) | D.D.C. | Case Closed |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 6 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 109 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 16 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 0 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **6** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **109** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **16** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **0** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **0** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

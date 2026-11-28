@@ -4,213 +4,249 @@ title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Age
 
 # Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `NLRB, EEOC, FCC, FERC, SSA, INTELLIGENCE, INDEPENDENT_AGENCY`  
-**Primary Leadership & Named Officials:** Tulsi Gabbard (DNI); John Ratcliffe (CIA Director); Brendan Carr (FCC Chair); Andrea Lucas (Acting EEOC Chair); Marvin Kaplan (NLRB Chair); Mark Christie (FERC Chair); Frank Bisignano / Leland Dudek (SSA); Kari Lake (USAGM)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `NLRB, EEOC, FCC, FERC, SSA, INTELLIGENCE, INDEPENDENT_AGENCY` | **[Search All 321 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB)**  
+**Primary Leadership & Named Officials:** [Tulsi Gabbard (DNI)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tulsi%20Gabbard%20%28DNI%29); [John Ratcliffe (CIA Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Ratcliffe%20%28CIA%20Director%29); [Brendan Carr (FCC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brendan%20Carr%20%28FCC%20Chair%29); [Andrea Lucas (Acting EEOC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29); [Marvin Kaplan (NLRB Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marvin%20Kaplan%20%28NLRB%20Chair%29); [Mark Christie (FERC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Mark%20Christie%20%28FERC%20Chair%29); [Frank Bisignano / Leland Dudek (SSA)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%29); [Kari Lake (USAGM)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kari%20Lake%20%28USAGM%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](../Departments/index.md) · [Independent Agencies](./2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **321** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **298** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
-| **Dropped Corporate Penalties / Fines** | **\$37,000,000** | Public Citizen Corporate Enforcement Tracker |
-| **Linked Federal Lawsuits** | **48 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**321 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB)** | [Interactive Public Explorer (NLRB)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB) |
+| **DOGE Terminated Contracts / Leases** | **298** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
+| **Dropped Corporate Penalties / Fines** | **\$37,000,000** | [Corporate Accountability Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) · [Financial Watchdogs](./Financial_and_Market_Regulators.md) |
+| **Linked Federal Lawsuits** | **48 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Donald Trump (President)** | 220 |
-| **Appointed Agency Leadership** | 109 |
-| **Tulsi Gabbard (DNI)** | 68 |
-| **John Ratcliffe (CIA Director)** | 66 |
-| **Frank Bisignano / Leland Dudek (SSA Leadership)** | 36 |
-| **Brendan Carr (FCC Chair)** | 35 |
-| **Andrea Lucas (Acting EEOC Chair)** | 34 |
-| **Elon Musk (DOGE)** | 24 |
-| **JD Vance (Vice President)** | 19 |
-| **Marvin Kaplan (NLRB Chair)** | 17 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Donald Trump (President)](../Departments/White_House_EOP.md)** | **220** | [Filter 220 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Donald%20Trump%20%28President%29) |
+| **[Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)** | **109** | [Filter 109 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Appointed%20Agency%20Leadership) |
+| **[Tulsi Gabbard (DNI)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tulsi%20Gabbard%20%28DNI%29)** | **68** | [Filter 68 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Tulsi%20Gabbard%20%28DNI%29) |
+| **[John Ratcliffe (CIA Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Ratcliffe%20%28CIA%20Director%29)** | **66** | [Filter 66 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=John%20Ratcliffe%20%28CIA%20Director%29) |
+| **[Frank Bisignano / Leland Dudek (SSA Leadership)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29)** | **36** | [Filter 36 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29) |
+| **[Brendan Carr (FCC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brendan%20Carr%20%28FCC%20Chair%29)** | **35** | [Filter 35 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Brendan%20Carr%20%28FCC%20Chair%29) |
+| **[Andrea Lucas (Acting EEOC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29)** | **34** | [Filter 34 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29) |
+| **[Elon Musk (DOGE)](./DOGE_OPM_GSA.md)** | **24** | [Filter 24 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Elon%20Musk%20%28DOGE%29) |
+| **[JD Vance (Vice President)](../Departments/White_House_EOP.md)** | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Marvin Kaplan (NLRB Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marvin%20Kaplan%20%28NLRB%20Chair%29)** | **17** | [Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Marvin%20Kaplan%20%28NLRB%20Chair%29) |
+| **[Mark Christie (FERC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Mark%20Christie%20%28FERC%20Chair%29)** | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Mark%20Christie%20%28FERC%20Chair%29) |
+| **[Pete Hegseth (Defense Secretary)](../Departments/DoD.md)** | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Independent Cultural, Scientific & Civic Agencies | 106 |
-| Intelligence Community (ODNI / CIA / NSA / USAGM) | 73 |
-| Federal Communications Commission | 33 |
-| Social Security Administration | 33 |
-| Equal Employment Opportunity Commission | 29 |
-| National Labor Relations Board / FLRA | 11 |
-| Federal Energy Regulatory Commission (FERC) | 7 |
-| Federal Energy Regulatory Commission / NRC | 6 |
-| EEOC | 5 |
-| Federal Mediation and Conciliation Service (FMCS) | 3 |
-| National Labor Relations Board (NLRB) | 3 |
-| Social Security Administration (SSA) | 3 |
-| Office of the Director of National Intelligence (ODNI) | 3 |
-| Federal Communications Commission (FCC) | 2 |
-| Small Business Administration (SBA) | 2 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Independent Cultural, Scientific & Civic Agencies | 106 | [View 106 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Independent%20Cultural%2C%20Scientific%20%26%20Civic) |
+| Intelligence Community (ODNI / CIA / NSA / USAGM) | 73 | [View 73 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Intelligence%20Community%20%28ODNI%20/%20CIA%20/%20NSA) |
+| Federal Communications Commission | 33 | [View 33 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Federal%20Communications%20Commission) |
+| Social Security Administration | 33 | [View 33 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Social%20Security%20Administration) |
+| Equal Employment Opportunity Commission | 29 | [View 29 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Equal%20Employment%20Opportunity%20Commission) |
+| National Labor Relations Board / FLRA | 11 | [View 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=National%20Labor%20Relations%20Board%20/%20FLRA) |
+| Federal Energy Regulatory Commission (FERC) | 7 | [View 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Federal%20Energy%20Regulatory%20Commission%20%28FE) |
+| Federal Energy Regulatory Commission / NRC | 6 | [View 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Federal%20Energy%20Regulatory%20Commission%20/%20N) |
+| EEOC | 5 | [View 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=EEOC) |
+| Federal Mediation and Conciliation Service (FMCS) | 3 | [View 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Federal%20Mediation%20and%20Conciliation%20Servi) |
+| National Labor Relations Board (NLRB) | 3 | [View 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=National%20Labor%20Relations%20Board%20%28NLRB%29) |
+| Social Security Administration (SSA) | 3 | [View 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Social%20Security%20Administration%20%28SSA%29) |
+| Office of the Director of National Intelligence (ODNI) | 3 | [View 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Office%20of%20the%20Director%20of%20National%20Intel) |
+| Federal Communications Commission (FCC) | 2 | [View 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Federal%20Communications%20Commission%20%28FCC%29) |
+| Small Business Administration (SBA) | 2 | [View 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&q=Small%20Business%20Administration%20%28SBA%29) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Civil Service & Government Restructuring:** 59 events
-- **Justice, Civil Rights & Rule of Law:** 38 events
-- **Intelligence, Surveillance & Freedom of the Press:** 35 events
-- **Corporate Accountability & Financial Regulation:** 32 events
-- **Education & Civil Rights in Schools:** 27 events
-- **Executive Action & General Governance:** 24 events
-- **Healthcare, Reproductive Rights & Public Health:** 20 events
-- **Democracy, Elections & Ethics:** 17 events
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **59 events** ([Filter 59 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **38 events** ([Filter 38 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md): **35 events** ([Filter 35 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press)) · Platform Solution: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **32 events** ([Filter 32 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md): **27 events** ([Filter 27 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Education%20%26%20Civil%20Rights%20in%20Schools)) · Platform Solution: [Department of Education Protection & Reform](../Departments/ED.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **24 events** ([Filter 24 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **20 events** ([Filter 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md): **17 events** ([Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Democracy%2C%20Elections%20%26%20Ethics)) · Platform Solution: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **17 events** ([Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **16 events** ([Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2026-04-03] Federal Challenge: NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151
-- **Sub-Agency / Unit:** Social Security Administration
-- **Named Leadership:** Donald Trump (President); Frank Bisignano / Leland Dudek (SSA Leadership)
-- **Attributed Sources (8):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2026-04-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-03) [Federal Challenge: NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151](https://www.courtlistener.com/docket/73143746/naacp-v-donald-j-trump/)
+- **Sub-Agency:** Social Security Administration | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Frank Bisignano / Leland Dudek (SSA Leadership)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29)
+- **Attributed Sources (8):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73143746/naacp-v-donald-j-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-04-02] Federal Challenge: League of United Latin American Citizens v. Executive Office of the President (D.D.C.)1:26-cv-01132
-- **Sub-Agency / Unit:** Independent Cultural, Scientific & Civic Agencies
-- **Named Leadership:** Donald Trump (President); Appointed Agency Leadership
-- **Attributed Sources (6):** ACLU, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2026-04-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-02) [Federal Challenge: League of United Latin American Citizens v. Executive Office of the President (D.D.C.)1:26-cv-01132](https://www.courtlistener.com/docket/73134260/league-of-united-latin-american-citizens-v-executive-office-of-the/)
+- **Sub-Agency:** Independent Cultural, Scientific & Civic Agencies | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (6):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/73134260/league-of-united-latin-american-citizens-v-executive-office-of-the/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in League of United Latin American Citizens v. Executive Office of the President (D.D.C.)1:26-cv-01132: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in League of United Latin American Citizens v. Executive Office of the President (D.D.C.)1:26-cv-01132: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-15] Corporate Leniency / Enforcement Halted: Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn (EEOC)
-- **Sub-Agency / Unit:** EEOC
-- **Named Leadership:** Donald Trump (President); Andrea Lucas (Acting EEOC Chair)
-- **Attributed Sources (6):** Public Citizen Corporate Enforcement Tracker
+### [[2025-02-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-15) [Corporate Leniency / Enforcement Halted: Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn (EEOC)](https://www.eeoc.gov/newsroom/eeoc-sues-boxwood-and-related-hotel-franchises-discriminating-against-transgender-employee)
+- **Sub-Agency:** EEOC | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Andrea Lucas (Acting EEOC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29)
+- **Attributed Sources (6):** [Public Citizen Corporate Enforcement Tracker](https://www.eeoc.gov/newsroom/eeoc-sues-boxwood-and-related-hotel-franchises-discriminating-against-transgender-employee)
 - **Summary:** EEOC enforcement against Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn (Entertainment / Hospitality) halted: Dismissal reportedly sought by Trump administration.. Category: Civil case dismissed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn: Direct EEOC leadership to reopen the inquiry into Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn regarding 'Sex discrimination / harassment of transgender employees' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn: Direct EEOC leadership to reopen the inquiry into Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn regarding 'Sex discrimination / harassment of transgender employees' and restore rigorous supervisory oversight.
 
-### [2025-05-05] Corporate Leniency / Enforcement Halted: Culver's (EEOC)
-- **Sub-Agency / Unit:** EEOC
-- **Named Leadership:** Donald Trump (President); Andrea Lucas (Acting EEOC Chair)
-- **Attributed Sources (5):** Public Citizen Corporate Enforcement Tracker
+### [[2025-05-05]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-05) [Corporate Leniency / Enforcement Halted: Culver's (EEOC)](https://www.eeoc.gov/newsroom/eeoc-sues-culvers-discriminating-against-transgender-employee-and-retaliating-against-him)
+- **Sub-Agency:** EEOC | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Andrea Lucas (Acting EEOC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29)
+- **Attributed Sources (5):** [Public Citizen Corporate Enforcement Tracker](https://www.eeoc.gov/newsroom/eeoc-sues-culvers-discriminating-against-transgender-employee-and-retaliating-against-him)
 - **Summary:** EEOC enforcement against Culver's (Restaurants) halted: Dismissal reportedly sought by Trump administration.. Category: Civil case dismissed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Culver's: Direct EEOC leadership to reopen the inquiry into Culver's regarding 'Discriminating Against Transgender Employee and Retaliating Against Him and His Co-Workers' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Culver's: Direct EEOC leadership to reopen the inquiry into Culver's regarding 'Discriminating Against Transgender Employee and Retaliating Against Him and His Co-Workers' and restore rigorous supervisory oversight.
 
-### [2026-04-01] Federal Challenge: DSCC v. Trump (D.D.C.)1:26-cv-01114
-- **Sub-Agency / Unit:** Social Security Administration
-- **Named Leadership:** Donald Trump (President); Frank Bisignano / Leland Dudek (SSA Leadership)
-- **Attributed Sources (4):** ACLU, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2026-04-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-01) [Federal Challenge: DSCC v. Trump (D.D.C.)1:26-cv-01114](https://www.courtlistener.com/docket/73131864/dscc-v-trump/)
+- **Sub-Agency:** Social Security Administration | **Policy Domain:** [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md) *(Platform Reform: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Frank Bisignano / Leland Dudek (SSA Leadership)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29)
+- **Attributed Sources (4):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/73131864/dscc-v-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in DSCC v. Trump (D.D.C.)1:26-cv-01114: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in DSCC v. Trump (D.D.C.)1:26-cv-01114: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-09-19] Federal Challenge: American Federation of State, County And Municipal Employees, AFL-CIO v. Trump (D.D.C.)1:25-cv-03306
-- **Sub-Agency / Unit:** Intelligence Community (ODNI / CIA / NSA / USAGM)
-- **Named Leadership:** Donald Trump (President); Kari Lake (USAGM Senior Advisor); Tulsi Gabbard (DNI); John Ratcliffe (CIA Director)
-- **Attributed Sources (4):** American Oversight, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Rescission of Collective Bargaining (Sec. Noem Memorandum Feb. 27, 2025) (DHS Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of State, County And Municipal Employees, AFL-CIO v. Trump (D.D.C.)1:25-cv-03306: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Rescission of Collective Bargaining (Sec. Noem Memorandum Feb. 27, 2025) (DHS Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-09-19]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-19) [Federal Challenge: American Federation of State, County And Municipal Employees, AFL-CIO v. Trump (D.D.C.)1:25-cv-03306](https://www.courtlistener.com/docket/71391153/american-federation-of-state-county-and-municipal-employees-afl-cio-v/)
+- **Sub-Agency:** Intelligence Community (ODNI / CIA / NSA / USAGM) | **Policy Domain:** [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md) *(Platform Reform: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Kari Lake (USAGM Senior Advisor)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kari%20Lake%20%28USAGM%20Senior%20Advisor%29); [Tulsi Gabbard (DNI)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tulsi%20Gabbard%20%28DNI%29); [John Ratcliffe (CIA Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Ratcliffe%20%28CIA%20Director%29)
+- **Attributed Sources (4):** [American Oversight Ethics Investigations](https://www.courtlistener.com/docket/71391153/american-federation-of-state-county-and-municipal-employees-afl-cio-v/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Rescission of Collective Bargaining ([Sec](./Financial_and_Market_Regulators.md). Noem Memorandum Feb. 27, 2025) ([DHS](../Departments/DHS.md) Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of State, County And Municipal Employees, AFL-CIO v. Trump (D.D.C.)1:25-cv-03306: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Rescission of Collective Bargaining ([Sec](./Financial_and_Market_Regulators.md). Noem Memorandum Feb. 27, 2025) ([DHS](../Departments/DHS.md) Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-04-24] Federal Challenge: Freedom of the Press Foundation v. Trump (D.D.C.)1:26-cv-01402
-- **Sub-Agency / Unit:** Independent Cultural, Scientific & Civic Agencies
-- **Named Leadership:** Donald Trump (President); JD Vance (Vice President); Susie Wiles (White House Chief of Staff); Appointed Agency Leadership
-- **Attributed Sources (3):** ACLU, Just Security Litigation Tracker
+### [[2026-04-24]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-24) [Federal Challenge: Freedom of the Press Foundation v. Trump (D.D.C.)1:26-cv-01402](https://www.courtlistener.com/docket/73240660/freedom-of-the-press-foundation-v-donald-j-trump/)
+- **Sub-Agency:** Independent Cultural, Scientific & Civic Agencies | **Policy Domain:** [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md) *(Platform Reform: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [JD Vance (Vice President)](../Departments/White_House_EOP.md); [Susie Wiles (White House Chief of Staff)](../Departments/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/73240660/freedom-of-the-press-foundation-v-donald-j-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Freedom of the Press Foundation v. Trump (D.D.C.)1:26-cv-01402: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Freedom of the Press Foundation v. Trump (D.D.C.)1:26-cv-01402: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-10] Corporate Leniency / Enforcement Halted: Lush Handmade Cosmetics, LLC (EEOC)
-- **Sub-Agency / Unit:** EEOC
-- **Named Leadership:** Donald Trump (President); Andrea Lucas (Acting EEOC Chair)
-- **Attributed Sources (3):** Public Citizen Corporate Enforcement Tracker
+### [[2025-04-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-10) [Corporate Leniency / Enforcement Halted: Lush Handmade Cosmetics, LLC (EEOC)](https://www.eeoc.gov/newsroom/eeoc-sues-two-employers-sex-discrimination-0)
+- **Sub-Agency:** EEOC | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Andrea Lucas (Acting EEOC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29)
+- **Attributed Sources (3):** [Public Citizen Corporate Enforcement Tracker](https://www.eeoc.gov/newsroom/eeoc-sues-two-employers-sex-discrimination-0)
 - **Summary:** EEOC enforcement against Lush Handmade Cosmetics, LLC (Consumer Products) halted: EEOC withdrawn from proceedings. Category: Federal enforcers withdrawn.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Lush Handmade Cosmetics, LLC: Direct EEOC leadership to reopen the inquiry into Lush Handmade Cosmetics, LLC regarding 'Sex discrimination / harassment of transgender employees' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Lush Handmade Cosmetics, LLC: Direct EEOC leadership to reopen the inquiry into Lush Handmade Cosmetics, LLC regarding 'Sex discrimination / harassment of transgender employees' and restore rigorous supervisory oversight.
 
-### [2025-03-21] Federal Challenge: Widakuswara v. Kari Lake (D.D.C.)1:25-cv-01015
-- **Sub-Agency / Unit:** Intelligence Community (ODNI / CIA / NSA / USAGM)
-- **Named Leadership:** Donald Trump (President); Kari Lake (USAGM Senior Advisor); Tulsi Gabbard (DNI); John Ratcliffe (CIA Director)
-- **Attributed Sources (3):** Democracy Forward, Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Widakuswara v. Kari Lake (D.D.C.)1:25-cv-01015: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom (Executive Order 14217 - Commencing the Reduction of the Federal Bureaucracy) (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy) (Executive Order 14290 - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-03-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-21) [Federal Challenge: Widakuswara v. Kari Lake (D.D.C.)1:25-cv-01015](https://www.courtlistener.com/docket/69846584/widakuswara-v-lake/)
+- **Sub-Agency:** Intelligence Community (ODNI / CIA / NSA / USAGM) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14217 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) · [EO 14238 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) · [EO 14290 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md)
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Kari Lake (USAGM Senior Advisor)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kari%20Lake%20%28USAGM%20Senior%20Advisor%29); [Tulsi Gabbard (DNI)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tulsi%20Gabbard%20%28DNI%29); [John Ratcliffe (CIA Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Ratcliffe%20%28CIA%20Director%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/69846584/widakuswara-v-lake/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Widakuswara v. Kari Lake (D.D.C.)1:25-cv-01015: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-08-26] Federal Challenge: State of California v. United States Postal Service (D. Mass.)1:26-cv-13917
-- **Sub-Agency / Unit:** Independent Cultural, Scientific & Civic Agencies
-- **Named Leadership:** Donald Trump (President); Appointed Agency Leadership
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-08-26]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-26) [Federal Challenge: State of California v. United States Postal Service (D. Mass.)1:26-cv-13917](https://www.courtlistener.com/docket/74701505/state-of-california-v-united-states-postal-service/)
+- **Sub-Agency:** Independent Cultural, Scientific & Civic Agencies | **Policy Domain:** [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md) *(Platform Reform: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74701505/state-of-california-v-united-states-postal-service/)
 - **Summary:** Litigation challenging 'Election Law' in D. Mass.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of California v. United States Postal Service (D. Mass.)1:26-cv-13917: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. United States Postal Service (D. Mass.)1:26-cv-13917: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-06-30] Ethics/Rule of Law Investigation: CREW statement on NRSC v FEC
-- **Sub-Agency / Unit:** Independent Cultural, Scientific & Civic Agencies
-- **Named Leadership:** Appointed Agency Leadership
-- **Attributed Sources (2):** CREW
+### [[2026-06-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-30) [Ethics/Rule of Law Investigation: CREW statement on NRSC v FEC](https://www.citizensforethics.org/news/press-releases/crew-statement-on-nrsc-v-fec/)
+- **Sub-Agency:** Independent Cultural, Scientific & Civic Agencies | **Policy Domain:** [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) *(Platform Reform: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md))*
+- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-nrsc-v-fec/)
 - **Summary:** The post CREW statement on NRSC &lt;span class="dewidow"&gt;v FEC&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal Mechanism (Tier 1):** Address Ethics Misconduct in CREW statement on NRSC v FEC: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on NRSC v FEC: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [2026-02-11] Corporate Leniency / Enforcement Halted: SpaceX (NLRB)
-- **Sub-Agency / Unit:** National Labor Relations Board (NLRB)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Marvin Kaplan (NLRB Chair)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** NLRB enforcement against SpaceX (Aerospace / Military) halted: NLRB dismissed following opinion SpaceX falls outside its jurisdiction. Category: Civil case dismissed. Documented Trump ties: CEO is Elon Musk, who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026.
+### [[2026-02-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-11) [Corporate Leniency / Enforcement Halted: SpaceX (NLRB)](https://www.nlrb.gov/case/19-CA-309274)
+- **Sub-Agency:** National Labor Relations Board (NLRB) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Elon Musk (DOGE)](./DOGE_OPM_GSA.md); [Marvin Kaplan (NLRB Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marvin%20Kaplan%20%28NLRB%20Chair%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.nlrb.gov/case/19-CA-309274)
+- **Summary:** NLRB enforcement against SpaceX (Aerospace / Military) halted: NLRB dismissed following opinion SpaceX falls outside its jurisdiction. Category: Civil case dismissed. Documented Trump ties: CEO is [Elon Musk](./DOGE_OPM_GSA.md), who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026.
 
 Musk led the "Department Of Government Efficiency," an eff.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against SpaceX: Direct NLRB leadership to reopen the inquiry into SpaceX regarding 'NLRB complaint alleges SpaceX illegally fired workers who signed onto a letter publicly criticizing Musk, whose behavior the signers say has harmed th' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against SpaceX: Direct NLRB leadership to reopen the inquiry into SpaceX regarding 'NLRB complaint alleges SpaceX illegally fired workers who signed onto a letter publicly criticizing Musk, whose behavior the signers say has harmed th' and restore rigorous supervisory oversight.
 
-### [2025-12-22] Federal Challenge: Beatty v. Trump (D.D.C.)1:25-cv-04480
-- **Sub-Agency / Unit:** Independent Cultural, Scientific & Civic Agencies
-- **Named Leadership:** Donald Trump (President); Appointed Agency Leadership
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-12-22]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-22) [Federal Challenge: Beatty v. Trump (D.D.C.)1:25-cv-04480](https://www.courtlistener.com/docket/72069932/beatty-v-trump/)
+- **Sub-Agency:** Independent Cultural, Scientific & Civic Agencies | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72069932/beatty-v-trump/)
 - **Summary:** Litigation challenging 'Government Facilities, Property, and Security Modifications' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Beatty v. Trump (D.D.C.)1:25-cv-04480: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Government Facilities, Property, and Security Modifications', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Beatty v. Trump (D.D.C.)1:25-cv-04480: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Government Facilities, Property, and Security Modifications', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-12-18] Climate Deregulation: FERC Rescinds Proposed Sunset Clause for Smart Grid Standards
-- **Sub-Agency / Unit:** Federal Energy Regulatory Commission (FERC)
-- **Named Leadership:** Mark Christie (FERC Chair)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2025-12-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-18) [Climate Deregulation: FERC Rescinds Proposed Sunset Clause for Smart Grid Standards](https://climate.law.columbia.edu/content/ferc-rescinds-proposed-sunset-clause-smart-grid-standards)
+- **Sub-Agency:** Federal Energy Regulatory Commission (FERC) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Mark Christie (FERC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Mark%20Christie%20%28FERC%20Chair%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/ferc-rescinds-proposed-sunset-clause-smart-grid-standards)
 - **Summary:** FERC - FERC rescinded its proposed sunset provision regarding the Availability of North American Energy Standards Board (NAESB) Smart Grid Standards after receiving significant adverse comment.
-- **Reversal Mechanism (Tier 2):** Undo FERC Rescinds Proposed Sunset Clause for Smart Grid Standards: Initiate expedited notice-and-comment rulemaking at FERC under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo FERC Rescinds Proposed Sunset Clause for Smart Grid Standards: Initiate expedited notice-and-comment rulemaking at FERC under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-11-07] Corporate Leniency / Enforcement Halted: Amazon (EEOC)
-- **Sub-Agency / Unit:** EEOC
-- **Named Leadership:** Donald Trump (President); Pam Bondi (Attorney General); Andrea Lucas (Acting EEOC Chair)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2025-11-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-07) [Corporate Leniency / Enforcement Halted: Amazon (EEOC)](https://www.citizen.org/article/banquet-of-greed-trump-ballroom-donors-feast-on-federal-funds-and-favors/)
+- **Sub-Agency:** EEOC | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Pam Bondi (Attorney General)](../Departments/DOJ.md); [Andrea Lucas (Acting EEOC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.citizen.org/article/banquet-of-greed-trump-ballroom-donors-feast-on-federal-funds-and-favors/)
 - **Summary:** EEOC enforcement against Amazon (Technology) halted: Investigation closed. Category: Civil investigation closed. Documented Trump ties: Amazon gave \$5 million toward Trump's \$300 million "Golden Ballroom" in the East Wing of the White House.
 
 Amazon is listed among the sponsors of the federal government's official 250th Anniversary ce.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Amazon: Direct EEOC leadership to reopen the inquiry into Amazon regarding 'A disparate-impact-based charge of discrimination with the EEOC, alleging that Amazon’s strict delivery quotas, which made it difficult or impossible ' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Amazon: Direct EEOC leadership to reopen the inquiry into Amazon regarding 'A disparate-impact-based charge of discrimination with the EEOC, alleging that Amazon’s strict delivery quotas, which made it difficult or impossible ' and restore rigorous supervisory oversight.
 
-### [2025-10-10] Climate Deregulation: FERC Removes Authorization Requirement for Natural Gas Construction Activities Pending Rehearing
-- **Sub-Agency / Unit:** Federal Energy Regulatory Commission (FERC)
-- **Named Leadership:** Mark Christie (FERC Chair)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2025-10-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-10) [Climate Deregulation: FERC Removes Authorization Requirement for Natural Gas Construction Activities Pending Rehearing](https://climate.law.columbia.edu/content/ferc-removes-authorization-requirement-natural-gas-construction-activities-pending)
+- **Sub-Agency:** Federal Energy Regulatory Commission (FERC) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Mark Christie (FERC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Mark%20Christie%20%28FERC%20Chair%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/ferc-removes-authorization-requirement-natural-gas-construction-activities-pending)
 - **Summary:** FERC - FERC rescinded a Natural Gas Act regulation, which previously required the issuance of authorizations for natural-gas construction activities during a rehearing period before the Commission.
-- **Reversal Mechanism (Tier 2):** Undo FERC Removes Authorization Requirement for Natural Gas Construction Activities Pending Rehearing: Initiate expedited notice-and-comment rulemaking at FERC under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo FERC Removes Authorization Requirement for Natural Gas Construction Activities Pending Rehearing: Initiate expedited notice-and-comment rulemaking at FERC under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-09-30] Federal Challenge: League of Women Voters v. U.S. Department of Homeland Security (D.D.C.)1:25-cv-03501
-- **Sub-Agency / Unit:** Social Security Administration
-- **Named Leadership:** Donald Trump (President); Frank Bisignano / Leland Dudek (SSA Leadership)
-- **Attributed Sources (2):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Disclosure of Personal and Financial Records to DOGE' in D.D.C.. Status: Government Action Temporarily Unblocked by Appellate Court.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in League of Women Voters v. U.S. Department of Homeland Security (D.D.C.)1:25-cv-03501: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Disclosure of Personal and Financial Records to DOGE', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-09-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-30) [Federal Challenge: League of Women Voters v. U.S. Department of Homeland Security (D.D.C.)1:25-cv-03501](https://www.courtlistener.com/docket/71499795/league-of-women-voters-v-us-department-of-homeland-security/)
+- **Sub-Agency:** Social Security Administration | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Frank Bisignano / Leland Dudek (SSA Leadership)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71499795/league-of-women-voters-v-us-department-of-homeland-security/)
+- **Summary:** Litigation challenging 'Disclosure of Personal and Financial Records to [DOGE](./DOGE_OPM_GSA.md)' in D.D.C.. Status: Government Action Temporarily Unblocked by Appellate Court.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in League of Women Voters v. U.S. [Department of Homeland Security](../Departments/DHS.md) (D.D.C.)1:25-cv-03501: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Disclosure of Personal and Financial Records to [DOGE](./DOGE_OPM_GSA.md)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-06-06] Corporate Leniency / Enforcement Halted: Sheetz (EEOC)
-- **Sub-Agency / Unit:** EEOC
-- **Named Leadership:** Donald Trump (President); Andrea Lucas (Acting EEOC Chair)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2025-06-06]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-06) [Corporate Leniency / Enforcement Halted: Sheetz (EEOC)](https://apnews.com/article/discrimination-trump-civil-rights-eeoc-sheetz-disparate-impact-e1c5bc79f7cc08b561acc6bb568e1735)
+- **Sub-Agency:** EEOC | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Andrea Lucas (Acting EEOC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://apnews.com/article/discrimination-trump-civil-rights-eeoc-sheetz-disparate-impact-e1c5bc79f7cc08b561acc6bb568e1735)
 - **Summary:** EEOC enforcement against Sheetz (Restaurants) halted: Dismissed. Category: Civil case dismissed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Sheetz: Direct EEOC leadership to reopen the inquiry into Sheetz regarding 'Alleged the company’s policy of refusing to hire anyone who failed its criminal background checks discriminated against Black, Native American and mul' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Sheetz: Direct EEOC leadership to reopen the inquiry into Sheetz regarding 'Alleged the company’s policy of refusing to hire anyone who failed its criminal background checks discriminated against Black, Native American and mul' and restore rigorous supervisory oversight.
+
+### [[2025-05-05]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-05) [Ethics/Rule of Law Investigation: There’s a silver lining to a paralyzed FEC](https://www.citizensforethics.org/news/analysis/theres-a-silver-lining-to-a-paralyzed-fec/)
+- **Sub-Agency:** Independent Cultural, Scientific & Civic Agencies | **Policy Domain:** [Democracy, Elections & Ethics](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/democracy_elections_ethics.md) *(Platform Reform: [Campaign Finance, Voting Rights & Ethics Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md))*
+- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/theres-a-silver-lining-to-a-paralyzed-fec/)
+- **Summary:** The post There’s a silver lining to a &lt;span class="dewidow"&gt;paralyzed FEC&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in There’s a silver lining to a paralyzed FEC: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+
+### [[2025-04-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-28) [Federal Challenge: Harper v. Bessent (D.D.C.)1:25-cv-01294](https://www.courtlistener.com/docket/69951586/harper-v-bessent/)
+- **Sub-Agency:** National Labor Relations Board / FLRA | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Scott Bessent (Treasury Secretary)](../Departments/Treasury.md); [Marvin Kaplan (NLRB Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marvin%20Kaplan%20%28NLRB%20Chair%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69951586/harper-v-bessent/)
+- **Summary:** Litigation challenging 'Removal of Independent Agency Leaders' in D.D.C.. Status: Government Action Temporarily Unblocked by Appellate Court.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Harper v. Bessent (D.D.C.)1:25-cv-01294: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Removal of Independent Agency Leaders', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-26]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-26) [Federal Challenge: Abramowitz v. Lake (D.D.C.)1:25-cv-00887](https://www.courtlistener.com/docket/69791808/abramowitz-v-lake/)
+- **Sub-Agency:** Intelligence Community (ODNI / CIA / NSA / USAGM) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14217 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) · [EO 14238 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) · [EO 14290 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md)
+- **Named Leadership:** [Donald Trump (President)](../Departments/White_House_EOP.md); [Kari Lake (USAGM Senior Advisor)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kari%20Lake%20%28USAGM%20Senior%20Advisor%29); [Tulsi Gabbard (DNI)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tulsi%20Gabbard%20%28DNI%29); [John Ratcliffe (CIA Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Ratcliffe%20%28CIA%20Director%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69791808/abramowitz-v-lake/)
+- **Summary:** Litigation challenging 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Abramowitz v. Lake (D.D.C.)1:25-cv-00887: Direct the [Solicitor General](../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Governance and Defunding Global Media and Global Internet Freedom ([Executive Order 14217](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014217%20Cureaucracy.md) - Commencing the Reduction of the Federal Bureaucracy) ([Executive Order 14238](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014238%20Cureaucracy.md) - Continuing the Reduction of the Federal Bureaucracy) ([Executive Order 14290](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014290%20Eased%20Media.md) - Ending Taxpayer Subsidization of Biased Media)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-03-19]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-19) [Ethics/Rule of Law Investigation: CREW statement on FEC dark money victory](https://www.citizensforethics.org/news/press-releases/crew-statement-on-fec-dark-money-case/)
+- **Sub-Agency:** Independent Cultural, Scientific & Civic Agencies | **Policy Domain:** [Intelligence, Surveillance & Freedom of the Press](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) *(Platform Reform: [Digital Privacy & Anti-Surveillance Platform](../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md))*
+- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-fec-dark-money-case/)
+- **Summary:** The post CREW statement on FEC dark &lt;span class="dewidow"&gt;money victory&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on FEC dark money victory: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
@@ -229,66 +265,75 @@ Amazon is listed among the sponsors of the federal government's official 250th A
 | FERC | Final Rule | — | — | FERC Removes Authorization Requirement for Natural Gas Co... |
 | FERC | Notice of Proposed Rulemaking | — | — | FERC Proposes Sunset Provisions for Existing Regulations |
 | FERC | Agency Announcement | — | — | FERC Announces Consideration of Blanket Authorizations fo... |
+| FERC | Direct Final Rule | — | — | FERC Rescinds Proposed Sunset Clause for Smart Grid Stand... |
+| FERC | Proposed Rule | — | — | FERC Proposes to Dramatically Expand Blanket Certificatio... |
+| FERC | Draft Policy Statement | — | — | FERC Proposes Scaling Back Air-Quality Review of Natural ... |
 
-### DOGE Contract & Lease Terminations (298 Recorded)
+### DOGE Contract & Lease Terminations (298 Recorded — see [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md))
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-02-01 | LEIDOS, INC. | contract_cancellation | \$1,033,638,089 |
-| 2025-02-06 | INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, | contract_cancellation | \$655,000,000 |
-| 2025-02-06 | DAI GLOBAL LLC | contract_cancellation | \$520,776,180 |
-| 2025-02-11 | PALLADIUM INTERNATIONAL LLC | contract_cancellation | \$249,999,999 |
-| 2025-02-11 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$249,547,177 |
-| 2025-02-11 | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$157,795,259 |
-| 2025-02-11 | THE CADMUS GROUP LLC | contract_cancellation | \$149,992,012 |
-| 2025-02-06 | SALIENT FEDERAL-SGIS INC | contract_cancellation | \$108,266,786 |
-| 2025-02-11 | DALBERG CONSULTING US LLC | contract_cancellation | \$99,127,143 |
-| 2025-02-11 | PM CONSULTING GROUP LLC | contract_cancellation | \$95,000,000 |
-| 2025-02-11 | JEFFERSON CONSULTING GROUP LLC | contract_cancellation | \$94,648,999 |
-| 2025-02-06 | ICF INCORPORATED, L.L.C. | contract_cancellation | \$94,000,000 |
+| [2025-02-01](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-01) | LEIDOS, INC. | contract_cancellation | \$1,033,638,089 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, | contract_cancellation | \$655,000,000 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | DAI GLOBAL LLC | contract_cancellation | \$520,776,180 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | PALLADIUM INTERNATIONAL LLC | contract_cancellation | \$249,999,999 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$249,547,177 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | CHEMONICS INTERNATIONAL, INC. | contract_cancellation | \$157,795,259 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | THE CADMUS GROUP LLC | contract_cancellation | \$149,992,012 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | SALIENT FEDERAL-SGIS INC | contract_cancellation | \$108,266,786 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | DALBERG CONSULTING US LLC | contract_cancellation | \$99,127,143 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | PM CONSULTING GROUP LLC | contract_cancellation | \$95,000,000 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | JEFFERSON CONSULTING GROUP LLC | contract_cancellation | \$94,648,999 |
+| [2025-02-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-06) | ICF INCORPORATED, L.L.C. | contract_cancellation | \$94,000,000 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | AECOM TECHNICAL SERVICES, INC. | contract_cancellation | \$90,000,089 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | DELOITTE CONSULTING LLP | contract_cancellation | \$90,000,000 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | DEXIS PROFESSIONAL SERVICES, LLC | contract_cancellation | \$88,341,239 |
 
 ---
 
 ## 6. Federal Litigation Dockets (48 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-04-15 | American Federation of Government Employees AFL-CIO v. U.S. Federal Labor R | D. Mass. | Case Closed in Favor of Plaintiff(s) |
-| 2025-04-28 | Harper v. Bessent (D.D.C.)1:25-cv-01294 | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
-| 2025-02-13 | Grundmann v. Trump et al. (D.D.C.)1:25-cv-00425 | D.D.C. | Case Closed/Dismissed in Favor of Government |
-| 2026-07-10 | U.S. Equal Employment Opportunity Commission v. The New York Times Company | S.D.N.Y. | Decision Pending |
-| 2025-10-20 | Cross v. Equal Employment Opportunity Commission (D.D.C.)1:25-cv-03702 | D.D.C. | Case Closed/Dismissed in Favor of Government |
-| 2025-07-29 | FreeState Justice v. Equal Employment Opportunity Commission (D. Md.)1:25-c | D. Md. | Case Closed/Dismissed in Favor of Government |
-| 2025-06-16 | American Bar Association v. Trump (D.D.C.)1:25-cv-01888 | D.D.C. | Decision Pending |
-| 2025-04-15 | Doe et al v. EEOC (D.D.C.)1:25-cv-01124 | D.D.C. | Case Closed |
-| 2025-04-09 | Samuels v. Trump (D.D.C.)1:25-cv-01069 | D.D.C. | Case Closed/Dismissed in Favor of Government |
-| 2026-08-18 | American Broadcasting Companies, Inc. v. Federal Communications Commission | D.D.C. | Decision Pending |
-| 2025-11-20 | Democracy Forward Foundation v. Federal Communications Commission (D.D.C.)1 | D.D.C. | Decision Pending |
-| 2026-09-28 | Nathan v. Trump (D.D.C.)1:26-cv-03377 | D.D.C. | Decision Pending |
-| 2026-08-31 | Electronic Privacy Information Center v. U.S. Citizenship and Immigration S | D. Md. | Decision Pending |
-| 2026-04-03 | NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-04-01 | DSCC v. Trump (D.D.C.)1:26-cv-01114 | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2025-10-31 | Campaign Legal Center v. Social Security Administration (D.D.C.)1:25-cv-038 | D.D.C. | Decision Pending |
-| 2025-10-14 | Democracy Forward Foundation v. Social Security Administration (D. Md.)1:25 | D. Md. | Decision Pending |
-| 2025-09-30 | League of Women Voters v. U.S. Department of Homeland Security (D.D.C.)1:25 | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
-| 2025-08-18 | Bower v. U.S. Social Security Administration (D.D.C.)1:25-cv-02713 | D.D.C. | Decision Pending |
-| 2025-04-21 | ACLU v. United States Social Security Administration (D.D.C.)1:25-cv-01217 | D.D.C. | Decision Pending |
+| [2026-04-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-15) | [American Federation of Government Employees AFL-CIO v. U.S. Federal Labor R](https://www.courtlistener.com/docket/73197421/american-federation-of-government-employees-afl-c10-v-us-federal-labor/) | D. Mass. | Case Closed in Favor of Plaintiff(s) |
+| [2025-04-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-28) | [Harper v. Bessent (D.D.C.)1:25-cv-01294](https://www.courtlistener.com/docket/69951586/harper-v-bessent/) | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
+| [2025-02-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-13) | [Grundmann v. Trump et al. (D.D.C.)1:25-cv-00425](https://www.courtlistener.com/docket/69637796/grundmann-v-trump/) | D.D.C. | Case Closed/Dismissed in Favor of Government |
+| [2026-07-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-10) | [U.S. Equal Employment Opportunity Commission v. The New York Times Company](https://www.courtlistener.com/docket/73296563/us-equal-employment-opportunity-commission-v-the-new-york-times-company/) | S.D.N.Y. | Decision Pending |
+| [2025-10-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-20) | [Cross v. Equal Employment Opportunity Commission (D.D.C.)1:25-cv-03702](https://www.courtlistener.com/docket/71699034/cross-v-us-equal-employment-opportunity-commission/) | D.D.C. | Case Closed/Dismissed in Favor of Government |
+| [2025-07-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-29) | [FreeState Justice v. Equal Employment Opportunity Commission (D. Md.)1:25-c](https://www.courtlistener.com/docket/70954220/freestate-justice-v-equal-employment-opportunity-commission/) | D. Md. | Case Closed/Dismissed in Favor of Government |
+| [2025-06-16](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-16) | [American Bar Association v. Trump (D.D.C.)1:25-cv-01888](https://www.courtlistener.com/docket/70551899/american-bar-association-v-executive-office-of-the-president/) | D.D.C. | Decision Pending |
+| [2025-04-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-15) | [Doe et al v. EEOC (D.D.C.)1:25-cv-01124](https://www.courtlistener.com/docket/69895267/doe-1-v-eeoc/) | D.D.C. | Case Closed |
+| [2025-04-09](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-09) | [Samuels v. Trump (D.D.C.)1:25-cv-01069](https://www.courtlistener.com/docket/69864155/samuels-v-trump/) | D.D.C. | Case Closed/Dismissed in Favor of Government |
+| [2026-08-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-18) | [American Broadcasting Companies, Inc. v. Federal Communications Commission](https://www.courtlistener.com/docket/74661956/american-broadcasting-companies-inc-v-federal-communications-commission/) | D.D.C. | Decision Pending |
+| [2025-11-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-20) | [Democracy Forward Foundation v. Federal Communications Commission (D.D.C.)1](https://www.courtlistener.com/docket/71937562/democracy-forward-foundation-v-federal-communications-commission/) | D.D.C. | Decision Pending |
+| [2026-09-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-28) | [Nathan v. Trump (D.D.C.)1:26-cv-03377](https://www.courtlistener.com/docket/74859805/nathan-v-trump/) | D.D.C. | Decision Pending |
+| [2026-08-31](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-31) | [Electronic Privacy Information Center v. U.S. Citizenship and Immigration S](https://www.courtlistener.com/docket/74728821/electronic-privacy-information-center-v-us-citizenship-and-immigration/) | D. Md. | Decision Pending |
+| [2026-04-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-03) | [NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151](https://www.courtlistener.com/docket/73143746/naacp-v-donald-j-trump/) | D.D.C. | Government Action Temporarily Blocked |
+| [2026-04-01](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-01) | [DSCC v. Trump (D.D.C.)1:26-cv-01114](https://www.courtlistener.com/docket/73131864/dscc-v-trump/) | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2025-10-31](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-31) | [Campaign Legal Center v. Social Security Administration (D.D.C.)1:25-cv-038](https://www.courtlistener.com/docket/71839443/campaign-legal-center-v-social-security-administration/) | D.D.C. | Decision Pending |
+| [2025-10-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-14) | [Democracy Forward Foundation v. Social Security Administration (D. Md.)1:25](https://www.courtlistener.com/docket/71639421/democracy-forward-foundation-v-social-security-administration/) | D. Md. | Decision Pending |
+| [2025-09-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-30) | [League of Women Voters v. U.S. Department of Homeland Security (D.D.C.)1:25](https://www.courtlistener.com/docket/71499795/league-of-women-voters-v-us-department-of-homeland-security/) | D.D.C. | Government Action Temporarily Unblocked by Appellate Court |
+| [2025-08-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-18) | [Bower v. U.S. Social Security Administration (D.D.C.)1:25-cv-02713](https://www.courtlistener.com/docket/71137685/bower-v-us-social-security-administration/) | D.D.C. | Decision Pending |
+| [2025-04-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-21) | [ACLU v. United States Social Security Administration (D.D.C.)1:25-cv-01217](https://www.courtlistener.com/docket/69920138/american-civil-liberties-union-v-united-states-social-security/) | D.D.C. | Decision Pending |
+| [2025-04-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-02) | [American Association of People With Disabilities v. Dudek (D.D.C.)1:25-cv-0](https://www.courtlistener.com/docket/69835979/american-association-of-people-with-disabilities-v-dudek/) | D.D.C. | Temporary Block of Government Action Denied |
+| [2025-02-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-21) | [American Federation of State, County and Municipal Employees, AFL-CIO v. So](https://www.courtlistener.com/docket/69664313/american-federation-of-state-county-and-municipal-employees-afl-cio-v/) | D. Md. | Temporary Block of Government Action Denied |
+| [2026-07-01](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-01) | [Brennan v. Blanche (D.D.C.) 1:26-cv-02323](https://www.google.com/url?q=https://www.courtlistener.com/docket/73562893/brennan-v-blanche/&sa=D&source=docs&ust=1782945901310979&usg=AOvVaw3yXTtmXausrA0qmPVk5_f_) | D.D.C. | Case Closed/Dismissed in Favor of Government |
+| [2026-03-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-23) | [Newhouse v. U.S. Agency for Global Media (D.D.C.)1:26-cv-00980](https://www.courtlistener.com/docket/72528662/widakuswara-v-lake/) | D.D.C. | Decision Pending |
+| [2025-12-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-22) | [O'Neill v. Hartman (D. Md.)1:25-cv-04228](https://www.courtlistener.com/docket/72068457/oneill-v-hartman/) | D. Md. | Decision Pending |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 6 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 255 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 48 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 12 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **6** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **255** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **48** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **12** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **0** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

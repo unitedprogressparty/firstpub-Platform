@@ -4,211 +4,246 @@ title: "Department of Health and Human Services (HHS)"
 
 # Department of Health and Human Services (HHS)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `HHS`  
-**Primary Leadership & Named Officials:** Robert F. Kennedy Jr. (Secretary of Health and Human Services); Mehmet Oz (CMS Administrator); Marty Makary (FDA Commissioner); Jay Bhattacharya (NIH Director)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `HHS` | **[Search All 661 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS)**  
+**Primary Leadership & Named Officials:** [Robert F. Kennedy Jr. (Secretary of Health and Human Services)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28Secretary%20of%20Health%20and%20Human%20Services%29); [Mehmet Oz (CMS Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Mehmet%20Oz%20%28CMS%20Administrator%29); [Marty Makary (FDA Commissioner)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marty%20Makary%20%28FDA%20Commissioner%29); [Jay Bhattacharya (NIH Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Jay%20Bhattacharya%20%28NIH%20Director%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **661** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **9** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | **24,000** | OpenFeds / Partnership for Public Service |
-| **Regulatory & Enforcement Rollbacks** | **106 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **66 dockets** | Just Security / Democracy Forward / CourtListener |
-| **Documented Fatalities / Casualty Incidents** | **8 incidents (7 confirmed deaths)** | Airwars / New America / AILA / HRW / SBCC / ProPublica |
+| **Documented Canonical Events** | **[**661 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS)** | [Interactive Public Explorer (HHS)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS) |
+| **DOGE Terminated Contracts / Leases** | **9** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | **24,000** | [Civil Service Restructuring Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) |
+| **Regulatory & Enforcement Rollbacks** | **106 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **66 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
+| **Documented Fatalities / Casualty Incidents** | **8 incidents (7 confirmed deaths)** | [Master Mortality & Lethal Toll Ledger](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Robert F. Kennedy Jr. (HHS Secretary)** | 651 |
-| **Donald Trump (President)** | 231 |
-| **Elon Musk (DOGE)** | 20 |
-| **JD Vance (Vice President)** | 19 |
-| **Jay Bhattacharya (NIH Director)** | 11 |
-| **Mehmet Oz (CMS Administrator)** | 11 |
-| **Susie Wiles (White House Chief of Staff)** | 7 |
-| **Pete Hegseth (Defense Secretary)** | 7 |
-| **Stephen Miller (White House Deputy Chief of Staff)** | 5 |
-| **Pam Bondi (Attorney General)** | 5 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)** | **651** | [Filter 651 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29) |
+| **[Donald Trump (President)](./White_House_EOP.md)** | **231** | [Filter 231 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Donald%20Trump%20%28President%29) |
+| **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **20** | [Filter 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Elon%20Musk%20%28DOGE%29) |
+| **[JD Vance (Vice President)](./White_House_EOP.md)** | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Jay Bhattacharya (NIH Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Jay%20Bhattacharya%20%28NIH%20Director%29)** | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Jay%20Bhattacharya%20%28NIH%20Director%29) |
+| **[Mehmet Oz (CMS Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Mehmet%20Oz%20%28CMS%20Administrator%29)** | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Mehmet%20Oz%20%28CMS%20Administrator%29) |
+| **[Susie Wiles (White House Chief of Staff)](./White_House_EOP.md)** | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Susie%20Wiles%20%28White%20House%20Chief%20of%20Staff%29) |
+| **[Pete Hegseth (Defense Secretary)](./DoD.md)** | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
+| **[Stephen Miller (White House Deputy Chief of Staff)](./White_House_EOP.md)** | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Stephen%20Miller%20%28White%20House%20Deputy%20Chief%20of%20Staff%29) |
+| **[Pam Bondi (Attorney General)](./DOJ.md)** | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Pam%20Bondi%20%28Attorney%20General%29) |
+| **[Marty Makary (FDA Commissioner)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marty%20Makary%20%28FDA%20Commissioner%29)** | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Marty%20Makary%20%28FDA%20Commissioner%29) |
+| **[Kash Patel (FBI Director)](./DOJ.md)** | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&official=Kash%20Patel%20%28FBI%20Director%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Centers for Disease Control and Prevention (CDC) | 191 |
-| Centers for Medicare & Medicaid Services (CMS) | 149 |
-| National Institutes of Health (NIH) | 141 |
-| Food and Drug Administration (FDA) | 104 |
-| HHS / FDA / CDC / NIH / CMS | 58 |
-| HHS Office of the Secretary | 8 |
-| Administration for Children and Families (ACF) | 7 |
-| Health Resources and Services Administration (HRSA) | 2 |
-| SAMHSA | 1 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Centers for Disease Control and Prevention (CDC) | 191 | [View 191 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=Centers%20for%20Disease%20Control%20and%20Preventi) |
+| Centers for Medicare & Medicaid Services (CMS) | 149 | [View 149 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=Centers%20for%20Medicare%20%26%20Medicaid%20Services) |
+| National Institutes of Health (NIH) | 141 | [View 141 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=National%20Institutes%20of%20Health%20%28NIH%29) |
+| Food and Drug Administration (FDA) | 104 | [View 104 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=Food%20and%20Drug%20Administration%20%28FDA%29) |
+| HHS / FDA / CDC / NIH / CMS | 58 | [View 58 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=HHS%20/%20FDA%20/%20CDC%20/%20NIH%20/%20CMS) |
+| HHS Office of the Secretary | 8 | [View 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=HHS%20Office%20of%20the%20Secretary) |
+| Administration for Children and Families (ACF) | 7 | [View 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=Administration%20for%20Children%20and%20Families) |
+| Health Resources and Services Administration (HRSA) | 2 | [View 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=Health%20Resources%20and%20Services%20Administra) |
+| SAMHSA | 1 | [View 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=SAMHSA) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Healthcare, Reproductive Rights & Public Health:** 589 events
-- **Immigration & Border Enforcement:** 23 events
-- **Civil Service & Government Restructuring:** 18 events
-- **National Security, Defense & Foreign Policy:** 8 events
-- **Justice, Civil Rights & Rule of Law:** 7 events
-- **Corporate Accountability & Financial Regulation:** 4 events
-- **Executive Action & General Governance:** 3 events
-- **Education & Civil Rights in Schools:** 2 events
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **589 events** ([Filter 589 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **23 events** ([Filter 23 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **18 events** ([Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **8 events** ([Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **7 events** ([Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **3 events** ([Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Education%20%26%20Civil%20Rights%20in%20Schools)) · Platform Solution: [Department of Education Protection & Reform](./ED.md)
+- [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Labor%20%26%20Worker%20Rights)) · Platform Solution: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2025-07-04] Excess Mortality Tracker: Medicaid Impact Counter
-- **Sub-Agency / Unit:** Centers for Medicare & Medicaid Services (CMS)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** Impact Counter (Boston Univ. SPH)
-- **Recorded Casualty / Mortality Impact:** Medicaid Budget Cuts & Coverage Loss: 0 confirmed deaths (1481-1481 est)
+### [[2025-07-04]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-04) [Excess Mortality Tracker: Medicaid Impact Counter](https://medicaid.impactcounter.com)
+- **Sub-Agency:** Centers for Medicare & Medicaid Services (CMS) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [Impact Counter (BUSPH Brooke Nichols)](https://medicaid.impactcounter.com)
+- **Recorded Casualty / Mortality Impact:** [Medicaid Budget Cuts & Coverage Loss: 0 confirmed deaths (1481-1481 est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** Estimated annual mortality and 8.7 million individuals losing Medicaid coverage following \$1 trillion in statutory program cuts.
 
-### [2025-04-18] Preventable Maternal Fatality: Ciji Graham (NC)
-- **Sub-Agency / Unit:** Centers for Medicare & Medicaid Services (CMS)
-- **Named Leadership:** Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** ProPublica
-- **Recorded Casualty / Mortality Impact:** Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)
+### [[2025-04-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-18) [Preventable Maternal Fatality: Ciji Graham (NC)](https://www.propublica.org/article/north-carolina-abortion-laws-ciji-graham)
+- **Sub-Agency:** Centers for Medicare & Medicaid Services (CMS) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/north-carolina-abortion-laws-ciji-graham)
+- **Recorded Casualty / Mortality Impact:** [Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** Loss of life from withheld emergency reproductive care: Ciji Graham suffered fatal heart failure while hospital ethics committees and legal teams spent days debating whether her deteriorating cardiovascular state met the statutory emergency threshold.
-- **Reversal Mechanism (Tier 1):** Re-establish Federal EMTALA Emergency Abortion Preemption to Prevent Fatalities like Ciji Graham: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Ciji Graham: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
-### [2025-03-12] Preventable Maternal Fatality: Tierra Walker (TX)
-- **Sub-Agency / Unit:** Centers for Medicare & Medicaid Services (CMS)
-- **Named Leadership:** Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** ProPublica
-- **Recorded Casualty / Mortality Impact:** Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)
-- **Summary:** Loss of life from withheld emergency reproductive care: Tierra Walker died from severe preeclampsia complications after physicians at a Texas hospital delayed terminating her nonviable pregnancy, citing criminal liability under the state abortion ban and conflicting federal EMTALA guidance.
-- **Reversal Mechanism (Tier 1):** Re-establish Federal EMTALA Emergency Abortion Preemption to Prevent Fatalities like Tierra Walker: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
+### [[2025-03-12]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-12) [Preventable Maternal Fatality: Tierra Walker (TX)](https://www.propublica.org/article/texas-abortion-ban-tierra-walker-preeclampsia)
+- **Sub-Agency:** Centers for Medicare & Medicaid Services (CMS) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/texas-abortion-ban-tierra-walker-preeclampsia)
+- **Recorded Casualty / Mortality Impact:** [Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Loss of life from withheld emergency reproductive care: Tierra Walker died from severe preeclampsia complications after physicians at a Texas hospital delayed terminating her nonviable pregnancy, citing criminal liability under the state abortion ban and conflicting federal [EMTALA](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) guidance.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Tierra Walker: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
-### [2025-01-25] Preventable Maternal Fatality: Porsha Ngumezi (TX)
-- **Sub-Agency / Unit:** Centers for Medicare & Medicaid Services (CMS)
-- **Named Leadership:** Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** ProPublica
-- **Recorded Casualty / Mortality Impact:** Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)
+### [[2025-01-25]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-25) [Preventable Maternal Fatality: Porsha Ngumezi (TX)](https://www.propublica.org/article/porsha-ngumezi-miscarriage-death-texas-abortion-ban)
+- **Sub-Agency:** Centers for Medicare & Medicaid Services (CMS) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/porsha-ngumezi-miscarriage-death-texas-abortion-ban)
+- **Recorded Casualty / Mortality Impact:** [Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** Loss of life from withheld emergency reproductive care: Porsha Ngumezi bled to death from an unmanaged miscarriage after emergency doctors declined to perform an immediate D&C, administering misoprostol instead to avoid legal scrutiny.
-- **Reversal Mechanism (Tier 1):** Re-establish Federal EMTALA Emergency Abortion Preemption to Prevent Fatalities like Porsha Ngumezi: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Porsha Ngumezi: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
-### [2024-11-28] Preventable Maternal Fatality: Nevaeh Crain (TX)
-- **Sub-Agency / Unit:** Centers for Medicare & Medicaid Services (CMS)
-- **Named Leadership:** Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** ProPublica
-- **Recorded Casualty / Mortality Impact:** Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)
+### [[2024-11-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2024-11.md#d-2024-11-28) [Preventable Maternal Fatality: Nevaeh Crain (TX)](https://www.propublica.org/article/nevaeh-crain-death-texas-abortion-ban-emtala)
+- **Sub-Agency:** Centers for Medicare & Medicaid Services (CMS) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/nevaeh-crain-death-texas-abortion-ban-emtala)
+- **Recorded Casualty / Mortality Impact:** [Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** Loss of life from withheld emergency reproductive care: 18-year-old Nevaeh Crain died from sepsis after being discharged from two separate emergency rooms while in labor with high fever, as medical staff delayed confirmation of fetal demise before administering lifesaving intervention.
-- **Reversal Mechanism (Tier 1):** Re-establish Federal EMTALA Emergency Abortion Preemption to Prevent Fatalities like Nevaeh Crain: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Nevaeh Crain: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
-### [2024-11-20] Preventable Maternal Fatality: Josseli Barnica (TX)
-- **Sub-Agency / Unit:** Centers for Medicare & Medicaid Services (CMS)
-- **Named Leadership:** Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** ProPublica
-- **Recorded Casualty / Mortality Impact:** Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)
+### [[2024-11-20]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2024-11.md#d-2024-11-20) [Preventable Maternal Fatality: Josseli Barnica (TX)](https://www.propublica.org/article/josseli-barnica-death-miscarriage-texas-abortion-ban)
+- **Sub-Agency:** Centers for Medicare & Medicaid Services (CMS) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/josseli-barnica-death-miscarriage-texas-abortion-ban)
+- **Recorded Casualty / Mortality Impact:** [Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** Loss of life from withheld emergency reproductive care: Josseli Barnica suffered a fatal infection after doctors delayed medical management of an active 17-week miscarriage for 40 hours because the fetal heartbeat had not yet ceased, leading to preventable septic shock.
-- **Reversal Mechanism (Tier 1):** Re-establish Federal EMTALA Emergency Abortion Preemption to Prevent Fatalities like Josseli Barnica: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Josseli Barnica: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
-### [2024-11-15] Preventable Maternal Fatality: Amber Nicole Thurman (GA)
-- **Sub-Agency / Unit:** Centers for Medicare & Medicaid Services (CMS)
-- **Named Leadership:** Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** ProPublica
-- **Recorded Casualty / Mortality Impact:** Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)
+### [[2024-11-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2024-11.md#d-2024-11-15) [Preventable Maternal Fatality: Amber Nicole Thurman (GA)](https://www.propublica.org/article/georgia-abortion-ban-amber-thurman-death)
+- **Sub-Agency:** Centers for Medicare & Medicaid Services (CMS) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/georgia-abortion-ban-amber-thurman-death)
+- **Recorded Casualty / Mortality Impact:** [Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** Loss of life from withheld emergency reproductive care: Georgia state maternal mortality committee officially classified Amber Thurman's death as 'preventable' after hospital staff delayed a routine D&C procedure for 20 hours while her infection worsened.
-- **Reversal Mechanism (Tier 1):** Re-establish Federal EMTALA Emergency Abortion Preemption to Prevent Fatalities like Amber Nicole Thurman: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Amber Nicole Thurman: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
-### [2024-11-10] Preventable Maternal Fatality: Candi Miller (GA)
-- **Sub-Agency / Unit:** Centers for Medicare & Medicaid Services (CMS)
-- **Named Leadership:** Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** ProPublica
-- **Recorded Casualty / Mortality Impact:** Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)
+### [[2024-11-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2024-11.md#d-2024-11-10) [Preventable Maternal Fatality: Candi Miller (GA)](https://www.propublica.org/article/candi-miller-abortion-ban-death-georgia)
+- **Sub-Agency:** Centers for Medicare & Medicaid Services (CMS) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/candi-miller-abortion-ban-death-georgia)
+- **Recorded Casualty / Mortality Impact:** [Maternal Mortality & Emergency Care Denials (EMTALA Rollback): 1 confirmed deaths (1-1 est)](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** Loss of life from withheld emergency reproductive care: Candi Miller, a mother of three with lupus and chronic hypertension, died at home from an incomplete abortion after avoiding hospital care due to fears of criminal prosecution under Georgia's ban.
-- **Reversal Mechanism (Tier 1):** Re-establish Federal EMTALA Emergency Abortion Preemption to Prevent Fatalities like Candi Miller: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Candi Miller: Issue Day-One Executive Order directing HHS and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
-### [2025-02-10] Federal Challenge: Commonwealth of Massachusetts v. National Institutes of Health (D. Mass.)1:25-cv-10338
-- **Sub-Agency / Unit:** National Institutes of Health (NIH)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (10):** DOGE Official Portal, Just Security Litigation Tracker
+### [[2025-02-10]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) [Federal Challenge: Commonwealth of Massachusetts v. National Institutes of Health (D. Mass.)1:25-cv-10338](https://www.courtlistener.com/docket/69625055/commonwealth-of-massachusetts/)
+- **Sub-Agency:** National Institutes of Health (NIH) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (10):** [DOGE Official Dashboard](https://www.courtlistener.com/docket/69625055/commonwealth-of-massachusetts/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)' in D. Mass.. Status: Government Action Blocked; Appellate Court Affirmed Block.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Commonwealth of Massachusetts v. National Institutes of Health (D. Mass.)1:25-cv-10338: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Commonwealth of Massachusetts v. National Institutes of Health (D. Mass.)1:25-cv-10338: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-01] Mass Workforce Reduction and Agency Downsizing: Department of Health and Human Services (CDC / NIOSH)
-- **Sub-Agency / Unit:** Centers for Disease Control and Prevention (CDC)
-- **Named Leadership:** Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (5):** OpenFeds Workforce Tracker
+### [[2025-02-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-01) [Mass Workforce Reduction and Agency Downsizing: Department of Health and Human Services (CDC / NIOSH)](https://www.openfeds.org/agencies/HHS)
+- **Sub-Agency:** Centers for Disease Control and Prevention (CDC) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (5):** [OpenFeds Workforce Reduction Tracker](https://www.openfeds.org/agencies/HHS)
 - **Summary:** OpenFeds tracks 28.5% reduction (24,000 positions eliminated) at Department of Health and Human Services (CDC / NIOSH).
-- **Reversal Mechanism (Tier 5):** Rebuild and Restore Career Workforce at Department of Health and Human Services (CDC / NIOSH): Issue executive order directing OPM and Department of Health and Human Services (CDC / NIOSH) leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via Schedule F or coerced buyouts. Re-fund critical compliance and research divisions.
+- **Reversal ([Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at Department of Health and Human Services (CDC / NIOSH): Issue executive order directing [OPM](../Agencies/DOGE_OPM_GSA.md) and Department of Health and Human Services (CDC / NIOSH) leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
 
-### [2025-04-14] Federal Challenge: Association of American Universities v. Department of Energy (D. Mass.)1:25-cv-10912
-- **Sub-Agency / Unit:** National Institutes of Health (NIH)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (4):** Democracy Forward, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2025-04-14]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-14) [Federal Challenge: Association of American Universities v. Department of Energy (D. Mass.)1:25-cv-10912](https://www.courtlistener.com/docket/69896743/american-educational-research-association-v-us-department-of-education/)
+- **Sub-Agency:** National Institutes of Health (NIH) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/69896743/american-educational-research-association-v-us-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)' in D. Mass.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Association of American Universities v. Department of Energy (D. Mass.)1:25-cv-10912: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Association of American Universities v. [Department of Energy](./DOE.md) (D. Mass.)1:25-cv-10912: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-09-16] Federal Challenge: American Association of University Professors v. Trump (N.D. Cal.)3:25-cv-07864
-- **Sub-Agency / Unit:** National Institutes of Health (NIH)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (3):** Democracy Forward, Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Actions Toward Universities (Executive Order 14188, Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)' in N.D. Cal.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Association of University Professors v. Trump (N.D. Cal.)3:25-cv-07864: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Actions Toward Universities (Executive Order 14188, Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-09-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-16) [Federal Challenge: American Association of University Professors v. Trump (N.D. Cal.)3:25-cv-07864](https://www.courtlistener.com/docket/71360200/american-association-of-university-professors-v-trump/)
+- **Sub-Agency:** National Institutes of Health (NIH) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Related Executive Order Docs:** [EO 14188 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014188%20Ai-Semitism.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/71360200/american-association-of-university-professors-v-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Actions Toward Universities ([Executive Order 14188](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014188%20Ai-Semitism.md), Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)' in N.D. Cal.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Association of University Professors v. Trump (N.D. Cal.)3:25-cv-07864: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Actions Toward Universities ([Executive Order 14188](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014188%20Ai-Semitism.md), Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-07-07] Federal Challenge: American Academy of Pediatrics v. Robert F. Kennedy Jr. (D. Mass.)1:25-cv-11916
-- **Sub-Agency / Unit:** Food and Drug Administration (FDA)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker
+### [[2025-07-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-07) [Federal Challenge: American Academy of Pediatrics v. Robert F. Kennedy Jr. (D. Mass.)1:25-cv-11916](https://www.courtlistener.com/docket/70722326/american-academy-of-pediatrics-v-kennedy/)
+- **Sub-Agency:** Food and Drug Administration (FDA) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70722326/american-academy-of-pediatrics-v-kennedy/)
 - **Summary:** Litigation challenging 'Changes to Health Directives and Related Regulations' in D. Mass.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Academy of Pediatrics v. Robert F. Kennedy Jr. (D. Mass.)1:25-cv-11916: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Changes to Health Directives and Related Regulations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Academy of Pediatrics v. Robert F. Kennedy Jr. (D. Mass.)1:25-cv-11916: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Changes to Health Directives and Related Regulations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-28] Federal Challenge: Washington State Association of Head Start and Early Childhood Assistance and Education Program, et al, v. Robert F. Kennedy, Jr., et al (W.D. Wash.)2:25-cv-00781
-- **Sub-Agency / Unit:** National Institutes of Health (NIH)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (3):** ACLU, Just Security Litigation Tracker
+### [[2025-04-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-28) [Federal Challenge: Washington State Association of Head Start and Early Childhood Assistance and Education Program, et al, v. Robert F. Kennedy, Jr., et al (W.D. Wash.)2:25-cv-00781](https://www.courtlistener.com/docket/69962650/washington-state-association-of-head-start-and-early-childhood-education/)
+- **Sub-Agency:** National Institutes of Health (NIH) | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69962650/washington-state-association-of-head-start-and-early-childhood-education/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Dismantling of Head Start' in W.D. Wash.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Washington State Association of Head Start and Early Childhood Assistance and Education Program, et : Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Dismantling of Head Start', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Washington State Association of Head Start and Early Childhood Assistance and Education Program, et : Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Dismantling of Head Start', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-24] Federal Challenge: Harris County Texas v. Robert F Kennedy Jr (D.D.C.)1:25-cv-01275
-- **Sub-Agency / Unit:** Centers for Disease Control and Prevention (CDC)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker
+### [[2025-04-24]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-24) [Federal Challenge: Harris County Texas v. Robert F Kennedy Jr (D.D.C.)1:25-cv-01275](https://www.courtlistener.com/docket/69940313/harris-county-texas-v-robert-f-kennedy-jr/)
+- **Sub-Agency:** Centers for Disease Control and Prevention (CDC) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69940313/harris-county-texas-v-robert-f-kennedy-jr/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Harris County Texas v. Robert F Kennedy Jr (D.D.C.)1:25-cv-01275: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Harris County Texas v. Robert F Kennedy Jr (D.D.C.)1:25-cv-01275: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-01] Federal Challenge: State of Colorado v. U.S. Department of Health and Human Services (D.R.I.)1:25-cv-00121
-- **Sub-Agency / Unit:** Centers for Disease Control and Prevention (CDC)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (3):** ACLU, Just Security Litigation Tracker
+### [[2025-04-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-01) [Federal Challenge: State of Colorado v. U.S. Department of Health and Human Services (D.R.I.)1:25-cv-00121](https://www.courtlistener.com/docket/69829000/state-of-colorado-v-us-department-of-health-and-human-services/)
+- **Sub-Agency:** Centers for Disease Control and Prevention (CDC) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/69829000/state-of-colorado-v-us-department-of-health-and-human-services/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Termination of Public Health Grants' in D.R.I.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of Colorado v. U.S. Department of Health and Human Services (D.R.I.)1:25-cv-00121: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Termination of Public Health Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Colorado v. U.S. Department of Health and Human Services (D.R.I.)1:25-cv-00121: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Termination of Public Health Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-07-14] Federal Challenge: Hennepin County, Minnesota v. U.S. Department of Health and Human Services (D.D.C.)1:26-cv-02460
-- **Sub-Agency / Unit:** National Institutes of Health (NIH)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-07-14]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-14) [Federal Challenge: Hennepin County, Minnesota v. U.S. Department of Health and Human Services (D.D.C.)1:26-cv-02460](https://www.courtlistener.com/docket/73613631/hennepin-county-minnesota-v-us-department-of-health-and-human-services/)
+- **Sub-Agency:** National Institutes of Health (NIH) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73613631/hennepin-county-minnesota-v-us-department-of-health-and-human-services/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Hennepin County, Minnesota v. U.S. Department of Health and Human Services (D.D.C.)1:26-cv-02460: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Hennepin County, Minnesota v. U.S. Department of Health and Human Services (D.D.C.)1:26-cv-02460: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-06-03] Federal Challenge: City of Columbus v. Kennedy (D. Md.)1:26-cv-02215
-- **Sub-Agency / Unit:** National Institutes of Health (NIH)
-- **Named Leadership:** Donald Trump (President); Robert F. Kennedy Jr. (HHS Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-06-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-03) [Federal Challenge: City of Columbus v. Kennedy (D. Md.)1:26-cv-02215](https://www.courtlistener.com/docket/73437292/city-of-columbus-v-kennedy/)
+- **Sub-Agency:** National Institutes of Health (NIH) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73437292/city-of-columbus-v-kennedy/)
 - **Summary:** Litigation challenging 'Access to Health Care' in D. Md.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in City of Columbus v. Kennedy (D. Md.)1:26-cv-02215: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Access to Health Care', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in City of Columbus v. Kennedy (D. Md.)1:26-cv-02215: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Access to Health Care', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-02-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-11) [Federal Challenge: State of Illinois v. Vought (N.D. Ill.)1:26-cv-01566](https://www.courtlistener.com/docket/72265112/state-of-illinois-v-vought/)
+- **Sub-Agency:** Centers for Disease Control and Prevention (CDC) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Russell Vought (OMB Director)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72265112/state-of-illinois-v-vought/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in N.D. Ill.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Illinois v. Vought (N.D. Ill.)1:26-cv-01566: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-01-08]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-08) [Federal Challenge: State of New York v. Administration for Children and Families (S.D.N.Y.)1:26-cv-00172](https://www.courtlistener.com/docket/72123419/state-of-new-york-v-administration-for-children-and-families/)
+- **Sub-Agency:** National Institutes of Health (NIH) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72123419/state-of-new-york-v-administration-for-children-and-families/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in S.D.N.Y.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of New York v. Administration for Children and Families (S.D.N.Y.)1:26-cv-00172: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-12-24]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-24) [Federal Challenge: American Academy of Pediatrics v. Department of Health and Human Services (D.D.C.)1:25-cv-04505](https://www.courtlistener.com/docket/72079033/american-academy-of-pediatrics-v-department-of-health-and-human-services/)
+- **Sub-Agency:** Centers for Disease Control and Prevention (CDC) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72079033/american-academy-of-pediatrics-v-department-of-health-and-human-services/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Academy of Pediatrics v. Department of Health and Human Services (D.D.C.)1:25-cv-04505: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-12-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-23) [Federal Challenge: State of Oregon v. Kennedy (D. Or.)6:25-cv-02409](https://www.courtlistener.com/docket/72077914/state-of-oregon-v-kennedy/)
+- **Sub-Agency:** National Institutes of Health (NIH) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72077914/state-of-oregon-v-kennedy/)
+- **Summary:** Litigation challenging 'Access to Health Care' in D. Or.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Oregon v. Kennedy (D. Or.)6:25-cv-02409: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Access to Health Care', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
@@ -227,63 +262,69 @@ The entries below represent the most widely corroborated actions recorded for th
 | Centers for Medicare & Medicaid Services (CMS) | Medicaid §1115 Demonstration (Approved) | — | — | Social Security Act § 1115 (42 U.S.C. § 1315) - Expanding... |
 | Centers for Medicare & Medicaid Services (CMS) | Medicaid §1115 Demonstration (Approved) | — | — | Social Security Act § 1115 (42 U.S.C. § 1315) - Connectic... |
 | Centers for Medicare & Medicaid Services (CMS) | Medicaid §1115 Demonstration (Approved) | — | — | Social Security Act § 1115 (42 U.S.C. § 1315) - Covered C... |
+| Centers for Medicare & Medicaid Services (CMS) | Medicaid §1115 Demonstration (Approved) | — | — | Social Security Act § 1115 (42 U.S.C. § 1315) - Delaware ... |
+| Centers for Medicare & Medicaid Services (CMS) | Medicaid §1115 Demonstration (Approved) | — | — | Social Security Act § 1115 (42 U.S.C. § 1315) - Whole-Per... |
+| Centers for Medicare & Medicaid Services (CMS) | Medicaid §1115 Demonstration (Approved) | — | — | Social Security Act § 1115 (42 U.S.C. § 1315) - Florida M... |
 
-### DOGE Contract & Lease Terminations (9 Recorded)
+### DOGE Contract & Lease Terminations (9 Recorded — see [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md))
 
 | Date | Vendor / Lessor | Action | Reported Ceiling / Value |
 | :--- | :--- | :--- | :---: |
-| 2025-02-11 | ORACLE HEALTH GOVERNMENT SERVICES, INC. | contract_cancellation | \$13,776,107 |
-| 2025-02-10 | NATIONAL OPINION RESEARCH CENTER | contract_cancellation | \$11,153,341 |
-| 2025-02-10 | NATIONAL OPINION RESEARCH CENTER | contract_cancellation | \$2,654,876 |
-| 2025-09-24 | THE REGENTS OF THE UNIV. OF COLORADO | contract_cancellation | \$2,652,610 |
-| 2025-01-27 | Federal Contractor | lease_termination | \$2,473,060 |
-| 2025-02-28 | THE PARNIN GROUP, LLC | contract_cancellation | \$1,020,224 |
-| 2025-02-10 | NATIONAL COUNCIL FOR BEHAVIORAL HEALTH | contract_cancellation | \$484,200 |
-| 2025-02-14 | TM3 SOLUTIONS, INC. | contract_cancellation | \$198,253 |
-| 2025-01-27 | Federal Contractor | lease_termination | \$124,121 |
+| [2025-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-11) | ORACLE HEALTH GOVERNMENT SERVICES, INC. | contract_cancellation | \$13,776,107 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | NATIONAL OPINION RESEARCH CENTER | contract_cancellation | \$11,153,341 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | NATIONAL OPINION RESEARCH CENTER | contract_cancellation | \$2,654,876 |
+| [2025-09-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-24) | THE REGENTS OF THE UNIV. OF COLORADO | contract_cancellation | \$2,652,610 |
+| [2025-01-27](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-27) | Federal Contractor | lease_termination | \$2,473,060 |
+| [2025-02-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-28) | THE PARNIN GROUP, LLC | contract_cancellation | \$1,020,224 |
+| [2025-02-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-10) | NATIONAL COUNCIL FOR BEHAVIORAL HEALTH | contract_cancellation | \$484,200 |
+| [2025-02-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-14) | TM3 SOLUTIONS, INC. | contract_cancellation | \$198,253 |
+| [2025-01-27](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-27) | Federal Contractor | lease_termination | \$124,121 |
 
 ---
 
 ## 6. Federal Litigation Dockets (66 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-10-07 | Pharmaceutical Research and Manufacturers of America v. Kennedy (D.D.C.)1:2 | D.D.C. | Decision Pending |
-| 2026-09-16 | Salles v. National Institutes of Health (N.D. Cal.)3:26-cv-10510 | N.D. Cal. | Decision Pending |
-| 2026-09-02 | State of Illinois v. Department of Health and Human Services (D. Mass.)1:26 | D. Mass. | Decision Pending |
-| 2026-08-27 | State of New York v. U.S. Department of Health and Human Services (D. Md.)1 | D. Md. | Decision Pending |
-| 2026-07-31 | State of California v. Kennedy (N.D. Cal.)4:26-cv-07991 | N.D. Cal. | Decision Pending |
-| 2026-07-28 | Planned Parenthood Federation of America, Inc. v. U.S. Department of Health | D.D.C. | Decision Pending |
-| 2026-07-20 | American Civil Liberties Union et al. v. Department of Health and Human Ser | D.D.C. | Decision Pending |
-| 2026-07-14 | Campaign for Tobacco-Free Kids v. FDA (D. Md.) 8:26-cv-02767 | D. Md. | Decision Pending |
-| 2026-07-14 | Hennepin County, Minnesota v. U.S. Department of Health and Human Services | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2026-06-30 | American Federation of State, County and Municipal Employees, AFL-CIO v. Un | W.D. Wash. | Decision Pending |
-| 2026-06-29 | Commonwealth of Massachusetts v. Oz (D. Mass.)1:26-cv-12962 | D. Mass. | Case Closed |
-| 2026-06-23 | Ber v. Centers for Disease Control and Prevention (M.D. Fla.)8:26-cv-01822 | M.D. Fla. | Decision Pending |
-| 2026-06-18 | National Family Planning & Reproductive Health Association v. Kennedy (M.D. | M.D. Pa. | Decision Pending |
-| 2026-06-15 | Perera v. National Institute of Health (D. Md.)8:26-cv-02389 | D. Md. | Decision Pending |
-| 2026-06-03 | City of Columbus v. Kennedy (D. Md.)1:26-cv-02215 | D. Md. | Government Action Temporarily Blocked |
-| 2026-05-21 | National Federation of the Blind v. Department of Justice (D. Md.)1:26-cv-0 | D. Md. | Decision Pending |
-| 2026-04-15 | American Civil Liberties Union Foundation v. Department of Health and Human | S.D.N.Y. | Decision Pending |
-| 2026-03-30 | Smart Approaches to Marijuana v. Kennedy (D.D.C.)1:26-cv-01081 | D.D.C. | Temporary Block of Government Action Denied; Appeal Pending |
-| 2026-03-09 | American Federation of State, County, and Municipal Employees, AFLCIO v. Vo | N.D. Ill. | Decision Pending |
-| 2026-03-02 | State of Minnesota v. Oz (D. Minn.)0:26-cv-01701 | D. Minn. | Temporary Block of Government Action Denied |
+| [2026-10-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-07) | [Pharmaceutical Research and Manufacturers of America v. Kennedy (D.D.C.)1:2](https://www.courtlistener.com/docket/74930038/pharmaceutical-research-and-manufacturers-of-america-v-kennedy-jr/) | D.D.C. | Decision Pending |
+| [2026-09-16](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-16) | [Salles v. National Institutes of Health (N.D. Cal.)3:26-cv-10510](https://www.courtlistener.com/docket/74798859/salles-v-national-institutes-of-health/) | N.D. Cal. | Decision Pending |
+| [2026-09-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-02) | [State of Illinois v. Department of Health and Human Services (D. Mass.)1:26](https://www.courtlistener.com/docket/74740789/state-of-illinois-v-department-of-health-and-human-services/) | D. Mass. | Decision Pending |
+| [2026-08-27](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-27) | [State of New York v. U.S. Department of Health and Human Services (D. Md.)1](https://www.courtlistener.com/docket/74708199/state-of-new-york-v-us-department-of-health-and-human-services/) | D. Md. | Decision Pending |
+| [2026-07-31](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-31) | [State of California v. Kennedy (N.D. Cal.)4:26-cv-07991](https://www.courtlistener.com/docket/73705471/state-of-california-v-kennedy/) | N.D. Cal. | Decision Pending |
+| [2026-07-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-28) | [Planned Parenthood Federation of America, Inc. v. U.S. Department of Health](https://www.courtlistener.com/docket/73684143/planned-parenthood-federation-of-america-inc-v-us-department-of-health/) | D.D.C. | Decision Pending |
+| [2026-07-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-20) | [American Civil Liberties Union et al. v. Department of Health and Human Ser](https://www.courtlistener.com/docket/73639624/american-civil-liberties-union-v-department-of-health-and-human-services/) | D.D.C. | Decision Pending |
+| [2026-07-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-14) | [Campaign for Tobacco-Free Kids v. FDA (D. Md.) 8:26-cv-02767](https://www.courtlistener.com/docket/73614076/campaign-for-tobacco-free-kids-v-food-and-drug-administration/) | D. Md. | Decision Pending |
+| [2026-07-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-14) | [Hennepin County, Minnesota v. U.S. Department of Health and Human Services](https://www.courtlistener.com/docket/73613631/hennepin-county-minnesota-v-us-department-of-health-and-human-services/) | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2026-06-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-30) | [American Federation of State, County and Municipal Employees, AFL-CIO v. Un](https://www.courtlistener.com/docket/73558462/american-federation-of-state-county-and-municpal-employees-afl-cio-v/) | W.D. Wash. | Decision Pending |
+| [2026-06-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-29) | [Commonwealth of Massachusetts v. Oz (D. Mass.)1:26-cv-12962](https://www.courtlistener.com/docket/73546826/commonwealth-of-massachusetts-v-oz/) | D. Mass. | Case Closed |
+| [2026-06-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-23) | [Ber v. Centers for Disease Control and Prevention (M.D. Fla.)8:26-cv-01822](https://www.courtlistener.com/docket/73519892/ber-v-centers-for-disease-control-and-prevention/) | M.D. Fla. | Decision Pending |
+| [2026-06-18](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-18) | [National Family Planning & Reproductive Health Association v. Kennedy (M.D.](https://www.courtlistener.com/docket/73501422/national-family-planning-reproductive-health-association-v-kennedy-jr/) | M.D. Pa. | Decision Pending |
+| [2026-06-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-15) | [Perera v. National Institute of Health (D. Md.)8:26-cv-02389](https://www.courtlistener.com/docket/73486184/perera-v-national-institute-of-health/) | D. Md. | Decision Pending |
+| [2026-06-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-03) | [City of Columbus v. Kennedy (D. Md.)1:26-cv-02215](https://www.courtlistener.com/docket/73437292/city-of-columbus-v-kennedy/) | D. Md. | Government Action Temporarily Blocked |
+| [2026-05-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-21) | [National Federation of the Blind v. Department of Justice (D. Md.)1:26-cv-0](https://www.courtlistener.com/docket/73378158/national-federation-of-the-blind-v-department-of-justice/) | D. Md. | Decision Pending |
+| [2026-04-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-15) | [American Civil Liberties Union Foundation v. Department of Health and Human](https://www.courtlistener.com/docket/73197774/american-civil-liberties-union-foundation-v-department-of-health-and-human/) | S.D.N.Y. | Decision Pending |
+| [2026-03-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-30) | [Smart Approaches to Marijuana v. Kennedy (D.D.C.)1:26-cv-01081](https://www.courtlistener.com/docket/73116101/smart-approaches-to-marijuana-v-kennedy/) | D.D.C. | Temporary Block of Government Action Denied; Appeal Pending |
+| [2026-03-09](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-09) | [American Federation of State, County, and Municipal Employees, AFLCIO v. Vo](https://www.courtlistener.com/docket/72384325/american-federation-of-state-county-and-municipal-employees-aflcio-v/) | N.D. Ill. | Decision Pending |
+| [2026-03-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-02) | [State of Minnesota v. Oz (D. Minn.)0:26-cv-01701](https://www.courtlistener.com/docket/72353395/state-of-minnesota-v-oz/) | D. Minn. | Temporary Block of Government Action Denied |
+| [2026-02-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-24) | [State of Arizona v. Kennedy (N.D. Cal.)3:26-cv-01609](https://www.courtlistener.com/docket/72324736/state-of-california-justice-departments-v-kennedy/) | N.D. Cal. | Decision Pending |
+| [2026-02-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-23) | [N. v. U.S. Department of Health and Human Services (D.D.C.)1:26-cv-00577](https://www.courtlistener.com/docket/72313370/n-v-us-department-of-health-and-human-services/) | D.D.C. | Temporary Block of Government Action Denied; Appeal Pending |
+| [2026-02-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-11) | [State of Illinois v. Vought (N.D. Ill.)1:26-cv-01566](https://www.courtlistener.com/docket/72265112/state-of-illinois-v-vought/) | N.D. Ill. | Government Action Temporarily Blocked |
+| [2026-01-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-23) | [American Federation of State, County & Municipal Employees, AFL-CIO v. U.S.](https://www.courtlistener.com/docket/72184130/american-federation-of-state-county-municipal-employees-afl-cio-v-us/) | N.D. Cal. | Decision Pending |
+| [2026-01-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-13) | [State of New York et al v. U.S. Department of Health and Human Services  (D](https://www.courtlistener.com/docket/72136009/state-of-new-york-v-us-department-of-health-and-human-services/) | D.R.I | Decision Pending |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 110 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 483 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 66 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 0 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 1 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **110** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **483** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **66** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **0** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **1** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

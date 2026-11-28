@@ -4,195 +4,230 @@ title: "Department of Transportation (DOT)"
 
 # Department of Transportation (DOT)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `DOT`  
-**Primary Leadership & Named Officials:** Sean Duffy (Secretary of Transportation)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `DOT` | **[Search All 67 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT)**  
+**Primary Leadership & Named Officials:** [Sean Duffy (Secretary of Transportation)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Secretary%20of%20Transportation%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **67** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
-| **Regulatory & Enforcement Rollbacks** | **28 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **18 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**67 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT)** | [Interactive Public Explorer (DOT)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT) |
+| **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Regulatory & Enforcement Rollbacks** | **28 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **18 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Sean Duffy (Transportation Secretary)** | 67 |
-| **Donald Trump (President)** | 34 |
-| **Elon Musk (DOGE)** | 4 |
-| **Scott Turner (HUD Secretary)** | 2 |
-| **JD Vance (Vice President)** | 1 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)** | **67** | [Filter 67 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&official=Sean%20Duffy%20%28Transportation%20Secretary%29) |
+| **[Donald Trump (President)](./White_House_EOP.md)** | **34** | [Filter 34 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&official=Donald%20Trump%20%28President%29) |
+| **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&official=Elon%20Musk%20%28DOGE%29) |
+| **[Scott Turner (HUD Secretary)](./HUD.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&official=Scott%20Turner%20%28HUD%20Secretary%29) |
+| **[JD Vance (Vice President)](./White_House_EOP.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&official=JD%20Vance%20%28Vice%20President%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| National Highway Traffic Safety Administration (NHTSA) | 20 |
-| Federal Aviation Administration (FAA) | 13 |
-| FHWA, FTA & Rail (FRA) | 11 |
-| Department of Transportation / FAA / NHTSA | 10 |
-| DOT Main | 8 |
-| Pipeline and Hazardous Materials Safety (PHMSA) | 5 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| National Highway Traffic Safety Administration (NHTSA) | 20 | [View 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&q=National%20Highway%20Traffic%20Safety%20Administ) |
+| Federal Aviation Administration (FAA) | 13 | [View 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&q=Federal%20Aviation%20Administration%20%28FAA%29) |
+| FHWA, FTA & Rail (FRA) | 11 | [View 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&q=FHWA%2C%20FTA%20%26%20Rail%20%28FRA%29) |
+| Department of Transportation / FAA / NHTSA | 10 | [View 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&q=Department%20of%20Transportation%20/%20FAA%20/%20NHT) |
+| DOT Main | 8 | [View 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&q=DOT%20Main) |
+| Pipeline and Hazardous Materials Safety (PHMSA) | 5 | [View 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&q=Pipeline%20and%20Hazardous%20Materials%20Safety%20) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Environment, Energy & Public Lands:** 32 events
-- **Corporate Accountability & Financial Regulation:** 15 events
-- **Civil Service & Government Restructuring:** 5 events
-- **Immigration & Border Enforcement:** 5 events
-- **Justice, Civil Rights & Rule of Law:** 3 events
-- **Executive Action & General Governance:** 2 events
-- **Healthcare, Reproductive Rights & Public Health:** 2 events
-- **National Security, Defense & Foreign Policy:** 1 events
+- [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md): **32 events** ([Filter 32 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Environment%2C%20Energy%20%26%20Public%20Lands)) · Platform Solution: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **15 events** ([Filter 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **3 events** ([Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [National Security, Defense & Foreign Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/national_security_defense_foreign_policy.md): **1 events** ([Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)) · Platform Solution: [Foreign Policy & International Law Platform](../5.%20Foreign%20Policy/index.md)
+- [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md): **1 events** ([Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Education%20%26%20Civil%20Rights%20in%20Schools)) · Platform Solution: [Department of Education Protection & Reform](./ED.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **1 events** ([Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2025-07-31] Federal Challenge: City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435
-- **Sub-Agency / Unit:** Federal Aviation Administration (FAA)
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (4):** Democracy Forward, Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-07-31]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-31) [Federal Challenge: City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435](https://www.courtlistener.com/docket/70977516/city-of-seattle-v-trump/)
+- **Sub-Agency:** Federal Aviation Administration (FAA) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14168 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](./HUD.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/70977516/city-of-seattle-v-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-13] Federal Challenge: State of California v. United States Department of Transportation (D.R.I.)1:25-cv-00208
-- **Sub-Agency / Unit:** Department of Transportation / FAA / NHTSA
-- **Named Leadership:** Donald Trump (President); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker
+### [[2025-05-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-13) [Federal Challenge: State of California v. United States Department of Transportation (D.R.I.)1:25-cv-00208](https://www.courtlistener.com/docket/70251998/state-of-california-v-united-states-department-of-transportation/)
+- **Sub-Agency:** Department of Transportation / FAA / NHTSA | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70251998/state-of-california-v-united-states-department-of-transportation/)
 - **Summary:** Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in D.R.I.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of California v. United States Department of Transportation (D.R.I.)1:25-cv-00208: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. United States Department of Transportation (D.R.I.)1:25-cv-00208: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-09-28] Climate Deregulation: DOT Announces Final Rule Weakening Passenger Car and Light Truck Fuel Economy Standards
-- **Sub-Agency / Unit:** National Highway Traffic Safety Administration (NHTSA)
-- **Named Leadership:** Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2026-09-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-28) [Climate Deregulation: DOT Announces Final Rule Weakening Passenger Car and Light Truck Fuel Economy Standards](https://climate.law.columbia.edu/content/dot-announces-final-rule-weakening-passenger-car-and-light-truck-fuel-economy-standards)
+- **Sub-Agency:** National Highway Traffic Safety Administration (NHTSA) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/dot-announces-final-rule-weakening-passenger-car-and-light-truck-fuel-economy-standards)
 - **Summary:** DOT - The DOT’s NHTSA announced a final rule weakening Corporate Average Fuel Economy (CAFE) standards for passenger cars and light trucks for model years 2022–2031.
-- **Reversal Mechanism (Tier 2):** Undo DOT Announces Final Rule Weakening Passenger Car and Light Truck Fuel Economy Standards: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo DOT Announces Final Rule Weakening Passenger Car and Light Truck Fuel Economy Standards: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-07-02] Corporate Leniency / Enforcement Halted: Tesla (NHTSA)
-- **Sub-Agency / Unit:** National Highway Traffic Safety Administration (NHTSA)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** NHTSA enforcement against Tesla (Technology) halted: Investigation closed. Category: Civil investigation closed. Documented Trump ties: CEO is Elon Musk, who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026. Musk personally donationed \$5 million to the Trump-aligned .
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Tesla: Direct NHTSA leadership to reopen the inquiry into Tesla regarding 'Over incidents of unexpected deceleration or "phantom braking" involving 695,000 Tesla vehicles' and restore rigorous supervisory oversight.
+### [[2026-07-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-02) [Corporate Leniency / Enforcement Halted: Tesla (NHTSA)](https://www.cnbc.com/2026/07/02/us-closes-2022-probe-into-695000-tesla-vehicles-over-unexpected-braking.html)
+- **Sub-Agency:** National Highway Traffic Safety Administration (NHTSA) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.cnbc.com/2026/07/02/us-closes-2022-probe-into-695000-tesla-vehicles-over-unexpected-braking.html)
+- **Summary:** NHTSA enforcement against Tesla (Technology) halted: Investigation closed. Category: Civil investigation closed. Documented Trump ties: CEO is [Elon Musk](../Agencies/DOGE_OPM_GSA.md), who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026. Musk personally donationed \$5 million to the Trump-aligned .
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Tesla: Direct NHTSA leadership to reopen the inquiry into Tesla regarding 'Over incidents of unexpected deceleration or "phantom braking" involving 695,000 Tesla vehicles' and restore rigorous supervisory oversight.
 
-### [2026-06-27] Corporate Leniency / Enforcement Halted: Tesla (NHTSA)
-- **Sub-Agency / Unit:** National Highway Traffic Safety Administration (NHTSA)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** NHTSA enforcement against Tesla (Technology) halted: Investigation closed. Category: Civil investigation closed. Documented Trump ties: CEO is Elon Musk, who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026. Musk personally donationed \$5 million to the Trump-aligned .
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Tesla: Direct NHTSA leadership to reopen the inquiry into Tesla regarding 'Reports of loss of steering ​control in Tesla Model 3 and Y vehicles after ​some owners reported an inability to turn the steering wheel or an increas' and restore rigorous supervisory oversight.
+### [[2026-06-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-27) [Corporate Leniency / Enforcement Halted: Tesla (NHTSA)](https://www.reuters.com/business/autos-transportation/us-safety-agency-ends-power-steering-probe-into-376000-tesla-evs-2026-06-27/)
+- **Sub-Agency:** National Highway Traffic Safety Administration (NHTSA) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.reuters.com/business/autos-transportation/us-safety-agency-ends-power-steering-probe-into-376000-tesla-evs-2026-06-27/)
+- **Summary:** NHTSA enforcement against Tesla (Technology) halted: Investigation closed. Category: Civil investigation closed. Documented Trump ties: CEO is [Elon Musk](../Agencies/DOGE_OPM_GSA.md), who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026. Musk personally donationed \$5 million to the Trump-aligned .
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Tesla: Direct NHTSA leadership to reopen the inquiry into Tesla regarding 'Reports of loss of steering ​control in Tesla Model 3 and Y vehicles after ​some owners reported an inability to turn the steering wheel or an increas' and restore rigorous supervisory oversight.
 
-### [2026-04-17] Federal Challenge: City of Shoreline v. United States Department of Transportation (W.D. Wash.)2:26-cv-01311
-- **Sub-Agency / Unit:** FHWA, FTA & Rail (FRA)
-- **Named Leadership:** Donald Trump (President); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in City of Shoreline v. United States Department of Transportation (W.D. Wash.)2:26-cv-01311: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2026-04-17]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-17) [Federal Challenge: City of Shoreline v. United States Department of Transportation (W.D. Wash.)2:26-cv-01311](https://edition.cnn.com/2026/04/17/politics/prosecutor-running-john-brennan-investigation-removed)
+- **Sub-Agency:** FHWA, FTA & Rail (FRA) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Related Executive Order Docs:** [EO 14168 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Trump Action Tracker (Christina Pagel)](https://edition.cnn.com/2026/04/17/politics/prosecutor-running-john-brennan-investigation-removed)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in City of Shoreline v. United States Department of Transportation (W.D. Wash.)2:26-cv-01311: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-04-06] Corporate Leniency / Enforcement Halted: Tesla (NHTSA)
-- **Sub-Agency / Unit:** National Highway Traffic Safety Administration (NHTSA)
-- **Named Leadership:** Donald Trump (President); Elon Musk (DOGE); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** NHTSA enforcement against Tesla (Technology) halted: Investigation closed. Category: Civil investigation closed. Documented Trump ties: CEO is Elon Musk, who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026. Musk personally donationed \$5 million to the Trump-aligned .
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Tesla: Direct NHTSA leadership to reopen the inquiry into Tesla regarding 'Crashes resulting from the Tesla self-driving feature "actually smart summon"' and restore rigorous supervisory oversight.
+### [[2026-04-06]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-06) [Corporate Leniency / Enforcement Halted: Tesla (NHTSA)](https://thehill.com/policy/technology/5817880-nhtsa-tesla-smart-summon-investigation-closed/)
+- **Sub-Agency:** National Highway Traffic Safety Administration (NHTSA) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://thehill.com/policy/technology/5817880-nhtsa-tesla-smart-summon-investigation-closed/)
+- **Summary:** NHTSA enforcement against Tesla (Technology) halted: Investigation closed. Category: Civil investigation closed. Documented Trump ties: CEO is [Elon Musk](../Agencies/DOGE_OPM_GSA.md), who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026. Musk personally donationed \$5 million to the Trump-aligned .
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Tesla: Direct NHTSA leadership to reopen the inquiry into Tesla regarding 'Crashes resulting from the Tesla self-driving feature "actually smart summon"' and restore rigorous supervisory oversight.
 
-### [2026-03-20] Federal Challenge: Chicago Transit Authority v. United States Department of Transportation (N.D. Ill)1:26-cv-03140
-- **Sub-Agency / Unit:** FHWA, FTA & Rail (FRA)
-- **Named Leadership:** Donald Trump (President); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-03-20]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-20) [Federal Challenge: Chicago Transit Authority v. United States Department of Transportation (N.D. Ill)1:26-cv-03140](https://www.courtlistener.com/docket/72521744/chicago-transit-authority-v-united-states-department-of-transportation/)
+- **Sub-Agency:** FHWA, FTA & Rail (FRA) | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72521744/chicago-transit-authority-v-united-states-department-of-transportation/)
 - **Summary:** Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in N.D. Ill. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Chicago Transit Authority v. United States Department of Transportation (N.D. Ill)1:26-cv-03140: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Chicago Transit Authority v. United States Department of Transportation (N.D. Ill)1:26-cv-03140: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-10-20] Federal Challenge: Jorge Lujan v. FMCSA (D.C. Cir.)25-1215
-- **Sub-Agency / Unit:** Department of Transportation / FAA / NHTSA
-- **Named Leadership:** Donald Trump (President); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-10-20]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-20) [Federal Challenge: Jorge Lujan v. FMCSA (D.C. Cir.)25-1215](https://www.courtlistener.com/docket/71701019/jorge-lujan-v-fmcsa/)
+- **Sub-Agency:** Department of Transportation / FAA / NHTSA | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71701019/jorge-lujan-v-fmcsa/)
 - **Summary:** Litigation challenging 'Regulating Commercial Driver’s Licenses (Interim Final Rule: Restoring Integrity to the Issuance of Non-Domiciled CDLs)' in D.C. Cir.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Jorge Lujan v. FMCSA (D.C. Cir.)25-1215: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Regulating Commercial Driver’s Licenses (Interim Final Rule: Restoring Integrity to the Issuance of Non-Domiciled CDLs)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Jorge Lujan v. FMCSA (D.C. Cir.)25-1215: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Regulating Commercial Driver’s Licenses (Interim Final Rule: Restoring Integrity to the Issuance of Non-Domiciled CDLs)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-08-20] Federal Challenge: City of Fresno v. Turner (N.D. Cal.)3:25-cv-07070
-- **Sub-Agency / Unit:** Federal Aviation Administration (FAA)
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-08-20]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-20) [Federal Challenge: City of Fresno v. Turner (N.D. Cal.)3:25-cv-07070](https://www.courtlistener.com/docket/71160717/city-of-fresno-v-turner/)
+- **Sub-Agency:** Federal Aviation Administration (FAA) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](./HUD.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71160717/city-of-fresno-v-turner/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in N.D. Cal.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in City of Fresno v. Turner (N.D. Cal.)3:25-cv-07070: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in City of Fresno v. Turner (N.D. Cal.)3:25-cv-07070: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-07-16] Climate Deregulation: DOT Cancels \$4 billion of funding for California’s High Speed Rail Project
-- **Sub-Agency / Unit:** FHWA, FTA & Rail (FRA)
-- **Named Leadership:** Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2025-07-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-16) [Climate Deregulation: DOT Cancels \$4 billion of funding for California’s High Speed Rail Project](https://climate.law.columbia.edu/content/dot-cancels-4-billion-funding-californias-high-speed-rail-project)
+- **Sub-Agency:** FHWA, FTA & Rail (FRA) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/dot-cancels-4-billion-funding-californias-high-speed-rail-project)
 - **Summary:** DOT - DOT announced a final decision to terminate cooperative agreements with California, which provided over \$4 billion of funding for the California High-Speed Rail Authority.
-- **Reversal Mechanism (Tier 2):** Undo DOT Cancels \$4 billion of funding for California’s High Speed Rail Project: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo DOT Cancels \$4 billion of funding for California’s High Speed Rail Project: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-06-13] Climate Deregulation: PHMSA Rescinds Guidance Requiring Plans for Mitigation of Vented and Fugitive Emissions
-- **Sub-Agency / Unit:** Pipeline and Hazardous Materials Safety (PHMSA)
-- **Named Leadership:** Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2025-06-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-13) [Climate Deregulation: PHMSA Rescinds Guidance Requiring Plans for Mitigation of Vented and Fugitive Emissions](https://climate.law.columbia.edu/content/phmsa-rescinds-guidance-requiring-plans-mitigation-vented-and-fugitive-emissions)
+- **Sub-Agency:** Pipeline and Hazardous Materials Safety (PHMSA) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/phmsa-rescinds-guidance-requiring-plans-mitigation-vented-and-fugitive-emissions)
 - **Summary:** DOT - PHMSA rescinded its advisory bulletin ADB-2021-01, which had applied PIPES ACT disclosure obligations to all PHMSA facilities (including those not used to transport natural gas), and which had included requirements to address the mitigation of intentionally vented emissions and unintentional fugitiv
-- **Reversal Mechanism (Tier 2):** Undo PHMSA Rescinds Guidance Requiring Plans for Mitigation of Vented and Fugitive Emissions: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo PHMSA Rescinds Guidance Requiring Plans for Mitigation of Vented and Fugitive Emissions: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-06-06] Climate Deregulation: NHTSA Interpretive Rule Asserts Authority to Reset CAFE Standards
-- **Sub-Agency / Unit:** National Highway Traffic Safety Administration (NHTSA)
-- **Named Leadership:** Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2025-06-06]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-06) [Climate Deregulation: NHTSA Interpretive Rule Asserts Authority to Reset CAFE Standards](https://climate.law.columbia.edu/content/nhtsa-interpretive-rule-asserts-authority-reset-cafe-standards)
+- **Sub-Agency:** National Highway Traffic Safety Administration (NHTSA) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/nhtsa-interpretive-rule-asserts-authority-reset-cafe-standards)
 - **Summary:** DOT - NHTSA published an interpretive rule claiming that the Biden Administration ignored statutory requirements in establishing CAFE standards, providing NHTSA with the authority to revise these standards. NHTSA also claimed related authority to revise the commercial medium- and heavy-duty on-highway veh
-- **Reversal Mechanism (Tier 2):** Undo NHTSA Interpretive Rule Asserts Authority to Reset CAFE Standards: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo NHTSA Interpretive Rule Asserts Authority to Reset CAFE Standards: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-04-18] Climate Deregulation: FHWA and DOT Repeal 2023 GHG Rule Without Public Comment
-- **Sub-Agency / Unit:** FHWA, FTA & Rail (FRA)
-- **Named Leadership:** Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2025-04-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-18) [Climate Deregulation: FHWA and DOT Repeal 2023 GHG Rule Without Public Comment](https://climate.law.columbia.edu/content/fhwa-and-dot-repeal-2023-ghg-rule-without-public-comment)
+- **Sub-Agency:** FHWA, FTA & Rail (FRA) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/fhwa-and-dot-repeal-2023-ghg-rule-without-public-comment)
 - **Summary:** DOT - Without public comment, the Federal Highway Administration (FHWA) and DOT issued a final rule repealing a requirement that state departments of transportation, and metropolitan planning organizations, establish declining carbon dioxide targets for the Greenhouse Gas Measure, and report on progress.
-- **Reversal Mechanism (Tier 2):** Undo FHWA and DOT Repeal 2023 GHG Rule Without Public Comment: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo FHWA and DOT Repeal 2023 GHG Rule Without Public Comment: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-02-19] Federal Challenge: Metropolitan Transportation Authority v. Duffy (S.D.N.Y.)1:25-cv-01413
-- **Sub-Agency / Unit:** FHWA, FTA & Rail (FRA)
-- **Named Leadership:** Donald Trump (President); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-02-19]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-19) [Federal Challenge: Metropolitan Transportation Authority v. Duffy (S.D.N.Y.)1:25-cv-01413](https://www.courtlistener.com/docket/69652290/metropolitan-transportation-authority-v-duffy/)
+- **Sub-Agency:** FHWA, FTA & Rail (FRA) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69652290/metropolitan-transportation-authority-v-duffy/)
 - **Summary:** Litigation challenging 'Rescission of Approval for New York City Congestion Pricing Plan' in S.D.N.Y.. Status: Government Action Blocked in Part; Block Denied in Part; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Metropolitan Transportation Authority v. Duffy (S.D.N.Y.)1:25-cv-01413: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Rescission of Approval for New York City Congestion Pricing Plan', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Metropolitan Transportation Authority v. Duffy (S.D.N.Y.)1:25-cv-01413: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Rescission of Approval for New York City Congestion Pricing Plan', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-01-29] Climate Deregulation: DOT Halts Use of Social Cost of Carbon, Reverts to 2003 Circular A-4
-- **Sub-Agency / Unit:** DOT Main
-- **Named Leadership:** Sean Duffy (Transportation Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
-- **Summary:** DOT - DOT halted the use of social cost of carbon metrics and reverted to using OMB’s 2003 Circular A-4 to evaluate GHG costs.
-- **Reversal Mechanism (Tier 1):** Undo DOT Halts Use of Social Cost of Carbon, Reverts to 2003 Circular A-4: Incoming Secretary of DOT issues immediate administrative rescission of the guidance or secretarial order.
+### [[2025-01-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-29) [Climate Deregulation: DOT Halts Use of Social Cost of Carbon, Reverts to 2003 Circular A-4](https://climate.law.columbia.edu/content/dot-halts-use-social-cost-carbon-reverts-2003-circular-4)
+- **Sub-Agency:** DOT Main | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/dot-halts-use-social-cost-carbon-reverts-2003-circular-4)
+- **Summary:** DOT - DOT halted the use of social cost of carbon metrics and reverted to using [OMB](./White_House_EOP.md)’s 2003 Circular A-4 to evaluate GHG costs.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo DOT Halts Use of Social Cost of Carbon, Reverts to 2003 Circular A-4: Incoming Secretary of DOT issues immediate administrative rescission of the guidance or secretarial order.
 
-### [2025-05-29] Corporate Leniency / Enforcement Halted: Boeing (DOJ)
-- **Sub-Agency / Unit:** Federal Aviation Administration (FAA)
-- **Named Leadership:** Donald Trump (President); Sean Duffy (Transportation Secretary)
-- **Attributed Sources (1):** Tracked Public Record
-- **Summary:** DOJ enforcement against Boeing (Aerospace / Military) halted: Motion to dismiss filed, guilty plea canceled, Boeing settled with non-prosecution agreement. Category: Prosecution halted. Documented Trump ties: Boeing donated \$1 million toward Trump's inauguration..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Boeing: Direct DOJ leadership to reopen the inquiry into Boeing regarding 'Failure to remediate as required following legal agreements to reform following Boeing deceiving the FAA and subsequent deadly 737 Max crashes' and restore rigorous supervisory oversight.
+### [[2025-05-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-29) Corporate Leniency / Enforcement Halted: Boeing (DOJ)
+- **Sub-Agency:** Federal Aviation Administration (FAA) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** [DOJ](./DOJ.md) enforcement against Boeing (Aerospace / Military) halted: Motion to dismiss filed, guilty plea canceled, Boeing settled with non-prosecution agreement. Category: Prosecution halted. Documented Trump ties: Boeing donated \$1 million toward Trump's inauguration..
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Boeing: Direct [DOJ](./DOJ.md) leadership to reopen the inquiry into Boeing regarding 'Failure to remediate as required following legal agreements to reform following Boeing deceiving the FAA and subsequent deadly 737 Max crashes' and restore rigorous supervisory oversight.
 
-### [2025-03-07] Climate Deregulation: Transportation Department Rescinds Guidance on Spending Under the Infrastructure Investment and Jobs Act
-- **Sub-Agency / Unit:** National Highway Traffic Safety Administration (NHTSA)
-- **Named Leadership:** Sean Duffy (Transportation Secretary)
-- **Attributed Sources (1):** Tracked Public Record
+### [[2025-03-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-07) Climate Deregulation: Transportation Department Rescinds Guidance on Spending Under the Infrastructure Investment and Jobs Act
+- **Sub-Agency:** National Highway Traffic Safety Administration (NHTSA) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
 - **Summary:** DOT - The rescission cancels Biden-era guidance that encouraged states to consider infrastructure projects’ climate and environmental justice impacts and to prioritize electric vehicle charging.
-- **Reversal Mechanism (Tier 1):** Undo Transportation Department Rescinds Guidance on Spending Under the Infrastructure Investment and Jobs Act: Incoming Secretary of DOT issues immediate administrative rescission of the guidance or secretarial order.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo Transportation Department Rescinds Guidance on Spending Under the Infrastructure Investment and Jobs Act: Incoming Secretary of DOT issues immediate administrative rescission of the guidance or secretarial order.
+
+### [[2025-07-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-03) [Climate Deregulation: DOT Revises Environmental Review Process Under NEPA](https://climate.law.columbia.edu/content/dot-revises-environmental-review-process-under-nepa)
+- **Sub-Agency:** DOT Main | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Related Executive Order Docs:** [EO 14154 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014154%20Ucan%20Energy.md)
+- **Named Leadership:** [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (11):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/dot-revises-environmental-review-process-under-nepa)
+- **Summary:** DOT - DOT announced that it has revised the environmental review process required under the National Environmental Policy Act (NEPA), to follow CEQ guidelines under [Executive Order 14154](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014154%20Ucan%20Energy.md) (Unleashing American Energy).
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo DOT Revises Environmental Review Process Under NEPA: Initiate expedited notice-and-comment rulemaking at DOT under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+
+### [[2025-12-12]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-12) [Federal Challenge: State of California v. United States Department of Transportation (N.D. Cal.)3:25-cv-10656](https://www.courtlistener.com/docket/72032243/state-of-california-v-united-states-department-of-transportation/)
+- **Sub-Agency:** National Highway Traffic Safety Administration (NHTSA) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (6):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72032243/state-of-california-v-united-states-department-of-transportation/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in N.D. Cal.. Status: Case Closed.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. United States Department of Transportation (N.D. Cal.)3:25-cv-10656: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-12-16]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-16) [Federal Challenge: State of California v. United States Department of Transportation (W.D. Wash.)2:25-cv-02574](https://www.courtlistener.com/docket/72042658/state-of-california-v-united-states-department-of-transportation/)
+- **Sub-Agency:** National Highway Traffic Safety Administration (NHTSA) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72042658/state-of-california-v-united-states-department-of-transportation/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in W.D. Wash.. Status: Case Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. United States Department of Transportation (W.D. Wash.)2:25-cv-02574: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-05-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-21) [Democracy Forward [PRESS-RELEASES]: Court Grants Intervention to Minority and Women-Owned Business Groups Defending Disadvantaged Business Enterprise Program](https://democracyforward.org/news/press-releases/midamericamilling-mit/)
+- **Sub-Agency:** Federal Aviation Administration (FAA) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Sean Duffy (Transportation Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Transportation%20Secretary%29)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://democracyforward.org/news/press-releases/midamericamilling-mit/)
+- **Summary:** Court Grants Intervention to Minority and Women-Owned Business Groups Defending Disadvantaged Business Enterprise Program
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [PRESS-RELEASES]: Court Grants Intervention to Minority and Wo: Issue immediate revocation directive targeting Democracy Forward [PRESS-RELEASES]: Court Grants Intervention to Minority and Women-Owned Business Groups Defending Disadvantaged Business Enterprise Program. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
@@ -211,47 +246,48 @@ The entries below represent the most widely corroborated actions recorded for th
 | DOT | Notice of Proposed Rulemaking | — | — | PHMSA Proposes Rule to Reduce Regulatory Oversight over 3... |
 | DOT | Final Rule | — | — | NHTSA Interpretive Rule Asserts Authority to Reset CAFE S... |
 | DOT | Agency Announcement | — | — | PHMSA Rescinds Guidance Requiring Plans for Mitigation of... |
+| DOT | Notice | — | — | DOT Revises Environmental Review Process Under NEPA |
+| DOT | Interim Rule | — | — | FHWA, FRA, and FTA Modify Regulations Implementing NEPA |
+| DOT | Interim Rule | — | — | NHTSA Removes 1975 Procedures for Considering Environment... |
 
 ---
 
 ## 6. Federal Litigation Dockets (18 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-09-28 | City of Boston v. Duffy (D. Mass.)1:26-cv-14419 | D. Mass. | Decision Pending |
-| 2026-06-23 | Kamga v. U.S. Department of Transportation (S.D.N.Y.)1:26-cv-05292 | S.D.N.Y. | Decision Pending |
-| 2026-04-24 | State of New York v. U.S. Department of Transportation (2nd Cir.)26-1097 | 2nd Cir. | Decision Pending |
-| 2026-04-17 | City of Shoreline v. United States Department of Transportation (W.D. Wash. | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
-| 2026-03-20 | Chicago Transit Authority v. United States Department of Transportation (N. | N.D. Ill | Government Action Temporarily Blocked |
-| 2026-03-17 | Metropolitan Transportation Authority v. United States (Fed. Cl.)1:26-cv-00 | Fed. Cl. | Decision Pending |
-| 2026-02-03 | New Jersey v. Department of Transportation (S.D.N.Y.)1:26-cv-00939 | S.D.N.Y. | Case Closed in Favor of Plaintiff(s) |
-| 2026-02-02 | Gateway Development Commission v. United States (Fed. Cl.)1:26-cv-00176 | Fed. Cl. | Decision Pending |
-| 2025-12-16 | State of California v. United States Department of Transportation (W.D. Was | W.D. Wash. | Decision Pending |
-| 2025-12-16 | Climate Solutions v. U.S. Department of Transportation (W.D. Wash.)2:25-cv- | W.D. Wash. | Decision Pending |
-| 2025-12-12 | State of California v. United States Department of Transportation (N.D. Cal | N.D. Cal. | Case Closed |
-| 2025-10-20 | Jorge Lujan v. FMCSA (D.C. Cir.)25-1215 | D.C. Cir. | Government Action Temporarily Blocked; Appeal Pending |
-| 2025-08-20 | City of Fresno v. Turner (N.D. Cal.)3:25-cv-07070 | N.D. Cal. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2025-07-31 | City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435 | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
-| 2025-07-17 | California High-Speed Rail Authority v. United States Department of Transpo | E.D. Cal. | Case Closed/Dismissed in Favor of Government |
-| 2025-05-13 | State of California v. United States Department of Transportation (D.R.I.)1 | D.R.I. | Government Action Blocked |
-| 2025-05-07 | State of Washington v. Dept. of Transport et al (W.D. Wash.)2:25-cv-00848 | W.D. Wash. | Case Closed in Favor of Plaintiff(s) |
-| 2025-02-19 | Metropolitan Transportation Authority v. Duffy (S.D.N.Y.)1:25-cv-01413 | S.D.N.Y. | Government Action Blocked in Part; Block Denied in Part; Appeal P |
+| [2026-09-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-28) | [City of Boston v. Duffy (D. Mass.)1:26-cv-14419](https://www.courtlistener.com/docket/74857922/city-of-boston-v-duffy/) | D. Mass. | Decision Pending |
+| [2026-06-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-23) | [Kamga v. U.S. Department of Transportation (S.D.N.Y.)1:26-cv-05292](https://www.courtlistener.com/docket/73522275/kamga-v-us-department-of-transportation/) | S.D.N.Y. | Decision Pending |
+| [2026-04-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-24) | [State of New York v. U.S. Department of Transportation (2nd Cir.)26-1097](https://www.courtlistener.com/docket/73244048/state-of-new-york-v-united-states-department-of-transportation/) | 2nd Cir. | Decision Pending |
+| [2026-04-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-17) | [City of Shoreline v. United States Department of Transportation (W.D. Wash.](https://www.courtlistener.com/docket/73202365/city-of-shoreline-v-united-states-department-of-transportation/) | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
+| [2026-03-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-20) | [Chicago Transit Authority v. United States Department of Transportation (N.](https://www.courtlistener.com/docket/72521744/chicago-transit-authority-v-united-states-department-of-transportation/) | N.D. Ill | Government Action Temporarily Blocked |
+| [2026-03-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-17) | [Metropolitan Transportation Authority v. United States (Fed. Cl.)1:26-cv-00](https://www.courtlistener.com/docket/72503935/metropolitan-transportation-authority-v-united-states/) | Fed. Cl. | Decision Pending |
+| [2026-02-03](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-03) | [New Jersey v. Department of Transportation (S.D.N.Y.)1:26-cv-00939](https://www.courtlistener.com/docket/72228444/state-of-new-jersey-v-united-states-department-of-transportation/) | S.D.N.Y. | Case Closed in Favor of Plaintiff(s) |
+| [2026-02-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-02) | [Gateway Development Commission v. United States (Fed. Cl.)1:26-cv-00176](https://www.courtlistener.com/docket/72224347/gateway-development-commission-v-united-states/) | Fed. Cl. | Decision Pending |
+| [2025-12-16](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-16) | [State of California v. United States Department of Transportation (W.D. Was](https://www.courtlistener.com/docket/72042658/state-of-california-v-united-states-department-of-transportation/) | W.D. Wash. | Decision Pending |
+| [2025-12-16](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-16) | [Climate Solutions v. U.S. Department of Transportation (W.D. Wash.)2:25-cv-](https://www.courtlistener.com/docket/72045202/climate-solutions-v-department-of-transportation-us/) | W.D. Wash. | Decision Pending |
+| [2025-12-12](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-12) | [State of California v. United States Department of Transportation (N.D. Cal](https://www.courtlistener.com/docket/72032243/state-of-california-v-united-states-department-of-transportation/) | N.D. Cal. | Case Closed |
+| [2025-10-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-20) | [Jorge Lujan v. FMCSA (D.C. Cir.)25-1215](https://www.courtlistener.com/docket/71701019/jorge-lujan-v-fmcsa/) | D.C. Cir. | Government Action Temporarily Blocked; Appeal Pending |
+| [2025-08-20](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-20) | [City of Fresno v. Turner (N.D. Cal.)3:25-cv-07070](https://www.courtlistener.com/docket/71160717/city-of-fresno-v-turner/) | N.D. Cal. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2025-07-31](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-31) | [City of Seattle v. Trump et al (W.D. Wash.)2:25-cv-01435](https://www.courtlistener.com/docket/70977516/city-of-seattle-v-trump/) | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
+| [2025-07-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-17) | [California High-Speed Rail Authority v. United States Department of Transpo](https://www.courtlistener.com/docket/70834344/california-high-speed-rail-authority-v-united-states-department-of/) | E.D. Cal. | Case Closed/Dismissed in Favor of Government |
+| [2025-05-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-13) | [State of California v. United States Department of Transportation (D.R.I.)1](https://www.courtlistener.com/docket/70251998/state-of-california-v-united-states-department-of-transportation/) | D.R.I. | Government Action Blocked |
+| [2025-05-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-07) | [State of Washington v. Dept. of Transport et al (W.D. Wash.)2:25-cv-00848](https://www.courtlistener.com/docket/70195880/state-of-washington-v-united-states-department-of-transportation/) | W.D. Wash. | Case Closed in Favor of Plaintiff(s) |
+| [2025-02-19](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-19) | [Metropolitan Transportation Authority v. Duffy (S.D.N.Y.)1:25-cv-01413](https://www.courtlistener.com/docket/69652290/metropolitan-transportation-authority-v-duffy/) | S.D.N.Y. | Government Action Blocked in Part; Block Denied in Part; Appeal P |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 6 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 39 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 18 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 4 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **6** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **39** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **18** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **4** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **0** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

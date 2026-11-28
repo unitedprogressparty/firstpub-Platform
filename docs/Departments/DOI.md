@@ -4,198 +4,233 @@ title: "Department of the Interior (DOI)"
 
 # Department of the Interior (DOI)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `INTERIOR`  
-**Primary Leadership & Named Officials:** Doug Burgum (Secretary of the Interior & Chair of National Energy Dominance Council)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `INTERIOR` | **[Search All 187 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR)**  
+**Primary Leadership & Named Officials:** [Doug Burgum (Secretary of the Interior & Chair of National Energy Dominance Council)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Secretary%20of%20the%20Interior%20%26%20Chair%20of%20National%20Energy%20Dominance%20Council%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **187** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
-| **Regulatory & Enforcement Rollbacks** | **64 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **64 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**187 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR)** | [Interactive Public Explorer (INTERIOR)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR) |
+| **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Regulatory & Enforcement Rollbacks** | **64 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **64 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Doug Burgum (Interior Secretary)** | 187 |
-| **Donald Trump (President)** | 122 |
-| **JD Vance (Vice President)** | 9 |
-| **Elon Musk (DOGE)** | 1 |
-| **Sean Duffy (Transportation Secretary)** | 1 |
-| **Pete Hegseth (Defense Secretary)** | 1 |
-| **Todd Blanche (Deputy Attorney General)** | 1 |
-| **Marco Rubio (Secretary of State / Acting USAID)** | 1 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)** | **187** | [Filter 187 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&official=Doug%20Burgum%20%28Interior%20Secretary%29) |
+| **[Donald Trump (President)](./White_House_EOP.md)** | **122** | [Filter 122 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&official=Donald%20Trump%20%28President%29) |
+| **[JD Vance (Vice President)](./White_House_EOP.md)** | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&official=Elon%20Musk%20%28DOGE%29) |
+| **[Sean Duffy (Transportation Secretary)](./DOT.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&official=Sean%20Duffy%20%28Transportation%20Secretary%29) |
+| **[Pete Hegseth (Defense Secretary)](./DoD.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
+| **[Todd Blanche (Deputy Attorney General)](./DOJ.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&official=Todd%20Blanche%20%28Deputy%20Attorney%20General%29) |
+| **[Marco Rubio (Secretary of State / Acting USAID)](./DOS.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&official=Marco%20Rubio%20%28Secretary%20of%20State%20/%20Acting%20USAID%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Bureau of Land Management (BLM) | 56 |
-| Bureau of Ocean Energy Management (BOEM) | 42 |
-| National Park Service (NPS) | 41 |
-| Interior Main | 22 |
-| U.S. Fish and Wildlife Service (USFWS) | 18 |
-| Department of the Interior / BLM / NPS | 8 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Bureau of Land Management (BLM) | 56 | [View 56 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&q=Bureau%20of%20Land%20Management%20%28BLM%29) |
+| Bureau of Ocean Energy Management (BOEM) | 42 | [View 42 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&q=Bureau%20of%20Ocean%20Energy%20Management%20%28BOEM%29) |
+| National Park Service (NPS) | 41 | [View 41 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&q=National%20Park%20Service%20%28NPS%29) |
+| Interior Main | 22 | [View 22 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&q=Interior%20Main) |
+| U.S. Fish and Wildlife Service (USFWS) | 18 | [View 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&q=U.S.%20Fish%20and%20Wildlife%20Service%20%28USFWS%29) |
+| Department of the Interior / BLM / NPS | 8 | [View 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&q=Department%20of%20the%20Interior%20/%20BLM%20/%20NPS) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Environment, Energy & Public Lands:** 147 events
-- **Executive Action & General Governance:** 9 events
-- **Healthcare, Reproductive Rights & Public Health:** 9 events
-- **Corporate Accountability & Financial Regulation:** 7 events
-- **Civil Service & Government Restructuring:** 4 events
-- **Immigration & Border Enforcement:** 4 events
-- **Economy & Fiscal Policy:** 2 events
-- **Education & Civil Rights in Schools:** 2 events
+- [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md): **147 events** ([Filter 147 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Environment%2C%20Energy%20%26%20Public%20Lands)) · Platform Solution: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **9 events** ([Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **9 events** ([Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **7 events** ([Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
+- [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md): **2 events** ([Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Education%20%26%20Civil%20Rights%20in%20Schools)) · Platform Solution: [Department of Education Protection & Reform](./ED.md)
+- [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md): **1 events** ([Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Labor%20%26%20Worker%20Rights)) · Platform Solution: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **1 events** ([Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2025-08-06] Corporate Leniency / Enforcement Halted: Charles River Laboratories International (DOJ, USFWS)
-- **Sub-Agency / Unit:** U.S. Fish and Wildlife Service (USFWS)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
-- **Summary:** DOJ, USFWS enforcement against Charles River Laboratories International (Pharmaceuticals) halted: Criminal and civil investigations closed. Category: Criminal investigation closed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Charles River Laboratories International: Direct DOJ, USFWS leadership to reopen the inquiry into Charles River Laboratories International regarding 'Conduct regarding several shipments of non-human primates from Cambodia.' and restore rigorous supervisory oversight.
+### [[2025-08-06]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-06) [Corporate Leniency / Enforcement Halted: Charles River Laboratories International (DOJ, USFWS)](https://ir.criver.com/static-files/ae989e97-6417-4add-8e48-ce38fa406e0f)
+- **Sub-Agency:** U.S. Fish and Wildlife Service (USFWS) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://ir.criver.com/static-files/ae989e97-6417-4add-8e48-ce38fa406e0f)
+- **Summary:** [DOJ](./DOJ.md), USFWS enforcement against Charles River Laboratories International (Pharmaceuticals) halted: Criminal and civil investigations closed. Category: Criminal investigation closed.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Charles River Laboratories International: Direct [DOJ](./DOJ.md), USFWS leadership to reopen the inquiry into Charles River Laboratories International regarding 'Conduct regarding several shipments of non-human primates from Cambodia.' and restore rigorous supervisory oversight.
 
-### [2025-01-20] Climate Deregulation: Trump Administration Rescinds Batch of Biden-Era Executive Orders
-- **Sub-Agency / Unit:** Interior Main
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (21):** Democracy Forward, Project 2025 Observer, Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
-- **Summary:** White House - President Trump issued an Executive Order to rescind a number of Biden-era Executive Orders, including those to address climate change and environmental justice.
-- **Reversal Mechanism (Tier 1):** Undo Trump Administration Rescinds Batch of Biden-Era Executive Orders: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+### [[2025-01-20]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-20) [Climate Deregulation: Trump Administration Rescinds Batch of Biden-Era Executive Orders](https://climate.law.columbia.edu/content/trump-administration-rescinds-batch-biden-era-executive-orders)
+- **Sub-Agency:** Interior Main | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (21):** [Democracy Forward Case Dockets](https://climate.law.columbia.edu/content/trump-administration-rescinds-batch-biden-era-executive-orders), [Project 2025 Observer](https://project2025.observer), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** White House - [President Trump](./White_House_EOP.md) issued an Executive Order to rescind a number of Biden-era Executive Orders, including those to address climate change and environmental justice.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo Trump Administration Rescinds Batch of Biden-Era Executive Orders: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [2025-02-03] Climate Deregulation: DOI Issues Secretarial Order on Trump's Declared National Energy Emergency
-- **Sub-Agency / Unit:** Interior Main
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (10):** Center for Progressive Reform, Democracy Forward, Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
-- **Summary:** DOI - The Secretary of the Interior issued a Secretarial Order to implement Executive Order 14156 (Declaring a National Energy Emergency).
-- **Reversal Mechanism (Tier 1):** Undo DOI Issues Secretarial Order on Trump's Declared National Energy Emergency: Incoming Secretary of DOI issues immediate administrative rescission of the guidance or secretarial order.
+### [[2025-02-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-03) [Climate Deregulation: DOI Issues Secretarial Order on Trump's Declared National Energy Emergency](https://climate.law.columbia.edu/content/doi-issues-secretarial-order-trumps-declared-national-energy-emergency)
+- **Sub-Agency:** Interior Main | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Related Executive Order Docs:** [EO 14156 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014156%20D%20Emergency.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (10):** [Center for Progressive Reform Executive Action Tracker](https://climate.law.columbia.edu/content/doi-issues-secretarial-order-trumps-declared-national-energy-emergency), [Democracy Forward Case Dockets](https://democracyforward.org), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** DOI - The Secretary of the Interior issued a Secretarial Order to implement [Executive Order 14156](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014156%20D%20Emergency.md) (Declaring a National Energy Emergency).
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo DOI Issues Secretarial Order on Trump's Declared National Energy Emergency: Incoming Secretary of DOI issues immediate administrative rescission of the guidance or secretarial order.
 
-### [2025-09-04] Federal Challenge: State of Rhode Island v. United States Department of the Interior (D.D.C.) 1:25-cv-04328
-- **Sub-Agency / Unit:** Bureau of Ocean Energy Management (BOEM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (5):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2025-09-04]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-04) [Federal Challenge: State of Rhode Island v. United States Department of the Interior (D.D.C.) 1:25-cv-04328](https://www.courtlistener.com/docket/72031164/state-of-rhode-island-v-united-states-department-of-the-interior/)
+- **Sub-Agency:** Bureau of Ocean Energy Management (BOEM) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (5):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72031164/state-of-rhode-island-v-united-states-department-of-the-interior/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Halting Wind Energy Approvals' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of Rhode Island v. United States Department of the Interior (D.D.C.) 1:25-cv-04328: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Rhode Island v. United States Department of the Interior (D.D.C.) 1:25-cv-04328: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-11-12] Federal Challenge: Defenders of Wildlife v. Burgum (D. Alaska) 3:25-cv-00319
-- **Sub-Agency / Unit:** Bureau of Land Management (BLM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (4):** Just Security Litigation Tracker
+### [[2025-11-12]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-12) [Federal Challenge: Defenders of Wildlife v. Burgum (D. Alaska) 3:25-cv-00319](https://www.courtlistener.com/docket/71905243/defenders-of-wildlife-v-burgum/)
+- **Sub-Agency:** Bureau of Land Management (BLM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71905243/defenders-of-wildlife-v-burgum/)
 - **Summary:** Litigation challenging 'Construction or Modification of Public Lands' in D. Alaska. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Defenders of Wildlife v. Burgum (D. Alaska) 3:25-cv-00319: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Defenders of Wildlife v. Burgum (D. Alaska) 3:25-cv-00319: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-01-09] Federal Challenge: State of New York v. Burgum (D.D.C.)1:26-cv-00071
-- **Sub-Agency / Unit:** Bureau of Ocean Energy Management (BOEM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker
+### [[2026-01-09]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-09) [Federal Challenge: State of New York v. Burgum (D.D.C.)1:26-cv-00071](https://www.courtlistener.com/docket/72126766/state-of-new-york-v-burgum/)
+- **Sub-Agency:** Bureau of Ocean Energy Management (BOEM) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72126766/state-of-new-york-v-burgum/)
 - **Summary:** Litigation challenging 'Halting Wind Energy Approvals' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of New York v. Burgum (D.D.C.)1:26-cv-00071: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of New York v. Burgum (D.D.C.)1:26-cv-00071: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-12-23] Federal Challenge: Virginia Electric and Power Company v. United States Department of the Interior (E.D. Va.)2:25-cv-00830
-- **Sub-Agency / Unit:** Bureau of Ocean Energy Management (BOEM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker
+### [[2025-12-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-23) [Federal Challenge: Virginia Electric and Power Company v. United States Department of the Interior (E.D. Va.)2:25-cv-00830](https://www.courtlistener.com/docket/72074497/virginia-electric-and-power-company-v-united-states-department-of-the/)
+- **Sub-Agency:** Bureau of Ocean Energy Management (BOEM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72074497/virginia-electric-and-power-company-v-united-states-department-of-the/)
 - **Summary:** Litigation challenging 'Halting Wind Energy Approvals' in E.D. Va.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Virginia Electric and Power Company v. United States Department of the Interior (E.D. Va.)2:25-cv-00: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Virginia Electric and Power Company v. United States Department of the Interior (E.D. Va.)2:25-cv-00: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-07-30] Climate Deregulation: BOEM Rescinds All Designated Wind Energy Areas on the Outer Continental Shelf
-- **Sub-Agency / Unit:** Bureau of Ocean Energy Management (BOEM)
-- **Named Leadership:** Doug Burgum (Interior Secretary)
-- **Attributed Sources (3):** Sabin Center Climate Backtracker, Trump Action Tracker (Pagel)
+### [[2025-07-30]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-30) [Climate Deregulation: BOEM Rescinds All Designated Wind Energy Areas on the Outer Continental Shelf](https://climate.law.columbia.edu/content/boem-rescinds-all-designated-wind-energy-areas-outer-continental-shelf)
+- **Sub-Agency:** Bureau of Ocean Energy Management (BOEM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/boem-rescinds-all-designated-wind-energy-areas-outer-continental-shelf), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** DOI - DOI's Bureau of Ocean Energy Management rescinded its previous designation of over 3.5 million acres of the outer continental shelf for wind energy leasing.
-- **Reversal Mechanism (Tier 2):** Undo BOEM Rescinds All Designated Wind Energy Areas on the Outer Continental Shelf: Initiate expedited notice-and-comment rulemaking at DOI under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo BOEM Rescinds All Designated Wind Energy Areas on the Outer Continental Shelf: Initiate expedited notice-and-comment rulemaking at DOI under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-06-24] Federal Challenge: State of New Jersey v. U.S. Office of Management and Budget (D. Mass.)1:25-cv-11816
-- **Sub-Agency / Unit:** Department of the Interior / BLM / NPS
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2025-06-24]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-24) [Federal Challenge: State of New Jersey v. U.S. Office of Management and Budget (D. Mass.)1:25-cv-11816](https://www.courtlistener.com/docket/70622367/state-of-new-jersey-v-us-office-of-management-and-budget/)
+- **Sub-Agency:** Department of the Interior / BLM / NPS | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70622367/state-of-new-jersey-v-us-office-of-management-and-budget/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of New Jersey v. U.S. Office of Management and Budget (D. Mass.)1:25-cv-11816: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of New Jersey v. U.S. [Office of Management and Budget](./White_House_EOP.md) (D. Mass.)1:25-cv-11816: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-22] Federal Challenge: Kāpa‘a, Conservation Council for Hawaii v. Trump (D. Haw.)1:25-cv-00209
-- **Sub-Agency / Unit:** National Park Service (NPS)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
-- **Summary:** Litigation challenging 'Rescission of Previous Executive Orders and Actions, Including on Climate and Environment (Executive Order 14148)' in D. Haw.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Kāpa‘a, Conservation Council for Hawaii v. Trump (D. Haw.)1:25-cv-00209: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Rescission of Previous Executive Orders and Actions, Including on Climate and Environment (Executive Order 14148)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-05-22]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-22) [Federal Challenge: Kāpa‘a, Conservation Council for Hawaii v. Trump (D. Haw.)1:25-cv-00209](https://www.courtlistener.com/docket/70341271/kapaa-conservation-council-for-hawaii-v-trump/)
+- **Sub-Agency:** National Park Service (NPS) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Related Executive Order Docs:** [EO 14148 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014148%20Ind%20Actions.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70341271/kapaa-conservation-council-for-hawaii-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Rescission of Previous Executive Orders and Actions, Including on Climate and Environment ([Executive Order 14148](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014148%20Ind%20Actions.md))' in D. Haw.. Status: Government Action Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Kāpa‘a, Conservation Council for Hawaii v. Trump (D. Haw.)1:25-cv-00209: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Rescission of Previous Executive Orders and Actions, Including on Climate and Environment ([Executive Order 14148](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014148%20Ind%20Actions.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-01-20] Climate Deregulation: DOI Issues Secretarial Order to Halt Permitting of Wind Energy Projects
-- **Sub-Agency / Unit:** Bureau of Land Management (BLM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (3):** Trump Action Tracker (Pagel)
-- **Summary:** DOI - The Secretary of the Interior issued a Secretarial Order to temporarily suspend the agency's authority to authorize onshore or offshore wind energy projects, consistent with President Trump's executive orders.
-- **Reversal Mechanism (Tier 1):** Undo DOI Issues Secretarial Order to Halt Permitting of Wind Energy Projects: Incoming Secretary of DOI issues immediate administrative rescission of the guidance or secretarial order.
+### [[2025-01-20]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-01.md#d-2025-01-20) [Climate Deregulation: DOI Issues Secretarial Order to Halt Permitting of Wind Energy Projects](https://www.npr.org/sections/goats-and-soda/2025/01/24/g-s1-44643/trump-foreign-aid-assistance-pause)
+- **Sub-Agency:** Bureau of Land Management (BLM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (3):** [Trump Action Tracker (Christina Pagel)](https://www.npr.org/sections/goats-and-soda/2025/01/24/g-s1-44643/trump-foreign-aid-assistance-pause)
+- **Summary:** DOI - The Secretary of the Interior issued a Secretarial Order to temporarily suspend the agency's authority to authorize onshore or offshore wind energy projects, consistent with [President Trump](./White_House_EOP.md)'s executive orders.
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo DOI Issues Secretarial Order to Halt Permitting of Wind Energy Projects: Incoming Secretary of DOI issues immediate administrative rescission of the guidance or secretarial order.
 
-### [2026-10-31] Federal Challenge: District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838
-- **Sub-Agency / Unit:** Bureau of Land Management (BLM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-10-31]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-31) [Federal Challenge: District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838](https://www.courtlistener.com/docket/75053865/district-of-columbia-v-national-park-service/)
+- **Sub-Agency:** Bureau of Land Management (BLM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/75053865/district-of-columbia-v-national-park-service/)
 - **Summary:** Litigation challenging 'Construction or Modification of Public Lands' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-05-12] Climate Deregulation: BLM Rescinds Land Conservation Rule
-- **Sub-Agency / Unit:** Bureau of Land Management (BLM)
-- **Named Leadership:** Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2026-05-12]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-12) [Climate Deregulation: BLM Rescinds Land Conservation Rule](https://climate.law.columbia.edu/content/blm-rescinds-land-conservation-rule)
+- **Sub-Agency:** Bureau of Land Management (BLM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/blm-rescinds-land-conservation-rule)
 - **Summary:** DOI - The BLM rescinded a 2024 Final Rule that had prioritized use of federal lands for conservation, recreation, and renewable energy development.
-- **Reversal Mechanism (Tier 2):** Undo BLM Rescinds Land Conservation Rule: Initiate expedited notice-and-comment rulemaking at DOI under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo BLM Rescinds Land Conservation Rule: Initiate expedited notice-and-comment rulemaking at DOI under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-04-23] Federal Challenge: Accountability NOW USA v. Griess (D.D.C.)1:26-cv-01385
-- **Sub-Agency / Unit:** National Park Service (NPS)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-04-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-23) [Federal Challenge: Accountability NOW USA v. Griess (D.D.C.)1:26-cv-01385](https://www.courtlistener.com/docket/73232784/accountability-now-usa-v-griess/)
+- **Sub-Agency:** National Park Service (NPS) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73232784/accountability-now-usa-v-griess/)
 - **Summary:** Litigation challenging 'Retaliation Against Protected Speech' in D.D.C.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Accountability NOW USA v. Griess (D.D.C.)1:26-cv-01385: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Retaliation Against Protected Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Accountability NOW USA v. Griess (D.D.C.)1:26-cv-01385: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Retaliation Against Protected Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-04-15] Federal Challenge: National Parks Conservation Association v. U.S. Department of the Interior (C.D. Cal.)2:26-cv-04002
-- **Sub-Agency / Unit:** Bureau of Land Management (BLM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-04-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-15) [Federal Challenge: National Parks Conservation Association v. U.S. Department of the Interior (C.D. Cal.)2:26-cv-04002](https://www.courtlistener.com/docket/73194892/national-parks-conservation-association-v-us-department-of-the-interior/)
+- **Sub-Agency:** Bureau of Land Management (BLM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73194892/national-parks-conservation-association-v-us-department-of-the-interior/)
 - **Summary:** Litigation challenging 'Noncompliance with Environmental Impact Requirements' in C.D. Cal.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Parks Conservation Association v. U.S. Department of the Interior (C.D. Cal.)2:26-cv-04002: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Noncompliance with Environmental Impact Requirements', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Parks Conservation Association v. U.S. Department of the Interior (C.D. Cal.)2:26-cv-04002: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Noncompliance with Environmental Impact Requirements', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-02-23] Climate Deregulation: DOI Announces Major Rescission of NEPA Regulations
-- **Sub-Agency / Unit:** Interior Main
-- **Named Leadership:** Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2026-02-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-23) [Climate Deregulation: DOI Announces Major Rescission of NEPA Regulations](https://climate.law.columbia.edu/content/doi-announces-major-rescission-nepa-regulations)
+- **Sub-Agency:** Interior Main | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/doi-announces-major-rescission-nepa-regulations)
 - **Summary:** DOI - The Department of the Interior rescinded over 80% of its NEPA regulations following CEQ's rescission of its NEPA regulations.
-- **Reversal Mechanism (Tier 2):** Undo DOI Announces Major Rescission of NEPA Regulations: Initiate expedited notice-and-comment rulemaking at DOI under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo DOI Announces Major Rescission of NEPA Regulations: Initiate expedited notice-and-comment rulemaking at DOI under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-02-13] Federal Challenge: DC Preservation League v. Department of Interior (D.D.C.)1:26-cv-00477
-- **Sub-Agency / Unit:** Bureau of Land Management (BLM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-02-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-13) [Federal Challenge: DC Preservation League v. Department of Interior (D.D.C.)1:26-cv-00477](https://www.courtlistener.com/docket/72278895/league-v-department-of-interior/)
+- **Sub-Agency:** Bureau of Land Management (BLM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72278895/league-v-department-of-interior/)
 - **Summary:** Litigation challenging 'Construction or Modification of Public Lands' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in DC Preservation League v. Department of Interior (D.D.C.)1:26-cv-00477: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in DC Preservation League v. Department of Interior (D.D.C.)1:26-cv-00477: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-02-04] Federal Challenge: Conserve Southwest Utah v. U.S. Department of the Interior (D.D.C.)1:26-cv-00317
-- **Sub-Agency / Unit:** Bureau of Land Management (BLM)
-- **Named Leadership:** Donald Trump (President); Doug Burgum (Interior Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-02-04]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-04) [Federal Challenge: Conserve Southwest Utah v. U.S. Department of the Interior (D.D.C.)1:26-cv-00317](https://www.courtlistener.com/docket/72230289/conserve-southwest-utah-v-us-department-of-the-interior/)
+- **Sub-Agency:** Bureau of Land Management (BLM) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72230289/conserve-southwest-utah-v-us-department-of-the-interior/)
 - **Summary:** Litigation challenging 'Construction or Modification of Public Lands' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Conserve Southwest Utah v. U.S. Department of the Interior (D.D.C.)1:26-cv-00317: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Conserve Southwest Utah v. U.S. Department of the Interior (D.D.C.)1:26-cv-00317: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Construction or Modification of Public Lands', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-01-22]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-22) [Federal Challenge: City of Philadelphia v. Burgum (E.D. Pa.)2:26-cv-00434](https://www.courtlistener.com/docket/72178941/city-of-philadelphia-v-burgum/)
+- **Sub-Agency:** National Park Service (NPS) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Related Executive Order Docs:** [EO 14253 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014253%20Ran%20History.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72178941/city-of-philadelphia-v-burgum/)
+- **Summary:** Litigation challenging 'Implementation of “Restoring Truth and Sanity to American History” ([Executive Order 14253](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014253%20Ran%20History.md))' in E.D. Pa.. Status: Government Action Temporarily Unblocked by Appellate Court.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in City of Philadelphia v. Burgum (E.D. Pa.)2:26-cv-00434: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Implementation of “Restoring Truth and Sanity to American History” ([Executive Order 14253](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014253%20Ran%20History.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-01-06]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-06) [Federal Challenge: Sunrise Wind LLC v. Burgum (D.D.C.)1:26-cv-00028](https://www.courtlistener.com/docket/72111814/sunrise-wind-llc-v-burgum/)
+- **Sub-Agency:** Bureau of Ocean Energy Management (BOEM) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72111814/sunrise-wind-llc-v-burgum/)
+- **Summary:** Litigation challenging 'Halting Wind Energy Approvals' in D.D.C.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Sunrise Wind LLC v. Burgum (D.D.C.)1:26-cv-00028: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-01-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-02) [Federal Challenge: Empire Leaseholder LLC v. Burgum (D.D.C.) 1:26-cv-00004](https://www.courtlistener.com/docket/72099689/empire-leaseholder-llc-v-burgum/)
+- **Sub-Agency:** Bureau of Ocean Energy Management (BOEM) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72099689/empire-leaseholder-llc-v-burgum/)
+- **Summary:** Litigation challenging 'Halting Wind Energy Approvals' in D.D.C.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Empire Leaseholder LLC v. Burgum (D.D.C.) 1:26-cv-00004: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2025-12-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-18) [Federal Challenge: Institute for Applied Ecology v. Burgum (D. Or.)6:25-cv-02364](https://www.courtlistener.com/docket/72058106/institute-for-applied-ecology-v-burgum/)
+- **Sub-Agency:** Department of the Interior / BLM / NPS | **Policy Domain:** [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md) *(Platform Reform: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Doug Burgum (Interior Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Interior%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72058106/institute-for-applied-ecology-v-burgum/)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Or.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Institute for Applied Ecology v. Burgum (D. Or.)6:25-cv-02364: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
@@ -214,49 +249,55 @@ The entries below represent the most widely corroborated actions recorded for th
 | DOI | Memorandum | — | — | New DOI Policy Will Expedite Oil and Gas Leasing |
 | DOI | Proposed Rule | — | — | DOI Announces Proposed Rescission of Solar and Wind Devel... |
 | DOI | Request for Information, Request for Public Comment | — | — | DOI Requests Information Identifying Regulations to Repea... |
+| DOI | Agency Announcement | — | — | DOI Designates BSEE to Lead Offshore Decommissioning in M... |
+| DOI | Proposed Rule | — | — | DOI Proposes Rescinding Regulations for National Petroleu... |
+| DOI | Notice | — | — | DOI Adopts Categorical Exclusions under NEPA Section 109 |
 
 ---
 
 ## 6. Federal Litigation Dockets (64 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-10-31 | District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-10-08 | County Board of Arlington County, Virginia v. National Park Service (E.D. V | E.D. Va. | Government Action Temporarily Blocked |
-| 2026-09-22 | State of New York v. U.S. Department of the Interior (E.D.N.Y.)1:26-cv-0585 | E.D.N.Y. | Decision Pending |
-| 2026-09-22 | State of New York v. U.S. Department of Interior (D. Me.)2:26-cv-00453 | D. Me. | Decision Pending |
-| 2026-09-09 | Commonwealth of Massachusetts v. United States Fish and Wildlife Service (N | N.D. Cal. | Decision Pending |
-| 2026-09-09 | State of California v. Burgum (N.D. Cal.) 3:26-cv-10071 | N.D. Cal. | Decision Pending |
-| 2026-08-24 | State of Nevada v. Burgum (D. Nev.)2:26-cv-02665 | D. Nev. | Decision Pending |
-| 2026-07-30 | Center for Biological Diversity v. Burgum (D. Haw.)1:26-cv-00405 | D. Haw. | Decision Pending |
-| 2026-07-28 | Center for Biological Diversity v. U.S. Bureau of Land Management (C.D. Cal | C.D. Cal. | Decision Pending |
-| 2026-07-17 | National Wildlife Federation v. United States Fish and Wildlife Service (D. | D.D.C. | Decision Pending |
-| 2026-07-14 | Swinomish Indian Tribal Community v. National Marine Fisheries Service (W.D | W.D. Wash. | Decision Pending |
-| 2026-07-14 | Center for Biological Diversity v. Burgum (W.D. Wash.)2:26-cv-02474 | W.D. Wash. | Decision Pending |
-| 2026-07-14 | Puyallup v. National Marine Fisheries Service (W.D. Wash.)3:26-cv-05788 | W.D. Wash. | Decision Pending |
-| 2026-07-01 | Mytych v. Griess (D.D.C.)1:26-cv-02332 | D.D.C. | Case Closed in Favor of Plaintiff(s) |
-| 2026-06-24 | Cascadia Wildlands v. Burgum (D. Or.)6:26-cv-01262 | D. Or. | Decision Pending |
-| 2026-06-17 | Healthy Gulf v. Burgum (D.D.C.)1:26-cv-02150 | D.D.C. | Decision Pending |
-| 2026-06-15 | National Parks Conservation Association v. Burgum (D.D.C.)1:26-cv-02103 | D.D.C. | Decision Pending |
-| 2026-06-10 | Center for Biological Diversity v. Nesvik (D.D.C.)1:26-cv-02053 | D.D.C. | Decision Pending |
-| 2026-06-06 | Douglas v. National Park Service (D.D.C.)1:26-cv-02016 | D.D.C. | Case Closed |
-| 2026-05-11 | Cultural Landscape Foundation v. U.S. Department of the Interior (D.D.C.)1: | D.D.C. | Decision Pending |
+| [2026-10-31](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-31) | [District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838](https://www.courtlistener.com/docket/75053865/district-of-columbia-v-national-park-service/) | D.D.C. | Government Action Temporarily Blocked |
+| [2026-10-08](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-08) | [County Board of Arlington County, Virginia v. National Park Service (E.D. V](https://www.courtlistener.com/docket/74940971/county-board-of-arlington-county-virginia-v-national-park-service/) | E.D. Va. | Government Action Temporarily Blocked |
+| [2026-09-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-22) | [State of New York v. U.S. Department of the Interior (E.D.N.Y.)1:26-cv-0585](https://www.courtlistener.com/docket/74830051/state-of-new-york-v-us-department-of-the-interior/) | E.D.N.Y. | Decision Pending |
+| [2026-09-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-22) | [State of New York v. U.S. Department of Interior (D. Me.)2:26-cv-00453](https://www.courtlistener.com/docket/74830722/state-of-new-york-v-u-s-department-of-the-interior/) | D. Me. | Decision Pending |
+| [2026-09-09](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-09) | [Commonwealth of Massachusetts v. United States Fish and Wildlife Service (N](https://www.courtlistener.com/docket/74766354/commonwealth-of-massachusetts-v-united-states-fish-and-wildlife-service/) | N.D. Cal. | Decision Pending |
+| [2026-09-09](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-09) | [State of California v. Burgum (N.D. Cal.) 3:26-cv-10071](https://www.courtlistener.com/docket/74766462/state-of-calfornia-v-burgum/) | N.D. Cal. | Decision Pending |
+| [2026-08-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-24) | [State of Nevada v. Burgum (D. Nev.)2:26-cv-02665](https://www.courtlistener.com/docket/74688268/state-of-nevada-v-burgum/) | D. Nev. | Decision Pending |
+| [2026-07-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-30) | [Center for Biological Diversity v. Burgum (D. Haw.)1:26-cv-00405](https://www.courtlistener.com/docket/73694879/center-for-biological-diversity-v-burgum/) | D. Haw. | Decision Pending |
+| [2026-07-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-28) | [Center for Biological Diversity v. U.S. Bureau of Land Management (C.D. Cal](https://www.courtlistener.com/docket/73680440/center-for-biological-diversity-v-us-bureau-of-land-management/) | C.D. Cal. | Decision Pending |
+| [2026-07-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-17) | [National Wildlife Federation v. United States Fish and Wildlife Service (D.](https://www.courtlistener.com/docket/73640462/national-wildlife-federation-v-united-states-fish-and-wildlife-service/) | D.D.C. | Decision Pending |
+| [2026-07-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-14) | [Swinomish Indian Tribal Community v. National Marine Fisheries Service (W.D](https://www.courtlistener.com/docket/73612172/swinomish-indian-tribal-community-v-national-marine-fisheries-service/) | W.D. Wash. | Decision Pending |
+| [2026-07-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-14) | [Center for Biological Diversity v. Burgum (W.D. Wash.)2:26-cv-02474](https://www.courtlistener.com/docket/73612719/center-for-biological-diversity-v-burgum/) | W.D. Wash. | Decision Pending |
+| [2026-07-14](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-14) | [Puyallup v. National Marine Fisheries Service (W.D. Wash.)3:26-cv-05788](https://www.courtlistener.com/docket/73616891/puyallup-tribe-of-indians-v-national-marine-fisheries-service/) | W.D. Wash. | Decision Pending |
+| [2026-07-01](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-01) | [Mytych v. Griess (D.D.C.)1:26-cv-02332](https://www.courtlistener.com/docket/73565211/mytych-v-griess/) | D.D.C. | Case Closed in Favor of Plaintiff(s) |
+| [2026-06-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-24) | [Cascadia Wildlands v. Burgum (D. Or.)6:26-cv-01262](https://www.courtlistener.com/docket/73524025/cascadia-wildlands-v-burgum/) | D. Or. | Decision Pending |
+| [2026-06-17](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-17) | [Healthy Gulf v. Burgum (D.D.C.)1:26-cv-02150](https://www.courtlistener.com/docket/73497833/healthy-gulf-v-burgum/) | D.D.C. | Decision Pending |
+| [2026-06-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-15) | [National Parks Conservation Association v. Burgum (D.D.C.)1:26-cv-02103](https://www.courtlistener.com/docket/73484222/national-parks-conservation-association-v-doug-burgum/) | D.D.C. | Decision Pending |
+| [2026-06-10](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-10) | [Center for Biological Diversity v. Nesvik (D.D.C.)1:26-cv-02053](https://www.courtlistener.com/docket/73464544/center-for-biological-diversity-v-nesvik/) | D.D.C. | Decision Pending |
+| [2026-06-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-06) | [Douglas v. National Park Service (D.D.C.)1:26-cv-02016](https://www.courtlistener.com/docket/73450743/douglas-v-national-park-service/) | D.D.C. | Case Closed |
+| [2026-05-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-11) | [Cultural Landscape Foundation v. U.S. Department of the Interior (D.D.C.)1:](https://www.courtlistener.com/docket/73321580/cultural-landscape-foundation-v-us-department-of-the-interior/) | D.D.C. | Decision Pending |
+| [2026-05-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-11) | [Public Employees for Environmental Responsibility v. U.S. Department of the](https://www.courtlistener.com/docket/73324205/public-employees-for-environmental-responsibility-v-us-department-of-the/) | D.D.C. | Decision Pending |
+| [2026-04-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-23) | [Accountability NOW USA v. Griess (D.D.C.)1:26-cv-01385](https://www.courtlistener.com/docket/73232784/accountability-now-usa-v-griess/) | D.D.C. | Government Action Blocked |
+| [2026-04-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-15) | [National Parks Conservation Association v. U.S. Department of the Interior](https://www.courtlistener.com/docket/73194892/national-parks-conservation-association-v-us-department-of-the-interior/) | C.D. Cal. | Government Action Temporarily Blocked; Appeal Pending |
+| [2026-04-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-07) | [Center for Biological Diversity v. Burgum (D.D.C.)1:26-cv-01172](https://www.courtlistener.com/docket/73154574/center-for-biological-diversity-v-burgum/) | D.D.C. | Decision Pending |
+| [2026-04-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-02) | [Healthy Gulf v. Burgum (D.D.C.)1:26-cv-01118](https://www.courtlistener.com/docket/73133248/healthy-gulf-v-burgum/) | D.D.C. | Block of Government Action Denied |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 13 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 109 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 64 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 1 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **13** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **109** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **64** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **1** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **0** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

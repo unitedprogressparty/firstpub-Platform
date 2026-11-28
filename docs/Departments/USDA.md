@@ -4,200 +4,234 @@ title: "Department of Agriculture (USDA)"
 
 # Department of Agriculture (USDA)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `USDA`  
-**Primary Leadership & Named Officials:** Brooke Rollins (Secretary of Agriculture)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `USDA` | **[Search All 83 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA)**  
+**Primary Leadership & Named Officials:** [Brooke Rollins (Secretary of Agriculture)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Secretary%20of%20Agriculture%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **83** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
-| **Regulatory & Enforcement Rollbacks** | **14 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **20 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**83 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA)** | [Interactive Public Explorer (USDA)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA) |
+| **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Regulatory & Enforcement Rollbacks** | **14 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **20 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Brooke Rollins (Agriculture Secretary)** | 83 |
-| **Donald Trump (President)** | 53 |
-| **JD Vance (Vice President)** | 5 |
-| **Charles Ezell (Acting OPM Director)** | 1 |
-| **Scott Bessent (Treasury Secretary)** | 1 |
-| **Russell Vought (OMB Director)** | 1 |
-| **Pete Hegseth (Defense Secretary)** | 1 |
-| **Sean Duffy (Transportation Secretary)** | 1 |
-| **Brendan Carr (FCC Chair)** | 1 |
-| **Elon Musk (DOGE)** | 1 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)** | **83** | [Filter 83 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Brooke%20Rollins%20%28Agriculture%20Secretary%29) |
+| **[Donald Trump (President)](./White_House_EOP.md)** | **53** | [Filter 53 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Donald%20Trump%20%28President%29) |
+| **[JD Vance (Vice President)](./White_House_EOP.md)** | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Charles Ezell (Acting OPM Director)](../Agencies/DOGE_OPM_GSA.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Charles%20Ezell%20%28Acting%20OPM%20Director%29) |
+| **[Scott Bessent (Treasury Secretary)](./Treasury.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Scott%20Bessent%20%28Treasury%20Secretary%29) |
+| **[Russell Vought (OMB Director)](./White_House_EOP.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Russell%20Vought%20%28OMB%20Director%29) |
+| **[Pete Hegseth (Defense Secretary)](./DoD.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Pete%20Hegseth%20%28Defense%20Secretary%29) |
+| **[Sean Duffy (Transportation Secretary)](./DOT.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Sean%20Duffy%20%28Transportation%20Secretary%29) |
+| **[Brendan Carr (FCC Chair)](../Agencies/Independent_Commissions_and_IC.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Brendan%20Carr%20%28FCC%20Chair%29) |
+| **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&official=Elon%20Musk%20%28DOGE%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| Food and Nutrition Service (FNS / SNAP) | 35 |
-| Farm Service Agency & Rural Development | 23 |
-| U.S. Forest Service (FS) | 15 |
-| USDA Main | 5 |
-| Department of Agriculture / Forest Service / SNAP | 4 |
-| APHIS & Food Safety (FSIS) | 1 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| Food and Nutrition Service (FNS / SNAP) | 35 | [View 35 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&q=Food%20and%20Nutrition%20Service%20%28FNS%20/%20SNAP%29) |
+| Farm Service Agency & Rural Development | 23 | [View 23 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&q=Farm%20Service%20Agency%20%26%20Rural%20Development) |
+| U.S. Forest Service (FS) | 15 | [View 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&q=U.S.%20Forest%20Service%20%28FS%29) |
+| USDA Main | 5 | [View 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&q=USDA%20Main) |
+| Department of Agriculture / Forest Service / SNAP | 4 | [View 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&q=Department%20of%20Agriculture%20/%20Forest%20Servi) |
+| APHIS & Food Safety (FSIS) | 1 | [View 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&q=APHIS%20%26%20Food%20Safety%20%28FSIS%29) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Environment, Energy & Public Lands:** 20 events
-- **Corporate Accountability & Financial Regulation:** 13 events
-- **Civil Service & Government Restructuring:** 9 events
-- **Healthcare, Reproductive Rights & Public Health:** 8 events
-- **Immigration & Border Enforcement:** 6 events
-- **Justice, Civil Rights & Rule of Law:** 5 events
-- **Economy & Fiscal Policy:** 5 events
-- **Labor & Worker Rights:** 5 events
+- [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md): **20 events** ([Filter 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Environment%2C%20Energy%20%26%20Public%20Lands)) · Platform Solution: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **13 events** ([Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **9 events** ([Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **8 events** ([Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **6 events** ([Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
+- [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Labor%20%26%20Worker%20Rights)) · Platform Solution: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)
+- [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Education%20%26%20Civil%20Rights%20in%20Schools)) · Platform Solution: [Department of Education Protection & Reform](./ED.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2025-10-29] Federal Challenge: Colorado v. Trump (D. Colo.)1:25-cv-03428
-- **Sub-Agency / Unit:** Food and Nutrition Service (FNS / SNAP)
-- **Named Leadership:** Donald Trump (President); Pete Hegseth (Defense Secretary); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2025-10-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-29) [Federal Challenge: Colorado v. Trump (D. Colo.)1:25-cv-03428](https://www.courtlistener.com/docket/71795245/state-of-colorado-v-trump/)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Pete Hegseth (Defense Secretary)](./DoD.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71795245/state-of-colorado-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Relocation of Government Agencies, Facilities, and Operations' in D. Colo.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Colorado v. Trump (D. Colo.)1:25-cv-03428: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Relocation of Government Agencies, Facilities, and Operations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Colorado v. Trump (D. Colo.)1:25-cv-03428: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Relocation of Government Agencies, Facilities, and Operations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-06-23] Climate Deregulation: USDA to Rescind 2001 Roadless Rule on National Forest System Lands
-- **Sub-Agency / Unit:** U.S. Forest Service (FS)
-- **Named Leadership:** Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (3):** Project 2025 Observer, Sabin Center Climate Backtracker
+### [[2025-06-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-23) [Climate Deregulation: USDA to Rescind 2001 Roadless Rule on National Forest System Lands](https://climate.law.columbia.edu/content/usda-rescind-2001-roadless-rule-national-forest-system-lands)
+- **Sub-Agency:** U.S. Forest Service (FS) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (3):** [Project 2025 Observer](https://climate.law.columbia.edu/content/usda-rescind-2001-roadless-rule-national-forest-system-lands), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu)
 - **Summary:** USDA - USDA announced plans to rescind the Roadless Rule, which prohibited road construction, reconstruction, and timber harvest on National Forest System lands.
-- **Reversal Mechanism (Tier 2):** Undo USDA to Rescind 2001 Roadless Rule on National Forest System Lands: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo USDA to Rescind 2001 Roadless Rule on National Forest System Lands: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-10-02] Climate Deregulation: USDA Announces Final Rule Revising the Application Process for the Rural Energy for America Program
-- **Sub-Agency / Unit:** Farm Service Agency & Rural Development
-- **Named Leadership:** Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2026-10-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-02) [Climate Deregulation: USDA Announces Final Rule Revising the Application Process for the Rural Energy for America Program](https://climate.law.columbia.edu/content/usda-announces-final-rule-revising-application-process-rural-energy-america-program)
+- **Sub-Agency:** Farm Service Agency & Rural Development | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/usda-announces-final-rule-revising-application-process-rural-energy-america-program)
 - **Summary:** USDA - The USDA finalized a rule to adjust the application process for the Rural Energy for America Program, which includes disincentivizing renewable energy developments.
-- **Reversal Mechanism (Tier 2):** Undo USDA Announces Final Rule Revising the Application Process for the Rural Energy for America Program: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo USDA Announces Final Rule Revising the Application Process for the Rural Energy for America Program: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-09-08] Federal Challenge: American Federation of Government Employees, AFL-CIO v. United States Department of Agriculture (N.D. Cal.)3:26-cv-09976
-- **Sub-Agency / Unit:** Food and Nutrition Service (FNS / SNAP)
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-09-08]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-08) [Federal Challenge: American Federation of Government Employees, AFL-CIO v. United States Department of Agriculture (N.D. Cal.)3:26-cv-09976](https://www.courtlistener.com/docket/74759521/american-federation-of-government-employees-afl-cio-v-united-states/)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md) *(Platform Reform: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74759521/american-federation-of-government-employees-afl-cio-v-united-states/)
 - **Summary:** Litigation challenging 'USDA Reorganization (Office Closures and Employee Relocations)' in N.D. Cal.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO v. United States Department of Agriculture (N.D: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'USDA Reorganization (Office Closures and Employee Relocations)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Federation of Government Employees, AFL-CIO v. United States Department of Agriculture (N.D: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'USDA Reorganization (Office Closures and Employee Relocations)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-04-03] Climate Deregulation: USDA Issues Final Rule Implementing Changes to NEPA Regulations
-- **Sub-Agency / Unit:** USDA Main
-- **Named Leadership:** Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2026-04-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-04.md#d-2026-04-03) [Climate Deregulation: USDA Issues Final Rule Implementing Changes to NEPA Regulations](https://climate.law.columbia.edu/content/usda-issues-final-rule-implementing-changes-nepa-regulations)
+- **Sub-Agency:** USDA Main | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/usda-issues-final-rule-implementing-changes-nepa-regulations)
 - **Summary:** USDA - USDA issued a Final Rule adopting without changes its earlier Interim Final Rule, which amended and removed portions of the agency's NEPA regulations.
-- **Reversal Mechanism (Tier 2):** Undo USDA Issues Final Rule Implementing Changes to NEPA Regulations: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo USDA Issues Final Rule Implementing Changes to NEPA Regulations: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-03-23] Federal Challenge: Commonwealth of Massachusetts v. U.S. Department of Agriculture (D. Mass.)1:26-cv-11396
-- **Sub-Agency / Unit:** Food and Nutrition Service (FNS / SNAP)
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)' in D. Mass.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Commonwealth of Massachusetts v. U.S. Department of Agriculture (D. Mass.)1:26-cv-11396: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2026-03-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-23) [Federal Challenge: Commonwealth of Massachusetts v. U.S. Department of Agriculture (D. Mass.)1:26-cv-11396](https://www.courtlistener.com/docket/72530790/commonwealth-of-massachusetts-v-us-department-of-agriculture/)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Related Executive Order Docs:** [EO 14168 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72530790/commonwealth-of-massachusetts-v-us-department-of-agriculture/)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))' in D. Mass.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Commonwealth of Massachusetts v. U.S. Department of Agriculture (D. Mass.)1:26-cv-11396: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-03-11] Federal Challenge: Aragon v. Rollins (D.D.C.)1:26-cv-00861
-- **Sub-Agency / Unit:** Food and Nutrition Service (FNS / SNAP)
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-03-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-11) [Federal Challenge: Aragon v. Rollins (D.D.C.)1:26-cv-00861](https://www.courtlistener.com/docket/72419889/aragon-v-rollins/)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72419889/aragon-v-rollins/)
 - **Summary:** Litigation challenging 'Changes to Health Directives and Related Regulations' in D.D.C.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Aragon v. Rollins (D.D.C.)1:26-cv-00861: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Changes to Health Directives and Related Regulations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Aragon v. Rollins (D.D.C.)1:26-cv-00861: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Changes to Health Directives and Related Regulations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-11-26] Federal Challenge: State of New York v. Rollins (D. Or.)6:25-cv-02186
-- **Sub-Agency / Unit:** Food and Nutrition Service (FNS / SNAP)
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-11-26]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-26) [Federal Challenge: State of New York v. Rollins (D. Or.)6:25-cv-02186](https://www.courtlistener.com/docket/71966888/state-of-new-york-v-rollins/)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71966888/state-of-new-york-v-rollins/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D. Or.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of New York v. Rollins (D. Or.)6:25-cv-02186: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of New York v. Rollins (D. Or.)6:25-cv-02186: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-07-28] Federal Challenge: State of California v. United States Department of Agriculture (N.D. Cal.)3:25-cv-06310
-- **Sub-Agency / Unit:** Food and Nutrition Service (FNS / SNAP)
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Disclosure of Personal and Financial Records to DOGE' in N.D. Cal.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of California v. United States Department of Agriculture (N.D. Cal.)3:25-cv-06310: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Disclosure of Personal and Financial Records to DOGE', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-07-28]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-28) [Federal Challenge: State of California v. United States Department of Agriculture (N.D. Cal.)3:25-cv-06310](https://www.courtlistener.com/docket/70945300/state-of-california-v-united-states-department-of-agriculture/)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70945300/state-of-california-v-united-states-department-of-agriculture/)
+- **Summary:** Litigation challenging 'Disclosure of Personal and Financial Records to [DOGE](../Agencies/DOGE_OPM_GSA.md)' in N.D. Cal.. Status: Government Action Temporarily Blocked.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. United States Department of Agriculture (N.D. Cal.)3:25-cv-06310: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Disclosure of Personal and Financial Records to [DOGE](../Agencies/DOGE_OPM_GSA.md)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-07-18] Corporate Leniency / Enforcement Halted: Boar's Head (USDA)
-- **Sub-Agency / Unit:** APHIS & Food Safety (FSIS)
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Public Citizen Corporate Enforcement Tracker
+### [[2025-07-18]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-18) [Corporate Leniency / Enforcement Halted: Boar's Head (USDA)](https://www.foxbusiness.com/lifestyle/boars-head-plant-dozens-violations-dubbed-listeria-factory-lawyer)
+- **Sub-Agency:** APHIS & Food Safety (FSIS) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.foxbusiness.com/lifestyle/boars-head-plant-dozens-violations-dubbed-listeria-factory-lawyer)
 - **Summary:** USDA enforcement against Boar's Head (Food / Agribusiness) halted: Forced suspension lifted. Category: Prior penalty or consequences canceled. Documented Trump ties: Mindy Brashears, Trump's nominee for USDA Under Secretary for Food Safety, was a member of Boar's Head's Food Safety Advisory Council prior to her nomination, since 2024..
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Boar's Head: Direct USDA leadership to reopen the inquiry into Boar's Head regarding 'Numerous violations allegedly preceding deadly listeria outbreak' and restore rigorous supervisory oversight.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Boar's Head: Direct USDA leadership to reopen the inquiry into Boar's Head regarding 'Numerous violations allegedly preceding deadly listeria outbreak' and restore rigorous supervisory oversight.
 
-### [2025-06-05] Federal Challenge: Urban Sustainability Directors Network v. United States Department Of Agriculture (D.D.C.)1:25-cv-01775
-- **Sub-Agency / Unit:** Farm Service Agency & Rural Development
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-06-05]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-05) [Federal Challenge: Urban Sustainability Directors Network v. United States Department Of Agriculture (D.D.C.)1:25-cv-01775](https://www.courtlistener.com/docket/70464982/urban-sustainability-directors-network-v-united-states-department-of/)
+- **Sub-Agency:** Farm Service Agency & Rural Development | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70464982/urban-sustainability-directors-network-v-united-states-department-of/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Urban Sustainability Directors Network v. United States Department Of Agriculture (D.D.C.)1:25-cv-01: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Urban Sustainability Directors Network v. United States Department Of Agriculture (D.D.C.)1:25-cv-01: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-14] Climate Deregulation: USDA Cancels Partnerships for Climate-Smart Commodities
-- **Sub-Agency / Unit:** USDA Main
-- **Named Leadership:** Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
+### [[2025-04-14]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-14) [Climate Deregulation: USDA Cancels Partnerships for Climate-Smart Commodities](https://climate.law.columbia.edu/content/usda-cancels-partnerships-climate-smart-commodities)
+- **Sub-Agency:** USDA Main | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/usda-cancels-partnerships-climate-smart-commodities)
 - **Summary:** USDA - USDA announced that it is cancelling the Biden-era Partnerships for Climate-Smart Commodities because of high administration fees.
-- **Reversal Mechanism (Tier 2):** Undo USDA Cancels Partnerships for Climate-Smart Commodities: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo USDA Cancels Partnerships for Climate-Smart Commodities: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-04-04] Climate Deregulation: USDA Issues Secretarial Order to Implement Trump's Timber Order
-- **Sub-Agency / Unit:** U.S. Forest Service (FS)
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (2):** Sabin Center Climate Backtracker
-- **Summary:** USDA - The Secretary of Agriculture issued a Secretarial Order to implement Executive Order 14225 (Immediate Expansion of American Timber Production).
-- **Reversal Mechanism (Tier 1):** Undo USDA Issues Secretarial Order to Implement Trump's Timber Order: Incoming Secretary of USDA issues immediate administrative rescission of the guidance or secretarial order.
+### [[2025-04-04]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-04) [Climate Deregulation: USDA Issues Secretarial Order to Implement Trump's Timber Order](https://climate.law.columbia.edu/content/usda-issues-secretarial-order-implement-trumps-timber-order)
+- **Sub-Agency:** U.S. Forest Service (FS) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Related Executive Order Docs:** [EO 14225 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014225%20IProduction.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (2):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/usda-issues-secretarial-order-implement-trumps-timber-order)
+- **Summary:** USDA - The Secretary of Agriculture issued a Secretarial Order to implement [Executive Order 14225](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014225%20IProduction.md) (Immediate Expansion of American Timber Production).
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo USDA Issues Secretarial Order to Implement Trump's Timber Order: Incoming Secretary of USDA issues immediate administrative rescission of the guidance or secretarial order.
 
-### [2026-05-13] Federal Challenge: National Federation of Federal Employees v. United States Department of Agriculture (N.D. Cal.)3:26-cv-04406
-- **Sub-Agency / Unit:** Farm Service Agency & Rural Development
-- **Named Leadership:** Donald Trump (President); Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (1):** Tracked Public Record
+### [[2026-05-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-13) Federal Challenge: National Federation of Federal Employees v. United States Department of Agriculture (N.D. Cal.)3:26-cv-04406
+- **Sub-Agency:** Farm Service Agency & Rural Development | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
 - **Summary:** Litigation challenging 'Freedom of Religion' in N.D. Cal.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Federation of Federal Employees v. United States Department of Agriculture (N.D. Cal.)3:26-: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Freedom of Religion', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Federation of Federal Employees v. United States Department of Agriculture (N.D. Cal.)3:26-: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Freedom of Religion', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-05-01] Climate Deregulation: HUD, Department of Agriculture Rescind Energy Efficiency Standards for New Construction
-- **Sub-Agency / Unit:** Farm Service Agency & Rural Development
-- **Named Leadership:** Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (1):** Tracked Public Record
-- **Summary:** USDA - HUD and the Department of Agriculture rescinded a 2024 Final Determination that had adopted heightened energy efficiency standards to FHA and USDA financed housing.
-- **Reversal Mechanism (Tier 2):** Undo HUD, Department of Agriculture Rescind Energy Efficiency Standards for New Construction: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+### [[2026-05-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-01) Climate Deregulation: HUD, Department of Agriculture Rescind Energy Efficiency Standards for New Construction
+- **Sub-Agency:** Farm Service Agency & Rural Development | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** USDA - [HUD](./HUD.md) and the Department of Agriculture rescinded a 2024 Final Determination that had adopted heightened energy efficiency standards to FHA and USDA financed housing.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo [HUD](./HUD.md), Department of Agriculture Rescind Energy Efficiency Standards for New Construction: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2026-01-27] Climate Deregulation: Forest Service Issues Final Rule Revising Process for Approving Oil and Gas Leasing on Federal Lands
-- **Sub-Agency / Unit:** U.S. Forest Service (FS)
-- **Named Leadership:** Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (1):** Tracked Public Record
+### [[2026-01-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-27) Climate Deregulation: Forest Service Issues Final Rule Revising Process for Approving Oil and Gas Leasing on Federal Lands
+- **Sub-Agency:** U.S. Forest Service (FS) | **Policy Domain:** [Environment, Energy & Public Lands](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Reform: [Environmental Protection & Climate Mitigation](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
+- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
 - **Summary:** USDA - The Forest Service announced it had finalized revisions to regulations governing federal oil and gas leasing on National Forest System lands.
-- **Reversal Mechanism (Tier 2):** Undo Forest Service Issues Final Rule Revising Process for Approving Oil and Gas Leasing on Federal Lands: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo Forest Service Issues Final Rule Revising Process for Approving Oil and Gas Leasing on Federal Lands: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [2025-08-01] [NOT_STARTED] Dept. of Agriculture: Reduce the premium subsidy rate for crop insurance.
-- **Sub-Agency / Unit:** Farm Service Agency & Rural Development
-- **Named Leadership:** Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (62):** Project 2025 Observer
-- **Summary:** Project 2025 Mandate Implementation (NOT_STARTED). Agency: Dept. of Agriculture. Page: 297. Notes: .
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: [NOT_STARTED] Dept. of Agriculture: Reduce the premium subsidy rate for crop ins: Issue immediate revocation directive targeting [NOT_STARTED] Dept. of Agriculture: Reduce the premium subsidy rate for crop insurance.. Restore regulatory baselines and civil service protections in effect prior to action.
+### [[2025-08-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-01) [[NOT_STARTED] Dept. of Agriculture: Reduce the premium subsidy rate for crop insurance.](https://www.project2025.observer/en#objective-8014f61839b96a4ff3f540cb2)
+- **Sub-Agency:** Farm Service Agency & Rural Development | **Policy Domain:** [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md) *(Platform Reform: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md))*
+- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (62):** [Project 2025 Observer](https://www.project2025.observer/en#objective-8014f61839b96a4ff3f540cb2)
+- **Summary:** [Project 2025](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md) Mandate Implementation (NOT_STARTED). Agency: Dept. of Agriculture. Page: 297. Notes: .
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: [NOT_STARTED] Dept. of Agriculture: Reduce the premium subsidy rate for crop ins: Issue immediate revocation directive targeting [NOT_STARTED] Dept. of Agriculture: Reduce the premium subsidy rate for crop insurance.. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2025-07-04] [COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assistance Program (LIHEAP).
-- **Sub-Agency / Unit:** Farm Service Agency & Rural Development
-- **Named Leadership:** Brooke Rollins (Agriculture Secretary)
-- **Attributed Sources (10):** Project 2025 Observer
-- **Summary:** Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Agriculture. Page: 301. Notes: All staff at LIHEAP fired (one later rehired), reconciliation bill severely limits program..
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: [COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assist: Issue immediate revocation directive targeting [COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assistance Program (LIHEAP).. Restore regulatory baselines and civil service protections in effect prior to action.
+### [[2025-07-04]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-04) [[COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assistance Program (LIHEAP).](https://www.cnn.com/2025/04/01/health/staff-cuts-at-federal-health-agencies-have-begun/index.html)
+- **Sub-Agency:** Farm Service Agency & Rural Development | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (10):** [Project 2025 Observer](https://www.cnn.com/2025/04/01/health/staff-cuts-at-federal-health-agencies-have-begun/index.html)
+- **Summary:** [Project 2025](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md) Mandate Implementation (COMPLETED). Agency: Dept. of Agriculture. Page: 301. Notes: All staff at LIHEAP fired (one later rehired), reconciliation bill severely limits program..
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: [COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assist: Issue immediate revocation directive targeting [COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assistance Program (LIHEAP).. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2026-02-03]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-03) [TAT #2459: Over the last year, the Trump administration has turned its anti-fraud campaign largely into a tool for political retrib...](https://www.nytimes.com/2026/02/03/us/politics/trump-fraud-minnesota-snap-medicaid.html)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (5):** [Trump Action Tracker (Christina Pagel)](https://www.nytimes.com/2026/02/03/us/politics/trump-fraud-minnesota-snap-medicaid.html)
+- **Summary:** Over the last year, the Trump administration has turned its anti-fraud campaign largely into a tool for political retribution. Without the permission of Congress, the federal government has tried to hold up billions of dollars for programs that Mr. Trump has long disfavored, including those that pro
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #2459: Over the last year, the Trump administration has turned its anti-frau: Issue immediate revocation directive targeting TAT #2459: Over the last year, the Trump administration has turned its anti-fraud campaign largely into a tool for political retrib.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2026-10-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-13) [TAT #4119: The Trump administration ended federal reimbursement for SNAP recipients whose benefits are stolen, after Elon Musk camp...](https://www.propublica.org/article/food-stamp-snap-benefits-theft-skimmers-fraud)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (4):** [Partnership for Public Service Civil Service Logs](https://www.propublica.org/article/food-stamp-snap-benefits-theft-skimmers-fraud), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** The Trump administration ended federal reimbursement for SNAP recipients whose benefits are stolen, after [Elon Musk](../Agencies/DOGE_OPM_GSA.md) campaigned against legislation to extend the programme and Trump sank the spending deal. Meanwhile, the administration has removed funding for tackling electronic benefit theft from US
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #4119: The Trump administration ended federal reimbursement for SNAP recipie: Issue immediate revocation directive targeting TAT #4119: The Trump administration ended federal reimbursement for SNAP recipients whose benefits are stolen, after [Elon Musk](../Agencies/DOGE_OPM_GSA.md) camp.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2026-01-13]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-13) [Democracy Forward [LEGAL]: Defending Food Security for Millions During the Latest Government Shutdown](https://democracyforward.org/work/legal/defending-food-security-for-millions-during-the-latest-government-shutdown/)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Labor & Worker Rights](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/labor_worker_rights.md) *(Platform Reform: [Worker Rights, Unions & Employment Agenda](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [JD Vance (Vice President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://democracyforward.org/work/legal/defending-food-security-for-millions-during-the-latest-government-shutdown/)
+- **Summary:** Defending Food Security for Millions During the Latest Government Shutdown
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [LEGAL]: Defending Food Security for Millions During the Lates: Issue immediate revocation directive targeting Democracy Forward [LEGAL]: Defending Food Security for Millions During the Latest Government Shutdown. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-11-04]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-04) [TAT #1733: Trump signaled Tuesday he would be withholding Supplemental Nutrition Assistance Program (SNAP) benefits until “Radical ...](https://thehill.com/homenews/administration/5588300-trump-withholding-snap-funding-shutdown/)
+- **Sub-Agency:** Food and Nutrition Service (FNS / SNAP) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Brooke Rollins (Agriculture Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Agriculture%20Secretary%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://thehill.com/homenews/administration/5588300-trump-withholding-snap-funding-shutdown/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Trump signaled Tuesday he would be withholding Supplemental Nutrition Assistance Program (SNAP) benefits until “Radical Left Democrats open up government,” However his Press Secretary later clarified that partial benefits are still slated to be sent out, albeit with some delay.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #1733: Trump signaled Tuesday he would be withholding Supplemental Nutrition: Issue immediate revocation directive targeting TAT #1733: Trump signaled Tuesday he would be withholding Supplemental Nutrition Assistance Program (SNAP) benefits until “Radical .... Restore regulatory baselines and civil service protections in effect prior to action.
 
 ---
 
 ## 5. Regulatory Rollbacks, Dropped Enforcement & DOGE Cuts
 
-### Tracked Enforcement & Regulatory Rollbacks
+### Tracked Enforcement & Regulatory Rollbacks *(Cross-linked with [Corporate & Regulatory Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md))*
 
 | Sub-Agency | Action Type | Workers Affected | Dollar / Penalty Impact | Citation / Beneficiary |
 | :--- | :--- | :---: | :---: | :--- |
@@ -220,44 +254,42 @@ The entries below represent the most widely corroborated actions recorded for th
 
 ## 6. Federal Litigation Dockets (20 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-09-08 | American Federation of Government Employees, AFL-CIO v. United States Depar | N.D. Cal. | Government Action Temporarily Blocked |
-| 2026-06-22 | Center for Biological Diversity v. U.S. Department of Agriculture (D.D.C.)1 | D.D.C. | Decision Pending |
-| 2026-06-09 | Swan v. Rollins (E.D. Wis.)1:26-cv-01033 | E.D. Wis. | Decision Pending |
-| 2026-05-13 | National Federation of Federal Employees v. United States Department of Agr | N.D. Cal. | Government Action Temporarily Blocked |
-| 2026-03-23 | Commonwealth of Massachusetts v. U.S. Department of Agriculture (D. Mass.)1 | D. Mass. | Government Action Temporarily Blocked |
-| 2026-03-11 | Aragon v. Rollins (D.D.C.)1:26-cv-00861 | D.D.C. | Government Action Blocked; Appeal Pending |
-| 2026-01-28 | Center For Biological Diversity et al v. U.S. Department of Agriculture et | N.D. Cal. | Decision Pending |
-| 2025-11-26 | State of New York v. Rollins (D. Or.)6:25-cv-02186 | D. Or. | Government Action Blocked |
-| 2025-10-30 | Rhode Island State Council of Churches v. Rollins (D.R.I.)1:25-cv-00569 | D.R.I. | Case Closed |
-| 2025-10-29 | Colorado v. Trump (D. Colo.)1:25-cv-03428 | D. Colo. | Government Action Temporarily Blocked |
-| 2025-10-28 | Commonwealth of Massachusetts v. United States Department of Agriculture (D | D. Mass. | Case Closed in Favor of Plaintiff(s) |
-| 2025-10-27 | Urban Justice Center-Safety Net Project v. Rollins (S.D.N.Y.)1:25-cv-08869 | S.D.N.Y. | Case Closed/Dismissed in Favor of Government |
-| 2025-08-13 | National Association of Agriculture Employees v. Trump (D.D.C.)1:25-cv-0265 | D.D.C. | Decision Pending |
-| 2025-07-28 | State of California v. United States Department of Agriculture (N.D. Cal.)3 | N.D. Cal. | Government Action Temporarily Blocked |
-| 2025-06-05 | Urban Sustainability Directors Network v. United States Department Of Agric | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2025-06-04 | Shapiro v. Department of Agriculture (M.D. Pa.)1:25-cv-00998 | M.D. Pa. | Block of Government Action Denied; Appeal Pending |
-| 2025-05-22 | Pallek v. Rollins (D.D.C.)1:25-cv-01650 | D.D.C. | Decision Pending |
-| 2025-04-07 | Maine v. US Department of Agriculture (D. Me.)1:25-cv-00131 | D. Me. | Case Closed |
-| 2025-03-06 | Maryland et al. v. U.S. Department of Agriculture et al. (D. Md.)1:25-cv-00 | D. Md. | Case Closed/Dismissed in Favor of Government |
-| 2025-02-24 | Northeast Organic Farming Association of New York v. U.S. Department of Agr | S.D.N.Y. | Case Closed; Split Outcome |
+| [2026-09-08](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-08) | [American Federation of Government Employees, AFL-CIO v. United States Depar](https://www.courtlistener.com/docket/74759521/american-federation-of-government-employees-afl-cio-v-united-states/) | N.D. Cal. | Government Action Temporarily Blocked |
+| [2026-06-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-22) | [Center for Biological Diversity v. U.S. Department of Agriculture (D.D.C.)1](https://www.courtlistener.com/docket/73511978/center-for-biological-diversity-v-us-department-of-agriculture/) | D.D.C. | Decision Pending |
+| [2026-06-09](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-09) | [Swan v. Rollins (E.D. Wis.)1:26-cv-01033](https://www.courtlistener.com/docket/73462367/swan-v-rollins/) | E.D. Wis. | Decision Pending |
+| [2026-05-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-13) | [National Federation of Federal Employees v. United States Department of Agr](https://www.courtlistener.com/docket/73334088/national-federation-of-federal-employees-v-united-states-department-of/) | N.D. Cal. | Government Action Temporarily Blocked |
+| [2026-03-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-23) | [Commonwealth of Massachusetts v. U.S. Department of Agriculture (D. Mass.)1](https://www.courtlistener.com/docket/72530790/commonwealth-of-massachusetts-v-us-department-of-agriculture/) | D. Mass. | Government Action Temporarily Blocked |
+| [2026-03-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-11) | [Aragon v. Rollins (D.D.C.)1:26-cv-00861](https://www.courtlistener.com/docket/72419889/aragon-v-rollins/) | D.D.C. | Government Action Blocked; Appeal Pending |
+| [2026-01-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-28) | [Center For Biological Diversity et al v. U.S. Department of Agriculture et](https://www.courtlistener.com/docket/72197632/feed/) | N.D. Cal. | Decision Pending |
+| [2025-11-26](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-26) | [State of New York v. Rollins (D. Or.)6:25-cv-02186](https://www.courtlistener.com/docket/71966888/state-of-new-york-v-rollins/) | D. Or. | Government Action Blocked |
+| [2025-10-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-30) | [Rhode Island State Council of Churches v. Rollins (D.R.I.)1:25-cv-00569](https://www.courtlistener.com/docket/71820142/rhode-island-state-council-of-churches-v-rollins/) | D.R.I. | Case Closed |
+| [2025-10-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-29) | [Colorado v. Trump (D. Colo.)1:25-cv-03428](https://www.courtlistener.com/docket/71795245/state-of-colorado-v-trump/) | D. Colo. | Government Action Temporarily Blocked |
+| [2025-10-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-28) | [Commonwealth of Massachusetts v. United States Department of Agriculture (D](https://www.courtlistener.com/docket/71783393/commonwealth-of-massachusetts-v-united-states-department-of-agriculture/) | D. Mass. | Case Closed in Favor of Plaintiff(s) |
+| [2025-10-27](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-27) | [Urban Justice Center-Safety Net Project v. Rollins (S.D.N.Y.)1:25-cv-08869](https://www.courtlistener.com/docket/71771421/urban-justice-center-safety-net-project-ujc-snp-v-rollins/) | S.D.N.Y. | Case Closed/Dismissed in Favor of Government |
+| [2025-08-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-13) | [National Association of Agriculture Employees v. Trump (D.D.C.)1:25-cv-0265](https://www.courtlistener.com/docket/71101307/national-association-of-agriculture-employees-v-trump/) | D.D.C. | Decision Pending |
+| [2025-07-28](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-28) | [State of California v. United States Department of Agriculture (N.D. Cal.)3](https://www.courtlistener.com/docket/70945300/state-of-california-v-united-states-department-of-agriculture/) | N.D. Cal. | Government Action Temporarily Blocked |
+| [2025-06-05](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-05) | [Urban Sustainability Directors Network v. United States Department Of Agric](https://www.courtlistener.com/docket/70464982/urban-sustainability-directors-network-v-united-states-department-of/) | D.D.C. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2025-06-04](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-04) | [Shapiro v. Department of Agriculture (M.D. Pa.)1:25-cv-00998](https://www.courtlistener.com/docket/70452516/shapiro-v-us-department-of-agriculture/) | M.D. Pa. | Block of Government Action Denied; Appeal Pending |
+| [2025-05-22](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-22) | [Pallek v. Rollins (D.D.C.)1:25-cv-01650](https://www.courtlistener.com/docket/70343636/pallek-v-rollins/) | D.D.C. | Decision Pending |
+| [2025-04-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-07) | [Maine v. US Department of Agriculture (D. Me.)1:25-cv-00131](https://www.courtlistener.com/docket/69853711/state-of-maine-v-united-states-department-of-agriculture/) | D. Me. | Case Closed |
+| [2025-03-06](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-06) | [Maryland et al. v. U.S. Department of Agriculture et al. (D. Md.)1:25-cv-00](https://www.courtlistener.com/docket/69714275/maryland-v-united-states-department-of-agriculture/) | D. Md. | Case Closed/Dismissed in Favor of Government |
+| [2025-02-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-24) | [Northeast Organic Farming Association of New York v. U.S. Department of Agr](https://www.courtlistener.com/docket/69665792/northeast-organic-farming-association-of-new-york-v-us-department-of/) | S.D.N.Y. | Case Closed; Split Outcome |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 2 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 60 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 20 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 1 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **2** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **60** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **20** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **1** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **0** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 

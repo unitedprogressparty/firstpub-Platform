@@ -4,231 +4,266 @@ title: "Department of Housing and Urban Development (HUD)"
 
 # Department of Housing and Urban Development (HUD)
 
-**Accountability Scope:** Post-November 5, 2024 to Present | **Database Code(s):** `HUD`  
-**Primary Leadership & Named Officials:** Scott Turner (Secretary of Housing and Urban Development)  
-**Source Attribution:** Aggregated and cross-deduplicated from 40 public trackers in `consolidated_damage_catalog.db` (including Federal Register, Just Security, Democracy Forward, Public Citizen, Sabin Center, POGO, DOGE Portal, KFF, STAT News, ACLU, HRW, OpenFeds, and Trump Action Tracker).
+**Accountability Scope:** [Post-November 5, 2024 Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) | **Database Code(s):** `HUD` | **[Search All 39 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD)**  
+**Primary Leadership & Named Officials:** [Scott Turner (Secretary of Housing and Urban Development)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28Secretary%20of%20Housing%20and%20Urban%20Development%29)  
+**Source Attribution:** Cross-deduplicated from [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) including the [Federal Register](https://www.federalregister.gov/), [Just Security](https://www.justsecurity.org/), [Democracy Forward](https://democracyforward.org/), [Public Citizen](https://www.citizen.org/), [Sabin Center](https://climate.law.columbia.edu/), [POGO](https://www.pogo.org/), [DOGE Portal](https://doge.gov/), [KFF](https://www.kff.org/), [STAT News](https://www.statnews.com/), [ACLU](https://www.aclu.org/), [HRW](https://www.hrw.org/), and [Trump Action Tracker](https://www.trumpactiontracker.info/).
+
+> **Cross-Site Navigation:** [Master Cabinet & Officials Roster](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [All Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
 ## 1. Departmental Accountability Overview
 
-| Metric | Documented Count / Scale | Source Basis |
+| Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Documented Canonical Events** | **39** | Cross-deduplicated tracker records |
-| **DOGE Terminated Contracts / Leases** | **0** | DOGE Official Portal receipts |
-| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | OpenFeds / OPM |
-| **Regulatory & Enforcement Rollbacks** | **0 itemized actions** | Sabin / Public Citizen / KFF |
-| **Linked Federal Lawsuits** | **24 dockets** | Just Security / Democracy Forward / CourtListener |
+| **Documented Canonical Events** | **[**39 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD)** | [Interactive Public Explorer (HUD)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD) |
+| **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](../Agencies/DOGE_OPM_GSA.md) |
+| **Regulatory & Enforcement Rollbacks** | **0 itemized actions** | [Agency Rulemaking Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Linked Federal Lawsuits** | **24 dockets** | [Solicitor General Litigation Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
 
 ---
 
 ## 2. Leadership & Named Officials Activity
 
-| Official & Role | Linked Canonical Events |
-| :--- | :---: |
-| **Scott Turner (HUD Secretary)** | 39 |
-| **Donald Trump (President)** | 35 |
-| **JD Vance (Vice President)** | 2 |
-| **Robert F. Kennedy Jr. (HHS Secretary)** | 1 |
-| **Russell Vought (OMB Director)** | 1 |
+| Official & Role | Linked Canonical Events | Cross-Reference |
+| :--- | :---: | :--- |
+| **[Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)** | **39** | [Filter 39 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&official=Scott%20Turner%20%28HUD%20Secretary%29) |
+| **[Donald Trump (President)](./White_House_EOP.md)** | **35** | [Filter 35 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&official=Donald%20Trump%20%28President%29) |
+| **[JD Vance (Vice President)](./White_House_EOP.md)** | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&official=JD%20Vance%20%28Vice%20President%29) |
+| **[Robert F. Kennedy Jr. (HHS Secretary)](./HHS.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&official=Robert%20F.%20Kennedy%20Jr.%20%28HHS%20Secretary%29) |
+| **[Russell Vought (OMB Director)](./White_House_EOP.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&official=Russell%20Vought%20%28OMB%20Director%29) |
 
 ---
 
-## 3. Breakdown by Sub-Agency / Operational Unit
+## 3. Breakdown by Sub-Agency & Impacted Policy Domains
 
-| Component Sub-Agency / Division | Documented Events |
-| :--- | :---: |
-| FHA, Ginnie Mae & Homelessness Programs | 16 |
-| Office of Fair Housing and Equal Opportunity (FHEO) | 13 |
-| Office of Public and Indian Housing (PIH) & Vouchers | 5 |
-| Department of Housing and Urban Development | 4 |
-| HUD Main | 1 |
+| Component Sub-Agency / Division | Documented Events | Explorer Filter |
+| :--- | :---: | :--- |
+| FHA, Ginnie Mae & Homelessness Programs | 16 | [View 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&q=FHA%2C%20Ginnie%20Mae%20%26%20Homelessness%20Programs) |
+| Office of Fair Housing and Equal Opportunity (FHEO) | 13 | [View 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&q=Office%20of%20Fair%20Housing%20and%20Equal%20Opportu) |
+| Office of Public and Indian Housing (PIH) & Vouchers | 5 | [View 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&q=Office%20of%20Public%20and%20Indian%20Housing%20%28PIH) |
+| Department of Housing and Urban Development | 4 | [View 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&q=Department%20of%20Housing%20and%20Urban%20Developm) |
+| HUD Main | 1 | [View 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&q=HUD%20Main) |
 
-### Policy Domains Impacted by This Department
+### Policy Domains & Platform Counterparts Impacted by This Department
 
-- **Immigration & Border Enforcement:** 9 events
-- **Justice, Civil Rights & Rule of Law:** 6 events
-- **Economy & Fiscal Policy:** 6 events
-- **Executive Action & General Governance:** 5 events
-- **Healthcare, Reproductive Rights & Public Health:** 5 events
-- **Civil Service & Government Restructuring:** 4 events
-- **Corporate Accountability & Financial Regulation:** 3 events
-- **Education & Civil Rights in Schools:** 1 events
+- [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md): **9 events** ([Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Immigration%20%26%20Border%20Enforcement)) · Platform Solution: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)
+- [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md): **6 events** ([Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)) · Platform Solution: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
+- [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md): **6 events** ([Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Economy%20%26%20Fiscal%20Policy)) · Platform Solution: [Federal Budget & Progressive Taxation](../Federal%20budget.md)
+- [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Executive%20Action%20%26%20General%20Governance)) · Platform Solution: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
+- [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md): **5 events** ([Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health)) · Platform Solution: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)
+- [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md): **4 events** ([Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Civil%20Service%20%26%20Government%20Restructuring)) · Platform Solution: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md): **3 events** ([Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Corporate%20Accountability%20%26%20Financial%20Regulation)) · Platform Solution: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md): **1 events** ([Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Education%20%26%20Civil%20Rights%20in%20Schools)) · Platform Solution: [Department of Education Protection & Reform](./ED.md)
 
 ---
 
-## 4. High-Impact Documented Actions (Source-Attributed)
+## 4. High-Impact Documented Actions (Inline Cross-Referenced)
 
-The entries below represent the most widely corroborated actions recorded for this department, explicitly attributed to the external trackers that logged them:
+Every entry below links directly to its chronological day log, policy domain dossier, sibling agencies, named officials, executive order docs, external tracker records, and transition reversal blueprint:
 
-### [2026-06-29] Federal Challenge: Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-cv-07056
-- **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (4):** Just Security Litigation Tracker, Project On Government Oversight (POGO), Trump Action Tracker (Pagel)
+### [[2026-06-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-29) [Federal Challenge: Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-cv-07056](https://www.courtlistener.com/docket/73547366/los-angeles-homeless-services-authority-v-donald-j-trump/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73547366/los-angeles-homeless-services-authority-v-donald-j-trump/), [Project On Government Oversight (POGO)](https://www.pogo.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in C.D. Cal.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-cv-07056: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-cv-07056: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-12-01] Federal Challenge: National Alliance to End Homelessness v. United States Department of Housing and Urban Development (D.R.I.)1:25-cv-00636
-- **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (4):** Democracy Forward, Just Security Litigation Tracker
+### [[2025-12-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-01) [Federal Challenge: National Alliance to End Homelessness v. United States Department of Housing and Urban Development (D.R.I.)1:25-cv-00636](https://www.courtlistener.com/docket/71978322/national-alliance-to-end-homelessness-v-united-states-department-of/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md) *(Platform Reform: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (4):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/71978322/national-alliance-to-end-homelessness-v-united-states-department-of/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.R.I.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Alliance to End Homelessness v. United States Department of Housing and Urban Development (: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Alliance to End Homelessness v. United States Department of Housing and Urban Development (: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-02-07] Federal Challenge: State of Washington et al. v. Donald J. Trump et al. (W.D. Wash.)2:25-cv-00244
-- **Sub-Agency / Unit:** Office of Public and Indian Housing (PIH) & Vouchers
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (4):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 (Executive Order 14168; Executive Order 14187)' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of Washington et al. v. Donald J. Trump et al. (W.D. Wash.)2:25-cv-00244: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 (Executive Order 14168
+### [[2025-02-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) [Federal Challenge: State of Washington et al. v. Donald J. Trump et al. (W.D. Wash.)2:25-cv-00244](https://www.courtlistener.com/docket/69620657/state-of-washington-v-department-of-justice/)
+- **Sub-Agency:** Office of Public and Indian Housing (PIH) & Vouchers | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Related Executive Order Docs:** [EO 14168 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14187 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014187%20PMutilation.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (4):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69620657/state-of-washington-v-department-of-justice/)
+- **Summary:** Litigation challenging 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md); [Executive Order 14187](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014187%20PMutilation.md))' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington et al. v. Donald J. Trump et al. (W.D. Wash.)2:25-cv-00244: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md)
 
-### [2026-07-02] Federal Challenge: National Alliance to End Homelessness v. United States Department of Housing and Urban Development (D.R.I.)1:26-cv-00436
-- **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker, Trump Action Tracker (Pagel)
+### [[2026-07-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-02) [Federal Challenge: National Alliance to End Homelessness v. United States Department of Housing and Urban Development (D.R.I.)1:26-cv-00436](https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.R.I.. Status: Government Action Unblocked by Appellate Court.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Alliance to End Homelessness v. United States Department of Housing and Urban Development (: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Alliance to End Homelessness v. United States Department of Housing and Urban Development (: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-05-02] Federal Challenge: King County v. Turner (W.D. Wash.)2:25-cv-00814
-- **Sub-Agency / Unit:** Office of Fair Housing and Equal Opportunity (FHEO)
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (3):** Democracy Forward, Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in King County v. Turner (W.D. Wash.)2:25-cv-00814: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees (Executive Order 14168, Executive Order 14151, Executive Order 14173)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-05-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-02) [Federal Challenge: King County v. Turner (W.D. Wash.)2:25-cv-00814](https://www.courtlistener.com/docket/70062174/king-county-v-turner/)
+- **Sub-Agency:** Office of Fair Housing and Equal Opportunity (FHEO) | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Related Executive Order Docs:** [EO 14168 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md) · [EO 14151 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md) · [EO 14173 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/70062174/king-county-v-turner/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in King County v. Turner (W.D. Wash.)2:25-cv-00814: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on DEIA Initiatives in the Executive Branch and by Contractors and Grantees ([Executive Order 14168](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014168%20DGovernment.md), [Executive Order 14151](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014151%20Eeferencing.md), [Executive Order 14173](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014173%20Epportunity.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-21] Federal Challenge: President and Fellows of Harvard College v. US Department of Health and Human Services (D. Mass.)1:25-cv-11048
-- **Sub-Agency / Unit:** Department of Housing and Urban Development
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (3):** Just Security Litigation Tracker
-- **Summary:** Litigation challenging 'Actions Toward Universities (Executive Order 14188, Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in President and Fellows of Harvard College v. US Department of Health and Human Services (D. Mass.)1:2: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Actions Toward Universities (Executive Order 14188, Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2025-04-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-21) [Federal Challenge: President and Fellows of Harvard College v. US Department of Health and Human Services (D. Mass.)1:25-cv-11048](https://www.courtlistener.com/docket/69921962/president-and-fellows-of-harvard-college-v-us-department-of-health-and/)
+- **Sub-Agency:** Department of Housing and Urban Development | **Policy Domain:** [Education & Civil Rights in Schools](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/education_civil_rights_in_schools.md) *(Platform Reform: [Department of Education Protection & Reform](./ED.md))*
+- **Related Executive Order Docs:** [EO 14188 Dossier](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014188%20Ai-Semitism.md)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69921962/president-and-fellows-of-harvard-college-v-us-department-of-health-and/)
+- **Summary:** Litigation challenging 'Actions Toward Universities ([Executive Order 14188](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014188%20Ai-Semitism.md), Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in President and Fellows of Harvard College v. US [Department of Health and Human Services](./HHS.md) (D. Mass.)1:2: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Actions Toward Universities ([Executive Order 14188](../1.%20Preface%20End%20facism/Executive%20Orders/EO%2014188%20Ai-Semitism.md), Pause or Termination of Grants, Columbia Letter of Demands, Harvard Letter of Demands, Harvard Proclamation on Student Visas)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-09-29] Federal Challenge: National Urban League v. Trump (D.D.C.)1:26-cv-03401
-- **Sub-Agency / Unit:** Office of Fair Housing and Equal Opportunity (FHEO)
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-09-29]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-29) [Federal Challenge: National Urban League v. Trump (D.D.C.)1:26-cv-03401](https://www.courtlistener.com/docket/74870053/national-urban-league-v-trump/)
+- **Sub-Agency:** Office of Fair Housing and Equal Opportunity (FHEO) | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74870053/national-urban-league-v-trump/)
 - **Summary:** Litigation challenging 'Pocket Rescissions of Government Grants, Loans, and Assistance' in D.D.C.. Status: Government Action Temporarily Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Urban League v. Trump (D.D.C.)1:26-cv-03401: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Pocket Rescissions of Government Grants, Loans, and Assistance', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Urban League v. Trump (D.D.C.)1:26-cv-03401: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Pocket Rescissions of Government Grants, Loans, and Assistance', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-07-23] Federal Challenge: Massachusetts Fair Housing Center v. The Department of Housing and Urban Development (D. Mass.)3:26-cv-30117
-- **Sub-Agency / Unit:** Office of Fair Housing and Equal Opportunity (FHEO)
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-07-23]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-23) [Federal Challenge: Massachusetts Fair Housing Center v. The Department of Housing and Urban Development (D. Mass.)3:26-cv-30117](https://www.courtlistener.com/docket/73658908/massachusetts-fair-housing-center-v-the-department-of-housing-and-urban/)
+- **Sub-Agency:** Office of Fair Housing and Equal Opportunity (FHEO) | **Policy Domain:** [Economy & Fiscal Policy](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md) *(Platform Reform: [Federal Budget & Progressive Taxation](../Federal%20budget.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73658908/massachusetts-fair-housing-center-v-the-department-of-housing-and-urban/)
 - **Summary:** Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in D. Mass.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Massachusetts Fair Housing Center v. The Department of Housing and Urban Development (D. Mass.)3:26-: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Massachusetts Fair Housing Center v. The Department of Housing and Urban Development (D. Mass.)3:26-: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending '“Temporary Pause” of Grants, Loans, and Assistance Programs', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-07-07] Federal Challenge: State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:26-cv-00439
-- **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2026-07-07]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-07) [Federal Challenge: State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:26-cv-00439](https://www.courtlistener.com/docket/73584661/state-of-washington-v-united-states-department-of-housing-and-urban/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73584661/state-of-washington-v-united-states-department-of-housing-and-urban/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.R.I.. Status: Government Action Unblocked by Appellate Court.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:26-cv-00: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:26-cv-00: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-11-25] Federal Challenge: State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:25-cv-00626
-- **Sub-Agency / Unit:** Office of Fair Housing and Equal Opportunity (FHEO)
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (2):** Trump Action Tracker (Pagel)
+### [[2025-11-25]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-25) [Federal Challenge: State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:25-cv-00626](https://www.theguardian.com/us-news/2025/nov/25/us-universities-cuts-dei-state-department)
+- **Sub-Agency:** Office of Fair Housing and Equal Opportunity (FHEO) | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (2):** [Trump Action Tracker (Christina Pagel)](https://www.theguardian.com/us-news/2025/nov/25/us-universities-cuts-dei-state-department)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.R.I.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:25-cv-00: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington v. United States Department of Housing and Urban Development (D.R.I.) 1:25-cv-00: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-10-15] Federal Challenge: Housing Authority of the County of San Diego v. Turner (N.D. Cal.) 4:25-cv-08859
-- **Sub-Agency / Unit:** Office of Fair Housing and Equal Opportunity (FHEO)
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-10-15]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-15) [Federal Challenge: Housing Authority of the County of San Diego v. Turner (N.D. Cal.) 4:25-cv-08859](https://www.courtlistener.com/docket/71661089/housing-authority-of-the-city-and-county-of-san-francisco-v-turner/)
+- **Sub-Agency:** Office of Fair Housing and Equal Opportunity (FHEO) | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71661089/housing-authority-of-the-city-and-county-of-san-francisco-v-turner/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in N.D. Cal.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Housing Authority of the County of San Diego v. Turner (N.D. Cal.) 4:25-cv-08859: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Housing Authority of the County of San Diego v. Turner (N.D. Cal.) 4:25-cv-08859: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-09-11] Federal Challenge: National Alliance to End Homelessness v. Turner (D.R.I.)1:25-cv-00447
-- **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-09-11]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-11) [Federal Challenge: National Alliance to End Homelessness v. Turner (D.R.I.)1:25-cv-00447](https://www.courtlistener.com/docket/71316650/national-alliance-to-end-homelessness-v-turner/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71316650/national-alliance-to-end-homelessness-v-turner/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.R.I.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in National Alliance to End Homelessness v. Turner (D.R.I.)1:25-cv-00447: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Alliance to End Homelessness v. Turner (D.R.I.)1:25-cv-00447: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-07-21] Federal Challenge: State of New York v. U.S. Department of Justice (D.R.I.)1:25-cv-00345
-- **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (2):** Just Security Litigation Tracker
+### [[2025-07-21]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-21) [Federal Challenge: State of New York v. U.S. Department of Justice (D.R.I.)1:25-cv-00345](https://www.courtlistener.com/docket/70869382/state-of-new-york-v-us-department-of-justice/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Healthcare, Reproductive Rights & Public Health](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md) *(Platform Reform: [Universal Healthcare & Public Health Agenda](../4.%20Domestic%20Agenda/6.%20Healthcare/index.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70869382/state-of-new-york-v-us-department-of-justice/)
 - **Summary:** Litigation challenging 'Denial of Federal Grants' in D.R.I.. Status: Government Action Blocked.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in State of New York v. U.S. Department of Justice (D.R.I.)1:25-cv-00345: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of New York v. U.S. [Department of Justice](./DOJ.md) (D.R.I.)1:25-cv-00345: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2025-04-14] Corporate Leniency / Enforcement Halted: Suburban Heights Apartments (DOJ Civil Rights)
-- **Sub-Agency / Unit:** Office of Fair Housing and Equal Opportunity (FHEO)
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (1):** Tracked Public Record
-- **Summary:** DOJ Civil Rights enforcement against Suburban Heights Apartments (Landlord / Real Estate) halted: Dismissed. Category: Civil case dismissed.
-- **Reversal Mechanism (Tier 4):** Re-evaluate and Re-file Enforcement Action against Suburban Heights Apartments: Direct DOJ Civil Rights leadership to reopen the inquiry into Suburban Heights Apartments regarding 'Allegedly engaging in a pattern or practice of race and/or color discrimination against prospective Black tenants by banning tenants with any past fel' and restore rigorous supervisory oversight.
+### [[2025-04-14]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-14) Corporate Leniency / Enforcement Halted: Suburban Heights Apartments (DOJ Civil Rights)
+- **Sub-Agency:** Office of Fair Housing and Equal Opportunity (FHEO) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
+- **Summary:** [DOJ](./DOJ.md) Civil Rights enforcement against Suburban Heights Apartments (Landlord / Real Estate) halted: Dismissed. Category: Civil case dismissed.
+- **Reversal ([Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework)):** Re-evaluate and Re-file Enforcement Action against Suburban Heights Apartments: Direct [DOJ](./DOJ.md) Civil Rights leadership to reopen the inquiry into Suburban Heights Apartments regarding 'Allegedly engaging in a pattern or practice of race and/or color discrimination against prospective Black tenants by banning tenants with any past fel' and restore rigorous supervisory oversight.
 
-### [2025-10-01] Federal Challenge: Democracy Forward Foundation v. U.S. Office Of Personnel Management (D.D.C.)1:25-cv-03517
-- **Sub-Agency / Unit:** Department of Housing and Urban Development
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (6):** Democracy Forward, Just Security Litigation Tracker
+### [[2025-10-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-01) [Federal Challenge: Democracy Forward Foundation v. U.S. Office Of Personnel Management (D.D.C.)1:25-cv-03517](https://www.courtlistener.com/docket/71512166/democracy-forward-foundation-v-us-office-of-personnel-management/)
+- **Sub-Agency:** Department of Housing and Urban Development | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (6):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/71512166/democracy-forward-foundation-v-us-office-of-personnel-management/), [Just Security Litigation Tracker](https://www.justsecurity.org)
 - **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in D.D.C.. Status: Case Pending.
-- **Reversal Mechanism (Tier 3):** Settle / Withdraw Appeals in Democracy Forward Foundation v. U.S. Office Of Personnel Management (D.D.C.)1:25-cv-03517: Direct the Solicitor General and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Democracy Forward Foundation v. U.S. [Office Of Personnel Management](../Agencies/DOGE_OPM_GSA.md) (D.D.C.)1:25-cv-03517: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [2026-02-09] Democracy Forward [PRESS-RELEASES]: National Community Development Association Honors Democracy Forward With “Excellence in Leadership Award”
-- **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
-- **Named Leadership:** Scott Turner (HUD Secretary)
-- **Attributed Sources (5):** Democracy Forward
+### [[2026-02-09]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-02.md#d-2026-02-09) [Democracy Forward [PRESS-RELEASES]: National Community Development Association Honors Democracy Forward With “Excellence in Leadership Award”](https://democracyforward.org/news/press-releases/national-community-development-association-honors-democracy-forward-with-excellence-in-leadership-award/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (5):** [Democracy Forward Case Dockets](https://democracyforward.org/news/press-releases/national-community-development-association-honors-democracy-forward-with-excellence-in-leadership-award/)
 - **Summary:** National Community Development Association Honors Democracy Forward With “Excellence in Leadership Award”
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: Democracy Forward [PRESS-RELEASES]: National Community Development Association H: Issue immediate revocation directive targeting Democracy Forward [PRESS-RELEASES]: National Community Development Association Honors Democracy Forward With “Excellence in Leadership Award”. Restore regulatory baselines and civil service protections in effect prior to action.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [PRESS-RELEASES]: National Community Development Association H: Issue immediate revocation directive targeting Democracy Forward [PRESS-RELEASES]: National Community Development Association Honors Democracy Forward With “Excellence in Leadership Award”. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2025-08-01] [IN_PROGRESS] Housing and Urban Development: Ban mixed-status families (U.S. citizens and noncitizens) from living in all federally assisted housing.
-- **Sub-Agency / Unit:** Office of Public and Indian Housing (PIH) & Vouchers
-- **Named Leadership:** Scott Turner (HUD Secretary)
-- **Attributed Sources (5):** Project 2025 Observer
-- **Summary:** Project 2025 Mandate Implementation (IN_PROGRESS). Agency: Housing and Urban Development. Page: 509. Notes: HUD issued a proposed rule that would ban mixed-status families from public housing..
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: [IN_PROGRESS] Housing and Urban Development: Ban mixed-status families (U.S. cit: Issue immediate revocation directive targeting [IN_PROGRESS] Housing and Urban Development: Ban mixed-status families (U.S. citizens and noncitizens) from living in all federally assisted housing.. Restore regulatory baselines and civil service protections in effect prior to action.
+### [[2025-08-01]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-08.md#d-2025-08-01) [[IN_PROGRESS] Housing and Urban Development: Ban mixed-status families (U.S. citizens and noncitizens) from living in all federally assisted housing.](https://www.reuters.com/legal/government/trump-administration-moves-end-housing-assistance-mixed-immigration-families-2026-02-19/?link_source=ta_bluesky_link&taid=69977b068032c0000140060e&utm_campaign=trueanthem&utm_medium=social&utm_source=bluesky)
+- **Sub-Agency:** Office of Public and Indian Housing (PIH) & Vouchers | **Policy Domain:** [Executive Action & General Governance](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md) *(Platform Reform: [Top Urgent Post-Sweep Structural Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md))*
+- **Named Leadership:** [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (5):** [Project 2025 Observer](https://www.reuters.com/legal/government/trump-administration-moves-end-housing-assistance-mixed-immigration-families-2026-02-19/?link_source=ta_bluesky_link&taid=69977b068032c0000140060e&utm_campaign=trueanthem&utm_medium=social&utm_source=bluesky)
+- **Summary:** [Project 2025](../1.%20Preface%20End%20facism/keep%20track/trump-damage-db-master-report.md) Mandate Implementation (IN_PROGRESS). Agency: Housing and Urban Development. Page: 509. Notes: HUD issued a proposed rule that would ban mixed-status families from public housing..
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: [IN_PROGRESS] Housing and Urban Development: Ban mixed-status families (U.S. cit: Issue immediate revocation directive targeting [IN_PROGRESS] Housing and Urban Development: Ban mixed-status families (U.S. citizens and noncitizens) from living in all federally assisted housing.. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [2026-06-02] TAT #3340: The Trump administration has issued a revised plan to address homelessness that shifts large sums of federal aid from lo...
-- **Sub-Agency / Unit:** FHA, Ginnie Mae & Homelessness Programs
-- **Named Leadership:** Donald Trump (President); Scott Turner (HUD Secretary)
-- **Attributed Sources (4):** Trump Action Tracker (Pagel)
+### [[2026-06-02]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-02) [TAT #3340: The Trump administration has issued a revised plan to address homelessness that shifts large sums of federal aid from lo...](https://www.nytimes.com/2026/06/02/us/politics/housing-first-homeless-hud.html)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (4):** [Trump Action Tracker (Christina Pagel)](https://www.nytimes.com/2026/06/02/us/politics/housing-first-homeless-hud.html)
 - **Summary:** The Trump administration has issued a revised plan to address homelessness that shifts large sums of federal aid from long-term housing to time-limited programs that emphasize treatment for mental illness and addiction.  It challenges the well established and longstanding Housing First program and w
-- **Reversal Mechanism (Tier 2):** Rescind and Reverse: TAT #3340: The Trump administration has issued a revised plan to address homeles: Issue immediate revocation directive targeting TAT #3340: The Trump administration has issued a revised plan to address homelessness that shifts large sums of federal aid from lo.... Restore regulatory baselines and civil service protections in effect prior to action.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: TAT #3340: The Trump administration has issued a revised plan to address homeles: Issue immediate revocation directive targeting TAT #3340: The Trump administration has issued a revised plan to address homelessness that shifts large sums of federal aid from lo.... Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2026-08-26]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-26) [Federal Challenge: National Housing Law Project v. U.S. Department of Housing and Urban Development (N.D. Cal.)3:26-cv-08909](https://www.courtlistener.com/docket/74701504/national-housing-law-project-v-us-department-of-housing-and-urban/)
+- **Sub-Agency:** Office of Public and Indian Housing (PIH) & Vouchers | **Policy Domain:** [Immigration & Border Enforcement](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Reform: [Blue-State Bulwarks & Safe Haven Compacts](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/74701504/national-housing-law-project-v-us-department-of-housing-and-urban/), [Just Security Litigation Tracker](https://www.justsecurity.org)
+- **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in N.D. Cal.. Status: Case Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Housing Law Project v. U.S. Department of Housing and Urban Development (N.D. Cal.)3:26-cv-: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-07-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-27) [Federal Challenge: District of Columbia v. U.S. Department of Housing and Urban Development (D.D.C.) 1:26-cv-02636](https://www.courtlistener.com/docket/73676544/district-of-columbia-v-united-states-department-of-housing-and-urban/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Civil Service & Government Restructuring](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Reform: [Executive Branch & Civil Service Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73676544/district-of-columbia-v-united-states-department-of-housing-and-urban/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Government Facilities, Property, and Security Modifications' in D.D.C.. Status: Case Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in District of Columbia v. U.S. Department of Housing and Urban Development (D.D.C.) 1:26-cv-02636: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Government Facilities, Property, and Security Modifications', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+
+### [[2026-01-27]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-01.md#d-2026-01-27) [Democracy Forward [LEGAL]: Challenging HUD’s unlawful restrictions on homelessness funding](https://democracyforward.org/news/press-releases/democracy-forward-president-and-ceo-skye-perryman-named-2026-woman-lawyer-of-the-year-by-womens-bar-association-of-the-district-of-columbia/)
+- **Sub-Agency:** FHA, Ginnie Mae & Homelessness Programs | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://democracyforward.org/news/press-releases/democracy-forward-president-and-ceo-skye-perryman-named-2026-woman-lawyer-of-the-year-by-womens-bar-association-of-the-district-of-columbia/)
+- **Summary:** Challenging HUD’s unlawful restrictions on homelessness funding
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Democracy Forward [LEGAL]: Challenging HUD’s unlawful restrictions on homelessne: Issue immediate revocation directive targeting Democracy Forward [LEGAL]: Challenging HUD’s unlawful restrictions on homelessness funding. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2025-06-24]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-24) [Federal Challenge: National Fair Housing Alliance v. Department of Housing and Urban Development (D.D.C.)1:25-cv-01965](https://www.courtlistener.com/docket/70620442/national-fair-housing-alliance-v-department-of-housing-and-urban/)
+- **Sub-Agency:** Office of Fair Housing and Equal Opportunity (FHEO) | **Policy Domain:** [Justice, Civil Rights & Rule of Law](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md) *(Platform Reform: [Supreme Court & Judicial Accountability Reform](../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md))*
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Scott Turner (HUD Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28HUD%20Secretary%29)
+- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70620442/national-fair-housing-alliance-v-department-of-housing-and-urban/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** Litigation challenging 'Denial of Federal Grants' in D.D.C.. Status: Case Pending.
+- **Reversal ([Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in National Fair Housing Alliance v. Department of Housing and Urban Development (D.D.C.)1:25-cv-01965: Direct the [Solicitor General](./DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Denial of Federal Grants', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ---
 
 ## 6. Federal Litigation Dockets (24 Cases)
 
-Tracked by Just Security, Democracy Forward, and CourtListener:
+Cross-referenced with [Solicitor General Judicial Reversal Strategy](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) and [Justice & Rule of Law Dossier](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md):
 
-| Date Filed | Case Name | Court | Current Status |
+| Date Filed | Case Name & External Docket | Court | Current Status |
 | :--- | :--- | :--- | :--- |
-| 2026-11-23 | State of California v. Turner (D. Mass.)1:26-cv-15218 | D. Mass. | Decision Pending |
-| 2026-09-30 | State of New York v. U.S. Department of Housing and Urban Development (S.D. | S.D.N.Y. | Decision Pending |
-| 2026-09-29 | National Urban League v. Trump (D.D.C.)1:26-cv-03401 | D.D.C. | Government Action Temporarily Blocked |
-| 2026-08-26 | National Housing Law Project v. U.S. Department of Housing and Urban Develo | N.D. Cal. | Decision Pending |
-| 2026-07-27 | District of Columbia v. U.S. Department of Housing and Urban Development (D | D.D.C. | Decision Pending |
-| 2026-07-23 | Massachusetts Fair Housing Center v. The Department of Housing and Urban De | D. Mass. | Government Action Temporarily Blocked in Part; Temporary Block De |
-| 2026-07-07 | State of Washington v. United States Department of Housing and Urban Develo | D.R.I. | Government Action Blocked in Part; Block Denied in Part |
-| 2026-07-02 | National Alliance to End Homelessness v. United States Department of Housin | D.R.I. | Government Action Blocked in Part; Block Denied in Part |
-| 2026-06-29 | Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26- | C.D. Cal. | Case Closed; Split Outcome |
-| 2026-06-29 | Total Fright Productions, LLC v. Turner (D.D.C.) 1:26-cv-02304 | D.D.C. | Decision Pending |
-| 2026-03-16 | Illinois v. HUD (N.D. Cal.) 3:26-cv-02262 | N.D. Cal. | Case Closed |
-| 2026-03-02 | Jane Addams Senior Caucus v. HUD (D.D.C)1:26-cv-00718 | D.D.C | Case Closed in Favor of Plaintiff(s) |
-| 2025-12-01 | National Alliance to End Homelessness v. United States Department of Housin | D.R.I. | Government Action Blocked |
-| 2025-11-25 | State of Washington v. United States Department of Housing and Urban Develo | D.R.I. | Government Action Blocked |
-| 2025-10-15 | Housing Authority of the County of San Diego v. Turner (N.D. Cal.) 4:25-cv- | N.D. Cal. | Government Action Temporarily Blocked; Appeal Pending |
-| 2025-10-01 | Democracy Forward Foundation v. U.S. Office Of Personnel Management (D.D.C. | D.D.C. | Decision Pending |
-| 2025-09-11 | National Alliance to End Homelessness v. Turner (D.R.I.)1:25-cv-00447 | D.R.I. | Government Action Blocked |
-| 2025-07-21 | Rhode Island Coalition Against Domestic Violence v. Kennedy (D.R.I.)1:25-cv | D.R.I. | Case Closed in Favor of Plaintiff(s) |
-| 2025-07-21 | State of New York v. U.S. Department of Justice (D.R.I.)1:25-cv-00345 | D.R.I. | Government Action Blocked |
-| 2025-06-24 | National Fair Housing Alliance v. Department of Housing and Urban Developme | D.D.C. | Decision Pending |
+| [2026-11-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-11.md#d-2026-11-23) | [State of California v. Turner (D. Mass.)1:26-cv-15218](https://www.courtlistener.com/docket/75158034/state-of-california-v-scott-turner/) | D. Mass. | Decision Pending |
+| [2026-09-30](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-30) | [State of New York v. U.S. Department of Housing and Urban Development (S.D.](https://www.courtlistener.com/docket/74889081/state-of-new-york-v-united-states-department-of-housing-and-urban/) | S.D.N.Y. | Decision Pending |
+| [2026-09-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-09.md#d-2026-09-29) | [National Urban League v. Trump (D.D.C.)1:26-cv-03401](https://www.courtlistener.com/docket/74870053/national-urban-league-v-trump/) | D.D.C. | Government Action Temporarily Blocked |
+| [2026-08-26](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-26) | [National Housing Law Project v. U.S. Department of Housing and Urban Develo](https://www.courtlistener.com/docket/74701504/national-housing-law-project-v-us-department-of-housing-and-urban/) | N.D. Cal. | Decision Pending |
+| [2026-07-27](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-27) | [District of Columbia v. U.S. Department of Housing and Urban Development (D](https://www.courtlistener.com/docket/73676544/district-of-columbia-v-united-states-department-of-housing-and-urban/) | D.D.C. | Decision Pending |
+| [2026-07-23](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-23) | [Massachusetts Fair Housing Center v. The Department of Housing and Urban De](https://www.courtlistener.com/docket/73658908/massachusetts-fair-housing-center-v-the-department-of-housing-and-urban/) | D. Mass. | Government Action Temporarily Blocked in Part; Temporary Block De |
+| [2026-07-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-07) | [State of Washington v. United States Department of Housing and Urban Develo](https://www.courtlistener.com/docket/73584661/state-of-washington-v-united-states-department-of-housing-and-urban/) | D.R.I. | Government Action Blocked in Part; Block Denied in Part |
+| [2026-07-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-02) | [National Alliance to End Homelessness v. United States Department of Housin](https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/) | D.R.I. | Government Action Blocked in Part; Block Denied in Part |
+| [2026-06-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-29) | [Los Angeles Homeless Services Authority v. Donald J. Trump (C.D. Cal.)2:26-](https://www.courtlistener.com/docket/73547366/los-angeles-homeless-services-authority-v-donald-j-trump/) | C.D. Cal. | Case Closed; Split Outcome |
+| [2026-06-29](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-06.md#d-2026-06-29) | [Total Fright Productions, LLC v. Turner (D.D.C.) 1:26-cv-02304](https://www.courtlistener.com/docket/73549825/total-fright-productions-llc-dba-total-party-v-turner/) | D.D.C. | Decision Pending |
+| [2026-03-16](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-16) | [Illinois v. HUD (N.D. Cal.) 3:26-cv-02262](https://www.courtlistener.com/docket/72496404/state-of-illinois-v-united-states-department-of-housing-and-urban/) | N.D. Cal. | Case Closed |
+| [2026-03-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-03.md#d-2026-03-02) | [Jane Addams Senior Caucus v. HUD (D.D.C)1:26-cv-00718](https://www.courtlistener.com/docket/72349057/jane-addams-senior-caucus-v-united-states-department-of-housing-and-urban/) | D.D.C | Case Closed in Favor of Plaintiff(s) |
+| [2025-12-01](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-12.md#d-2025-12-01) | [National Alliance to End Homelessness v. United States Department of Housin](https://www.courtlistener.com/docket/71978322/national-alliance-to-end-homelessness-v-united-states-department-of/) | D.R.I. | Government Action Blocked |
+| [2025-11-25](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-11.md#d-2025-11-25) | [State of Washington v. United States Department of Housing and Urban Develo](https://www.courtlistener.com/docket/71959540/state-of-washington-v-united-states-department-of-housing-and-urban/?order_by=desc&utm_campaign=lawsuits-related-to-trump-admin-actions&utm_medium=referral&utm_source=www.courtwatch.news) | D.R.I. | Government Action Blocked |
+| [2025-10-15](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-15) | [Housing Authority of the County of San Diego v. Turner (N.D. Cal.) 4:25-cv-](https://www.courtlistener.com/docket/71661089/housing-authority-of-the-city-and-county-of-san-francisco-v-turner/) | N.D. Cal. | Government Action Temporarily Blocked; Appeal Pending |
+| [2025-10-01](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-10.md#d-2025-10-01) | [Democracy Forward Foundation v. U.S. Office Of Personnel Management (D.D.C.](https://www.courtlistener.com/docket/71512166/democracy-forward-foundation-v-us-office-of-personnel-management/) | D.D.C. | Decision Pending |
+| [2025-09-11](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-11) | [National Alliance to End Homelessness v. Turner (D.R.I.)1:25-cv-00447](https://www.courtlistener.com/docket/71316650/national-alliance-to-end-homelessness-v-turner/) | D.R.I. | Government Action Blocked |
+| [2025-07-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-21) | [Rhode Island Coalition Against Domestic Violence v. Kennedy (D.R.I.)1:25-cv](https://www.courtlistener.com/docket/70865884/rhode-island-coalition-against-domestic-violence-v-kennedy-jr/) | D.R.I. | Case Closed in Favor of Plaintiff(s) |
+| [2025-07-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-07.md#d-2025-07-21) | [State of New York v. U.S. Department of Justice (D.R.I.)1:25-cv-00345](https://www.courtlistener.com/docket/70869382/state-of-new-york-v-us-department-of-justice/) | D.R.I. | Government Action Blocked |
+| [2025-06-24](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-06.md#d-2025-06-24) | [National Fair Housing Alliance v. Department of Housing and Urban Developme](https://www.courtlistener.com/docket/70620442/national-fair-housing-alliance-v-department-of-housing-and-urban/) | D.D.C. | Decision Pending |
+| [2025-05-02](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-05.md#d-2025-05-02) | [King County v. Turner (W.D. Wash.)2:25-cv-00814](https://www.courtlistener.com/docket/70062174/king-county-v-turner/) | W.D. Wash. | Government Action Temporarily Blocked; Appellate Court Affirmed B |
+| [2025-04-21](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-04.md#d-2025-04-21) | [President and Fellows of Harvard College v. US Department of Health and Hum](https://www.courtlistener.com/docket/69921962/president-and-fellows-of-harvard-college-v-us-department-of-health-and/) | D. Mass. | Government Action Blocked; Appeal Pending |
+| [2025-03-13](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-03.md#d-2025-03-13) | [Massachusetts Fair Housing Center v. Department of Housing and Urban Develo](https://www.courtlistener.com/docket/69733424/massachusetts-fair-housing-center-v-department-of-housing-and-urban/) | D. Mass. | Case Closed in Favor of Plaintiff(s) |
+| [2025-02-07](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-02.md#d-2025-02-07) | [State of Washington et al. v. Donald J. Trump et al. (W.D. Wash.)2:25-cv-00](https://www.courtlistener.com/docket/69620657/state-of-washington-v-department-of-justice/) | W.D. Wash. | Government Action Temporarily Blocked; Appeal Pending |
 
 ---
 
 ## 7. Department-Specific Five-Tier Reversal Playbook
 
-| Reversal Tier | Action Count | Operational Mechanism |
+| Reversal Tier | Action Count | Linked Operational Blueprint |
 | :--- | :---: | :--- |
-| **Tier 1: Day-One Executive Orders** | 0 | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
-| **Tier 2: APA Notice-and-Comment Rulemaking** | 14 | Emergency Interim Final Rules and formal CFR re-codification |
-| **Tier 3: Judicial Confessions & Consent Decrees** | 24 | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
-| **Tier 4: Enforcement & Penalty Recoupment** | 1 | Re-opening quashed corporate investigations within statutes of limitations |
-| **Tier 5: Civil Service Reinstatement & Rebuild** | 0 | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
-
-Cross-References: [Day-One Omnibus Executive Orders](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | [Agency Rulemaking & Judicial Reversal Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) | [Master Cabinet & Leadership Index](../1.%20Preface%20End%20facism/keep%20track/cabniet.md)
+| [Tier 1 — Day-One Omnibus EOs](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) | **0** | Immediate presidential revocation of unlawful directives & restoration of statutory guidance |
+| [Tier 2 — APA Rulemaking Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook) | **14** | Emergency Interim Final Rules and formal CFR re-codification |
+| [Tier 3 — Judicial Confessions & Remands](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) | **24** | Solicitor General voluntary remands, appeal withdrawals, and binding consent decrees |
+| [Tier 4 — Penalty Recoupment Manual](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#1-executive-summary--legal-reversal-framework) | **1** | Re-opening quashed corporate investigations within statutes of limitations |
+| [Tier 5 — Civil Service Reinstatement](../1.%20Preface%20End%20facism/keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling) | **0** | Back Pay Act (5 U.S.C. § 5596) reinstatement and contract/grant restoration |
 
 ---
 
