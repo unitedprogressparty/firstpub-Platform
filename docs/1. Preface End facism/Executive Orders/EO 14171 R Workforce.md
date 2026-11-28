@@ -9,7 +9,7 @@ sidebar_label: "EO 14171"
 - **Implementing Department / Agency:** [DOGE, OPM & GSA](../../Agencies/DOGE_OPM_GSA.md)
 - **Policy Domain:** [Civil Service & Government Restructuring](../keep%20track/domain_dossiers/civil_service_government_restructuring.md) *(Platform Counterpart: [Executive Branch & Civil Service Reform](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md))*
 - **Responsible Officials:** [Donald Trump (President)](../../Departments/White_House_EOP.md); [Charles Ezell (Acting OPM Director)](../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../Departments/White_House_EOP.md)
-- **Official Text & Registry:** [Federal Register Entry]() · [Master EO List (`every eo.md`)](../keep%20track/every%20eo.md) · [Search EO 14171 in Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14171)
+- **Official Text & Registry:** [Federal Register Entry](https://www.federalregister.gov/presidential-documents/executive-orders) · [Master EO List (`every eo.md`)](../keep%20track/every%20eo.md) · [Search EO 14171 in Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14171)
 - **In-Depth Site Analyses of EO 14171:** [EO 6-16 Analysis](../keep%20track/eo%206-16.md) · [EO 17-26 Analysis](../keep%20track/eo%2017-26.md) · [Undo Authoritarian Policies Analysis](../5.%20Undo%20Fascist%20policies.md)
 
 ---

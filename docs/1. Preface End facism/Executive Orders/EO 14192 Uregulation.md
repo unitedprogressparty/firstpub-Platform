@@ -9,7 +9,7 @@ sidebar_label: "EO 14192"
 - **Implementing Department / Agency:** [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md)
 - **Policy Domain:** [Environment, Energy & Public Lands](../keep%20track/domain_dossiers/environment_energy_public_lands.md) *(Platform Counterpart: [Environmental Protection & Climate Mitigation](../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md))*
 - **Responsible Officials:** [Donald Trump (President)](../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../Departments/White_House_EOP.md)
-- **Official Text & Registry:** [Federal Register Entry]() · [Master EO List (`every eo.md`)](../keep%20track/every%20eo.md) · [Search EO 14192 in Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14192)
+- **Official Text & Registry:** [Federal Register Entry](https://www.federalregister.gov/presidential-documents/executive-orders) · [Master EO List (`every eo.md`)](../keep%20track/every%20eo.md) · [Search EO 14192 in Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14192)
 
 ---
 

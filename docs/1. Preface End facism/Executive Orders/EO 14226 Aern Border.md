@@ -9,7 +9,7 @@ sidebar_label: "EO 14226"
 - **Implementing Department / Agency:** [Executive Office of the President (White House & OMB)](../../Departments/White_House_EOP.md)
 - **Policy Domain:** [Immigration & Border Enforcement](../keep%20track/domain_dossiers/immigration_border_enforcement.md) *(Platform Counterpart: [Blue-State Bulwarks & Safe Haven Compacts](../3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md))*
 - **Responsible Officials:** [Donald Trump (President)](../../Departments/White_House_EOP.md)
-- **Official Text & Registry:** [Federal Register Entry](https://www.federalregister.gov/executive-orders/donald-trump/2025) · [Master EO List (`every eo.md`)](../keep%20track/every%20eo.md) · [Search EO 14226 in Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14226)
+- **Official Text & Registry:** [Federal Register Entry](https://www.federalregister.gov/presidential-documents/executive-orders) · [Master EO List (`every eo.md`)](../keep%20track/every%20eo.md) · [Search EO 14226 in Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14226)
 
 ---
 
