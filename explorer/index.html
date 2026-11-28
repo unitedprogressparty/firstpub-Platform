@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Accountability & Damage Explorer — United Progress Party</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .badge-sev-5 { background-color: #450a0a; color: #fca5a5; border: 1px solid #ef4444; }
+    .badge-sev-4 { background-color: #431407; color: #fdba74; border: 1px solid #f97316; }
+    .badge-sev-3 { background-color: #422006; color: #fde047; border: 1px solid #eab308; }
+    .badge-sev-2 { background-color: #1e293b; color: #cbd5e1; border: 1px solid #475569; }
+    .badge-sev-1 { background-color: #0f172a; color: #94a3b8; border: 1px solid #334155; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
+
+  <header class="border-b border-slate-800 bg-slate-950/90 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center space-x-3">
+        <div class="w-9 h-9 rounded-lg bg-blue-600/20 border border-blue-500/40 flex items-center justify-center text-blue-400">
+          <i class="fa-solid fa-database"></i>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold text-white tracking-tight flex items-center gap-2">
+            Administration Accountability & Reversal Explorer
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-medium" id="live-horizon">Nov 2024 – Present</span>
+          </h1>
+          <p class="text-xs text-slate-400">Organize & filter every source-attributed record by Department, Named Official, Topic, or Date</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <a href="../docs/Departments/" class="px-3 py-1.5 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          <i class="fa-solid fa-building-columns mr-1"></i> Departments
+        </a>
+        <a href="../" class="px-3 py-1.5 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-medium transition">
+          <i class="fa-solid fa-arrow-left mr-1"></i> Platform Docs
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="border-b border-slate-800 bg-slate-900/50 py-3">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-center">
+      <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
+        <div class="text-lg font-bold text-white" id="stat-events">...</div>
+        <div class="text-[10px] text-slate-400 uppercase tracking-wider">Canonical Events</div>
+      </div>
+      <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
+        <div class="text-lg font-bold text-emerald-400" id="stat-trackers">40 / 40</div>
+        <div class="text-[10px] text-slate-400 uppercase tracking-wider">Public Trackers</div>
+      </div>
+      <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
+        <div class="text-lg font-bold text-purple-400" id="stat-depts">...</div>
+        <div class="text-[10px] text-slate-400 uppercase tracking-wider">Depts & Agencies</div>
+      </div>
+      <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
+        <div class="text-lg font-bold text-amber-400" id="stat-lawsuits">...</div>
+        <div class="text-[10px] text-slate-400 uppercase tracking-wider">Court Dockets</div>
+      </div>
+      <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
+        <div class="text-lg font-bold text-red-400" id="stat-casualties">...</div>
+        <div class="text-[10px] text-slate-400 uppercase tracking-wider">Confirmed Deaths</div>
+      </div>
+      <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
+        <div class="text-lg font-bold text-blue-400" id="stat-penalties">$1.325B</div>
+        <div class="text-[10px] text-slate-400 uppercase tracking-wider">Dropped Penalties</div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="border-b border-slate-800 bg-slate-900/80">
+    <div class="max-w-7xl mx-auto px-4 flex space-x-1 overflow-x-auto text-xs sm:text-sm">
+      <button onclick="switchTab('events')" id="tab-btn-events" class="px-3.5 py-2.5 border-b-2 border-blue-500 text-blue-400 font-medium whitespace-nowrap">
+        <i class="fa-solid fa-list-check mr-1"></i> Master Events
+      </button>
+      <button onclick="switchTab('litigation')" id="tab-btn-litigation" class="px-3.5 py-2.5 border-b-2 border-transparent text-slate-400 hover:text-slate-200 font-medium whitespace-nowrap">
+        <i class="fa-solid fa-gavel text-amber-400 mr-1"></i> Court Dockets
+      </button>
+      <button onclick="switchTab('casualties')" id="tab-btn-casualties" class="px-3.5 py-2.5 border-b-2 border-transparent text-slate-400 hover:text-slate-200 font-medium whitespace-nowrap">
+        <i class="fa-solid fa-heart-crack text-red-400 mr-1"></i> Mortality & Casualties
+      </button>
+      <button onclick="switchTab('doge')" id="tab-btn-doge" class="px-3.5 py-2.5 border-b-2 border-transparent text-slate-400 hover:text-slate-200 font-medium whitespace-nowrap">
+        <i class="fa-solid fa-building-circle-xmark text-purple-400 mr-1"></i> DOGE & Corporate Drops
+      </button>
+      <button onclick="switchTab('trackers')" id="tab-btn-trackers" class="px-3.5 py-2.5 border-b-2 border-transparent text-slate-400 hover:text-slate-200 font-medium whitespace-nowrap">
+        <i class="fa-solid fa-satellite-dish text-emerald-400 mr-1"></i> 40 Source Trackers
+      </button>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto px-4 py-5 flex-1 w-full">
+    <div id="tab-events" class="space-y-4">
+      <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5">
+          <div class="lg:col-span-4 relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-500 text-xs"></i>
+            <input type="text" id="f-q" placeholder="Search keywords, sub-agencies, EOs, trackers..."
+                   class="w-full pl-8 pr-3 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100 focus:outline-none focus:border-blue-500">
+          </div>
+          <div class="lg:col-span-2">
+            <select id="f-dept" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
+              <option value="">All Departments</option>
+            </select>
+          </div>
+          <div class="lg:col-span-2">
+            <select id="f-official" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
+              <option value="">All Named Officials</option>
+            </select>
+          </div>
+          <div class="lg:col-span-2">
+            <select id="f-domain" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
+              <option value="">All 12 Policy Topics</option>
+            </select>
+          </div>
+          <div class="lg:col-span-2">
+            <input type="month" id="f-month" min="2024-11"
+                   class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-800 text-xs text-slate-400">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span>Reversal Tier:</span>
+            <button onclick="setTier(0)" data-tier="0" class="tier-btn px-2 py-0.5 rounded bg-blue-600 text-white font-medium">All</button>
+            <button onclick="setTier(1)" data-tier="1" class="tier-btn px-2 py-0.5 rounded bg-slate-950 border border-slate-700 text-slate-300">Tier 1: Day-1 EO</button>
+            <button onclick="setTier(2)" data-tier="2" class="tier-btn px-2 py-0.5 rounded bg-slate-950 border border-slate-700 text-slate-300">Tier 2: APA Rule</button>
+            <button onclick="setTier(3)" data-tier="3" class="tier-btn px-2 py-0.5 rounded bg-slate-950 border border-slate-700 text-slate-300">Tier 3: Court Consent</button>
+            <button onclick="setTier(4)" data-tier="4" class="tier-btn px-2 py-0.5 rounded bg-slate-950 border border-slate-700 text-slate-300">Tier 4: Penalty Recoup</button>
+            <button onclick="setTier(5)" data-tier="5" class="tier-btn px-2 py-0.5 rounded bg-slate-950 border border-slate-700 text-slate-300">Tier 5: Civil Rebuild</button>
+            <button onclick="resetFilters()" class="ml-2 text-blue-400 hover:underline">Reset</button>
+          </div>
+          <div id="result-count" class="font-mono text-slate-300">Loading catalog...</div>
+        </div>
+      </div>
+
+      <div id="events-list" class="space-y-2.5"></div>
+
+      <div class="flex justify-between items-center py-3 text-xs text-slate-400">
+        <button id="btn-prev" onclick="changePage(-1)" class="px-3 py-1.5 rounded bg-slate-900 border border-slate-700 hover:bg-slate-800 disabled:opacity-40">Previous 50</button>
+        <span id="page-label">Page 1</span>
+        <button id="btn-next" onclick="changePage(1)" class="px-3 py-1.5 rounded bg-slate-900 border border-slate-700 hover:bg-slate-800 disabled:opacity-40">Next 50</button>
+      </div>
+    </div>
+
+    <div id="tab-litigation" class="hidden space-y-3">
+      <input type="text" id="lit-q" placeholder="Filter lawsuits by case name, court, or status..." class="w-full max-w-md px-3 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-xs text-slate-100">
+      <div class="overflow-x-auto bg-slate-900 rounded-xl border border-slate-800">
+        <table class="w-full text-left text-xs text-slate-300">
+          <thead class="bg-slate-950 text-slate-400 border-b border-slate-800 uppercase">
+            <tr><th class="p-3">Filed</th><th class="p-3">Case Name</th><th class="p-3">Court</th><th class="p-3">Status</th></tr>
+          </thead>
+          <tbody id="lit-tbody" class="divide-y divide-slate-800"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-casualties" class="hidden space-y-3">
+      <div class="overflow-x-auto bg-slate-900 rounded-xl border border-slate-800">
+        <table class="w-full text-left text-xs text-slate-300">
+          <thead class="bg-slate-950 text-slate-400 border-b border-slate-800 uppercase">
+            <tr><th class="p-3">Date</th><th class="p-3">Category</th><th class="p-3">Location / Operation</th><th class="p-3">Confirmed Deaths</th><th class="p-3">Agency / Command</th></tr>
+          </thead>
+          <tbody id="cas-tbody" class="divide-y divide-slate-800"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-doge" class="hidden space-y-3">
+      <div class="overflow-x-auto bg-slate-900 rounded-xl border border-slate-800">
+        <table class="w-full text-left text-xs text-slate-300">
+          <thead class="bg-slate-950 text-slate-400 border-b border-slate-800 uppercase">
+            <tr><th class="p-3">Dept</th><th class="p-3">Sub-Agency</th><th class="p-3">Action Type</th><th class="p-3">Workers Cut</th><th class="p-3">Dollar / Penalty Impact</th></tr>
+          </thead>
+          <tbody id="doge-tbody" class="divide-y divide-slate-800"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-trackers" class="hidden space-y-3">
+      <div class="overflow-x-auto bg-slate-900 rounded-xl border border-slate-800">
+        <table class="w-full text-left text-xs text-slate-300">
+          <thead class="bg-slate-950 text-slate-400 border-b border-slate-800 uppercase">
+            <tr><th class="p-3">ID</th><th class="p-3">Tracker Name</th><th class="p-3">Category</th><th class="p-3">Status</th><th class="p-3">Ingested Records</th><th class="p-3">Source URL</th></tr>
+          </thead>
+          <tbody id="trk-tbody" class="divide-y divide-slate-800"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    let ALL_EVENTS = [];
+    let FILTERED = [];
+    let LIT_DATA = null, CAS_DATA = null, DOGE_DATA = null, TRK_DATA = null;
+    let page = 0;
+    const PAGE_SIZE = 50;
+    let activeTier = 0;
+    let exactDateFilter = '';
+
+    function esc(s) {
+      if (!s) return '';
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    async function init() {
+      const params = new URLSearchParams(window.location.search);
+      const [statsRes, catRes] = await Promise.all([fetch('./stats.json'), fetch('./catalog.json')]);
+      const stats = await statsRes.json();
+      ALL_EVENTS = await catRes.json();
+
+      document.getElementById('stat-events').innerText = stats.total_events.toLocaleString();
+      document.getElementById('stat-depts').innerText = Object.keys(stats.departments).length;
+      document.getElementById('stat-lawsuits').innerText = stats.total_lawsuits.toLocaleString();
+      document.getElementById('stat-casualties').innerText = stats.confirmed_deaths.toLocaleString();
+      document.getElementById('live-horizon').innerText = `Nov 5, 2024 – ${stats.max_date}`;
+
+      const deptSel = document.getElementById('f-dept');
+      Object.entries(stats.departments).forEach(([d, cnt]) => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.textContent = `${d} (${cnt.toLocaleString()})`;
+        deptSel.appendChild(opt);
+      });
+
+      const offSel = document.getElementById('f-official');
+      Object.entries(stats.officials).forEach(([o, cnt]) => {
+        const opt = document.createElement('option');
+        opt.value = o;
+        opt.textContent = `${o} (${cnt.toLocaleString()})`;
+        offSel.appendChild(opt);
+      });
+
+      const domSel = document.getElementById('f-domain');
+      Object.entries(stats.domains).forEach(([dom, cnt]) => {
+        const opt = document.createElement('option');
+        opt.value = dom;
+        opt.textContent = `${dom} (${cnt.toLocaleString()})`;
+        domSel.appendChild(opt);
+      });
+
+      if (params.get('dept')) deptSel.value = params.get('dept');
+      if (params.get('official')) offSel.value = params.get('official');
+      if (params.get('domain')) domSel.value = params.get('domain');
+      if (params.get('month')) document.getElementById('f-month').value = params.get('month');
+      if (params.get('q')) document.getElementById('f-q').value = params.get('q');
+      if (params.get('date')) {
+        exactDateFilter = params.get('date');
+        document.getElementById('f-q').value = exactDateFilter;
+      }
+
+      ['f-q', 'f-dept', 'f-official', 'f-domain', 'f-month'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          if (id === 'f-q') exactDateFilter = '';
+          page = 0;
+          applyFilters();
+        });
+      });
+
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const q = document.getElementById('f-q').value.trim().toLowerCase();
+      const dept = document.getElementById('f-dept').value;
+      const off = document.getElementById('f-official').value;
+      const dom = document.getElementById('f-domain').value;
+      const month = document.getElementById('f-month').value;
+
+      FILTERED = ALL_EVENTS.filter(e => {
+        if (dept && e.dept !== dept) return false;
+        if (dom && e.dom !== dom) return false;
+        if (month && (!e.dt || !e.dt.startsWith(month))) return false;
+        if (off && (!e.actors || !e.actors.includes(off))) return false;
+        if (activeTier > 0 && !e['r' + activeTier]) return false;
+        if (exactDateFilter && e.dt === exactDateFilter) return true;
+        if (q) {
+          const hay = `${e.dt} ${e.t} ${e.dept} ${e.unit} ${e.actors} ${e.dom} ${e.src} ${e.sum}`.toLowerCase();
+          const terms = q.split(/\s+/);
+          for (const term of terms) {
+            if (!hay.includes(term)) return false;
+          }
+        }
+        return true;
+      });
+
+      renderEvents();
+    }
+
+    function renderEvents() {
+      const start = page * PAGE_SIZE;
+      const slice = FILTERED.slice(start, start + PAGE_SIZE);
+      document.getElementById('result-count').innerText = `${FILTERED.length.toLocaleString()} matching events`;
+      document.getElementById('page-label').innerText = `Page ${page + 1} of ${Math.max(1, Math.ceil(FILTERED.length / PAGE_SIZE))}`;
+      document.getElementById('btn-prev').disabled = page === 0;
+      document.getElementById('btn-next').disabled = start + PAGE_SIZE >= FILTERED.length;
+
+      const list = document.getElementById('events-list');
+      if (!slice.length) {
+        list.innerHTML = `<div class="p-8 text-center text-slate-400 bg-slate-900 rounded-xl border border-slate-800">No events match current filters.</div>`;
+        return;
+      }
+
+      list.innerHTML = slice.map(e => {
+        const rev = e.r1 || e.r2 || e.r3 || e.r4 || e.r5 || '';
+        return `
+          <div class="bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-xl p-3.5 space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-1.5 text-[11px]">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="font-mono px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-300">${esc(e.dt)}</span>
+                <span class="px-2 py-0.5 rounded bg-purple-950/70 border border-purple-800/70 text-purple-300 font-semibold">${esc(e.dept)}</span>
+                <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-blue-300">${esc(e.unit)}</span>
+                <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-300">${esc(e.dom)}</span>
+                <span class="px-2 py-0.5 rounded badge-sev-${e.sev || 3}">Severity ${e.sev || 3}/5</span>
+              </div>
+              <span class="text-slate-400 font-mono">${e.sc} tracker(s): ${esc(e.src)}</span>
+            </div>
+            <h3 class="text-sm font-bold text-white">${esc(e.t)}</h3>
+            ${e.actors ? `<div class="text-[11px] text-amber-300/90"><i class="fa-solid fa-user-tie mr-1"></i>${esc(e.actors)}</div>` : ''}
+            ${e.sum ? `<p class="text-xs text-slate-300 leading-relaxed">${esc(e.sum)}</p>` : ''}
+            ${e.cas ? `<div class="text-xs px-2 py-1 rounded bg-red-950/50 border border-red-700/50 text-red-300 font-medium">${esc(e.cas)}</div>` : ''}
+            ${rev ? `<div class="text-[11px] text-emerald-300/90 pt-1 border-t border-slate-800/80"><i class="fa-solid fa-rotate-left mr-1"></i><strong>Reversal:</strong> ${esc(rev)}</div>` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function setTier(t) {
+      activeTier = t;
+      page = 0;
+      document.querySelectorAll('.tier-btn').forEach(b => {
+        const bt = parseInt(b.getAttribute('data-tier'));
+        b.className = bt === t
+          ? 'tier-btn px-2 py-0.5 rounded bg-blue-600 text-white font-medium'
+          : 'tier-btn px-2 py-0.5 rounded bg-slate-950 border border-slate-700 text-slate-300';
+      });
+      applyFilters();
+    }
+
+    function resetFilters() {
+      document.getElementById('f-q').value = '';
+      document.getElementById('f-dept').value = '';
+      document.getElementById('f-official').value = '';
+      document.getElementById('f-domain').value = '';
+      document.getElementById('f-month').value = '';
+      exactDateFilter = '';
+      setTier(0);
+    }
+
+    function changePage(delta) {
+      page = Math.max(0, page + delta);
+      renderEvents();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    async function switchTab(tab) {
+      ['events', 'litigation', 'casualties', 'doge', 'trackers'].forEach(t => {
+        document.getElementById('tab-' + t).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById('tab-btn-' + t);
+        btn.className = t === tab
+          ? 'px-3.5 py-2.5 border-b-2 border-blue-500 text-blue-400 font-medium whitespace-nowrap'
+          : 'px-3.5 py-2.5 border-b-2 border-transparent text-slate-400 hover:text-slate-200 font-medium whitespace-nowrap';
+      });
+
+      if (tab === 'litigation' && !LIT_DATA) {
+        LIT_DATA = await (await fetch('./litigation.json')).json();
+        const renderLit = (q='') => {
+          const ql = q.toLowerCase();
+          const rows = LIT_DATA.filter(d => !ql || `${d.case_name} ${d.court_name} ${d.current_status}`.toLowerCase().includes(ql)).slice(0, 300);
+          document.getElementById('lit-tbody').innerHTML = rows.map(d => `
+            <tr><td class="p-3 font-mono whitespace-nowrap">${esc(d.date_filed || '')}</td><td class="p-3 font-semibold text-amber-300">${esc(d.case_name)}</td><td class="p-3">${esc(d.court_name)}</td><td class="p-3">${esc(d.current_status)}</td></tr>
+          `).join('');
+        };
+        document.getElementById('lit-q').addEventListener('input', e => renderLit(e.target.value));
+        renderLit();
+      }
+      if (tab === 'casualties' && !CAS_DATA) {
+        CAS_DATA = await (await fetch('./casualties.json')).json();
+        document.getElementById('cas-tbody').innerHTML = CAS_DATA.map(c => `
+          <tr><td class="p-3 font-mono whitespace-nowrap">${esc(c.incident_date)}</td><td class="p-3 text-red-300 font-semibold">${esc(c.toll_category)}</td><td class="p-3">${esc(c.facility_or_operation_name || c.country)}</td><td class="p-3 font-bold text-red-400">${c.confirmed_deaths}</td><td class="p-3">${esc(c.perpetrator_agency_or_command || '')}</td></tr>
+        `).join('');
+      }
+      if (tab === 'doge' && !DOGE_DATA) {
+        DOGE_DATA = await (await fetch('./doge.json')).json();
+        document.getElementById('doge-tbody').innerHTML = DOGE_DATA.slice(0, 300).map(a => `
+          <tr><td class="p-3 font-bold text-purple-300">${esc(a.department_code)}</td><td class="p-3">${esc(a.sub_agency_or_division || '')}</td><td class="p-3">${esc(a.action_type)}</td><td class="p-3 font-mono text-rose-400">${a.workers_terminated_or_bought_out ? a.workers_terminated_or_bought_out.toLocaleString() : '—'}</td><td class="p-3 font-mono text-emerald-400">${a.dollar_amount_affected ? '$' + a.dollar_amount_affected.toLocaleString() : '—'}</td></tr>
+        `).join('');
+      }
+      if (tab === 'trackers' && !TRK_DATA) {
+        TRK_DATA = await (await fetch('./trackers.json')).json();
+        document.getElementById('trk-tbody').innerHTML = TRK_DATA.map(t => `
+          <tr><td class="p-3 font-mono font-bold">${esc(t.tracker_id)}</td><td class="p-3 font-semibold text-white">${esc(t.name)}</td><td class="p-3 text-blue-300">${esc(t.category)}</td><td class="p-3 font-mono">${esc(t.scrape_status)}</td><td class="p-3 font-mono font-bold">${(t.total_records_fetched || 0).toLocaleString()}</td><td class="p-3"><a href="${esc(t.base_url)}" target="_blank" class="text-blue-400 hover:underline truncate block max-w-xs">${esc(t.base_url)}</a></td></tr>
+        `).join('');
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
