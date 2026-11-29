@@ -2,6 +2,11 @@
 title: "      Protecting and Expanding Voting Rights"
 ---
 
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**Department of Justice (DOJ)**](../../Departments/DOJ.md) (*Civil Rights Division & Election Assistance Commission*) · **Partners:** [U.S. Congress (House & Senate)](../../Branches/Congress_Legislative_Mandate.md)  
+> **Execution Mechanism:** Democracy Restoration Act (Post-Release Voting Rights) & Minimum Polling-Place Standards · [Full Platform Implementation Matrix](../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 ## Ensuring Every Voice is Heard: A Foundation for Democracy
 
 The right to vote is the cornerstone of American democracy, yet it is under sustained attack across the country. Efforts to suppress votes, particularly targeting communities of color, young people, low-income individuals, and citizens with disabilities, undermine the fundamental principle of equal representation and threaten the legitimacy of our elections. Gerrymandering further distorts representation, allowing politicians to choose their voters rather than the other way around.

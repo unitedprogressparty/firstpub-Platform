@@ -1,6 +1,12 @@
 ﻿---
 title: 'Federal Budget'
 ---
+
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**Executive Office of the President (White House, OMB, OSTP, NSC)**](./Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) · **Partners:** [Treasury / IRS](./Departments/Treasury.md) · [Defense (DoD & Army Corps)](./Departments/DoD.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./Departments/HHS.md) · [Education (ED)](./Departments/ED.md) · [Veterans Affairs (VA)](./Departments/VA.md) · [U.S. Congress (House & Senate)](./Branches/Congress_Legislative_Mandate.md)  
+> **Execution Mechanism:** Annual President's Budget & Congressional Budget Resolution · [Full Platform Implementation Matrix](./Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 1. Total Federal Spending  
    1. Mandatory Spending  
       1. Social Security  

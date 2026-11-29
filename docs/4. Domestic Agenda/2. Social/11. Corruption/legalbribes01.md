@@ -1,6 +1,12 @@
 ﻿---
 title: 'Legalbribes01'
 ---
+
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**Labor Boards, Social Security, FEC, Science & Space Agencies**](../../../Agencies/Independent_Commissions_and_IC.md) (*Federal Election Commission (FEC) & Office of Government Ethics (OGE)*) · **Partners:** [OPM / GSA / OGE](../../../Agencies/DOGE_OPM_GSA.md) · [DOJ (Civil Rights, BOP, DEA, ATF)](../../../Departments/DOJ.md) · [U.S. Congress (House & Senate)](../../../Branches/Congress_Legislative_Mandate.md)  
+> **Execution Mechanism:** Zero-Tolerance Official Gift/Travel Ban, Real-Time Lobbyist Disclosure & Super-PAC Abolition · [Full Platform Implementation Matrix](../../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 **Title: An Analysis of â€˜Legal Bribesâ€™ and Loopholes in the Political Arena**
 
 **I. Introduction**  

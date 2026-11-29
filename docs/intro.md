@@ -14,5 +14,7 @@ Start with the pages already written:
 - [Big Changes](/docs/Big%20Changes)
 - [Vision](/docs/Foreign%20Policy/Philosophy,%20Vision)
 - [How to win](/docs/Preface%20End%20facism/Priority%20is%20to%20win%20back%20congress/How%20to%20win)
+- [Departments & Agency Mandates](/docs/Departments)
+- [Master Platform Implementation Matrix](/docs/Branches)
 
 The public front door is [unitedprogressparty.com](https://unitedprogressparty.com/). This outline sits behind that door.

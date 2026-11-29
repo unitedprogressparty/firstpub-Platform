@@ -3,6 +3,11 @@ title: 'Index'
 ---
 # **Central Asia: Strategic U.S. Foreign Policy Analysis**
 
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of South and Central Asian Affairs (SCA)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
+> **Regional Coordination:** 10. Central Asia · [Full Platform Implementation Matrix](../../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 ---
 
 ### **Preface**

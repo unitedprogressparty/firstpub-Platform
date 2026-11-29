@@ -1,5 +1,10 @@
 # A Progressive Political Policy Platform to Combat Gender-Based Violence and Abuse in the United States (2025)
 
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**Office of Justice Programs (OJP, BJA, NIJ, OVW)**](../../../../Agencies/11.%20Office%20of%20Justice%20Programs%20%28OJP%29.md) (*Office on Violence Against Women (OVW) & CDC Injury Prevention*) · **Partners:** [DOJ (Civil Rights, BOP, DEA, ATF)](../../../../Departments/DOJ.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../../../../Departments/HHS.md) · [Education (ED)](../../../../Departments/ED.md)  
+> **Execution Mechanism:** Interagency GBV Prevention Grants, Title IX Protections & Culturally Specific Services · [Full Platform Implementation Matrix](../../../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 ## Introduction
 
 Gender-based violence (GBV) and abuse remain pervasive and deeply entrenched issues in the United States, affecting millions of individuals across all demographics, with disproportionate impacts on women, girls, LGBTQ+ individuals, and marginalized communities. While significant legislative and policy advances have been made over the past decades, recent federal and state-level developments, as well as executive actions, have threatened to undermine hard-won protections and progress. As a left-leaning political party committed to equality, justice, and dignity for all, we present a comprehensive, evidence-based policy platform to eradicate gender-based violence and abuse. This platform is rooted in global best practices, robust research, and a resolute commitment to human rights and intersectional equity.

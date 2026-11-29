@@ -1,6 +1,12 @@
 ﻿---
 title: 'Combined Vision Revison'
 ---
+
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**Executive Office of the President (White House, OMB, OSTP, NSC)**](../Departments/White_House_EOP.md) (*Domestic Policy Council & OMB*) · **Partners:** [Treasury / IRS](../Departments/Treasury.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../Departments/HHS.md) · [Education (ED)](../Departments/ED.md) · [DOE (Nuclear, Grid, NNSA)](../Departments/DOE.md)  
+> **Execution Mechanism:** Cross-Cabinet Domestic Implementation Charter · [Full Platform Implementation Matrix](../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 **1. Economic Prosperity**
 
 **Enhanced Financial Security**

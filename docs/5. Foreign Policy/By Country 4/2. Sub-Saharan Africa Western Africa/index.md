@@ -3,6 +3,11 @@ title: 'Index'
 ---
 # **Sub-Saharan Africa: Western Africa - Strategic U.S. Foreign Policy Analysis**
 
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of African Affairs (AF)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
+> **Regional Coordination:** 2. Sub-Saharan Africa Western Africa · [Full Platform Implementation Matrix](../../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 ---
 
 ### **Preface**

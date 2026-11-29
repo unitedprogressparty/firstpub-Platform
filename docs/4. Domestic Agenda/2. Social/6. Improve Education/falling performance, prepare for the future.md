@@ -4,6 +4,11 @@ title: "falling performance, prepare for the future"
 
 # Addressing Falling Performance and Preparing for the Future
 
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**Department of Education (ED)**](../../../Departments/ED.md) (*Institute of Education Sciences (IES) & OESE*) · **Partners:** [NLRB / SSA / FEC / NASA / NSF / EEOC](../../../Agencies/Independent_Commissions_and_IC.md) · [DOL (OSHA, WHD, ETA)](../../../Departments/DOL.md)  
+> **Execution Mechanism:** Evidence-Based Literacy/Math Tutoring Surge, Civics/Media/AI Fluency & Teacher Pay · [Full Platform Implementation Matrix](../../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 ## Philosophy and Vision
 We believe that a high-quality education system is the foundation of individual opportunity, economic competitiveness, and a thriving democracy. Recent trends indicating falling student performance are a serious concern that must be addressed urgently. Our vision is to transform our education system to not only reverse declining outcomes but also equip every student with the knowledge, skills, and critical thinking abilities necessary to navigate the complexities of the 21st century, adapt to a changing job market, and become engaged, informed citizens.
 

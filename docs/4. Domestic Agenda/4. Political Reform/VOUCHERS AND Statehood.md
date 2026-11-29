@@ -1,6 +1,12 @@
 ﻿---
 title: 'Vouchers And Statehood'
 ---
+
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**U.S. Congress — Legislative & Structural Reform Mandate**](../../Branches/Congress_Legislative_Mandate.md) (*Joint Congressional Territorial Admission Task Force & DOI Office of Insular Affairs*) · **Partners:** [Interior (BLM, BIA, USFWS, NPS)](../../Departments/DOI.md) · [Treasury / IRS](../../Departments/Treasury.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../../Departments/HHS.md)  
+> **Execution Mechanism:** Equal SSI/Medicaid/SNAP Parity & Statehood Transition Act · [Full Platform Implementation Matrix](../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 ## title: \" 1. Statehood\"
 
 **The Dual Imperative: Benefits of Statehood for U.S. Territories\

@@ -4,6 +4,11 @@ title: "         supergrid"
 
 # Supergrid
 
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**Department of Energy (DOE)**](../../../Departments/DOE.md) (*Grid Deployment Office (GDO) & Federal Energy Regulatory Commission (FERC)*) · **Partners:** [Interior (BLM, BIA, USFWS, NPS)](../../../Departments/DOI.md) · [Transportation (DOT)](../../../Departments/DOT.md) · [National Labs / NCAR / CPB](../../../Agencies/8.%20Federally%20Funded%20Research%20and%20Development%20Centers%20%28FFRDCs%29.md)  
+> **Execution Mechanism:** FERC Interregional Transmission Siting Authority & Direct Federal Grid Financing · [Full Platform Implementation Matrix](../../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 ## Philosophy and Vision
 We believe that a modern, resilient, and interconnected national energy grid is fundamental to powering our future economy, integrating renewable energy sources, and ensuring energy security. A "supergrid" utilizing advanced transmission technologies, including underground cables where appropriate, can efficiently transport clean energy from where it is generated to where it is needed, reducing reliance on fossil fuels and enhancing grid stability. Our vision is to build a 21st-century energy infrastructure that supports a clean energy transition, creates high-paying jobs, and provides reliable, affordable electricity to all Americans.
 

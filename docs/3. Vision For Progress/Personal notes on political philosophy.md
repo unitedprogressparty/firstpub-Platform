@@ -5,6 +5,11 @@ sidebar_label: "Personal Philosophical Notes"
 
 # Personal Notes on Political Philosophy
 
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agency / Branch:** [**Executive Office of the President (White House, OMB, OSTP, NSC)**](../Departments/White_House_EOP.md) (*OIRA & Office of Science and Technology Policy (OSTP)*) · **Partners:** [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) · [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md)  
+> **Execution Mechanism:** OIRA Regulatory Restraint Standard & Cognitive Liberty Directive · [Full Platform Implementation Matrix](../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 These notes outline foundational personal models and philosophical concepts regarding systemic limits, problem solving, cognition, and the nature of regulation.
 
 ---

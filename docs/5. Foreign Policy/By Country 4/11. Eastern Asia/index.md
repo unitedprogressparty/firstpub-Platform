@@ -1,6 +1,12 @@
 ﻿---
 title: 'Index'
 ---
+
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of East Asian and Pacific Affairs (EAP)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
+> **Regional Coordination:** 11. Eastern Asia · [Full Platform Implementation Matrix](../../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 **Eastern Asia: Strategic U.S. Foreign Policy Analysis**
 
 ---

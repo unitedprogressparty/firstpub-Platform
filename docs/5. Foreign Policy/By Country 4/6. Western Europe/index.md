@@ -1,6 +1,12 @@
 ﻿---
 title: 'Index'
 ---
+
+<!-- IMPLEMENTATION_BANNER_START -->
+> **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of European and Eurasian Affairs (EUR)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
+> **Regional Coordination:** 6. Western Europe · [Full Platform Implementation Matrix](../../../Branches/index.md)
+<!-- IMPLEMENTATION_BANNER_END -->
+
 **Western Europe: Strategic U.S. Foreign Policy Analysis**
 
 ---
