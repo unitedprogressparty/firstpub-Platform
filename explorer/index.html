@@ -276,7 +276,7 @@
         if (activeTier > 0 && !e['r' + activeTier]) return false;
         if (exactDateFilter && e.dt === exactDateFilter) return true;
         if (q) {
-          const hay = `${e.dt} ${e.t} ${e.dept} ${e.unit} ${e.actors} ${e.dom} ${e.src} ${e.sum}`.toLowerCase();
+          const hay = `${e.dt} ${e.eo || ''} ${e.t} ${e.dept} ${e.unit} ${e.actors} ${e.dom} ${e.src} ${e.sum}`.toLowerCase();
           const terms = q.split(/\s+/);
           for (const term of terms) {
             if (!hay.includes(term)) return false;
@@ -304,6 +304,15 @@
 
       list.innerHTML = slice.map(e => {
         const rev = e.r1 || e.r2 || e.r3 || e.r4 || e.r5 || '';
+        let eoBadge = '';
+        if (e.eo) {
+          const m = String(e.eo).match(/(14\d{3})/);
+          if (m) {
+            const n = parseInt(m[1], 10);
+            const sub = n < 14200 ? '14147-14199' : `${Math.floor(n/50)*50}-${Math.floor(n/50)*50+49}`;
+            eoBadge = `<a href="../docs/Preface%20End%20facism/Executive%20Orders/${sub}/EO-${n}" class="px-2 py-0.5 rounded bg-indigo-950/80 border border-indigo-700 text-indigo-300 font-semibold hover:bg-indigo-900 transition">${esc(e.eo)} Dossier</a>`;
+          }
+        }
         return `
           <div class="bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-xl p-3.5 space-y-1.5">
             <div class="flex flex-wrap items-center justify-between gap-1.5 text-[11px]">
@@ -312,6 +321,7 @@
                 <span class="px-2 py-0.5 rounded bg-purple-950/70 border border-purple-800/70 text-purple-300 font-semibold">${esc(e.dept)}</span>
                 <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-blue-300">${esc(e.unit)}</span>
                 <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-300">${esc(e.dom)}</span>
+                ${eoBadge}
                 <span class="px-2 py-0.5 rounded badge-sev-${e.sev || 3}">Severity ${e.sev || 3}/5</span>
               </div>
               <span class="text-slate-400 font-mono">${e.sc} tracker(s): ${esc(e.src)}</span>
