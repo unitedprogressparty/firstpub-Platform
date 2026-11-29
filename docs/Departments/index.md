@@ -4,7 +4,7 @@ title: "Executive Departments & Cabinet Accountability"
 
 # Executive Departments & Cabinet Accountability Catalog
 
-Every documented post-November 5, 2024 action (**8,414 canonical events** across [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)) is cross-referenced across [Executive Departments](./index.md), [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md), [13 Policy Domain Dossiers](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md), [240 Executive Order Dossiers](../1.%20Preface%20End%20facism/keep%20track/every%20eo.md), [Day-by-Day Chronological Logs](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md), and the [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/).
+Every documented post-November 5, 2024 action (**8,414 canonical events** across [40 public trackers](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)) is cross-referenced across [Executive Departments](./index.md), [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md), [13 Policy Domain Dossiers](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md), [293 Executive Order Dossiers](../1.%20Preface%20End%20facism/Executive%20Orders/index.md), [Day-by-Day Chronological Logs](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md), and the [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/).
 
 | Department Dossier | Primary Leadership | Documented Events | DOGE Cuts | Lawsuits | Live Explorer |
 | :--- | :--- | :---: | :---: | :---: | :--- |

@@ -45,20 +45,20 @@ title: "Policy Domain Dossier: Environment, Energy & Public Lands"
 - **Summary:** White House - [President Trump](../../../Departments/White_House_EOP.md) issued an Executive Order to rescind a number of Biden-era Executive Orders, including those to address climate change and environmental justice.
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo Trump Administration Rescinds Batch of Biden-Era Executive Orders: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
-### [[2025-02-03]](../chronological_timeline/2025-02.md#d-2025-02-03) [Climate Deregulation: DOI Issues Secretarial Order on Trump's Declared National Energy Emergency](https://climate.law.columbia.edu/content/doi-issues-secretarial-order-trumps-declared-national-energy-emergency)
-- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Interior Main*) | **Severity:** 4/5
-- **Executive Order Dossiers:** [EO 14156 Dossier](../../Executive%20Orders/EO%2014156%20D%20Emergency.md)
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Doug Burgum (Interior Secretary)](../../../Departments/DOI.md)
-- **Attributed Sources (10):** [Center for Progressive Reform Executive Action Tracker](https://climate.law.columbia.edu/content/doi-issues-secretarial-order-trumps-declared-national-energy-emergency), [Democracy Forward Case Dockets](https://democracyforward.org), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
-- **Summary:** DOI - The Secretary of the Interior issued a Secretarial Order to implement [Executive Order 14156](../../Executive%20Orders/EO%2014156%20D%20Emergency.md) (Declaring a National Energy Emergency).
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo DOI Issues Secretarial Order on Trump's Declared National Energy Emergency: Incoming Secretary of DOI issues immediate administrative rescission of the guidance or secretarial order.
-
 ### [[2025-05-23]](../chronological_timeline/2025-05.md#d-2025-05-23) [Climate Deregulation: President Trump Directs Agencies to Expand Nuclear Reactor Technologies for Military and National Security](https://climate.law.columbia.edu/content/president-trump-directs-agencies-expand-nuclear-reactor-technologies-military-and-national)
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Council on Environmental Quality (CEQ)*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (9):** [Democracy Forward Case Dockets](https://climate.law.columbia.edu/content/president-trump-directs-agencies-expand-nuclear-reactor-technologies-military-and-national), [Just Security Litigation Tracker](https://www.justsecurity.org), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** White House - [President Trump](../../../Departments/White_House_EOP.md) issued an executive order directing the Departments of Defense and Energy to advance the use of nuclear energy generation for military and national security purposes, and to rely on categorical NEPA exclusions when doing so.
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../../../Departments/White_House_EOP.md) Directs Agencies to Expand Nuclear Reactor Technologies for Military and National Security: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+
+### [[2025-02-03]](../chronological_timeline/2025-02.md#d-2025-02-03) [Climate Deregulation: DOI Issues Secretarial Order on Trump's Declared National Energy Emergency](https://climate.law.columbia.edu/content/doi-issues-secretarial-order-trumps-declared-national-energy-emergency)
+- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Interior Main*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 14156 Dossier & Deep-Dive](../../Executive%20Orders/14147-14199/EO-14156.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Doug Burgum (Interior Secretary)](../../../Departments/DOI.md)
+- **Attributed Sources (9):** [Center for Progressive Reform Executive Action Tracker](https://climate.law.columbia.edu/content/doi-issues-secretarial-order-trumps-declared-national-energy-emergency), [Democracy Forward Case Dockets](https://democracyforward.org), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
+- **Summary:** DOI - The Secretary of the Interior issued a Secretarial Order to implement [Executive Order 14156](../../Executive%20Orders/14147-14199/EO-14156.md) (Declaring a National Energy Emergency).
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo DOI Issues Secretarial Order on Trump's Declared National Energy Emergency: Incoming Secretary of DOI issues immediate administrative rescission of the guidance or secretarial order.
 
 ### [[2025-04-09]](../chronological_timeline/2025-04.md#d-2025-04-09) [Climate Deregulation: President Trump Seeks to "Sunset" All Existing Energy Regulations](https://climate.law.columbia.edu/content/president-trump-seeks-sunset-all-existing-energy-regulations)
 - **Responsible Department:** [Energy (DOE)](../../../Departments/DOE.md) (*DOE Main*) | **Severity:** 4/5
@@ -193,20 +193,19 @@ title: "Policy Domain Dossier: Environment, Energy & Public Lands"
 - **Summary:** [USDA](../../../Departments/USDA.md) - USDA announced plans to rescind the Roadless Rule, which prohibited road construction, reconstruction, and timber harvest on National Forest System lands.
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo [USDA](../../../Departments/USDA.md) to Rescind 2001 Roadless Rule on National Forest System Lands: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
 
-### [[2025-05-22]](../chronological_timeline/2025-05.md#d-2025-05-22) [Federal Challenge: Kāpa‘a, Conservation Council for Hawaii v. Trump (D. Haw.)1:25-cv-00209](https://www.courtlistener.com/docket/70341271/kapaa-conservation-council-for-hawaii-v-trump/)
-- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*National Park Service (NPS)*) | **Severity:** 4/5
-- **Executive Order Dossiers:** [EO 14148 Dossier](../../Executive%20Orders/EO%2014148%20Ind%20Actions.md)
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Doug Burgum (Interior Secretary)](../../../Departments/DOI.md)
-- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70341271/kapaa-conservation-council-for-hawaii-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
-- **Summary:** Litigation challenging 'Rescission of Previous Executive Orders and Actions, Including on Climate and Environment ([Executive Order 14148](../../Executive%20Orders/EO%2014148%20Ind%20Actions.md))' in D. Haw.. Status: Government Action Blocked.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Kāpa‘a, Conservation Council for Hawaii v. Trump (D. Haw.)1:25-cv-00209: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Rescission of Previous Executive Orders and Actions, Including on Climate and Environment ([Executive Order 14148](../../Executive%20Orders/EO%2014148%20Ind%20Actions.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
-
 ### [[2025-05-16]](../chronological_timeline/2025-05.md#d-2025-05-16) [Climate Deregulation: DOE Proposes Rescinding Rule on EPCA Reporting Requirements](https://climate.law.columbia.edu/content/doe-issues-final-rule-amending-procedures-importexport-natural-gas)
 - **Responsible Department:** [Energy (DOE)](../../../Departments/DOE.md) (*DOE Main*) | **Severity:** 4/5
 - **Named Leadership:** [Chris Wright (Energy Secretary)](../../../Departments/DOE.md)
 - **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/doe-issues-final-rule-amending-procedures-importexport-natural-gas)
 - **Summary:** DOE - DOE proposed to partially rescind its regulations on reporting requirements under the Energy Policy and Conservation Act.
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo DOE Proposes Rescinding Rule on EPCA Reporting Requirements: Initiate expedited notice-and-comment rulemaking at DOE under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+
+### [[2025-03-20]](../chronological_timeline/2025-03.md#d-2025-03-20) [Climate Deregulation: President Trump Orders Expansion of Domestic Mineral Production](https://climate.law.columbia.edu/content/president-trump-orders-expansion-domestic-mineral-production)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://climate.law.columbia.edu/content/president-trump-orders-expansion-domestic-mineral-production), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu)
+- **Summary:** White House - [President Trump](../../../Departments/White_House_EOP.md) issued an executive order to immediately expand domestic mineral production despite "overbearing Federal regulation."
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../../../Departments/White_House_EOP.md) Orders Expansion of Domestic Mineral Production: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
 
 ---
 

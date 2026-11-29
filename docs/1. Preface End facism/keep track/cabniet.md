@@ -8,7 +8,7 @@ sidebar_label: "Cabinet, Agencies & Officials"
 All **8,414 canonical events** documented since November 5, 2024 across [40 external trackers](./trump-tracking-resources.md) are cross-referenced inline across every axis of the platform:
 1. **By Department, Agency & Named Official:** [Executive Departments](../../Departments/index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 2. **By Policy Topic & Platform Counterpart:** [13 Policy Domain Dossiers](./domain_dossiers/immigration_border_enforcement.md) · [Domestic Policy Agenda](../../4.%20Domestic%20Agenda/index.md)
-3. **By Chronological Date & Presidential Directive:** [Day-by-Day Chronological Timeline](./chronological_timeline/index.md) · [All 240 Executive Order Dossiers](./every%20eo.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
+3. **By Chronological Date & Presidential Directive:** [Day-by-Day Chronological Timeline](./chronological_timeline/index.md) · [All 293 Executive Order Dossiers](../Executive%20Orders/index.md) · [Master EO Table (`every eo.md`)](./every%20eo.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
 4. **By Transition Reversal Mechanism:** [Day-One Omnibus Executive Orders](./transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](./transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---

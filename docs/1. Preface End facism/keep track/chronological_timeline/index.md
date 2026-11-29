@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Day-by-Day Chronological Accountability Timeline
 
-Every documented post-November 5, 2024 action (**8,414 canonical events** from [40 public trackers](../trump-tracking-resources.md)) organized chronologically by month and day, cross-linked inline with our [Department & Named Official Dossiers](../cabniet.md), [13 Policy Domain Dossiers](../domain_dossiers/immigration_border_enforcement.md), and [240 Executive Order Dossiers](../../Executive%20Orders/EO%2014148%20Ind%20Actions.md).
+Every documented post-November 5, 2024 action (**8,414 canonical events** from [40 public trackers](../trump-tracking-resources.md)) organized chronologically by month and day, cross-linked inline with our [Department & Named Official Dossiers](../cabniet.md), [13 Policy Domain Dossiers](../domain_dossiers/immigration_border_enforcement.md), and [293 Executive Order Dossiers](../../Executive%20Orders/index.md).
 
 > **Search Live in Browser:** Filter all 8,414 events by keyword, date, department, named official, policy domain, or reversal tier in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/).
 
