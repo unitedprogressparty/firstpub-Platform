@@ -26,9 +26,9 @@
         <div>
           <h1 class="text-base sm:text-lg font-bold text-white tracking-tight flex items-center gap-2">
             Administration Accountability & Reversal Explorer
-            <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-medium" id="live-horizon">Nov 2024 – Present</span>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-medium" id="live-horizon">2016–2021 & 2024–Present</span>
           </h1>
-          <p class="text-xs text-slate-400">Organize & filter every source-attributed record by Department, Named Official, Topic, or Date</p>
+          <p class="text-xs text-slate-400">Organize & filter every First-Term (2016–2021) and Second-Term (2024–Present) record by Department, Official, Topic, or Date</p>
         </div>
       </div>
       <div class="flex items-center gap-2 text-xs">
@@ -65,8 +65,8 @@
         <div class="text-[10px] text-slate-400 uppercase tracking-wider">Confirmed Deaths</div>
       </div>
       <div class="p-2 rounded-lg bg-slate-900 border border-slate-800">
-        <div class="text-lg font-bold text-blue-400" id="stat-penalties">$1.325B</div>
-        <div class="text-[10px] text-slate-400 uppercase tracking-wider">Dropped Penalties</div>
+        <div class="text-lg font-bold text-blue-400" id="stat-penalties">$18.51B</div>
+        <div class="text-[10px] text-slate-400 uppercase tracking-wider">Penalties & Diversions</div>
       </div>
     </div>
   </section>
@@ -95,10 +95,17 @@
     <div id="tab-events" class="space-y-4">
       <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 space-y-3">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5">
-          <div class="lg:col-span-4 relative">
+          <div class="lg:col-span-3 relative">
             <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-500 text-xs"></i>
             <input type="text" id="f-q" placeholder="Search keywords, sub-agencies, EOs, trackers..."
                    class="w-full pl-8 pr-3 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100 focus:outline-none focus:border-blue-500">
+          </div>
+          <div class="lg:col-span-2">
+            <select id="f-term" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
+              <option value="">Both Terms (2016–2026)</option>
+              <option value="2">Term 2 (2024–Present)</option>
+              <option value="1">Term 1 (2016–2021)</option>
+            </select>
           </div>
           <div class="lg:col-span-2">
             <select id="f-dept" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
@@ -112,12 +119,12 @@
           </div>
           <div class="lg:col-span-2">
             <select id="f-domain" class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
-              <option value="">All 12 Policy Topics</option>
+              <option value="">All Policy Topics</option>
             </select>
           </div>
-          <div class="lg:col-span-2">
-            <input type="month" id="f-month" min="2024-11"
-                   class="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
+          <div class="lg:col-span-1">
+            <input type="month" id="f-month" min="2016-11"
+                   class="w-full px-2 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-slate-100">
           </div>
         </div>
         <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-800 text-xs text-slate-400">
@@ -214,7 +221,10 @@
       document.getElementById('stat-depts').innerText = Object.keys(stats.departments).length;
       document.getElementById('stat-lawsuits').innerText = stats.total_lawsuits.toLocaleString();
       document.getElementById('stat-casualties').innerText = stats.confirmed_deaths.toLocaleString();
-      document.getElementById('live-horizon').innerText = `Nov 5, 2024 – ${stats.max_date}`;
+      if (stats.total_dollars_affected) {
+        document.getElementById('stat-penalties').innerText = '$' + (stats.total_dollars_affected / 1e9).toFixed(2) + 'B';
+      }
+      document.getElementById('live-horizon').innerText = `2016–2021 & 2024–${stats.max_date}`;
 
       const deptSel = document.getElementById('f-dept');
       Object.entries(stats.departments).forEach(([d, cnt]) => {
@@ -240,6 +250,7 @@
         domSel.appendChild(opt);
       });
 
+      if (params.get('term')) document.getElementById('f-term').value = params.get('term');
       if (params.get('dept')) deptSel.value = params.get('dept');
       if (params.get('official')) offSel.value = params.get('official');
       if (params.get('domain')) domSel.value = params.get('domain');
@@ -250,7 +261,7 @@
         document.getElementById('f-q').value = exactDateFilter;
       }
 
-      ['f-q', 'f-dept', 'f-official', 'f-domain', 'f-month'].forEach(id => {
+      ['f-q', 'f-term', 'f-dept', 'f-official', 'f-domain', 'f-month'].forEach(id => {
         document.getElementById(id).addEventListener('input', () => {
           if (id === 'f-q') exactDateFilter = '';
           page = 0;
@@ -263,12 +274,15 @@
 
     function applyFilters() {
       const q = document.getElementById('f-q').value.trim().toLowerCase();
+      const term = document.getElementById('f-term').value;
       const dept = document.getElementById('f-dept').value;
       const off = document.getElementById('f-official').value;
       const dom = document.getElementById('f-domain').value;
       const month = document.getElementById('f-month').value;
 
       FILTERED = ALL_EVENTS.filter(e => {
+        if (term === '1' && e.dt > '2021-01-20') return false;
+        if (term === '2' && e.dt < '2024-11-05') return false;
         if (dept && e.dept !== dept) return false;
         if (dom && e.dom !== dom) return false;
         if (month && (!e.dt || !e.dt.startsWith(month))) return false;
@@ -304,12 +318,18 @@
 
       list.innerHTML = slice.map(e => {
         const rev = e.r1 || e.r2 || e.r3 || e.r4 || e.r5 || '';
+        const termTag = (e.dt && e.dt <= '2021-01-20') ? 'Term 1' : 'Term 2';
         let eoBadge = '';
         if (e.eo) {
-          const m = String(e.eo).match(/(14\d{3})/);
+          const m = String(e.eo).match(/(1[34]\d{3})/);
           if (m) {
             const n = parseInt(m[1], 10);
-            const sub = n < 14200 ? '14147-14199' : `${Math.floor(n/50)*50}-${Math.floor(n/50)*50+49}`;
+            let sub = '';
+            if (n <= 13799) sub = '13765-13799';
+            else if (n <= 13949) sub = `${Math.floor(n/50)*50}-${Math.floor(n/50)*50+49}`;
+            else if (n <= 13984) sub = '13950-13984';
+            else if (n < 14200) sub = '14147-14199';
+            else sub = `${Math.floor(n/50)*50}-${Math.floor(n/50)*50+49}`;
             eoBadge = `<a href="../docs/Preface%20End%20facism/Executive%20Orders/${sub}/EO-${n}" class="px-2 py-0.5 rounded bg-indigo-950/80 border border-indigo-700 text-indigo-300 font-semibold hover:bg-indigo-900 transition">${esc(e.eo)} Dossier</a>`;
           }
         }
@@ -318,6 +338,7 @@
             <div class="flex flex-wrap items-center justify-between gap-1.5 text-[11px]">
               <div class="flex flex-wrap items-center gap-1.5">
                 <span class="font-mono px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-300">${esc(e.dt)}</span>
+                <span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 font-medium">${termTag}</span>
                 <span class="px-2 py-0.5 rounded bg-purple-950/70 border border-purple-800/70 text-purple-300 font-semibold">${esc(e.dept)}</span>
                 <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-blue-300">${esc(e.unit)}</span>
                 <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-300">${esc(e.dom)}</span>
@@ -350,6 +371,7 @@
 
     function resetFilters() {
       document.getElementById('f-q').value = '';
+      document.getElementById('f-term').value = '';
       document.getElementById('f-dept').value = '';
       document.getElementById('f-official').value = '';
       document.getElementById('f-domain').value = '';
