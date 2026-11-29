@@ -87,6 +87,11 @@ const config = {
             position: 'left',
           },
           {
+            to: '/docs/Endorsements/State By State',
+            label: 'States & Territories',
+            position: 'left',
+          },
+          {
             href: 'https://unitedprogressparty.github.io/firstpub-Platform/explorer/',
             label: 'Damage Explorer',
             position: 'left',

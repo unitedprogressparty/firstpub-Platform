@@ -16,5 +16,6 @@ Start with the pages already written:
 - [How to win](/docs/Preface%20End%20facism/Priority%20is%20to%20win%20back%20congress/How%20to%20win)
 - [Departments & Agency Mandates](/docs/Departments)
 - [Master Platform Implementation Matrix](/docs/Branches)
+- [56 State, D.C. & Territory Dossiers](/docs/Endorsements/State%20By%20State)
 
 The public front door is [unitedprogressparty.com](https://unitedprogressparty.com/). This outline sits behind that door.
