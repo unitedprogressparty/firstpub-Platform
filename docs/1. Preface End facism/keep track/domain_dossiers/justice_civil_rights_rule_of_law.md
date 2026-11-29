@@ -4,9 +4,9 @@ title: "Policy Domain Dossier: Justice, Civil Rights & Rule of Law"
 
 # Policy Domain Dossier: Justice, Civil Rights & Rule of Law
 
-**Total Documented Canonical Events:** [766 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,075 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) (*[Term 1: 309](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law&term=1) · [Term 2: 766](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law&term=2)*)  
 **Platform Policy Reform Counterpart:** [Supreme Court & Judicial Accountability Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)  
-**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Justice, Civil Rights & Rule of Law"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **438** | [Filter 438 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **164** | [Filter 164 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **47** | [Filter 47 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **680** | [Filter 680 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **187** | [Filter 187 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **54** | [Filter 54 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Health and Human Services (HHS)**](../../../Departments/HHS.md) | **23** | [Filter 23 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Defense (DoD)**](../../../Departments/DoD.md) | **20** | [Filter 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
 | [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **18** | [Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EEOC&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Defense (DoD)**](../../../Departments/DoD.md) | **17** | [Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Education (ED)**](../../../Departments/ED.md) | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Health and Human Services (HHS)**](../../../Departments/HHS.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Education (ED)**](../../../Departments/ED.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Environmental Protection Agency (EPA)**](../../../Agencies/EPA.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of State (DOS)**](../../../Departments/DOS.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
 | [**Department of Housing and Urban Development (HUD)**](../../../Departments/HUD.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
 | [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of State (DOS)**](../../../Departments/DOS.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Agriculture (USDA)**](../../../Departments/USDA.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
 
 ---
 
@@ -145,85 +145,103 @@ title: "Policy Domain Dossier: Justice, Civil Rights & Rule of Law"
 - **Summary:** Litigation challenging 'Gender Affirming Care and Housing of Transgender Incarcerated Individuals ([Executive Order 14168](../../Executive%20Orders/14147-14199/EO-14168.md))' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Jones v. Trump (D.D.C.)1:25-cv-00401: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Gender Affirming Care and Housing of Transgender Incarcerated Individuals ([Executive Order 14168](../../Executive%20Orders/14147-14199/EO-14168.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [[2025-02-07]](../chronological_timeline/2025-02.md#d-2025-02-07) [Federal Challenge: State of Washington et al. v. Donald J. Trump et al. (W.D. Wash.)2:25-cv-00244](https://www.courtlistener.com/docket/69620657/state-of-washington-v-department-of-justice/)
-- **Responsible Department:** [HUD](../../../Departments/HUD.md) (*Office of Public and Indian Housing (PIH) & Vouchers*) | **Severity:** 4/5
-- **Executive Order Dossiers:** [EO 14168 Dossier & Deep-Dive](../../Executive%20Orders/14147-14199/EO-14168.md) · [EO 14187 Dossier & Deep-Dive](../../Executive%20Orders/14147-14199/EO-14187.md)
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Turner (HUD Secretary)](../../../Departments/HUD.md)
-- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69620657/state-of-washington-v-department-of-justice/)
-- **Summary:** Litigation challenging 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 ([Executive Order 14168](../../Executive%20Orders/14147-14199/EO-14168.md); [Executive Order 14187](../../Executive%20Orders/14147-14199/EO-14187.md))' in W.D. Wash.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Washington et al. v. Donald J. Trump et al. (W.D. Wash.)2:25-cv-00244: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 ([Executive Order 14168](../../Executive%20Orders/14147-14199/EO-14168.md)
+### [[2021-01-14]](../chronological_timeline/2021-01.md#d-2021-01-14) [Federal Execution #12 of 2020–2021 Spree: Corey Johnson (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Executed six days before inauguration while recovering from COVID-19 and despite documented intellectual disability.
 
-### [[2025-02-06]](../chronological_timeline/2025-02.md#d-2025-02-06) [Federal Challenge: Shilling v. Trump (W.D. Wash.)2:25-cv-00241](https://www.courtlistener.com/docket/69617888/shilling-v-trump/)
-- **Responsible Department:** [DoD](../../../Departments/DoD.md) (*Armed Services & Personnel Policy*) | **Severity:** 4/5
-- **Executive Order Dossiers:** [EO 14183 Dossier & Deep-Dive](../../Executive%20Orders/14147-14199/EO-14183.md)
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/69617888/shilling-v-trump/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
-- **Summary:** Litigation challenging 'Ban on Transgender Individuals Serving in the Military ([Executive Order 14183](../../Executive%20Orders/14147-14199/EO-14183.md))' in W.D. Wash.. Status: Government Action Temporarily Unblocked by Appellate Court.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Shilling v. Trump (W.D. Wash.)2:25-cv-00241: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on Transgender Individuals Serving in the Military ([Executive Order 14183](../../Executive%20Orders/14147-14199/EO-14183.md))', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2021-01-13]](../chronological_timeline/2021-01.md#d-2021-01-13) [Federal Execution #11 of 2020–2021 Spree: Lisa Marie Montgomery (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First woman executed by the U.S. government in 67 years, days before inauguration, despite severe trauma-induced psychosis.
 
-### [[2026-10-30]](../chronological_timeline/2026-10.md#d-2026-10-30) [Ethics/Rule of Law Investigation: Senior DOJ official Leo Terrell must resign](https://www.citizensforethics.org/news/press-releases/senior-doj-official-leo-terrell-must-resign/)
-- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Department of Justice / FBI / Civil Rights*) | **Severity:** 4/5
-- **Named Leadership:** [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/senior-doj-official-leo-terrell-must-resign/)
-- **Summary:** The post Senior [DOJ](../../../Departments/DOJ.md) official Leo Terrell &lt;span class="dewidow"&gt;must resign&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Senior [DOJ](../../../Departments/DOJ.md) official Leo Terrell must resign: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with DOJ civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2020-12-11]](../chronological_timeline/2020-12.md#d-2020-12-11) [Federal Execution #10 of 2020–2021 Spree: Alfred Bourgeois (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Executed during lame-duck transition despite clinical intellectual disability findings under Atkins v. Virginia standards.
 
-### [[2026-09-02]](../chronological_timeline/2026-09.md#d-2026-09-02) [Federal Challenge: Trujillo v. DHS (D.D.C)1:26-cv-03072](https://www.courtlistener.com/docket/74737644/trujillo-v-us-department-of-homeland-security/)
-- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Civil Rights Division*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Todd Blanche (Deputy Attorney General)](../../../Departments/DOJ.md); [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
-- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74737644/trujillo-v-us-department-of-homeland-security/)
-- **Summary:** Litigation challenging 'Election Law' in D.D.C. Status: Government Action Temporarily Blocked.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Trujillo v. [DHS](../../../Departments/DHS.md) (D.D.C)1:26-cv-03072: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2020-12-10]](../chronological_timeline/2020-12.md#d-2020-12-10) [Federal Execution #9 of 2020–2021 Spree: Brandon Bernard (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Criminal Division & U.S. Attorneys*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Executed during lame-duck transition for an offense at age 18 despite pleas from five trial jurors and a former federal prosecutor.
 
-### [[2026-08-08]](../chronological_timeline/2026-08.md#d-2026-08-08) [Ethics/Rule of Law Investigation: CREW statement on Blanche’s confirmation as attorney general`](https://www.citizensforethics.org/news/press-releases/crew-statement-on-blanches-confirmation-as-attorney-general/)
-- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-blanches-confirmation-as-attorney-general/)
-- **Summary:** The post CREW statement on Blanche’s confirmation as &lt;span class="dewidow"&gt;attorney general`&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Blanche’s confirmation as attorney general`: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2020-11-19]](../chronological_timeline/2020-11.md#d-2020-11-19) [Federal Execution #8 of 2020–2021 Spree: Orlando Cordia Hall (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First lame-duck post-election federal execution since 1889, breaking 131-year [DOJ](../../../Departments/DOJ.md) transition precedent.
 
-### [[2026-07-21]](../chronological_timeline/2026-07.md#d-2026-07-21) [Federal Challenge: Rogoff v. Trump (W.D. Wash.)2:26-cv-02566](https://www.courtlistener.com/docket/73647676/rogoff-v-trump/)
-- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Office of the Solicitor General & Civil Division*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Todd Blanche (Deputy Attorney General)](../../../Departments/DOJ.md); [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
-- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73647676/rogoff-v-trump/)
-- **Summary:** Litigation challenging 'Appointment of Acting U.S. Attorneys' in W.D. Wash.. Status: Government Action Temporarily Unblocked by Appellate Court.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Rogoff v. Trump (W.D. Wash.)2:26-cv-02566: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Appointment of Acting U.S. Attorneys', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2020-09-24]](../chronological_timeline/2020-09.md#d-2020-09-24) [Federal Execution #7 of 2020–2021 Spree: Christopher Andre Vialva (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Executed at USP Terre Haute for an offense committed at age 19; first Black man executed in the 2020 federal spree.
 
-### [[2026-06-02]](../chronological_timeline/2026-06.md#d-2026-06-02) [Federal Challenge: Coe v. Blanche (S.D.N.Y.)1:26-cv-04641](https://www.courtlistener.com/docket/73428721/coe-v-blanche/)
-- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Office of the Solicitor General & Civil Division*) | **Severity:** 4/5
-- **Executive Order Dossiers:** [EO 14168 Dossier & Deep-Dive](../../Executive%20Orders/14147-14199/EO-14168.md) · [EO 14187 Dossier & Deep-Dive](../../Executive%20Orders/14147-14199/EO-14187.md)
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
-- **Attributed Sources (2):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/73428721/coe-v-blanche/), [Just Security Litigation Tracker](https://www.justsecurity.org)
-- **Summary:** Litigation challenging 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 ([Executive Order 14168](../../Executive%20Orders/14147-14199/EO-14168.md); [Executive Order 14187](../../Executive%20Orders/14147-14199/EO-14187.md))' in S.D.N.Y.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Coe v. Blanche (S.D.N.Y.)1:26-cv-04641: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 ([Executive Order 14168](../../Executive%20Orders/14147-14199/EO-14168.md)
+### [[2020-09-22]](../chronological_timeline/2020-09.md#d-2020-09-22) [Federal Execution #6 of 2020–2021 Spree: William Emmett LeCroy Jr. (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Executed at USP Terre Haute after federal courts declined stay requests during COVID-19 restrictions on counsel.
 
-### [[2026-04-27]](../chronological_timeline/2026-04.md#d-2026-04-27) [Federal Challenge: Phang v. Blanche (D.D.C.)1:26-cv-01417](https://www.courtlistener.com/docket/73246595/phang-v-blanche/)
-- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Investigation (FBI)*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Todd Blanche (Deputy Attorney General)](../../../Departments/DOJ.md); [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
-- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73246595/phang-v-blanche/)
-- **Summary:** Litigation challenging 'Epstein Files' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Phang v. Blanche (D.D.C.)1:26-cv-01417: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Epstein Files', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2020-08-28]](../chronological_timeline/2020-08.md#d-2020-08-28) [Federal Execution #5 of 2020–2021 Spree: Keith Dwayne Nelson (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Executed at USP Terre Haute under single-drug pentobarbital protocol challenged for pulmonary edema risk.
 
-### [[2026-04-06]](../chronological_timeline/2026-04.md#d-2026-04-06) [Federal Challenge: American Historical Association v. Trump (D.D.C.)1:26-cv-01169](https://www.courtlistener.com/docket/73154145/american-historical-association-v-trump/)
-- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Office of the Solicitor General & Civil Division*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Susie Wiles (White House Chief of Staff)](../../../Departments/White_House_EOP.md); [Pam Bondi (Attorney General)](../../../Departments/DOJ.md)
-- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73154145/american-historical-association-v-trump/)
-- **Summary:** Litigation challenging 'Presidential Records Act' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Historical Association v. Trump (D.D.C.)1:26-cv-01169: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Presidential Records Act', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2020-08-26]](../chronological_timeline/2020-08.md#d-2020-08-26) [Federal Execution #4 of 2020–2021 Spree: Lezmond Charles Mitchell (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Only Native American on federal death row executed despite formal objections from the Navajo Nation over tribal sovereignty.
+
+### [[2020-07-17]](../chronological_timeline/2020-07.md#d-2020-07-17) [Federal Execution #3 of 2020–2021 Spree: Dustin Lee Honken (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Third federal prisoner executed in four days at USP Terre Haute under AG [William Barr](../../../Departments/DOJ.md)'s resumed lethal-injection protocol.
+
+### [[2020-07-16]](../chronological_timeline/2020-07.md#d-2020-07-16) [Federal Execution #2 of 2020–2021 Spree: Wesley Ira Purkey (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Federal Bureau of Prisons (BOP)*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** Executed at USP Terre Haute despite severe dementia and pending Eighth Amendment competency challenges.
+
+### [[2020-07-14]](../chronological_timeline/2020-07.md#d-2020-07-14) [Federal Execution #1 of 2020–2021 Spree: Daniel Lewis Lee (USP Terre Haute)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Responsible Department:** [DOJ](../../../Departments/DOJ.md) (*Office of the Solicitor General & Civil Division*) | **Severity:** 5/5
+- **Named Leadership:** [William Barr (Attorney General, Term 1)](../../../Departments/DOJ.md); [Jeff Sessions (Attorney General, Term 1)](../../../Departments/DOJ.md)
+- **Attributed Sources (1):** [Death Penalty Information Center (DPIC)](https://deathpenaltyinfo.org/stories/the-trump-execution-spree)
+- **Casualty Impact:** [Federal Execution (Term 1 Spree): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First federal execution in 17 years; carried out at USP Terre Haute after middle-of-the-night Supreme Court vacatur.
 
 ---
 
 ## 3. Related Domain Dossiers
 
-- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (480 events)
-- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (725 events)
-- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (146 events)
-- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (348 events)
-- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (209 events)
-- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (750 events)
-- [Executive Action & General Governance](./executive_action_general_governance.md) (1,052 events)
-- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (891 events)
-- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (1,802 events)
-- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (221 events)
-- [Labor & Worker Rights](./labor_worker_rights.md) (96 events)
-- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (928 events)
+- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (527 events)
+- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (1,087 events)
+- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (192 events)
+- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (517 events)
+- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (256 events)
+- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (1,119 events)
+- [Executive Action & General Governance](./executive_action_general_governance.md) (1,959 events)
+- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (1,165 events)
+- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (2,158 events)
+- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (525 events)
+- [Labor & Worker Rights](./labor_worker_rights.md) (137 events)
+- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (1,543 events)

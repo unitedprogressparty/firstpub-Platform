@@ -4,9 +4,9 @@ title: "Policy Domain Dossier: National Security, Defense & Foreign Policy"
 
 # Policy Domain Dossier: National Security, Defense & Foreign Policy
 
-**Total Documented Canonical Events:** [928 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,543 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) (*[Term 1: 615](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=1) · [Term 2: 928](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=2)*)  
 **Platform Policy Reform Counterpart:** [Foreign Policy & International Law Platform](../../../5.%20Foreign%20Policy/index.md)  
-**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: National Security, Defense & Foreign Policy"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Department of Defense (DoD)**](../../../Departments/DoD.md) | **567** | [Filter 567 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **218** | [Filter 218 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **27** | [Filter 27 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **27** | [Filter 27 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of State (DOS)**](../../../Departments/DOS.md) | **22** | [Filter 22 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**U.S. Agency for International Development (USAID)**](../../../Agencies/USAID.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of the Treasury**](../../../Departments/Treasury.md) | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Health and Human Services (HHS)**](../../../Departments/HHS.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FCC&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Commerce (DOC)**](../../../Departments/Commerce.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Defense (DoD)**](../../../Departments/DoD.md) | **936** | [Filter 936 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **286** | [Filter 286 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **78** | [Filter 78 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of State (DOS)**](../../../Departments/DOS.md) | **58** | [Filter 58 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **46** | [Filter 46 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Health and Human Services (HHS)**](../../../Departments/HHS.md) | **33** | [Filter 33 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**U.S. Agency for International Development (USAID)**](../../../Agencies/USAID.md) | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **15** | [Filter 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Environmental Protection Agency (EPA)**](../../../Agencies/EPA.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of the Treasury**](../../../Departments/Treasury.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Education (ED)**](../../../Departments/ED.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Commerce (DOC)**](../../../Departments/Commerce.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
 
 ---
 
@@ -144,82 +144,103 @@ title: "Policy Domain Dossier: National Security, Defense & Foreign Policy"
 - **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
 - **Summary:** US military strike in Ceel Bashir, Somalia targeting Al-Shabaab. Total casualties: 0-0. Civilian casualties: 0-0. Description: On August 22, 2025, the United States conducted a strike against al-Shabaab in the vicinity of "Ceel Bashir, Somalia," according to a press release issued by [AFRICOM](../../../Departments/DoD.md). The press release did not provide details on the assessed death toll.
 
-### [[2025-07-25]](../chronological_timeline/2025-07.md#d-2025-07-25) [US Strike in Somalia (Laag, Bari): ISIS - 0 to 0 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+### [[2021-01-19]](../chronological_timeline/2021-01.md#d-2021-01-19) [US Military Strike in Somalia (Jamaame, Lower Juba): 1–4 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (3):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
-- **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** US military strike in Laag, Bari, Somalia targeting ISIS. Total casualties: 0-0. Civilian casualties: 0-0. Description: On July 25, 2025, the United States conducted an operation against ISIS-Somalia, according to a press release issued by [AFRICOM](../../../Departments/DoD.md). Prior to AFRICOM's press release, Puntland's Counterterrorism Operations twitter account tweeted that "Abdiweli Mohamed Aw Yusuf (Abdiweli Walalac) was captured with 2 others in Laag, Xumbeys. The operation was carried out by Puntland’s U.S partners supporting #Puntland’s Counter-Terrorism Operati...
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 1 confirmed deaths (1-4 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Jamaame, Lower Juba, Somalia targeting Al-Shabaab (1–4 total killed; 0–0 civilians killed). On January 19, 2021, [AFRICOM](../../../Departments/DoD.md) conducted two air strikes in the vicinities of Jamaame and Deb Scinnele, killing three al Shabaab fighters per AFRICOM. AFRICOM assessed no civilians were killed. The press release did not say which strike killed how many people. This entry reflects the strike in the vicinity of Jamaame that according to AFRICOM killed a Shabaab commander. The other strike is reflected in a second entry. In...
 
-### [[2025-04-24]](../chronological_timeline/2025-04.md#d-2025-04-24) [US Strike in Somalia (Bosasso, Puntland): ISIS - 0 to 0 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+### [[2021-01-19]](../chronological_timeline/2021-01.md#d-2021-01-19) [US Military Strike in Somalia (Deb Scinnele, Lower Shabelle): 0–2 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (3):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
-- **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** US military strike in Bosasso, Puntland, Somalia targeting ISIS. Total casualties: 0-0. Civilian casualties: 0-0. Description: On April 24, 2025, [AFRICOM](../../../Departments/DoD.md) conducted a strike against ISIS-Somalia, which it labeled a collective self-defense strike "at the request of the Federal Government of Somalia." According to the press release, the strike occurred southeast of Bosasso, Puntland, Northeast Somalia. The press release did not include information regarding the strike's death toll.
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 0 confirmed deaths (0-2 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Deb Scinnele, Lower Shabelle, Somalia targeting Al-Shabaab (0–2 total killed; 0–0 civilians killed). On January 19, 2021, [AFRICOM](../../../Departments/DoD.md) conducted two air strikes in the vicinities of Jamaame and Deb Scinnele, killing three al Shabaab fighters per AFRICOM. AFRICOM assessed no civilians were killed. The press release did not say which strike killed how many people. This entry reflects the strike in the vicinity of Deb Scinnele while the strike alleged to have killed an al Shabaab commander is included in a second ent...
 
-### [[2025-04-21]](../chronological_timeline/2025-04.md#d-2025-04-21) [US Strike in Somalia (Kismayo, Lower Juba): Al-Shabaab - 0 to 0 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+### [[2021-01-13]](../chronological_timeline/2021-01.md#d-2021-01-13) [US Military Strike in Somalia (Buulo Fulaay, Bay region): 1–1 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (3):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
-- **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** US military strike in Kismayo, Lower Juba, Somalia targeting Al-Shabaab. Total casualties: 0-0. Civilian casualties: 0-0. Description: On April 21, 2025, [AFRICOM](../../../Departments/DoD.md) conducted a strike against al-Shabaab, "northwest of Kismayo in the Lower Juba Region of Somalia," according to a press release. The AFRICOM press release did not provide details on the death toll. The press release did not refer to the strike as a collective self-defense strike, but did include language on how "AFRICOM, alongside the Federal Government of Somalia and Somali Armed F...
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Buulo Fulaay, Bay region, Somalia targeting Al-Shabaab (1–1 total killed; 0–0 civilians killed). On January 13, [AFRICOM](../../../Departments/DoD.md) conducted a strike in Buulo Fulay, Somalia, that they assessed killed one al Shabaab personnel and destroyed a compound. AFRICOM assessed that no civilians were killed.
 
-### [[2026-10-23]](../chronological_timeline/2026-10.md#d-2026-10-23) [US Strike in Somalia (Bulo Bashiir, Lower Shabelle): Al-Shabaab - 0 to 0 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+### [[2021-01-07]](../chronological_timeline/2021-01.md#d-2021-01-07) [US Military Strike in Somalia (Saaxa Weyne, Bay region): 5–8 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (2):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
-- **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** US military strike in Bulo Bashiir, Lower Shabelle, Somalia targeting Al-Shabaab. Total casualties: 0-0. Civilian casualties: 0-0. Description: On October 23, 2026, the United States conducted "airstrikes" targeting al-Shabaab "in the vicinity of Bulo Bashiir, approximately 7 km northeast of Janale," according to a press release issued by [AFRICOM](../../../Departments/DoD.md). The press release did not provide an assessed death toll. The press release referred to both a singular "airstrike" and "airstrikes" in the plural. It did not specify the nubmer of strikes. In repl...
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 5 confirmed deaths (5-8 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Saaxa Weyne, Bay region, Somalia targeting Al-Shabaab (5–8 total killed; 0–0 civilians killed). On January 7, [AFRICOM](../../../Departments/DoD.md) conducted an air strike near Saaxa Weyne, that it assessed killed five al Shabaab members including the targeted leaders. AFRCIOM assessed no civilians were killed, and did not name the target though it stated, "This strike targeted known al-Shabaab leaders who facilitated finance, weapons, fighters, and explosives. One is suspected of being involved in a previous attack against U.S. and Somal...
 
-### [[2026-10-21]](../chronological_timeline/2026-10.md#d-2026-10-21) [US Strike in Somalia (Hargeisa Yare, Lower Juba): Al-Shabaab - 0 to 0 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+### [[2021-01-01]](../chronological_timeline/2021-01.md#d-2021-01-01) [US Military Strike in Somalia (Qunyo Barrow, Lower Shabelle): 3–3 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (2):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
-- **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** US military strike in Hargeisa Yare, Lower Juba, Somalia targeting Al-Shabaab. Total casualties: 0-0. Civilian casualties: 0-0. Description: On October 21, 2026, the United States conducted an airstrike targeting al-Shabaab "in the vicinity of Hargeisa Yare, approximately 93 km northeast of Kismayo," according to a press release issued by [AFRICOM](../../../Departments/DoD.md). The press release did not provide an assessment of the strike's death toll.
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 3 confirmed deaths (3-3 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Qunyo Barrow, Lower Shabelle, Somalia targeting Al-Shabaab (3–3 total killed; 0–0 civilians killed). On January 1, 2021, [AFRICOM](../../../Departments/DoD.md) conducted two air strikes on al Shabaab compounds in the Qunyo Barrow area. AFRICOM reported that the the strikes killed three militants and wounded another and no civilians. It also reported that the strikes destroyed six buildings and damaged another. AFRICOM's report did not specify which strikes killed which people. Al-Shabaab appeared to confirm that a strike in the area destro...
 
-### [[2026-10-19]](../chronological_timeline/2026-10.md#d-2026-10-19) [US Strike in Somalia (Cal Madow Mountains, Puntland): Al-Shabaab - 0 to 0 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+### [[2020-12-10]](../chronological_timeline/2020-12.md#d-2020-12-10) [US Military Strike in Somalia (Jilib, Middle Juba): 8–8 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (2):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
-- **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** US military strike in Cal Madow Mountains, Puntland, Somalia targeting Al-Shabaab. Total casualties: 0-0. Civilian casualties: 0-0. Description: On October 19, 2026, the United States conducted an airstrike targeting al-Shabaab "in the vicinity of the Cal Madow Mountains, approximately 37 km south of Bossaso," according to a press release issued by [AFRICOM](../../../Departments/DoD.md). The press release did not proivde an assessed death toll.
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 8 confirmed deaths (8-8 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Jilib, Middle Juba, Somalia targeting Al-Shabaab (8–8 total killed; 0–0 civilians killed). On December 10, the United States conducted two strkes targeting al-Shabaab explosives experts in Jilib, according to AFRCIOM. [AFRICOM](../../../Departments/DoD.md)'s initial assessment was that 8 militants were killed. This entry records both strikes.
 
-### [[2026-10-17]](../chronological_timeline/2026-10.md#d-2026-10-17) [US Strike in Somalia (Dhooble Airport, Lower Juba): Al-Shabaab - 0 to 0 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+### [[2020-08-25]](../chronological_timeline/2020-08.md#d-2020-08-25) [US Military Strike in Somalia (Saakow, Middle Juba): 1–1 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (2):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
-- **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** US military strike in Dhooble Airport, Lower Juba, Somalia targeting Al-Shabaab. Total casualties: 0-0. Civilian casualties: 0-0. Description: On October 17, 2026, the United States conducted an airstrike targeting al-Shabaab, "in the vicinity of Dhooble Airport, approximately 180km northwest of Kismayo," according to a press release issued by [AFRICOM](../../../Departments/DoD.md). The press release did not provide an assessed death toll
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Saakow, Middle Juba, Somalia targeting Al-Shabaab (1–1 total killed; 0–0 civilians killed). On August 25, 2020, in coordination with the Federal Government of Somalia, U.S. Africa Command conducted an airstrike targeting a al-Shabaab senior leader Abdulqadir Commandos in the vicinity of Saakow.
 
-### [[2026-10-01]](../chronological_timeline/2026-10.md#d-2026-10-01) [Military Strike Casualty Report: 2025 Civilian Casualties Report Reveals U.S. Civilian Protection Gaps](https://www.lawfaremedia.org/article/2025-civilian-casualties-report-reveals-u.s.-civilian-protection-gaps)
-- **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Central Command (CENTCOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (2):** [Airwars US Military Strikes Tracker](https://www.lawfaremedia.org/article/2025-civilian-casualties-report-reveals-u.s.-civilian-protection-gaps)
-- **Casualty Impact:** [Foreign Airstrike Civilian Harm: 0 confirmed deaths (None-None est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** Airwars and CIVIC write for Lawfare about the US admissions of harm in 2025
-
-### [[2026-09-24]](../chronological_timeline/2026-09.md#d-2026-09-24) [US Strike in Somalia (Qumbi, Lower Juba): Al-Shabaab - 0 to 0 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+### [[2020-08-24]](../chronological_timeline/2020-08.md#d-2020-08-24) [US Military Strike in Somalia (Dar as Salaam, Lower Juba): 6–6 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
-- **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
-- **Attributed Sources (2):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
-- **Casualty Impact:** [Foreign Airstrike / Drone Operation (Somalia): 0 confirmed deaths (0-0 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
-- **Summary:** US military strike in Qumbi, Lower Juba, Somalia targeting Al-Shabaab. Total casualties: 0-0. Civilian casualties: 0-0. Description: On September 24, 2026, the United States conducted airstrikes targeting al-Shabaab "in the vicinity of Qumbi, approximately 90 km north, northwest of Kismayo," according to a press release issued by U.S. [AFRICOM](../../../Departments/DoD.md). The initial press release did not specify the number of strikes. In response to a New America query, AFRICOM said that it had corrected the release to reflect that it was a single strike. The press rel...
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 6 confirmed deaths (6-6 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Dar as Salaam, Lower Juba, Somalia targeting Al-Shabaab (6–6 total killed; 0–0 civilians killed). On August 24, 2020, in coordination with the Federal Government of Somalia, U.S. Africa Command conducted one airstrike targeting al-Shabaab terrorists after they attacked partner forces from a building in the vicinity of Dar as Salam. [AFRICOM](../../../Departments/DoD.md)'s assessment states that six terrorists were killed, and three terrorists injured.
+
+### [[2020-08-20]](../chronological_timeline/2020-08.md#d-2020-08-20) [US Military Strike in Somalia (Kurtunwarey, Lower Shabelle): 1–1 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Kurtunwarey, Lower Shabelle, Somalia targeting Al-Shabaab (1–1 total killed; 0–0 civilians killed). On August 20, 2020, in coordination with the Federal Government of Somalia, U.S. Africa Command conducted an airstrike targeting one terrorist in the vicinity of Kurtun Warey. Acording to [AFRICOM](../../../Departments/DoD.md)'s press release, the individual was planning to use Improvised Explosive Devices (IEDs) on a public road. The individual was killed, and one motorcycle destroyed.
+
+### [[2020-07-29]](../chronological_timeline/2020-07.md#d-2020-07-29) [US Military Strike in Somalia (Jilib, Middle Juba): 1–1 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Jilib, Middle Juba, Somalia targeting Al-Shabaab (1–1 total killed; 0–0 civilians killed). On July 29, 2020, in coordination with the Federal Government of Somalia, U.S. Africa Command conducted an airstrike targeting al-Shabaab terrorists at a compound in the vicinity of Jilib, killing one terrorist and wounding another terrorist. [AFRICOM](../../../Departments/DoD.md) investigated reports that three civilians were killed in the strike concluding that the claims were unsubstantiated.
+
+### [[2020-07-21]](../chronological_timeline/2020-07.md#d-2020-07-21) [US Military Strike in Somalia (Timirshe, Iskushuban, Bari Region): 7–7 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 7 confirmed deaths (7-7 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Timirshe, Iskushuban, Bari Region, Somalia targeting ISIS (7–7 total killed; 0–0 civilians killed). On July 21, 2020, in coordination with the Federal Government of Somalia, U.S. Africa Command conducted one airstrike against ISIS-Somalia terrorists near Timirshe, Iskushuban in the Bari region. Timirshe is about 87 miles southeast of Bosasso in Somalia. [AFRICOM](../../../Departments/DoD.md) estimates that seven terrorists were killed and no civilians harmed.
+
+### [[2020-07-09]](../chronological_timeline/2020-07.md#d-2020-07-09) [US Military Strike in Somalia (Hantiwadaag, Lower Shabelle): 1–1 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Africa Command (AFRICOM)*) | **Severity:** 5/5
+- **Named Leadership:** [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (1):** [New America Counterterrorism & Strike Tracker](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)
+- **Casualty Impact:** [Foreign Counterterrorism Strike (Term 1): 1 confirmed deaths (1-1 est)](../trump-damage-db-master-report.md#4-lethal--human-toll-ledger)
+- **Summary:** First-Term US military strike in Hantiwadaag, Lower Shabelle, Somalia targeting Al-Shabaab (1–1 total killed; 0–0 civilians killed). On July 9, 2020, in coordination with the Federal Government of Somalia, U.S. Africa Command conducted an airstrike targeting an al-Shabaab checkpoint in vicinity of Hantiwadaag, killing one terrorist. [AFRICOM](../../../Departments/DoD.md) states no civilians were harmed during this strike.
 
 ---
 
 ## 3. Related Domain Dossiers
 
-- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (480 events)
-- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (725 events)
-- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (146 events)
-- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (348 events)
-- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (209 events)
-- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (750 events)
-- [Executive Action & General Governance](./executive_action_general_governance.md) (1,052 events)
-- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (891 events)
-- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (1,802 events)
-- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (221 events)
-- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (766 events)
-- [Labor & Worker Rights](./labor_worker_rights.md) (96 events)
+- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (527 events)
+- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (1,087 events)
+- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (192 events)
+- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (517 events)
+- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (256 events)
+- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (1,119 events)
+- [Executive Action & General Governance](./executive_action_general_governance.md) (1,959 events)
+- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (1,165 events)
+- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (2,158 events)
+- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (525 events)
+- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (1,075 events)
+- [Labor & Worker Rights](./labor_worker_rights.md) (137 events)

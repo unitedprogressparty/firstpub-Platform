@@ -8,7 +8,7 @@
 **Operational Status:** Ready-to-Sign Draft Administrative Directives  
 **Target Execution:** 12:01 PM, January 20, Inauguration Day  
 **Legal Framework:** Article II Constitutional Authority, 5 U.S.C. § 3301, 5 U.S.C. § 7301  
-**Derived From:** [`damage_ledger.db`](file:///C:/Users/kjhgf/.gemini/antigravity/scratch/trump-damage-db/db/damage_ledger.db) (8,273 canonical events; Tier 1 Reversal Inventory)
+**Derived From:** [Trump Damage Ledger (`damage_ledger.db`)](https://github.com/unitedprogressparty/trump-damage-db) (12,260 canonical events across 2016–2021 & 2024–Present; 513 Executive Orders; 651 Tier-1 Reversal Actions)
 
 ---
 
@@ -28,10 +28,10 @@ A non-partisan, merit-based career civil service is the bedrock of democratic st
 
 ---
 
-## Executive Order 2: Rescinding Second-Term Presidential Directives and Re-establishing Environmental, Public Health, and Climate Baselines
+## Executive Order 2: Rescinding First- and Second-Term Presidential Directives and Re-establishing Environmental, Public Health, and Climate Baselines
 
 ### Section 1. Comprehensive Rescission of Executive Actions.
-All Executive Orders, Presidential Memoranda, Proclamations, and Determinations issued between November 5, 2024, and January 20, 2029, that weaken, restrict, or purport to suspend statutory environmental, energy conservation, consumer protection, or civil rights standards are hereby **REVOKED**.
+All active Executive Orders, Presidential Memoranda, Proclamations, and Determinations issued during the First Trump Administration (January 20, 2017 – January 20, 2021) or the Second Trump Administration (January 20, 2025 – January 20, 2029) that weaken, restrict, or purport to suspend statutory environmental, energy conservation, consumer protection, or civil rights standards are hereby **REVOKED**.
 
 ### Section 2. Restoring Scientific Integrity and Advisory Panels.
 (a) The Administrator of the Environmental Protection Agency (EPA), the Secretary of Health and Human Services (HHS), and the Secretary of the Interior shall immediately reinstate all statutory Federal Advisory Committee Act (FACA) scientific review panels dissolved or dismissed during the second Trump term.  

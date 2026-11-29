@@ -8,14 +8,14 @@
 **Operational Document:** Administrative Procedure Act (APA) Rulemaking Timelines, Solicitor General Litigation Strategy, and Corporate Restitution Protocols  
 **Classification:** Ready-to-Execute Transition Playbook  
 **Target Window:** Days 1 through 180 of the Transition Administration  
-**Primary Database Authority:** [`damage_ledger.db`](file:///C:/Users/kjhgf/.gemini/antigravity/scratch/trump-damage-db/db/damage_ledger.db) & [`consolidated_damage_catalog.db`](file:///C:/Users/kjhgf/.gemini/antigravity/scratch/trump-damage-db/db/consolidated_damage_catalog.db)  
-**Total Target Actions:** 8,273 Canonical Events | 984 Federal Lawsuits | $1.325 Billion Uncollected Corporate Penalties | 721,850 Impacted Civil Servants
+**Primary Database Authority:** [Trump Damage Ledger (`damage_ledger.db` & `consolidated_damage_catalog.db`)](https://github.com/unitedprogressparty/trump-damage-db)  
+**Total Target Actions:** 12,260 Canonical Events (2016–2021 & 2024–Present) | 513 Executive Orders | 1,034 Federal Lawsuits | \$18.51 Billion Dropped Penalties & Unappropriated Diversions | 1,573,392 Disrupted Civil Servants
 
 ---
 
 ## 1. Executive Summary & Legal Reversal Framework
 
-The transition administration must operate simultaneously across three legal mechanisms to dismantle the damage of Donald Trump’s second administration:
+The transition administration must operate simultaneously across three legal mechanisms to dismantle the institutional and regulatory damage of both the First (2017–2021) and Second (2025–Present) Trump administrations:
 1. **Administrative Procedure Act (APA) Regulatory Restoration (5 U.S.C. §§ 551–559, 706):** Overcoming arbitrary-and-capricious rollbacks, establishing emergency interim final rules, and publishing replacement notices of proposed rulemaking (NPRM).
 2. **Department of Justice & Solicitor General Litigation Reversal:** Exercising strategic confessions of error, voluntary remands under *United States v. Munsingwear, 340 U.S. 36 (1950)*, and negotiating binding judicial consent decrees across the **984 active federal lawsuits**.
 3. **Corporate Penalty & Regulatory Enforcement Recoupment:** Re-establishing statutory enforcement divisions across EPA, SEC, CFPB, FTC, and DOL to recover **$1.325 billion in corruptly quashed civil and criminal penalties**.
@@ -219,7 +219,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ## 5. Verification & Interoperability With Database Catalog
 
 This regulatory reversal manual is directly queryable and cross-referenced with the primary database catalog:
-- **Consolidated Database:** [`consolidated_damage_catalog.db`](file:///C:/Users/kjhgf/.gemini/antigravity/scratch/trump-damage-db/db/consolidated_damage_catalog.db)
+- **Consolidated Database:** [`consolidated_damage_catalog.db`](https://github.com/unitedprogressparty/trump-damage-db)
 - **Litigation Table:** `SELECT * FROM litigation_dockets WHERE current_status LIKE '%appeal%'`
 - **Reversal Blueprints:** `SELECT * FROM reversal_blueprint WHERE reversal_tier = 'Tier 2 (Notice-and-Comment APA Rulemaking)'`
 - **Departmental Restructuring:** `SELECT * FROM departmental_and_doge_actions WHERE corporations_benefited_json IS NOT NULL`

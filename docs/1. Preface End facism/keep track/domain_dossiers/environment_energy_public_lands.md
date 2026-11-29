@@ -4,9 +4,9 @@ title: "Policy Domain Dossier: Environment, Energy & Public Lands"
 
 # Policy Domain Dossier: Environment, Energy & Public Lands
 
-**Total Documented Canonical Events:** [750 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,119 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands) (*[Term 1: 369](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands&term=1) · [Term 2: 750](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands&term=2)*)  
 **Platform Policy Reform Counterpart:** [Environmental Protection & Climate Mitigation](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)  
-**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Environment, Energy & Public Lands"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **206** | [Filter 206 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Environmental Protection Agency (EPA)**](../../../Agencies/EPA.md) | **202** | [Filter 202 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Department of the Interior (DOI)**](../../../Departments/DOI.md) | **147** | [Filter 147 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Department of Energy (DOE)**](../../../Departments/DOE.md) | **63** | [Filter 63 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Department of Transportation (DOT)**](../../../Departments/DOT.md) | **32** | [Filter 32 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Department of Agriculture (USDA)**](../../../Departments/USDA.md) | **20** | [Filter 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Department of Commerce (DOC)**](../../../Departments/Commerce.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Department of the Treasury**](../../../Departments/Treasury.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FERC&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../../../Agencies/Financial_and_Market_Regulators.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=SEC&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Department of State (DOS)**](../../../Departments/DOS.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Environmental Protection Agency (EPA)**](../../../Agencies/EPA.md) | **352** | [Filter 352 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **254** | [Filter 254 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of the Interior (DOI)**](../../../Departments/DOI.md) | **197** | [Filter 197 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of Energy (DOE)**](../../../Departments/DOE.md) | **83** | [Filter 83 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of Transportation (DOT)**](../../../Departments/DOT.md) | **52** | [Filter 52 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of State (DOS)**](../../../Departments/DOS.md) | **50** | [Filter 50 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of Agriculture (USDA)**](../../../Departments/USDA.md) | **28** | [Filter 28 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of Commerce (DOC)**](../../../Departments/Commerce.md) | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of the Treasury**](../../../Departments/Treasury.md) | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FERC&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
 
 ---
 
@@ -144,82 +144,100 @@ title: "Policy Domain Dossier: Environment, Energy & Public Lands"
 - **Summary:** Litigation challenging 'Response to FOIA and Records Retention' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part.
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Asbestos Disease Awareness Organization v. [National Park Service](../../../Departments/DOI.md) (D.D.C.) 1:26-cv-00029: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Response to FOIA and Records Retention', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
-### [[2025-12-23]](../chronological_timeline/2025-12.md#d-2025-12-23) [Federal Challenge: Virginia Electric and Power Company v. United States Department of the Interior (E.D. Va.)2:25-cv-00830](https://www.courtlistener.com/docket/72074497/virginia-electric-and-power-company-v-united-states-department-of-the/)
-- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Bureau of Ocean Energy Management (BOEM)*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Doug Burgum (Interior Secretary)](../../../Departments/DOI.md)
-- **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72074497/virginia-electric-and-power-company-v-united-states-department-of-the/)
-- **Summary:** Litigation challenging 'Halting Wind Energy Approvals' in E.D. Va.. Status: Government Action Temporarily Blocked.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Virginia Electric and Power Company v. United States [Department of the Interior](../../../Departments/DOI.md) (E.D. Va.)2:25-cv-00: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2020-07-15]](../chronological_timeline/2020-07.md#d-2020-07-15) [Federal Constitutional/APA Challenge: California v. Bernhardt (N.D. Cal. 4:18-cv-05712)](https://climate.law.columbia.edu)
+- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Bureau of Land Management (BLM)*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 13783 Dossier](../../Executive%20Orders/13765-13799/EO-13783.md)
+- **Named Leadership:** [David Bernhardt (Interior Secretary, Term 1)](../../../Departments/DOI.md); [Ryan Zinke (Interior Secretary, Term 1)](../../../Departments/DOI.md)
+- **Attributed Sources (1):** [Just Security Litigation Tracker](https://climate.law.columbia.edu)
+- **Summary:** Federal court vacated Interior Secretary Bernhardt's rollback of the [BLM](../../../Departments/DOI.md) Methane and Waste Prevention Rule on public and tribal lands, calling the rulemaking 'wholly defective.'
 
-### [[2025-09-16]](../chronological_timeline/2025-09.md#d-2025-09-16) [Climate Deregulation: EPA Proposes to Remove Most Source Categories from Greenhouse Gas Reporting Program](https://climate.law.columbia.edu/content/epa-proposes-remove-most-source-categories-greenhouse-gas-reporting-program)
-- **Responsible Department:** [EPA](../../../Agencies/EPA.md) (*EPA Headquarters*) | **Severity:** 4/5
-- **Named Leadership:** [Lee Zeldin (EPA Administrator)](../../../Agencies/EPA.md)
-- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-proposes-remove-most-source-categories-greenhouse-gas-reporting-program), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
-- **Summary:** [EPA](../../../Agencies/EPA.md) - EPA proposed to amend the Greenhouse Gas Reporting Program to remove program obligations for most source categories, including the distribution segment of the petroleum and natural gas systems source category.
-- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo [EPA](../../../Agencies/EPA.md) Proposes to Remove Most Source Categories from Greenhouse Gas Reporting Program: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+### [[2019-09-30]](../chronological_timeline/2019-09.md#d-2019-09-30) [30-Year Low in Clean Air & Clean Water Pollution Enforcement (Office of Enforcement and Compliance Assurance)](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)
+- **Responsible Department:** [EPA](../../../Agencies/EPA.md) (*Environmental Protection Agency*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Pruitt (EPA Administrator, Term 1)](../../../Agencies/EPA.md); [Andrew Wheeler (EPA Administrator, Term 1)](../../../Agencies/EPA.md)
+- **Attributed Sources (1):** [Public Citizen Corporate Enforcement Tracker](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)
+- **Summary:** [EPA](../../../Agencies/EPA.md) Inspector General and Environmental Data & Governance Initiative (EDGI) documented that Trump's first-term EPA lost 700+ scientists and staff while civil inspections fell to a 30-year low and corporate pollution penalties dropped by hundreds of millions of dollars.
 
-### [[2025-07-30]](../chronological_timeline/2025-07.md#d-2025-07-30) [Climate Deregulation: BOEM Rescinds All Designated Wind Energy Areas on the Outer Continental Shelf](https://climate.law.columbia.edu/content/boem-rescinds-all-designated-wind-energy-areas-outer-continental-shelf)
-- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Bureau of Ocean Energy Management (BOEM)*) | **Severity:** 4/5
-- **Named Leadership:** [Doug Burgum (Interior Secretary)](../../../Departments/DOI.md)
-- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/boem-rescinds-all-designated-wind-energy-areas-outer-continental-shelf), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
-- **Summary:** DOI - DOI's Bureau of Ocean Energy Management rescinded its previous designation of over 3.5 million acres of the outer continental shelf for wind energy leasing.
-- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo BOEM Rescinds All Designated Wind Energy Areas on the Outer Continental Shelf: Initiate expedited notice-and-comment rulemaking at DOI under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+### [[2019-07-16]](../chronological_timeline/2019-07.md#d-2019-07-16) [BLM Headquarters Relocation & 87% Leadership Attrition (Bureau of Land Management (BLM Headquarters))](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)
+- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Bureau of Land Management (BLM)*) | **Severity:** 4/5
+- **Named Leadership:** [David Bernhardt (Interior Secretary, Term 1)](../../../Departments/DOI.md); [Ryan Zinke (Interior Secretary, Term 1)](../../../Departments/DOI.md)
+- **Attributed Sources (1):** [Public Citizen Corporate Enforcement Tracker](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)
+- **Summary:** Interior Secretary [David Bernhardt](../../../Departments/DOI.md) moved BLM headquarters to Grand Junction, Colorado—sharing an office building with oil and gas companies—driving out 287 of 328 headquarters positions (87% attrition, disproportionately senior civil servants).
 
-### [[2025-07-29]](../chronological_timeline/2025-07.md#d-2025-07-29) [Climate Deregulation: EPA Proposes to Rescind GHG Endangerment Finding](https://climate.law.columbia.edu/content/epa-proposes-rescind-ghg-endangerment-finding)
-- **Responsible Department:** [EPA](../../../Agencies/EPA.md) (*EPA Headquarters*) | **Severity:** 4/5
-- **Named Leadership:** [Lee Zeldin (EPA Administrator)](../../../Agencies/EPA.md)
-- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/epa-proposes-rescind-ghg-endangerment-finding)
-- **Summary:** [EPA](../../../Agencies/EPA.md) - EPA announced its intent to rescind its 2009 Endangerment Finding on greenhouse gases. Absent this finding, EPA would lack statutory authority under Section 202(a) of the Clean Air Act (CAA) to prescribe standards for greenhouse gas emissions.
-- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo [EPA](../../../Agencies/EPA.md) Proposes to Rescind GHG Endangerment Finding: Initiate expedited notice-and-comment rulemaking at EPA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+### [[2019-07-08]](../chronological_timeline/2019-07.md#d-2019-07-08) [Federal Constitutional/APA Challenge: American Lung Association v. Environmental Protection Agency (D.C. Cir. 19-1140)](https://climate.law.columbia.edu)
+- **Responsible Department:** [EPA](../../../Agencies/EPA.md) (*Environmental Protection Agency*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 13783 Dossier](../../Executive%20Orders/13765-13799/EO-13783.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Scott Pruitt (EPA Administrator, Term 1)](../../../Agencies/EPA.md); [Andrew Wheeler (EPA Administrator, Term 1)](../../../Agencies/EPA.md)
+- **Attributed Sources (1):** [Just Security Litigation Tracker](https://climate.law.columbia.edu)
+- **Summary:** D.C. Circuit vacated the Trump [EPA](../../../Agencies/EPA.md)'s Affordable Clean Energy (ACE) rule and repeal of the Clean Power Plan on the final full day of Trump's first term, holding EPA relied on a fundamental misconstruction of the Clean Air Act.
 
-### [[2025-07-23]](../chronological_timeline/2025-07.md#d-2025-07-23) [Climate Deregulation: President Trump Orders Expedited Permitting for Data Centers](https://climate.law.columbia.edu/content/president-trump-orders-expedited-permitting-data-centers)
-- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/president-trump-orders-expedited-permitting-data-centers), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
-- **Summary:** White House - [President Trump](../../../Departments/White_House_EOP.md) issued an executive order directing relevant agencies to fund development of and fast-track permitting for data centers.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../../../Departments/White_House_EOP.md) Orders Expedited Permitting for Data Centers: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+### [[2019-06-13]](../chronological_timeline/2019-06.md#d-2019-06-13) [Retaliatory Agency Relocation & Scientific Brain Drain (Economic Research Service (ERS) & NIFA)](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)
+- **Responsible Department:** [USDA](../../../Departments/USDA.md) (*Farm Service Agency & Rural Development*) | **Severity:** 4/5
+- **Named Leadership:** [Mick Mulvaney (OMB Director / Acting Chief of Staff, Term 1)](../../../Departments/White_House_EOP.md); [Sonny Perdue (Agriculture Secretary, Term 1)](../../../Departments/USDA.md)
+- **Attributed Sources (1):** [Public Citizen Corporate Enforcement Tracker](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)
+- **Summary:** Agriculture Secretary [Sonny Perdue](../../../Departments/USDA.md) ordered the abrupt relocation of USDA's Economic Research Service (ERS) and National Institute of Food and Agriculture (NIFA) from D.C. to Kansas City after ERS published peer-reviewed studies showing the 2017 tax cuts disproportionately benefited the wealthy and climate change harmed crop yields; ~75% of staff (~550 economists and scientists) resigned rather than relocate, an outcome [Mick Mulvaney](../../../Departments/White_House_EOP.md) publicly boasted was 'a wonderful way to streamline the government.'
 
-### [[2025-07-03]](../chronological_timeline/2025-07.md#d-2025-07-03) [Climate Deregulation: President Trump Creates "Make America Beautiful Again" Commission](https://climate.law.columbia.edu/content/president-trump-creates-make-america-beautiful-again-commission)
-- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/president-trump-creates-make-america-beautiful-again-commission), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
-- **Summary:** White House - [President Trump](../../../Departments/White_House_EOP.md) issued an executive order creating a "Make America Beautiful Again" Commission to carry out his policy on federal lands, including certain deregulatory measures.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../../../Departments/White_House_EOP.md) Creates "Make America Beautiful Again" Commission: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+### [[2017-04-19]](../chronological_timeline/2017-04.md#d-2017-04-19) [Silencing Science (DOI,Federal): DOI's main climate change webpage was revised to omit various references to the adverse ef](https://climate.law.columbia.edu/content/silencing-science-tracker)
+- **Responsible Department:** [State Dept.](../../../Departments/DOS.md) (*AL, State*) | **Severity:** 3/5
+- **Named Leadership:** [Mike Pompeo (Secretary of State / CIA Director, Term 1)](../../../Departments/DOS.md); [Rex Tillerson (Secretary of State, Term 1)](../../../Departments/DOS.md)
+- **Attributed Sources (12):** [Silencing Science Tracker (Columbia & CSLDF)](https://climate.law.columbia.edu/content/silencing-science-tracker)
+- **Summary:** DOI's main climate change webpage was revised to omit various references to the adverse effects of climate change and a detailed discussion of DOI's climate change priorities.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Silencing Science (DOI,Federal): DOI's main climate change webpage was revised t: Issue immediate revocation directive targeting Silencing Science (DOI,Federal): DOI's main climate change webpage was revised to omit various references to the adverse ef. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [[2025-06-23]](../chronological_timeline/2025-06.md#d-2025-06-23) [Climate Deregulation: USDA to Rescind 2001 Roadless Rule on National Forest System Lands](https://climate.law.columbia.edu/content/usda-rescind-2001-roadless-rule-national-forest-system-lands)
-- **Responsible Department:** [USDA](../../../Departments/USDA.md) (*U.S. Forest Service (FS)*) | **Severity:** 4/5
-- **Named Leadership:** [Brooke Rollins (Agriculture Secretary)](../../../Departments/USDA.md)
-- **Attributed Sources (3):** [Project 2025 Observer](https://climate.law.columbia.edu/content/usda-rescind-2001-roadless-rule-national-forest-system-lands), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu)
-- **Summary:** [USDA](../../../Departments/USDA.md) - USDA announced plans to rescind the Roadless Rule, which prohibited road construction, reconstruction, and timber harvest on National Forest System lands.
-- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo [USDA](../../../Departments/USDA.md) to Rescind 2001 Roadless Rule on National Forest System Lands: Initiate expedited notice-and-comment rulemaking at USDA under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+### [[2017-05-23]](../chronological_timeline/2017-05.md#d-2017-05-23) [Silencing Science (DOD,Federal): The Trump administration's proposed FY2018 budget included \$347 million in funding for cli](https://climate.law.columbia.edu/content/silencing-science-tracker)
+- **Responsible Department:** [DoD](../../../Departments/DoD.md) (*Department of Defense / Combatant Commands*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [James Mattis (Defense Secretary, Term 1)](../../../Departments/DoD.md); [Mark Esper (Defense Secretary, Term 1)](../../../Departments/DoD.md)
+- **Attributed Sources (10):** [Silencing Science Tracker (Columbia & CSLDF)](https://climate.law.columbia.edu/content/silencing-science-tracker)
+- **Summary:** The Trump administration's proposed FY2018 budget included \$347 million in funding for climate and environmental research at [DOD](../../../Departments/DoD.md). This represents less than 1% of the amount requested by DOD and would result in cuts to several research programs.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Silencing Science ([DOD](../../../Departments/DoD.md),Federal): The Trump administration's proposed FY2018 budg: Issue immediate revocation directive targeting Silencing Science (DOD,Federal): The Trump administration's proposed FY2018 budget included \$347 million in funding for cli. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [[2025-05-16]](../chronological_timeline/2025-05.md#d-2025-05-16) [Climate Deregulation: DOE Proposes Rescinding Rule on EPCA Reporting Requirements](https://climate.law.columbia.edu/content/doe-issues-final-rule-amending-procedures-importexport-natural-gas)
-- **Responsible Department:** [Energy (DOE)](../../../Departments/DOE.md) (*DOE Main*) | **Severity:** 4/5
-- **Named Leadership:** [Chris Wright (Energy Secretary)](../../../Departments/DOE.md)
-- **Attributed Sources (3):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/doe-issues-final-rule-amending-procedures-importexport-natural-gas)
-- **Summary:** DOE - DOE proposed to partially rescind its regulations on reporting requirements under the Energy Policy and Conservation Act.
-- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Undo DOE Proposes Rescinding Rule on EPCA Reporting Requirements: Initiate expedited notice-and-comment rulemaking at DOE under the Administrative Procedure Act (APA) to repeal the deregulatory action and restore climate protections.
+### [[2018-08-14]](../chronological_timeline/2018-08.md#d-2018-08-14) [Silencing Science (DOI,Federal): A survey of scientists at DOI's National Park Service found that over one-quarter engage i](https://climate.law.columbia.edu/content/silencing-science-tracker)
+- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*National Park Service (NPS)*) | **Severity:** 3/5
+- **Named Leadership:** [Ryan Zinke (Interior Secretary, Term 1)](../../../Departments/DOI.md); [David Bernhardt (Interior Secretary, Term 1)](../../../Departments/DOI.md)
+- **Attributed Sources (6):** [Silencing Science Tracker (Columbia & CSLDF)](https://climate.law.columbia.edu/content/silencing-science-tracker)
+- **Summary:** A survey of scientists at DOI's [National Park Service](../../../Departments/DOI.md) found that over one-quarter engage in self-censorship, avoiding discussion of, and work on, climate change even when not explicitly told to do so.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Silencing Science (DOI,Federal): A survey of scientists at DOI's National Park S: Issue immediate revocation directive targeting Silencing Science (DOI,Federal): A survey of scientists at DOI's [National Park Service](../../../Departments/DOI.md) found that over one-quarter engage i. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [[2025-03-20]](../chronological_timeline/2025-03.md#d-2025-03-20) [Climate Deregulation: President Trump Orders Expansion of Domestic Mineral Production](https://climate.law.columbia.edu/content/president-trump-orders-expansion-domestic-mineral-production)
-- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (3):** [ACLU Detention & Enforcement Raid Investigations](https://climate.law.columbia.edu/content/president-trump-orders-expansion-domestic-mineral-production), [Sabin Center Climate Backtracker](https://climate.law.columbia.edu)
-- **Summary:** White House - [President Trump](../../../Departments/White_House_EOP.md) issued an executive order to immediately expand domestic mineral production despite "overbearing Federal regulation."
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Undo [President Trump](../../../Departments/White_House_EOP.md) Orders Expansion of Domestic Mineral Production: Issue Day-One Executive Order revoking deregulatory directives and restoring environmental baselines.
+### [[2017-02-07]](../chronological_timeline/2017-02.md#d-2017-02-07) [Sabin Climate Deregulation: Senate Bill Introduced to Allow States to Control Development of Energy Resources on Federal Land](https://climate.law.columbia.edu/content/senate-bill-introduced-allow-states-control-development-energy-resources-federal-land-0)
+- **Responsible Department:** [EPA](../../../Agencies/EPA.md) (*EPA Headquarters*) | **Severity:** 3/5
+- **Named Leadership:** [Scott Pruitt (EPA Administrator, Term 1)](../../../Agencies/EPA.md); [Andrew Wheeler (EPA Administrator, Term 1)](../../../Agencies/EPA.md)
+- **Attributed Sources (4):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/senate-bill-introduced-allow-states-control-development-energy-resources-federal-land-0)
+- **Summary:** Sen. Inhofe (R-OK) introduced a bill (S.335) to “achieve domestic energy independence by empowering States to control the development and production of all forms of energy on all available Federal land.”
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Sabin Climate Deregulation: Senate Bill Introduced to Allow States to Control De: Issue immediate revocation directive targeting Sabin Climate Deregulation: Senate Bill Introduced to Allow States to Control Development of Energy Resources on Federal Land. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2017-02-02]](../chronological_timeline/2017-02.md#d-2017-02-02) [Sabin Climate Deregulation: House Introduces Resolution to Support Implementation of Paris Pledges](https://climate.law.columbia.edu/content/house-introduces-resolution-support-implementation-paris-pledges-0)
+- **Responsible Department:** [Energy (DOE)](../../../Departments/DOE.md) (*DOE Main*) | **Severity:** 3/5
+- **Named Leadership:** [Rick Perry (Energy Secretary, Term 1)](../../../Departments/DOE.md); [Dan Brouillette (Energy Secretary, Term 1)](../../../Departments/DOE.md)
+- **Attributed Sources (4):** [Sabin Center Climate Backtracker](https://climate.law.columbia.edu/content/house-introduces-resolution-support-implementation-paris-pledges-0)
+- **Summary:** A resolution was introduced in the House (H.Res.85) expressing the commitment of the House to continue to support pledges made by the United States in the Paris Agreement.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Sabin Climate Deregulation: House Introduces Resolution to Support Implementatio: Issue immediate revocation directive targeting Sabin Climate Deregulation: House Introduces Resolution to Support Implementation of Paris Pledges. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2018-12-06]](../chronological_timeline/2018-12.md#d-2018-12-06) [POGO [Investigation]: When All Hell Breaks Loose: Years After Deepwater Horizon, Offshore Drilling Hazards Persist](https://www.pogo.org/investigates/when-all-hell-breaks-loose-years-after-deepwater-horizon-offshore-drilling-hazards-persist)
+- **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Bureau of Ocean Energy Management (BOEM)*) | **Severity:** 3/5
+- **Named Leadership:** [Ryan Zinke (Interior Secretary, Term 1)](../../../Departments/DOI.md); [David Bernhardt (Interior Secretary, Term 1)](../../../Departments/DOI.md)
+- **Attributed Sources (3):** [Project On Government Oversight (POGO)](https://www.pogo.org/investigates/when-all-hell-breaks-loose-years-after-deepwater-horizon-offshore-drilling-hazards-persist)
+- **Summary:** [Investigation] When All Hell Breaks Loose: Years After Deepwater Horizon, Offshore Drilling Hazards Persist. How critical safety systems can break down
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: POGO [Investigation]: When All Hell Breaks Loose: Years After Deepwater Horizon,: Issue immediate revocation directive targeting POGO [Investigation]: When All Hell Breaks Loose: Years After Deepwater Horizon, Offshore Drilling Hazards Persist. Restore regulatory baselines and civil service protections in effect prior to action.
+
+### [[2018-06-20]](../chronological_timeline/2018-06.md#d-2018-06-20) [Silencing Science (Congress,Federal,NSF): Four Republican Senators requested that the Inspector General of the National Science Foun](https://climate.law.columbia.edu/content/silencing-science-tracker)
+- **Responsible Department:** [State Dept.](../../../Departments/DOS.md) (*FL, State*) | **Severity:** 3/5
+- **Named Leadership:** [Mike Pompeo (Secretary of State / CIA Director, Term 1)](../../../Departments/DOS.md); [Rex Tillerson (Secretary of State, Term 1)](../../../Departments/DOS.md)
+- **Attributed Sources (3):** [Silencing Science Tracker (Columbia & CSLDF)](https://climate.law.columbia.edu/content/silencing-science-tracker)
+- **Summary:** Four Republican Senators requested that the Inspector General of the National Science Foundation (NSF) commence a review of its grant-making process. The Senators allege that NSF has issued several grants in violation of federal law, including one supporting a program intended to educate meteorologists about climate change.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: Silencing Science (Congress,Federal,NSF): Four Republican Senators requested tha: Issue immediate revocation directive targeting Silencing Science (Congress,Federal,NSF): Four Republican Senators requested that the Inspector General of the National Science Foun. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ---
 
 ## 3. Related Domain Dossiers
 
-- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (480 events)
-- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (725 events)
-- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (146 events)
-- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (348 events)
-- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (209 events)
-- [Executive Action & General Governance](./executive_action_general_governance.md) (1,052 events)
-- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (891 events)
-- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (1,802 events)
-- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (221 events)
-- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (766 events)
-- [Labor & Worker Rights](./labor_worker_rights.md) (96 events)
-- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (928 events)
+- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (527 events)
+- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (1,087 events)
+- [Democracy, Elections & Ethics](./democracy_elections_ethics.md) (192 events)
+- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (517 events)
+- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (256 events)
+- [Executive Action & General Governance](./executive_action_general_governance.md) (1,959 events)
+- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (1,165 events)
+- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (2,158 events)
+- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (525 events)
+- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (1,075 events)
+- [Labor & Worker Rights](./labor_worker_rights.md) (137 events)
+- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (1,543 events)

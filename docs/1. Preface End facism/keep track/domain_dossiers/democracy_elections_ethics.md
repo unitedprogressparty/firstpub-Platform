@@ -4,9 +4,9 @@ title: "Policy Domain Dossier: Democracy, Elections & Ethics"
 
 # Policy Domain Dossier: Democracy, Elections & Ethics
 
-**Total Documented Canonical Events:** [146 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Democracy%2C%20Elections%20%26%20Ethics)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [192 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Democracy%2C%20Elections%20%26%20Ethics) (*[Term 1: 46](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Democracy%2C%20Elections%20%26%20Ethics&term=1) · [Term 2: 146](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Democracy%2C%20Elections%20%26%20Ethics&term=2)*)  
 **Platform Policy Reform Counterpart:** [Campaign Finance, Voting Rights & Ethics Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)  
-**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Democracy, Elections & Ethics"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **99** | [Filter 99 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Democracy%2C%20Elections%20%26%20Ethics) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **15** | [Filter 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Executive Office of the President (White House & OMB)**](../../../Departments/White_House_EOP.md) | **127** | [Filter 127 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **17** | [Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Democracy%2C%20Elections%20%26%20Ethics) |
 | [**Department of State (DOS)**](../../../Departments/DOS.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Democracy%2C%20Elections%20%26%20Ethics) |
-| [**Department of Homeland Security (DHS)**](../../../Departments/DHS.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Democracy%2C%20Elections%20%26%20Ethics) |
-| [**Department of Justice (DOJ)**](../../../Departments/DOJ.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of Health and Human Services (HHS)**](../../../Departments/HHS.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FCC&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of the Treasury**](../../../Departments/Treasury.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of Commerce (DOC)**](../../../Departments/Commerce.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=Democracy%2C%20Elections%20%26%20Ethics) |
 | [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Democracy%2C%20Elections%20%26%20Ethics) |
 | [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../../../Agencies/Financial_and_Market_Regulators.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FTC&domain=Democracy%2C%20Elections%20%26%20Ethics) |
-| [**U.S. Agency for International Development (USAID)**](../../../Agencies/USAID.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&domain=Democracy%2C%20Elections%20%26%20Ethics) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../../../Agencies/Independent_Commissions_and_IC.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FCC&domain=Democracy%2C%20Elections%20%26%20Ethics) |
-| [**DOGE, OPM & GSA**](../../../Agencies/DOGE_OPM_GSA.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&domain=Democracy%2C%20Elections%20%26%20Ethics) |
-| [**Department of Agriculture (USDA)**](../../../Departments/USDA.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Democracy%2C%20Elections%20%26%20Ethics) |
-| [**Department of the Treasury**](../../../Departments/Treasury.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Democracy%2C%20Elections%20%26%20Ethics) |
+| [**Department of Energy (DOE)**](../../../Departments/DOE.md) | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&domain=Democracy%2C%20Elections%20%26%20Ethics) |
 
 ---
 
@@ -143,82 +143,103 @@ title: "Policy Domain Dossier: Democracy, Elections & Ethics"
 - **Summary:** The post What is the Trump &lt;span class="dewidow"&gt;administration hiding?&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in What is the Trump administration hiding?: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
-### [[2025-08-22]](../chronological_timeline/2025-08.md#d-2025-08-22) [Ethics/Rule of Law Investigation: The endgame of Trump’s war on the judiciary](https://www.citizensforethics.org/news/analysis/the-endgame-of-trumps-war-on-the-judiciary/)
+### [[2018-09-12]](../chronological_timeline/2018-09.md#d-2018-09-12) [Executive Order 13848: Imposing Certain Sanctions in the Event of Foreign Interference in a United States Election](https://www.federalregister.gov/documents/2018/09/14/2018-20203/imposing-certain-sanctions-in-the-event-of-foreign-interference-in-a-united-states-election)
+- **Responsible Department:** [Treasury](../../../Departments/Treasury.md) (*OFAC & FinCEN*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 13848 Dossier](../../Executive%20Orders/13800-13849/EO-13848.md)
+- **Named Leadership:** [Steven Mnuchin (Treasury Secretary, Term 1)](../../../Departments/Treasury.md)
+- **Attributed Sources (3):** [Federal Register Official Presidential Documents](https://www.federalregister.gov/documents/2018/09/14/2018-20203/imposing-certain-sanctions-in-the-event-of-foreign-interference-in-a-united-states-election), [Project On Government Oversight (POGO)](https://www.pogo.org), [What The Fuck Just Happened Today?](https://whatthefuckjusthappenedtoday.com)
+- **Summary:** Presidential [Executive Order 13848](../../Executive%20Orders/13800-13849/EO-13848.md) ("Imposing Certain Sanctions in the Event of Foreign Interference in a United States Election", First Term), signed [2018-09-12](../chronological_timeline/2018-09.md#d-2018-09-12) and published in the Federal Register (83 FR 46843) on [2018-09-14](../chronological_timeline/2018-09.md#d-2018-09-14).
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13848](../../Executive%20Orders/13800-13849/EO-13848.md): Imposing Certain Sanctions in the Event of Foreign Interference in a U: Audit any surviving or re-enacted provisions of First-Term EO 13848 (Imposing Certain Sanctions in the Event of Foreign Interference in a United States Election)
+
+### [[2020-12-07]](../chronological_timeline/2020-12.md#d-2020-12-07) [Federal Constitutional/APA Challenge: State of Texas v. Commonwealth of Pennsylvania et al. (U.S. 22O155)](https://www.supremecourt.gov/orders/courtorders/121120zr_p860.pdf)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (1):** [Just Security Litigation Tracker](https://www.supremecourt.gov/orders/courtorders/121120zr_p860.pdf)
+- **Summary:** Trump-backed original-jurisdiction bid joined by 17 Republican attorneys general and 126 House Republicans seeking to overturn certified 2020 presidential election results in Georgia, Michigan, Pennsylvania, and Wisconsin (~20 million votes).
+
+### [[2020-11-09]](../chronological_timeline/2020-11.md#d-2020-11-09) [Federal Constitutional/APA Challenge: Donald J. Trump for President, Inc. v. Boockvar / Secretary of the Commonwealth (3d Cir. 20-3371)](https://www2.ca3.uscourts.gov/opinarch/203371np.pdf)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (1):** [Just Security Litigation Tracker](https://www2.ca3.uscourts.gov/opinarch/203371np.pdf)
+- **Summary:** Trump campaign lawsuit seeking to disenfranchise millions of Pennsylvania voters after the 2020 election; Judge Stephanos Bibas wrote for a unanimous Third Circuit panel that 'calling an election unfair does not make it so.'
+
+### [[2018-01-03]](../chronological_timeline/2018-01.md#d-2018-01-03) [Executive Order 13820: Termination of Presidential Advisory Commission on Election Integrity](https://www.federalregister.gov/documents/2018/01/08/2018-00240/termination-of-presidential-advisory-commission-on-election-integrity)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 13820 Dossier](../../Executive%20Orders/13800-13849/EO-13820.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (1):** [Federal Register Official Presidential Documents](https://www.federalregister.gov/documents/2018/01/08/2018-00240/termination-of-presidential-advisory-commission-on-election-integrity)
+- **Summary:** Presidential [Executive Order 13820](../../Executive%20Orders/13800-13849/EO-13820.md) ("Termination of Presidential Advisory Commission on Election Integrity", First Term), signed [2018-01-03](../chronological_timeline/2018-01.md#d-2018-01-03) and published in the Federal Register (83 FR 969) on [2018-01-08](../chronological_timeline/2018-01.md#d-2018-01-08).
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13820](../../Executive%20Orders/13800-13849/EO-13820.md): Termination of Presidential Advisory Commission on Election Integrity: Audit any surviving or re-enacted provisions of First-Term EO 13820 (Termination of Presidential Advisory Commission on Election Integrity)
+
+### [[2017-06-12]](../chronological_timeline/2017-06.md#d-2017-06-12) [Federal Constitutional/APA Challenge: District of Columbia and State of Maryland v. Trump (4th Cir. 18-2486)](https://www.justsecurity.org/tag/emoluments-clauses/)
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/the-endgame-of-trumps-war-on-the-judiciary/)
-- **Summary:** The post The endgame of Trump’s war on &lt;span class="dewidow"&gt;the judiciary&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in The endgame of Trump’s war on the judiciary: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (1):** [Just Security Litigation Tracker](https://www.justsecurity.org/tag/emoluments-clauses/)
+- **Summary:** State attorneys general sued over Foreign and Domestic Emoluments violations at the Trump International Hotel in Washington, D.C.
 
-### [[2025-08-18]](../chronological_timeline/2025-08.md#d-2025-08-18) [Ethics/Rule of Law Investigation: DC is a frequent target of Trump’s strongman actions. Our democracy could be collateral damage.](https://www.citizensforethics.org/news/analysis/dc-is-a-frequent-target-of-trumps-strongman-actions-our-democracy-could-be-collateral-damage/)
+### [[2017-05-11]](../chronological_timeline/2017-05.md#d-2017-05-11) [Executive Order 13799: Establishment of Presidential Advisory Commission on Election Integrity](https://www.federalregister.gov/documents/2017/05/16/2017-10003/establishment-of-presidential-advisory-commission-on-election-integrity)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
+- **Executive Order Dossiers:** [EO 13799 Dossier](../../Executive%20Orders/13765-13799/EO-13799.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (1):** [Federal Register Official Presidential Documents](https://www.federalregister.gov/documents/2017/05/16/2017-10003/establishment-of-presidential-advisory-commission-on-election-integrity)
+- **Summary:** Presidential [Executive Order 13799](../../Executive%20Orders/13765-13799/EO-13799.md) ("Establishment of Presidential Advisory Commission on Election Integrity", First Term), signed [2017-05-11](../chronological_timeline/2017-05.md#d-2017-05-11) and published in the Federal Register (82 FR 22389) on [2017-05-16](../chronological_timeline/2017-05.md#d-2017-05-16).
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13799](../../Executive%20Orders/13765-13799/EO-13799.md): Establishment of Presidential Advisory Commission on Election Integrit: Audit any surviving or re-enacted provisions of First-Term EO 13799 (Establishment of Presidential Advisory Commission on Election Integrity)
+
+### [[2017-01-28]](../chronological_timeline/2017-01.md#d-2017-01-28) [Executive Order 13770: Ethics Commitments by Executive Branch Appointees](https://www.federalregister.gov/documents/2017/02/03/2017-02450/ethics-commitments-by-executive-branch-appointees)
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/dc-is-a-frequent-target-of-trumps-strongman-actions-our-democracy-could-be-collateral-damage/)
-- **Summary:** The post DC is a frequent target of Trump’s strongman actions. Our democracy could be &lt;span class="dewidow"&gt;collateral damage.&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in DC is a frequent target of Trump’s strongman actions. Our democracy could be col: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Executive Order Dossiers:** [EO 13770 Dossier](../../Executive%20Orders/13765-13799/EO-13770.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (1):** [Federal Register Official Presidential Documents](https://www.federalregister.gov/documents/2017/02/03/2017-02450/ethics-commitments-by-executive-branch-appointees)
+- **Summary:** Presidential [Executive Order 13770](../../Executive%20Orders/13765-13799/EO-13770.md) ("Ethics Commitments by Executive Branch Appointees", First Term), signed [2017-01-28](../chronological_timeline/2017-01.md#d-2017-01-28) and published in the Federal Register (82 FR 9333) on [2017-02-03](../chronological_timeline/2017-02.md#d-2017-02-03).
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13770](../../Executive%20Orders/13765-13799/EO-13770.md): Ethics Commitments by Executive Branch Appointees: Audit any surviving or re-enacted provisions of First-Term EO 13770 (Ethics Commitments by Executive Branch Appointees)
 
-### [[2025-06-09]](../chronological_timeline/2025-06.md#d-2025-06-09) [Ethics/Rule of Law Investigation: Five Supreme Court Justices recused from the same case, showing both progress and work still to be done](https://www.citizensforethics.org/news/analysis/five-supreme-court-justices-recused-from-the-same-case-showing-both-progress-and-work-still-to-be-done/)
+### [[2017-01-23]](../chronological_timeline/2017-01.md#d-2017-01-23) [Federal Constitutional/APA Challenge: Citizens for Responsibility and Ethics in Washington (CREW) v. Trump (2d Cir. 18-474)](https://www.citizensforethics.org/legal-action/lawsuits/emoluments-lawsuit/)
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/five-supreme-court-justices-recused-from-the-same-case-showing-both-progress-and-work-still-to-be-done/)
-- **Summary:** The post Five Supreme Court Justices recused from the same case, showing both progress and work still to &lt;span class="dewidow"&gt;be done&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Five Supreme Court Justices recused from the same case, showing both progress an: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (1):** [Just Security Litigation Tracker](https://www.citizensforethics.org/legal-action/lawsuits/emoluments-lawsuit/)
+- **Summary:** Landmark Foreign and Domestic Emoluments Clause lawsuit challenging [President Trump](../../../Departments/White_House_EOP.md)'s ongoing financial profits from foreign and state governments at Trump International Hotel and properties.
 
-### [[2025-05-30]](../chronological_timeline/2025-05.md#d-2025-05-30) [Ethics/Rule of Law Investigation: Under temporary leadership, OSC reverses progress on Hatch Act](https://www.citizensforethics.org/news/analysis/under-temporary-leadership-osc-reverses-progress-on-hatch-act/)
-- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/under-temporary-leadership-osc-reverses-progress-on-hatch-act/)
-- **Summary:** The post Under temporary leadership, OSC reverses progress on &lt;span class="dewidow"&gt;Hatch Act&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Under temporary leadership, OSC reverses progress on Hatch Act: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2018-12-14]](../chronological_timeline/2018-12.md#d-2018-12-14) [POGO [Resource]: Office of Government Ethics Financial Disclosure Guide](https://www.pogo.org/resources/office-of-government-ethics-financial-disclosure-guide)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (4):** [Project On Government Oversight (POGO)](https://www.pogo.org/resources/office-of-government-ethics-financial-disclosure-guide)
+- **Summary:** [Resource] Office of Government Ethics Financial Disclosure Guide. A comprehensive guide to the various forms, terms, and details in financial disclosures, as well as frequently asked questions about them.
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: POGO [Resource]: Office of Government Ethics Financial Disclosure Guide: Issue immediate revocation directive targeting POGO [Resource]: Office of Government Ethics Financial Disclosure Guide. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [[2025-05-05]](../chronological_timeline/2025-05.md#d-2025-05-05) [Ethics/Rule of Law Investigation: There’s a silver lining to a paralyzed FEC](https://www.citizensforethics.org/news/analysis/theres-a-silver-lining-to-a-paralyzed-fec/)
-- **Responsible Department:** [Independent Agencies](../../../Agencies/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
-- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/theres-a-silver-lining-to-a-paralyzed-fec/)
-- **Summary:** The post There’s a silver lining to a &lt;span class="dewidow"&gt;paralyzed FEC&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in There’s a silver lining to a paralyzed FEC: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2018-08-30]](../chronological_timeline/2018-08.md#d-2018-08-30) [POGO [Analysis]: The Hot-Potato Scenario of Ethics Investigations](https://www.pogo.org/analyses/the-hot-potato-scenario-of-ethics-investigations)
+- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
+- **Attributed Sources (2):** [Project On Government Oversight (POGO)](https://www.pogo.org/analyses/the-hot-potato-scenario-of-ethics-investigations)
+- **Summary:** [Analysis] The Hot-Potato Scenario of Ethics Investigations. The executive branch agency in charge of ethics compliance has to rely on other agencies to enforce its rules
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: POGO [Analysis]: The Hot-Potato Scenario of Ethics Investigations: Issue immediate revocation directive targeting POGO [Analysis]: The Hot-Potato Scenario of Ethics Investigations. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [[2025-04-03]](../chronological_timeline/2025-04.md#d-2025-04-03) [Federal Challenge: State of California v. Trump (D. Mass.)1:25-cv-10810](https://www.courtlistener.com/docket/69841778/state-of-california-v-trump/)
-- **Responsible Department:** [DOGE](../../../Agencies/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/69841778/state-of-california-v-trump/)
-- **Summary:** Litigation challenging 'Election Law' in D. Mass.. Status: Government Action Blocked; Appeal Pending.
-- **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of California v. Trump (D. Mass.)1:25-cv-10810: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
+### [[2020-11-03]](../chronological_timeline/2020-11.md#d-2020-11-03) [WTFJHT First-Term Day 1384 (2020-11-03): ✅ Election Results](https://www.politico.com/2020-election/results/)
+- **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Food and Drug Administration (FDA)*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Steve Bannon (White House Chief Strategist, Term 1)](../../../Departments/White_House_EOP.md); [Alex Azar (HHS Secretary, Term 1)](../../../Departments/HHS.md); [Tom Price (HHS Secretary, Term 1)](../../../Departments/HHS.md)
+- **Attributed Sources (1):** [What The Fuck Just Happened Today?](https://www.politico.com/2020-election/results/)
+- **Summary:** * ### 🗳 Dept. of Vote, damn it. * **✅ Election Results**: Politico / Bloomberg / Washington Post / USA Today / Vox * **💻 Election Day Live Blogs**: FiveThirtyEight / Washington Post / New York Times / Wall Street Journal / NPR / CNN / NBC News / The Guardian / Politico / CNBC / ABC News / Bloomberg / r/Politics * **📺 Election Night Viewer Guides**: NPR / The Guardian / FiveThirtyEight / The Atlantic / New York Times / Bloomberg / Vox / CNN / Wall Street Journal / Washington Post * **⛅️ Election Forecasts**: The Economist / FiveThirtyEight / ...
+- **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: WTFJHT First-Term Day 1384 ([2020-11-03](../chronological_timeline/2020-11.md#d-2020-11-03)): ✅ Election Results: Issue immediate revocation directive targeting WTFJHT First-Term Day 1384 (2020-11-03): ✅ Election Results. Restore regulatory baselines and civil service protections in effect prior to action.
 
-### [[2025-03-03]](../chronological_timeline/2025-03.md#d-2025-03-03) [Ethics/Rule of Law Investigation: Marco Rubio is simultaneously serving in three government roles. Here’s why that’s a problem.](https://www.citizensforethics.org/news/analysis/marco-rubio-is-simultaneously-serving-in-three-government-roles-heres-why-thats-a-problem/)
-- **Responsible Department:** [State Dept.](../../../Departments/DOS.md) (*Department of State / Diplomatic Corps*) | **Severity:** 4/5
-- **Named Leadership:** [Marco Rubio (Secretary of State / Acting USAID)](../../../Departments/DOS.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/marco-rubio-is-simultaneously-serving-in-three-government-roles-heres-why-thats-a-problem/)
-- **Summary:** The post [Marco Rubio](../../../Departments/DOS.md) is simultaneously serving in three government roles. Here’s why that’s &lt;span class="dewidow"&gt;a problem.&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in [Marco Rubio](../../../Departments/DOS.md) is simultaneously serving in three government roles. Here’s why that: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
-
-### [[2025-02-21]](../chronological_timeline/2025-02.md#d-2025-02-21) [Ethics/Rule of Law Investigation: Trump’s interference in DC is making the case for DC statehood](https://www.citizensforethics.org/news/analysis/trumps-interference-in-dc-is-making-the-case-for-dc-statehood/)
-- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/trumps-interference-in-dc-is-making-the-case-for-dc-statehood/)
-- **Summary:** The post Trump’s interference in DC is making the case for &lt;span class="dewidow"&gt;DC statehood&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Trump’s interference in DC is making the case for DC statehood: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
-
-### [[2025-02-18]](../chronological_timeline/2025-02.md#d-2025-02-18) [Ethics/Rule of Law Investigation: Trump’s politicization of the U.S. Marshals Service is a threat to our democracy](https://www.citizensforethics.org/news/analysis/trumps-politicization-of-the-u-s-marshals-service-is-a-threat-to-our-democracy/)
-- **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
-- **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/analysis/trumps-politicization-of-the-u-s-marshals-service-is-a-threat-to-our-democracy/)
-- **Summary:** The post Trump’s politicization of the U.S. Marshals Service is a threat to &lt;span class="dewidow"&gt;our democracy&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
-- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Trump’s politicization of the U.S. Marshals Service is a threat to our democracy: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
+### [[2020-11-02]](../chronological_timeline/2020-11.md#d-2020-11-02) [WTFJHT First-Term Day 1383 (2020-11-02): Presidential Election Forecasts](https://www.axios.com/trump-claim-election-victory-ballots-97eb12b9-5e35-402f-9ea3-0ccfb47f613f.html)
+- **Responsible Department:** [Independent Agencies](../../../Agencies/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 3/5
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Attributed Sources (1):** [What The Fuck Just Happened Today?](https://www.axios.com/trump-claim-election-victory-ballots-97eb12b9-5e35-402f-9ea3-0ccfb47f613f.html)
+- **Summary:** 1/ **Trump told associates he intends to declare premature victory on Election Night in order to cast doubt on the integrity of the election and undermine the validity of uncounted mail-in ballots in the days after**. Many states, however, won't be done counting mail ballots by Tuesday night and it's common for some states to take several days to finalize vote counts. Trump, nevertheless, told confidants he'll declare victory on election night if it looks like he's "ahead." Speaking to reporters later, Trump first denied that he would declar...
+- **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind and Reverse: WTFJHT First-Term Day 1383 ([2020-11-02](../chronological_timeline/2020-11.md#d-2020-11-02)): Presidential Election Forecasts: Issue immediate revocation directive targeting WTFJHT First-Term Day 1383 (2020-11-02): Presidential Election Forecasts. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ---
 
 ## 3. Related Domain Dossiers
 
-- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (480 events)
-- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (725 events)
-- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (348 events)
-- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (209 events)
-- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (750 events)
-- [Executive Action & General Governance](./executive_action_general_governance.md) (1,052 events)
-- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (891 events)
-- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (1,802 events)
-- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (221 events)
-- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (766 events)
-- [Labor & Worker Rights](./labor_worker_rights.md) (96 events)
-- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (928 events)
+- [Civil Service & Government Restructuring](./civil_service_government_restructuring.md) (527 events)
+- [Corporate Accountability & Financial Regulation](./corporate_accountability_financial_regulation.md) (1,087 events)
+- [Economy & Fiscal Policy](./economy_fiscal_policy.md) (517 events)
+- [Education & Civil Rights in Schools](./education_civil_rights_in_schools.md) (256 events)
+- [Environment, Energy & Public Lands](./environment_energy_public_lands.md) (1,119 events)
+- [Executive Action & General Governance](./executive_action_general_governance.md) (1,959 events)
+- [Healthcare, Reproductive Rights & Public Health](./healthcare_reproductive_rights_public_health.md) (1,165 events)
+- [Immigration & Border Enforcement](./immigration_border_enforcement.md) (2,158 events)
+- [Intelligence, Surveillance & Freedom of the Press](./intelligence_surveillance_freedom_of_the_press.md) (525 events)
+- [Justice, Civil Rights & Rule of Law](./justice_civil_rights_rule_of_law.md) (1,075 events)
+- [Labor & Worker Rights](./labor_worker_rights.md) (137 events)
+- [National Security, Defense & Foreign Policy](./national_security_defense_foreign_policy.md) (1,543 events)
