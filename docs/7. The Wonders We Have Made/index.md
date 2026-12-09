@@ -41,7 +41,7 @@ This section lays out that shared future in thirty-four essays across five chapt
 
 ## 3. Building Public Cathedrals Again
 
-1. [**High-Speed Trains and Free Local Transit**](./3.%20Building%20Public%20Cathedrals%20Again/1.%20High-Speed%20Trains%20and%20Free%20Local%20Transit.md) — Connecting every American city and town with clean electric rail and fare-free local buses that hand back half a life lost to traffic.
+1. [**Public Rail Commons and Free Local Transit**](./3.%20Building%20Public%20Cathedrals%20Again/1.%20Public%20Rail%20Commons%20and%20Free%20Local%20Transit.md) — Rejecting high-speed rail boondoggles to take back railroad land into public ownership, keep current rail running well with small evidence-based expansion, and make local transit fare-free.
 2. [**Social Housing Built to Last Two Hundred Years**](./3.%20Building%20Public%20Cathedrals%20Again/2.%20Social%20Housing%20Built%20to%20Last%20Two%20Hundred%20Years.md) — Timber, brick, courtyards, gardens, and cooperative neighborhoods engineered for centuries rather than five-year private-equity flips.
 3. [**Clean Energy Too Abundant to Hoard**](./3.%20Building%20Public%20Cathedrals%20Again/3.%20Clean%20Energy%20Too%20Abundant%20to%20Hoard.md) — Redirecting humanity's atom-splitting, continent-wiring power into clean abundance so cheap nobody can bottleneck it.
 4. [**Rewilded Rivers, Urban Forests, and Living Cities**](./3.%20Building%20Public%20Cathedrals%20Again/4.%20Rewilded%20Rivers,%20Urban%20Forests,%20and%20Living%20Cities.md) — Turning our massive ecological footprint from accidental wrecking ball into deliberate stewardship of thriving watersheds and forests.
