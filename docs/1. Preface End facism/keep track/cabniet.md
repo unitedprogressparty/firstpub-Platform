@@ -9,7 +9,7 @@ All **12,260 canonical events** documented across both Trump Administrations (**
 1. **By Department, Agency & Named Official:** [Officials & Presidential Orbit Dossiers](../../Officials/index.md) · [Executive Departments](../../Departments/index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 2. **By Policy Topic & Platform Counterpart:** [13 Policy Domain Dossiers](./domain_dossiers/immigration_border_enforcement.md) · [Domestic Policy Agenda](../../4.%20Domestic%20Agenda/index.md)
 3. **By Chronological Date & Presidential Directive:** [Day-by-Day Chronological Timeline](./chronological_timeline/index.md) · [All 513 Executive Order Dossiers](../Executive%20Orders/index.md) · [Master EO Table (`every eo.md`)](./every%20eo.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
-4. **By Transition Reversal Mechanism:** [Day-One Omnibus Executive Orders](./transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](./transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+4. **By Transition Reversal Mechanism & Project 2025:** [Day-One Omnibus Executive Orders](./transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking & Judicial Manual](./transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) · [Project 2025 Implementation Tracker](./project_2025/index.md)
 
 ---
 

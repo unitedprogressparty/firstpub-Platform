@@ -1,5 +1,6 @@
-﻿---
-title: 'Unrelated How Covid Test Works'
+---
+title: "How COVID-19 Rapid Antigen Tests Work"
+sidebar_label: "COVID Antigen Tests"
 ---
 A virus naturally produces "antigens" that are unique to that virus.
 
@@ -46,7 +47,7 @@ As the liquid moves through the strip, the antigen with the colored antibody att
 
 - The test strip contains a **test line** area with antibodies immobilized (firmly attached) to the strip.
 - These immobilized antibodies recognize a different part (epitope) of the COVID antigen than the first antibody.
-- If COVID antigen is present, a â€œsandwichâ€ forms:
+- If COVID antigen is present, a “sandwich” forms:
 
 ```
 Immobilized antibody (fixed on strip)
@@ -99,8 +100,8 @@ Here's an engaging overview of how antibodies are produced, highlighting importa
 
 ## Historical Background of Antibody Discovery:
 
-- **Paul Ehrlich (Late 1800sâ€“Early 1900s)**:
-  - Credited as the early pioneer of antibody theory. Ehrlich proposed the idea of a "magic bullet"â€”specific molecules that could bind precisely to pathogens without harming healthy cells.
+- **Paul Ehrlich (Late 1800s–Early 1900s)**:
+  - Credited as the early pioneer of antibody theory. Ehrlich proposed the idea of a "magic bullet"—specific molecules that could bind precisely to pathogens without harming healthy cells.
 
 - **Emil von Behring and Shibasaburo Kitasato (1890)**:
   - Demonstrated that antibodies could neutralize toxins (diphtheria), proving antibodies existed as protective immune substances. Behring won the first-ever Nobel Prize in Medicine in 1901 for this groundbreaking work.
@@ -110,11 +111,11 @@ Here's an engaging overview of how antibodies are produced, highlighting importa
 
 ## Modern Antibody Production:
 
-- **Georges KÃ¶hler and CÃ©sar Milstein (1975)**:
+- **Georges Köhler and César Milstein (1975)**:
   - Invented the process for producing **monoclonal antibodies** (antibodies from identical immune cells cloned from one unique parent cell), revolutionizing medical research. They received a Nobel Prize for this work in 1984.
   - Monoclonal antibodies allowed scientists to reliably produce large amounts of highly specific antibodies against almost any antigen, including viruses, bacteria, and specific proteins.
 
-- **Greg Winter (1980sâ€“1990s)**:
+- **Greg Winter (1980s–1990s)**:
   - Advanced antibody technology further by developing techniques for engineering and humanizing antibodies, making them safer and more effective for medical use. He was awarded the Nobel Prize in Chemistry in 2018.
 
 ## How Antibodies Are Created Today (Simplified):

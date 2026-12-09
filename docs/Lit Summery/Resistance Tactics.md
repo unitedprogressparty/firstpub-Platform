@@ -1,5 +1,6 @@
-﻿---
-title: 'Resistance Tactics'
+---
+title: "Grassroots Resistance Tactics"
+sidebar_label: "Resistance Tactics"
 ---
 ## **1. Grassroots Community Building and Base Organizing**
 

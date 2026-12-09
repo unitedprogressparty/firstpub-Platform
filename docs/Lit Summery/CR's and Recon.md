@@ -1,5 +1,6 @@
-﻿---
-title: 'Cr''s And Recon'
+---
+title: "CRs & Budget Reconciliation"
+sidebar_label: "CRs & Reconciliation"
 ---
 # Congressional Dysfunction and Budget Procedures
 
@@ -25,18 +26,18 @@ Instead of allowing a shutdown, Congress generally uses a "Clean CR" to:
 
 The majority party can introduce riders in a CR, changing it into a Dirty CR.
 
-A "Dirty CR" is a political tactic where the majority party threaten a government shutdown to sneak unrelated, unpopular policy riders into must-pass funding legislation.
+A "Dirty CR" is a political tactic where the majority party threatens a government shutdown to sneak unrelated, unpopular policy riders into must-pass funding legislation.
 
-A Dirty CR is functionally equivalent to an unpopular appropriation bill.Â 
+A Dirty CR is functionally equivalent to an unpopular appropriation bill. 
 
 ### Why Appropriations Bills Rarely Pass on Time?
 
-Appropriations bills require 60 votes in the Senate to overcome a filibuster. When Congress can't secure enough votes, they run out of time.\
+Appropriations bills require 60 votes in the Senate to overcome a filibuster. When Congress can't secure enough votes, they run out of time.
 Appropriations bills handle discretionary spending, funding federal agencies annually.
 
 ### What is Reconciliation?
 
-By law, reconciliation bills can only adjust "mandatory" (non-discretionary) spending (ss, medicare, debt service), taxes, or the debt limit and cannot be filibustered, requiring only a simple majority, 51 votes.
+By law, reconciliation bills can only adjust "mandatory" (non-discretionary) spending (Medicare, Medicaid, SNAP, debt service — note that Section 310(g) of the Congressional Budget Act explicitly prohibits altering Social Security through reconciliation), taxes, or the debt limit and cannot be filibustered, requiring only a simple majority, 51 votes.
 
 ### So What?
 

@@ -1,5 +1,6 @@
-﻿---
-title: 'Smith Vs Piketty'
+---
+title: "Adam Smith vs. Thomas Piketty: Wealth Synthesis"
+sidebar_label: "Smith vs. Piketty"
 ---
 # **Synthesis of Economic Thought: A Dialogue on Prosperity and Inequality**
 
@@ -30,7 +31,7 @@ collective benefit. This \"invisible hand\" was expected to guide
 resources efficiently and promote widespread prosperity. However, such
 optimism is marred by a critical oversight. Smith's reliance on
 competition to naturally dissolve monopolies and disperse wealth
-reflects a naÃ¯vetÃ© that fails to account for the modern complexities of
+reflects a naïveté that fails to account for the modern complexities of
 global finance. In contrast, Thomas Piketty's empirical research exposes
 a grim reality: when the rate of return on capital consistently outpaces
 economic growth, wealth becomes concentrated in the hands of a few,

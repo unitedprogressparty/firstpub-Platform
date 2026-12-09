@@ -1,5 +1,6 @@
-﻿---
-title: 'Resisting Authoritarianism Books'
+---
+title: "Resisting Authoritarianism: Historical Readings"
+sidebar_label: "Resisting Authoritarianism"
 ---
 Brinton, Sharp, Snyder, Zinn, Mayer
 

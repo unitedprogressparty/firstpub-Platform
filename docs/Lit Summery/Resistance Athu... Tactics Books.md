@@ -1,10 +1,7 @@
-﻿---
-title: 'Resistance Athu... Tactics Books'
 ---
-# 
-
-# 
-
+title: "Resistance & Anti-Authoritarian Tactics Literature"
+sidebar_label: "Resistance Tactics Books"
+---
 # **RULES FOR RADICALS**
 
 ## **The Necessity of Organized Communities**

@@ -1,8 +1,12 @@
-﻿---
-title: 'Recruitment Techniques'
+---
+title: "Community Organizing & Recruitment Techniques"
+sidebar_label: "Recruitment Techniques"
 ---
 ## **Recruitment Techniques and Strategies with Psychological Insights**
-add section on getting out there. have a booth at all kinds of events. run the free water station or something and dont addvoate or promote. just go out an vollenter. it helps, it puts you in the scene to meet people and gain cred.
+
+### **Community Presence & Non-Transactional Volunteering**
+
+- **Show Up Where People Already Gather:** Staff community booths, hand out free water at local events, and volunteer reliably without pushing brochures or demanding sign-ups—building genuine trust and neighborhood credibility simply by showing up consistently.
 ### **Building Genuine Friendships as a Recruitment Strategy**
 
 **Description:\
