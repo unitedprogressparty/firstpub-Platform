@@ -70,6 +70,7 @@ title: "Department of Energy (DOE)"
 | **[Dan Brouillette (Energy Secretary, Term 1)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Dan%20Brouillette%20%28Energy%20Secretary%2C%20Term%201%29)** | **39** | [Filter 39 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&official=Dan%20Brouillette%20%28Energy%20Secretary%2C%20Term%201%29) |
 | **[Donald Trump (President)](./White_House_EOP.md)** | **25** | [Filter 25 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&official=Donald%20Trump%20%28President%29) |
 | **[Mick Mulvaney (OMB Director / Acting Chief of Staff, Term 1)](./White_House_EOP.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&official=Mick%20Mulvaney%20%28OMB%20Director%20/%20Acting%20Chief%20of%20Staff%2C%20Term%201%29) |
+| **[Rudy Giuliani (Personal Attorney / Election Overturn Orbit)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Rudy%20Giuliani%20%28Personal%20Attorney%20/%20Election%20Overturn%20Orbit%29)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&official=Rudy%20Giuliani%20%28Personal%20Attorney%20/%20Election%20Overturn%20Orbit%29) |
 | **[Elon Musk (DOGE)](../Agencies/DOGE_OPM_GSA.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&official=Elon%20Musk%20%28DOGE%29) |
 
 ---

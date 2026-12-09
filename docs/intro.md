@@ -15,6 +15,7 @@ Start with the pages already written:
 - [Vision](/docs/Foreign%20Policy/Philosophy,%20Vision)
 - [How to win](/docs/Preface%20End%20facism/Priority%20is%20to%20win%20back%20congress/How%20to%20win)
 - [Departments & Agency Mandates](/docs/Departments)
+- [Officials & Presidential Orbit Accountability](/docs/Officials)
 - [Master Platform Implementation Matrix](/docs/Branches)
 - [56 State, D.C. & Territory Dossiers](/docs/Endorsements/State%20By%20State)
 

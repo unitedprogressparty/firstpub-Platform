@@ -82,6 +82,11 @@ const config = {
             position: 'left',
           },
           {
+            to: '/docs/Officials',
+            label: 'Officials & Orbit',
+            position: 'left',
+          },
+          {
             to: '/docs/Branches',
             label: 'Implementation Matrix',
             position: 'left',

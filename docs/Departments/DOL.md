@@ -71,7 +71,7 @@ title: "Department of Labor (DOL)"
 
 | Official & Role | Linked Canonical Events | Cross-Reference |
 | :--- | :---: | :--- |
-| **[Eugene Scalia (Labor Secretary, Term 1)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Eugene%20Scalia%20%28Labor%20Secretary%2C%20Term%201%29)** | **38** | [Filter 38 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Eugene%20Scalia%20%28Labor%20Secretary%2C%20Term%201%29) |
+| **[Eugene Scalia (Labor Secretary, Term 1)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Eugene%20Scalia%20%28Labor%20Secretary%2C%20Term%201%29)** | **39** | [Filter 39 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Eugene%20Scalia%20%28Labor%20Secretary%2C%20Term%201%29) |
 | **[Alexander Acosta (Labor Secretary, Term 1)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Alexander%20Acosta%20%28Labor%20Secretary%2C%20Term%201%29)** | **38** | [Filter 38 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Alexander%20Acosta%20%28Labor%20Secretary%2C%20Term%201%29) |
 | **[Donald Trump (President)](./White_House_EOP.md)** | **33** | [Filter 33 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Donald%20Trump%20%28President%29) |
 | **[Lori Chavez-DeRemer (Labor Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lori%20Chavez-DeRemer%20%28Labor%20Secretary%29)** | **33** | [Filter 33 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Lori%20Chavez-DeRemer%20%28Labor%20Secretary%29) |
@@ -79,8 +79,10 @@ title: "Department of Labor (DOL)"
 | **[Mike Pence (Vice President, Term 1)](./White_House_EOP.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Mike%20Pence%20%28Vice%20President%2C%20Term%201%29) |
 | **[Jared Kushner (Senior Advisor, Term 1)](./White_House_EOP.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Jared%20Kushner%20%28Senior%20Advisor%2C%20Term%201%29) |
 | **[Scott Pruitt (EPA Administrator, Term 1)](../Agencies/EPA.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Scott%20Pruitt%20%28EPA%20Administrator%2C%20Term%201%29) |
+| **[Ivanka Trump (Advisor to the President, Term 1)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Ivanka%20Trump%20%28Advisor%20to%20the%20President%2C%20Term%201%29)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Ivanka%20Trump%20%28Advisor%20to%20the%20President%2C%20Term%201%29) |
 | **[JD Vance (Vice President)](./White_House_EOP.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=JD%20Vance%20%28Vice%20President%29) |
 | **[Pam Bondi (Attorney General)](./DOJ.md)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=Pam%20Bondi%20%28Attorney%20General%29) |
+| **[David Sacks (AI & Crypto Czar / Tech Orbit)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=David%20Sacks%20%28AI%20%26%20Crypto%20Czar%20/%20Tech%20Orbit%29)** | **1** | [Filter 1 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&official=David%20Sacks%20%28AI%20%26%20Crypto%20Czar%20/%20Tech%20Orbit%29) |
 
 ---
 
@@ -181,7 +183,7 @@ YouTube is listed as a sponsor of the Trump White.
 
 #### [[2026-07-19]](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-07.md#d-2026-07-19) Corporate Leniency / Enforcement Halted: Meta (DOL (OFCCP))
 - **Sub-Agency:** Office of Federal Contract Compliance Programs (OFCCP) | **Policy Domain:** [Corporate Accountability & Financial Regulation](../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/corporate_accountability_financial_regulation.md) *(Platform Reform: [Anti-Monopoly & Corporate Accountability Agenda](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md))*
-- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [Lori Chavez-DeRemer (Labor Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lori%20Chavez-DeRemer%20%28Labor%20Secretary%29)
+- **Named Leadership:** [Donald Trump (President)](./White_House_EOP.md); [David Sacks (AI & Crypto Czar / Tech Orbit)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=David%20Sacks%20%28AI%20%26%20Crypto%20Czar%20/%20Tech%20Orbit%29); [Lori Chavez-DeRemer (Labor Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lori%20Chavez-DeRemer%20%28Labor%20Secretary%29)
 - **Attributed Sources (1):** [Tracked Public Record](../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md)
 - **Summary:** DOL (OFCCP) enforcement against Meta (Technology) halted: Investigation canceled. Category: Planned inspection canceled. Documented Trump ties: Meta is among the corporate donors backing Trump's \$300 million "Golden Ballroom" in the East Wing of the White House.
 

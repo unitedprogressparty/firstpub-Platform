@@ -112,7 +112,7 @@ Milton also was represented by two lawyers with Trump connections: Brad Bondi, b
 
 ### [[2026-05-05]](../chronological_timeline/2026-05.md#d-2026-05-05) [Corporate Leniency / Enforcement Halted: X (formerly Twitter, SpaceX) (SEC)](https://www.cnn.com/2024/09/20/tech/sec-sanctions-elon-musk-testimony-twitter-probe/index.html)
 - **Responsible Department:** [SEC](../../../Agencies/Financial_and_Market_Regulators.md) (*SEC*) | **Severity:** 5/5
-- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Paul Atkins (SEC Chair)](../../../Agencies/Financial_and_Market_Regulators.md)
+- **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [David Sacks (AI & Crypto Czar / Tech Orbit)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=David%20Sacks%20%28AI%20%26%20Crypto%20Czar%20/%20Tech%20Orbit%29); [Paul Atkins (SEC Chair)](../../../Agencies/Financial_and_Market_Regulators.md)
 - **Attributed Sources (2):** [Public Citizen Corporate Enforcement Tracker](https://www.cnn.com/2024/09/20/tech/sec-sanctions-elon-musk-testimony-twitter-probe/index.html)
 - **Summary:** [SEC](../../../Agencies/Financial_and_Market_Regulators.md) enforcement against X (formerly Twitter, SpaceX) (Technology) halted: Settled and dismissed. Category: Civil case dismissed. Unpaid penalty/restitution: \$148,500,000. Documented Trump ties: CEO is [Elon Musk](../../../Agencies/DOGE_OPM_GSA.md), who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million toward electing Republicans in 2026.
 
