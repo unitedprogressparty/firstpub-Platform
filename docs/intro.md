@@ -12,6 +12,7 @@ Empty pages are not leftovers. They are topics we will fill. Do not treat a blan
 Start with the pages already written:
 
 - [Big Changes](/docs/Big%20Changes)
+- [The Wonders We Have Made (The Good Life Ahead)](/docs/The%20Wonders%20We%20Have%20Made)
 - [Vision](/docs/Foreign%20Policy/Philosophy,%20Vision)
 - [How to win](/docs/Preface%20End%20facism/Priority%20is%20to%20win%20back%20congress/How%20to%20win)
 - [Departments & Agency Mandates](/docs/Departments)

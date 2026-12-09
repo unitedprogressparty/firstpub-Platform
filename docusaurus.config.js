@@ -67,6 +67,11 @@ const config = {
             position: 'left',
           },
           {
+            to: '/docs/The Wonders We Have Made',
+            label: 'The Wonders',
+            position: 'left',
+          },
+          {
             to: '/docs/Foreign Policy/Philosophy, Vision',
             label: 'Vision',
             position: 'left',
