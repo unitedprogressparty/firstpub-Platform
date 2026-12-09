@@ -1,5 +1,5 @@
-﻿---
-title: 'Index'
+---
+title: "Index"
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -11,7 +11,7 @@ title: 'Index'
 
 ---
 
-### **Preface**
+### Preface
 
 The United States has maintained a complex yet strategically significant relationship with Eastern Asia, particularly with countries such as China, Japan, South Korea, and Taiwan. Recent events, particularly concerning China's assertive policies in the South China Sea and its growing influence in regional trade, have prompted the U.S. to reassess its diplomatic and military strategies in the region. The U.S. aims to promote a free and open Indo-Pacific, emphasizing the importance of alliances with Japan and South Korea, while simultaneously navigating its competitive relationship with China. Additionally, the North Korean nuclear threat remains a pressing issue, influencing U.S. foreign policy and military presence in the region.
 
@@ -35,7 +35,7 @@ Economic partnerships are another crucial aspect of the U.S.-Eastern Asia relati
 
 Ultimately, the future of U.S.-Eastern Asia relations hinges on the ability of both parties to navigate complex geopolitical dynamics while fostering mutual cooperation. The U.S. must balance its strategic interests with the need to promote democracy, human rights, and sustainable development in the region. By addressing shared challenges and opportunities, the U.S. can cultivate a robust partnership with Eastern Asian nations that advances both regional stability and global security.
 
-### **1. Overview**
+### 1. Overview
 
 **Country Profile:**
 
@@ -64,7 +64,7 @@ The U.S. has engaged in various treaties and partnerships in Eastern Asia, inclu
 
 ---
 
-### **2. Strategic Importance**
+### 2. Strategic Importance
 
 **Economic Interests:**
 
@@ -98,7 +98,7 @@ The U.S. can leverage Eastern Asian nations' influence in multilateral organizat
 
 ---
 
-### **3. Current Challenges and Opportunities**
+### 3. Current Challenges and Opportunities
 
 **Political & Governance Issues:**
 
@@ -167,7 +167,7 @@ Environmental degradation may exacerbate regional instability, potentially leadi
 
 ---
 
-### **4. Policy Goals**
+### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
 

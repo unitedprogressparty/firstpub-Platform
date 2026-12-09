@@ -2,6 +2,7 @@
 title: "Karl Marx & Surplus Value Critique"
 sidebar_label: "Karl Marx Critique"
 ---
+
 Modern production arrangements can deliver substantial economic growth,
 but they rest on a fundamental injustice. When only a small group owns
 the tools, resources, and investment capital---while the majority has

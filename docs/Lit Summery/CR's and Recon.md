@@ -2,6 +2,7 @@
 title: "CRs & Budget Reconciliation"
 sidebar_label: "CRs & Reconciliation"
 ---
+
 # Congressional Dysfunction and Budget Procedures
 
 A broken Congress, dominated by minority rule enabled by gerrymandering and influenced by oligarchs, fails to pass legislation necessary to operate the country.

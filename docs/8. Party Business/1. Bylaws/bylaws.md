@@ -1,7 +1,6 @@
-﻿---
-title: 'Bylaws'
 ---
-## title: \" 1. 51% for issues\"
+title: "Bylaws"
+---
 
 Creating comprehensive bylaws for the \*\*United Progress Party
 (UPP)\*\* involves outlining the foundational rules and procedures that

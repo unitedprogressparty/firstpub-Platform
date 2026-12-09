@@ -1,5 +1,7 @@
 ---
-title: "      Protecting and Expanding Voting Rights"
+title: "Voting Rights & Election Protection"
+sidebar_label: "Voting Rights & Election Protection"
+sidebar_position: 6
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -45,3 +47,7 @@ Our platform advocates for comprehensive federal action to protect and expand vo
 ### Conclusion:
 
 Protecting and expanding the right to vote is essential for the health and legitimacy of our democracy. By enacting comprehensive federal standards, restoring the Voting Rights Act, ending gerrymandering, and eliminating discriminatory barriers, we can ensure that every eligible American has the freedom to vote and that our elections truly reflect the will of the people. Voter suppression in any form is antithetical to democratic values and must be eradicated.
+
+---
+
+> **Related Platform Sections:** [Voting Rights (Civil & Social Rights Agenda)](../2.%20Social/1.%20Rights/2.%20Voting%20rights.md)

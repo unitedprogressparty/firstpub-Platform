@@ -1,5 +1,5 @@
-﻿---
-title: 'Index'
+---
+title: "Index"
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -12,7 +12,7 @@ title: 'Index'
 
 ---
 
-### **Preface**
+### Preface
 
 The relationship between the United States and Central African nations has been characterized by a focus on stability, counterterrorism, and humanitarian aid. Recent events, such as the ongoing conflict in the Central African Republic (CAR) and the resurgence of armed groups, have underscored the necessity for a strategic approach to diplomatic engagement. The U.S. has been involved in providing humanitarian assistance and fostering peace initiatives in the region. Additionally, the U.S. has been working to counter the influence of external actors, such as Russia and China, in Central Africa, thereby emphasizing the importance of U.S. engagement in promoting democratic values and human rights.
 
@@ -54,7 +54,7 @@ Looking ahead, the U.S. should prioritize diplomatic engagement and support for 
 
 **Importance to National/Global Interests:**
 
-* How the countryâ€™s location, resources, or political stance impacts regional/global stability: Central Africa's geographic location is critical as it serves as a transit point for various trade routes and is rich in natural resources vital for global supply chains. The political stance of Central African nations influences regional alliances and conflict dynamics, making stability in the region essential for broader global security.
+* How the country’s location, resources, or political stance impacts regional/global stability: Central Africa's geographic location is critical as it serves as a transit point for various trade routes and is rich in natural resources vital for global supply chains. The political stance of Central African nations influences regional alliances and conflict dynamics, making stability in the region essential for broader global security.
 
 * The role of the country in U.S. strategic interests (energy supply, counterterrorism, trade routes, etc.): Central African nations play a significant role in U.S. energy interests due to their mineral resources, particularly in the context of renewable energy technologies. Additionally, their cooperation in counterterrorism efforts is pivotal for regional stability and U.S. security interests.
 
@@ -64,7 +64,7 @@ Looking ahead, the U.S. should prioritize diplomatic engagement and support for 
 
 * Comparison of official structures versus real-world political dynamics: While official structures may suggest democratic governance, real-world dynamics frequently reflect corruption, nepotism, and human rights abuses, undermining public trust and stability.
 
-* What party is in charge now?: In the Central African Republic, President Faustin-Archange TouadÃ©ra leads the ruling party, while in the Democratic Republic of the Congo, President FÃ©lix Tshisekedi represents the Union for Democracy and Social Progress.
+* What party is in charge now?: In the Central African Republic, President Faustin-Archange Touadéra leads the ruling party, while in the Democratic Republic of the Congo, President Félix Tshisekedi represents the Union for Democracy and Social Progress.
 
 **Historical Context:**
 
@@ -78,7 +78,7 @@ Looking ahead, the U.S. should prioritize diplomatic engagement and support for 
 
 ---
 
-### **2. Strategic Importance**
+### 2. Strategic Importance
 
 **Economic Interests:**
 
@@ -110,7 +110,7 @@ Looking ahead, the U.S. should prioritize diplomatic engagement and support for 
 
 ---
 
-### **3. Current Challenges and Opportunities**
+### 3. Current Challenges and Opportunities
 
 **Political & Governance Issues:**
 
@@ -138,7 +138,7 @@ Looking ahead, the U.S. should prioritize diplomatic engagement and support for 
   * Detailed look at current conflicts, rebel movements, or violence, including spillover effects: Ongoing conflicts in the CAR and DRC can spill over into neighboring countries, creating broader regional instability. The U.S. must engage in diplomatic efforts to mitigate these risks.
 
 * **Terrorism, Cybersecurity, and Military Escalation Risks:**  
-  * Emerging threats and future risks that could impact both nationsâ€™ security: The rise of extremist groups and cyber threats pose significant risks to U.S. interests in the region. Strengthening security cooperation is crucial to address these challenges.
+  * Emerging threats and future risks that could impact both nations’ security: The rise of extremist groups and cyber threats pose significant risks to U.S. interests in the region. Strengthening security cooperation is crucial to address these challenges.
 
 **Social & Cultural Dynamics:**
 
@@ -161,7 +161,7 @@ Looking ahead, the U.S. should prioritize diplomatic engagement and support for 
 
 ---
 
-### **4. Policy Goals**
+### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
 
@@ -189,12 +189,12 @@ Proposal to move forward with a plan to achieve our shared goals: The U.S. shoul
 * Encouraging sustainable development and technological cooperation: The U.S. should promote sustainable development initiatives and technological cooperation to enhance economic resilience in Central Africa.
 
 **Public Health and Pandemic Preparedness:**  
-*Assess the countryâ€™s public health system, recent pandemic responses, and ongoing health challenges. Explore opportunities for collaboration in global health security, vaccine distribution, and research partnerships. What do we want from them concerning this topic. How do we get them to cooperate?* 
+*Assess the country’s public health system, recent pandemic responses, and ongoing health challenges. Explore opportunities for collaboration in global health security, vaccine distribution, and research partnerships. What do we want from them concerning this topic. How do we get them to cooperate?* 
 
 Central African nations have faced significant public health challenges, particularly during the COVID-19 pandemic. The U.S. should collaborate with these countries to strengthen their public health systems, improve healthcare access, and enhance vaccine distribution efforts. By offering technical assistance, funding, and access to vaccines, the U.S. can help build resilience against future pandemics and improve overall health outcomes in the region.
 
 **Migration, Refugees, and Border Management:**  
-*Evaluate migration trends, refugee flows, and the countryâ€™s border policies. Consider how these dynamics impact regional stability and bilateral relations, and propose humanitarian and security-oriented responses. Do they harbor refugees and is there an urgent need for more? What do we want from them concerning this topic. How do we get them to cooperate?* 
+*Evaluate migration trends, refugee flows, and the country’s border policies. Consider how these dynamics impact regional stability and bilateral relations, and propose humanitarian and security-oriented responses. Do they harbor refugees and is there an urgent need for more? What do we want from them concerning this topic. How do we get them to cooperate?* 
 
 Central African nations are experiencing significant refugee flows due to ongoing conflicts and instability. The U.S. should provide humanitarian assistance to support refugee management and integration efforts. Collaborating with these nations to develop comprehensive migration policies can enhance regional stability and strengthen bilateral relations. The U.S. can offer support for border management initiatives and refugee resettlement programs to address these challenges.
 
@@ -204,7 +204,7 @@ Central African nations are experiencing significant refugee flows due to ongoin
 Corruption remains a significant challenge in Central Africa, undermining governance and public trust. The U.S. should support anti-corruption initiatives and promote judicial independence to strengthen the rule of law. By providing technical assistance and capacity building for key institutions, the U.S. can help foster a more transparent and accountable governance framework, enhancing bilateral relations.
 
 ***Regional Multilateral Engagement and International Institutions:***  
-*Analyze the countryâ€™s role within regional organizations (e.g., UN, OAS, ASEAN, depending on context) and international agreements. Evaluate how multilateral cooperation can be leveraged to address shared challenges and promote regional stability.* 
+*Analyze the country’s role within regional organizations (e.g., UN, OAS, ASEAN, depending on context) and international agreements. Evaluate how multilateral cooperation can be leveraged to address shared challenges and promote regional stability.* 
 
 Central African nations are active participants in regional organizations, such as the African Union and the Economic Community of Central African States. The U.S. should engage with these organizations to promote multilateral cooperation on security, trade, and humanitarian issues. By supporting regional initiatives and fostering collaboration, the U.S. can help address shared challenges and promote stability in Central Africa.
 

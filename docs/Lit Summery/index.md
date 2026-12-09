@@ -30,5 +30,5 @@ This research library brings together primary background analyses, historical re
 
 ## 3. Technical & General Science Primers
 
-- [**How COVID-19 Rapid Antigen Tests Work**](./UNRELATED_how_covid_test_works.MD) — Concise visual and biochemical primer on lateral-flow rapid antigen assays.
+- [**How COVID-19 Rapid Antigen Tests Work**](./UNRELATED_how_covid_test_works.md) — Concise visual and biochemical primer on lateral-flow rapid antigen assays.
 - [**COVID-19 Rapid Antigen Testing: Deep Dive & History**](./UNRELATED_how_covid_test_works_DEEP.md) — Expanded scientific history tracing Ehrlich, Behring, Köhler, Milstein, and lateral-flow assay physics.

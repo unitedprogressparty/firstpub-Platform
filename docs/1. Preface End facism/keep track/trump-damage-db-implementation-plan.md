@@ -1,5 +1,5 @@
 ---
-title: 'Trump Damage DB Implementation Plan'
+title: "Trump Damage DB Implementation Plan"
 ---
 
 # Master Implementation Plan: Trump Administration Damage & Accountability Database (`trump-damage-db`)

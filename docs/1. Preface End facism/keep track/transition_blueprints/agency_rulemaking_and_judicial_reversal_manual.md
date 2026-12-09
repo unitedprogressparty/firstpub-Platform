@@ -1,3 +1,7 @@
+---
+title: "Presidential Transition Blueprint: Agency Rulemaking & Judicial Reversal Manual"
+---
+
 # Presidential Transition Blueprint: Agency Rulemaking & Judicial Reversal Manual
 
 <!-- CROSSLINK_BANNER_START -->
@@ -48,11 +52,13 @@ flowchart TD
 The Office of the Solicitor General (OSG) and DOJ Civil Division must immediately alter the litigation posture of the United States in the **984 identified federal dockets** tracking second-term executive actions:
 
 ### Phase 1: Immediate Confessions of Error (Days 1–15)
+
 - **Appellate Defenses of Unlawful Directives:** In all pending appeals where DOJ is defending second-term executive orders (e.g., Alien Enemies Act roundups, impoundment of congressional appropriations, Schedule F reclassifications), OSG shall file formal **Confessions of Error** stating that the challenged directives exceed statutory and Article II authority.
 - **Voluntary Remands:** File motions for voluntary remand without vacatur or with vacatur to district courts, instructing agencies to reconsider the challenged rules pursuant to newly issued Day-One EOs.
 - **Munsingwear Motions:** In cases rendered moot by the rescission of Trump executive orders, move to vacate adverse lower court opinions to eliminate reactionary precedent.
 
 ### Phase 2: Affirmative Consent Decrees (Days 15–45)
+
 - **Civil Rights & Immigration Injunctions:** DOJ shall convert temporary restraining orders (TROs) obtained by civil rights plaintiffs (ACLU, Democracy Forward, American Oversight) into **permanent structural consent decrees**, binding future agency leadership to strict constitutional protections.
 - **Police Accountability & Civil Service Oversight:** Settle plaintiff claims brought by federal employee unions (AFGE, NTEU) regarding unlawful dismissals, agreeing to court-enforceable reinstatement schedules and full backpay under the Back Pay Act.
 
@@ -61,6 +67,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ## 3. Agency-by-Agency Regulatory Reversal Playbook
 
 ### 3.1. Environmental Protection Agency (EPA)
+
 **Lead Official:** Assistant Administrator for Air, Water, and Enforcement  
 **Core Target CFRs:** 40 CFR Parts 60, 86, 98, 120, 141, 1037  
 **Uncollected Penalty Recovery Target:** $380,000,000
@@ -76,6 +83,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ---
 
 ### 3.2. Department of Health and Human Services (HHS) & FDA
+
 **Lead Official:** Assistant Secretary for Health / FDA Commissioner  
 **Core Target CFRs:** 42 CFR Part 59; 45 CFR Part 92; 21 CFR Part 314  
 **Target Harm Mitigation:** Protecting maternal healthcare, emergency access, and biomedical research integrity.
@@ -91,6 +99,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ---
 
 ### 3.3. Department of Homeland Security (DHS) & ICE / CBP
+
 **Lead Official:** Under Secretary for Policy / Director of ICE / Commissioner of CBP  
 **Core Target CFRs:** 8 CFR Parts 208, 212, 214, 235, 241  
 **Casualty & Human Toll Response:** Addressing the 277 recorded casualties and mass workplace raid protocols.
@@ -106,6 +115,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ---
 
 ### 3.4. Department of Justice (DOJ) & Civil Rights Division
+
 **Lead Official:** Assistant Attorney General for Civil Rights / Solicitor General  
 **Statutory Basis:** 42 U.S.C. § 1983; 34 U.S.C. § 12601; 5 U.S.C. § 552
 
@@ -121,6 +131,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ---
 
 ### 3.5. Department of Labor (DOL) & OSHA
+
 **Lead Official:** Assistant Secretary for Occupational Safety and Health / Wage and Hour Administrator  
 **Core Target CFRs:** 29 CFR Parts 541, 795, 1910, 1926  
 **Recovery Target:** $142,000,000 in abandoned wage theft penalties and child labor fines.
@@ -142,6 +153,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ---
 
 ### 3.6. Department of the Interior (DOI) & Public Lands
+
 **Lead Official:** Director of Bureau of Land Management (BLM) / Director of USFWS  
 **Core Target CFRs:** 43 CFR Parts 3100, 3160; 50 CFR Parts 17, 402; 36 CFR Part 294
 
@@ -158,6 +170,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ---
 
 ### 3.7. Department of the Treasury, SEC & Consumer Financial Protection Bureau (CFPB)
+
 **Lead Official:** Director of CFPB / Chair of SEC / IRS Commissioner  
 **Core Target CFRs:** 12 CFR Part 1026; 17 CFR Parts 210, 229; 26 CFR Part 301  
 **Financial Recoupment Goal:** $520,000,000 in dismissed predatory lending and corporate disclosure penalties.
@@ -174,6 +187,7 @@ The Office of the Solicitor General (OSG) and DOJ Civil Division must immediatel
 ---
 
 ### 3.8. Department of Education (ED)
+
 **Lead Official:** Assistant Secretary for Civil Rights / Under Secretary of Education  
 **Core Target CFRs:** 34 CFR Parts 106, 668, 685
 

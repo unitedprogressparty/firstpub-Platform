@@ -2,9 +2,10 @@
 title: "Adam Smith vs. Thomas Piketty: Wealth Synthesis"
 sidebar_label: "Smith vs. Piketty"
 ---
-# **Synthesis of Economic Thought: A Dialogue on Prosperity and Inequality**
 
-## **I. Foundations: The Dual-Edged Sword of Economic Growth**
+# Synthesis of Economic Thought: A Dialogue on Prosperity and Inequality
+
+## I. Foundations: The Dual-Edged Sword of Economic Growth
 
 At the heart of our modern economic narrative lies a tension as old as
 capitalism itself---a tension between the dynamic forces that propel
@@ -21,7 +22,7 @@ production---landowners, industrialists, and financiers---thus
 establishing a cycle of prosperity that, without careful oversight,
 morphs into entrenched privilege.
 
-## **II. Smith's Optimism Versus Piketty's Reality**
+## II. Smith's Optimism Versus Piketty's Reality
 
 Smith's vision of a self-regulating market has long been hailed as the
 backbone of modern capitalism. He maintained that, in an environment
@@ -40,7 +41,7 @@ Piketty's data-driven critique reveals that inherited wealth compounds
 far more rapidly than earned income, leaving the majority to bear the
 brunt of systemic imbalance.
 
-## **III. Globalization, Crisis, and the Imperative for Reform**
+## III. Globalization, Crisis, and the Imperative for Reform
 
 Globalization was once heralded as a pathway to shared prosperity---a
 means by which nations could leverage their unique strengths through
@@ -61,7 +62,7 @@ Instead, deliberate and coordinated intervention---through progressive
 taxation, robust regulation, and international cooperation---is
 essential to rein in the excesses of unregulated capitalism.
 
-## **IV. Charting a New Path: Toward a Just and Dynamic Economy**
+## IV. Charting a New Path: Toward a Just and Dynamic Economy
 
 The synthesis of Smith's and Piketty's insights compels us to envision
 an economy that marries the virtues of free-market dynamism with the

@@ -1,5 +1,5 @@
 ---
-title: "6. Endorsements & State-by-State Dossiers"
+title: "Endorsements & State-by-State Dossiers"
 sidebar_label: "Endorsements & State Dossiers"
 ---
 

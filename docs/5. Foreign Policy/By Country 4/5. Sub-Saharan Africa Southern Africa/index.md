@@ -1,5 +1,5 @@
-﻿---
-title: 'Index'
+---
+title: "Index"
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -11,7 +11,7 @@ title: 'Index'
 
 ---
 
-### **Preface**
+### Preface
 
 The United States has a complicated and evolving relationship with Southern Africa, characterized by historical ties, economic partnerships, and shared strategic interests. Key nations in this region include South Africa, Zimbabwe, Botswana, Namibia, and Mozambique, each playing a distinct role in the geopolitical landscape. Recently, relations have been impacted by issues such as political instability, economic challenges, and the ongoing effects of the COVID-19 pandemic. The United States has been particularly focused on promoting democratic governance, economic development, and regional stability through partnerships and diplomatic engagement.
 
@@ -37,7 +37,7 @@ Moreover, the U.S. can assist Southern Africa in addressing its public health ch
 
 ---
 
-### **1. Overview**
+### 1. Overview
 
 **Country Profile:**
 
@@ -61,7 +61,7 @@ Over the years, the U.S. has engaged in various treaties and partnerships focuse
 
 ---
 
-### **2. Strategic Importance**
+### 2. Strategic Importance
 
 **Economic Interests:**
 
@@ -89,7 +89,7 @@ The region's countries have the potential to collaborate on international peace 
 
 ---
 
-### **3. Current Challenges and Opportunities**
+### 3. Current Challenges and Opportunities
 
 **Political & Governance Issues:**
 
@@ -139,7 +139,7 @@ Environmental degradation, including deforestation and resource depletion, can f
 
 ---
 
-### **4. Policy Goals**
+### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
 

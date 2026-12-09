@@ -32,6 +32,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 ## 2. Key High-Impact Actions (Inline Cross-Referenced)
 
 ### [[2026-05-28]](../chronological_timeline/2026-05.md#d-2026-05-28) [Ethics/Rule of Law Investigation: CREW files for restraining order to immediately block Trump’s \$1.8 billion slush fund](https://www.citizensforethics.org/news/press-releases/crew-files-for-restraining-order-to-immediately-block-trumps-1-8-billion-slush-fund/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (3):** [American Oversight Ethics Investigations](https://www.citizensforethics.org/news/press-releases/crew-files-for-restraining-order-to-immediately-block-trumps-1-8-billion-slush-fund/), [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org)
@@ -39,6 +40,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW files for restraining order to immediately block Trump’s \$1.8 billion slush: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-05-18]](../chronological_timeline/2026-05.md#d-2026-05-18) [Federal Challenge: The New York Times Company v. Department of Defense (D.D.C.)1:26-cv-01690](https://www.courtlistener.com/docket/73355736/the-new-york-times-company-v-department-of-defense-aka-department-of-war/)
+
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*Department of Defense / Combatant Commands*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
 - **Attributed Sources (3):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/73355736/the-new-york-times-company-v-department-of-defense-aka-department-of-war/), [Just Security Litigation Tracker](https://www.justsecurity.org)
@@ -46,6 +48,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in The New York Times Company v. [Department of Defense](../../../Departments/DoD.md) (D.D.C.)1:26-cv-01690: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Restricting Press Freedom', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2026-04-22]](../chronological_timeline/2026-04.md#d-2026-04-22) [Ethics/Rule of Law Investigation: CREW statement on Southern Poverty Law Center](https://www.citizensforethics.org/news/press-releases/crew-statement-on-southern-poverty-law-center/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (3):** [American Oversight Ethics Investigations](https://www.citizensforethics.org/news/press-releases/crew-statement-on-southern-poverty-law-center/), [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org)
@@ -53,6 +56,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Southern Poverty Law Center: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-04-21]](../chronological_timeline/2026-04.md#d-2026-04-21) [Ethics/Rule of Law Investigation: CREW statement on Cherfilus-McCormick resignation](https://www.citizensforethics.org/news/press-releases/crew-statement-on-cherfilus-mccormick-resignation/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-cherfilus-mccormick-resignation/)
@@ -60,6 +64,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Cherfilus-McCormick resignation: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2025-12-04]](../chronological_timeline/2025-12.md#d-2025-12-04) [Federal Challenge: The New York Times Company v. Department of Defense (D.D.C.)1:25-cv-04218](https://www.courtlistener.com/docket/71992017/the-new-york-times-company-v-department-of-defense/)
+
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*Department of Defense / Combatant Commands*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
 - **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71992017/the-new-york-times-company-v-department-of-defense/)
@@ -67,6 +72,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in The New York Times Company v. [Department of Defense](../../../Departments/DoD.md) (D.D.C.)1:25-cv-04218: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Restricting Press Freedom', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2026-09-21]](../chronological_timeline/2026-09.md#d-2026-09-21) [Federal Challenge: Cable News Network, Inc. v. Trump (D.D.C.)1:26-cv-03287](https://www.courtlistener.com/docket/74823502/cable-news-network-inc-v-trump/)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Secret Service (USSS)*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74823502/cable-news-network-inc-v-trump/)
@@ -74,6 +80,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Cable News Network, Inc. v. Trump (D.D.C.)1:26-cv-03287: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Restricting Press Freedom', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2026-07-08]](../chronological_timeline/2026-07.md#d-2026-07-08) [Ethics/Rule of Law Investigation: CREW statement on DHS SAVE database stay denial](https://www.citizensforethics.org/news/press-releases/crew-statement-on-dhs-save-database-stay-denial/)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*DHS / USCIS / FEMA / CISA*) | **Severity:** 4/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-dhs-save-database-stay-denial/)
@@ -81,6 +88,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on [DHS](../../../Departments/DHS.md) SAVE database stay denial: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-06-30]](../chronological_timeline/2026-06.md#d-2026-06-30) [Ethics/Rule of Law Investigation: CREW statement on NRSC v FEC](https://www.citizensforethics.org/news/press-releases/crew-statement-on-nrsc-v-fec/)
+
 - **Responsible Department:** [Independent Agencies](../../../Agencies/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
 - **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-nrsc-v-fec/)
@@ -88,6 +96,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on NRSC v FEC: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-06-01]](../chronological_timeline/2026-06.md#d-2026-06-01) [Ethics/Rule of Law Investigation: CREW statement on White House PRA compliance](https://www.citizensforethics.org/news/press-releases/crew-statement-on-white-house-pra-compliance/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-white-house-pra-compliance/)
@@ -95,6 +104,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on White House PRA compliance: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-05-07]](../chronological_timeline/2026-05.md#d-2026-05-07) [Ethics/Rule of Law Investigation: DOD Inspector General refuses to investigate Kid Rock flyover](https://www.citizensforethics.org/news/press-releases/dod-inspector-general-refuses-to-investigate-kid-rock-flyover/)
+
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*Department of Defense / Combatant Commands*) | **Severity:** 4/5
 - **Named Leadership:** [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/dod-inspector-general-refuses-to-investigate-kid-rock-flyover/)
@@ -102,6 +112,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in [DOD](../../../Departments/DoD.md) Inspector General refuses to investigate Kid Rock flyover: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-03-06]](../chronological_timeline/2026-03.md#d-2026-03-06) [Ethics/Rule of Law Investigation: Gonzales must resign immediately](https://www.citizensforethics.org/news/press-releases/gonzales-must-resign-immediately/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/gonzales-must-resign-immediately/)
@@ -109,6 +120,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Gonzales must resign immediately: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-03-04]](../chronological_timeline/2026-03.md#d-2026-03-04) [Ethics/Rule of Law Investigation: Tony Gonzales should resign](https://www.citizensforethics.org/news/press-releases/tony-gonzales-should-resign/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/tony-gonzales-should-resign/)
@@ -116,6 +128,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Tony Gonzales should resign: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-02-26]](../chronological_timeline/2026-02.md#d-2026-02-26) [Ethics/Rule of Law Investigation: Rep. Cherfilus-McCormick must resign](https://www.citizensforethics.org/news/press-releases/rep-cherfilus-mccormick-must-resign/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/rep-cherfilus-mccormick-must-resign/)
@@ -123,6 +136,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Rep. Cherfilus-McCormick must resign: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-02-20]](../chronological_timeline/2026-02.md#d-2026-02-20) [Ethics/Rule of Law Investigation: CREW statement on Jared Kushner’s role as special peace envoy](https://www.citizensforethics.org/news/press-releases/crew-statement-on-jared-kushners-role-as-special-peace-envoy/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-jared-kushners-role-as-special-peace-envoy/)
@@ -130,6 +144,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on [Jared Kushner](../../../Departments/White_House_EOP.md)’s role as special peace envoy: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2026-01-14]](../chronological_timeline/2026-01.md#d-2026-01-14) [Ethics/Rule of Law Investigation: CREW statement on Stop Insider Trading Act](https://www.citizensforethics.org/news/press-releases/crew-statement-on-stop-insider-trading-act/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-stop-insider-trading-act/)
@@ -137,6 +152,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Stop Insider Trading Act: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2025-12-01]](../chronological_timeline/2025-12.md#d-2025-12-01) [Ethics/Rule of Law Investigation: Bookbinder stepping down as CREW president, Sherman named interim president](https://www.citizensforethics.org/news/press-releases/bookbinder-stepping-down-as-crew-president-sherman-named-interim-president/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Russell Vought (OMB Director)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/bookbinder-stepping-down-as-crew-president-sherman-named-interim-president/)
@@ -144,6 +160,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in Bookbinder stepping down as CREW president, Sherman named interim president: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../../../Departments/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2020-12-03]](../chronological_timeline/2020-12.md#d-2020-12-03) [Executive Order 13960: Promoting the Use of Trustworthy Artificial Intelligence in the Federal Government](https://www.federalregister.gov/documents/2020/12/08/2020-27065/promoting-the-use-of-trustworthy-artificial-intelligence-in-the-federal-government)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13960 Dossier](../../Executive%20Orders/13950-13984/EO-13960.md)
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
@@ -152,6 +169,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13960](../../Executive%20Orders/13950-13984/EO-13960.md): Promoting the Use of Trustworthy Artificial Intelligence in the Federa: Audit any surviving or re-enacted provisions of First-Term EO 13960 (Promoting the Use of Trustworthy Artificial Intelligence in the Federal Government)
 
 ### [[2019-02-11]](../chronological_timeline/2019-02.md#d-2019-02-11) [Executive Order 13859: Maintaining American Leadership in Artificial Intelligence](https://www.federalregister.gov/documents/2019/02/14/2019-02544/maintaining-american-leadership-in-artificial-intelligence)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13859 Dossier](../../Executive%20Orders/13850-13899/EO-13859.md)
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
@@ -160,6 +178,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13859](../../Executive%20Orders/13850-13899/EO-13859.md): Maintaining American Leadership in Artificial Intelligence: Audit any surviving or re-enacted provisions of First-Term EO 13859 (Maintaining American Leadership in Artificial Intelligence)
 
 ### [[2017-10-05]](../chronological_timeline/2017-10.md#d-2017-10-05) [American Oversight (Press-Release): Call for Ethics Investigation of Rep. Luke Messer](https://americanoversight.org/press-release/messer-ethics-investigation/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (5):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/messer-ethics-investigation/)
@@ -167,6 +186,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): Call for Ethics Investigation of Rep. Luke M: Issue immediate revocation directive targeting American Oversight (Press-Release): Call for Ethics Investigation of Rep. Luke Messer. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2020-12-22]](../chronological_timeline/2020-12.md#d-2020-12-22) [American Oversight (Press-Release): American Oversight Seeks Records of Communications Between Georgia Election Officials and Voter-Purge Group](https://americanoversight.org/press-release/american-oversight-seeks-records-of-communications-between-georgia-election-officials-and-voter-purge-group/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/american-oversight-seeks-records-of-communications-between-georgia-election-officials-and-voter-purge-group/)
@@ -174,6 +194,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): American Oversight Seeks Records of Communic: Issue immediate revocation directive targeting American Oversight (Press-Release): American Oversight Seeks Records of Communications Between Georgia Election Officials and Voter-Purge Group. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2019-12-17]](../chronological_timeline/2019-12.md#d-2019-12-17) [American Oversight (Press-Release): American Oversight Sues for U.S. Embassy Communications About Trump Properties](https://americanoversight.org/press-release/american-oversight-sues-for-u-s-embassy-communications-about-trump-properties/)
+
 - **Responsible Department:** [State Dept.](../../../Departments/DOS.md) (*Department of State / Diplomatic Corps*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Mike Pompeo (Secretary of State / CIA Director, Term 1)](../../../Departments/DOS.md); [Rex Tillerson (Secretary of State, Term 1)](../../../Departments/DOS.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/american-oversight-sues-for-u-s-embassy-communications-about-trump-properties/)
@@ -181,6 +202,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): American Oversight Sues for U.S. Embassy Com: Issue immediate revocation directive targeting American Oversight (Press-Release): American Oversight Sues for U.S. Embassy Communications About Trump Properties. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2019-12-11]](../chronological_timeline/2019-12.md#d-2019-12-11) [American Oversight (Press-Release): Lawsuit over Administration’s Unlawful Seizure of Trump-Putin Meeting Notes Moves Forward](https://americanoversight.org/press-release/lawsuit-over-administrations-unlawful-seizure-of-trump-putin-meeting-notes-moves-forward/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/lawsuit-over-administrations-unlawful-seizure-of-trump-putin-meeting-notes-moves-forward/)
@@ -188,6 +210,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): Lawsuit over Administration’s Unlawful Seizu: Issue immediate revocation directive targeting American Oversight (Press-Release): Lawsuit over Administration’s Unlawful Seizure of Trump-Putin Meeting Notes Moves Forward. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2019-12-03]](../chronological_timeline/2019-12.md#d-2019-12-03) [American Oversight (Press-Release): House Committee Impeachment Report References State Department Documents Obtained by American Oversight](https://americanoversight.org/press-release/house-committee-impeachment-report-references-state-department-documents-obtained-by-american-oversight/)
+
 - **Responsible Department:** [State Dept.](../../../Departments/DOS.md) (*Department of State / Diplomatic Corps*) | **Severity:** 3/5
 - **Named Leadership:** [Mike Pompeo (Secretary of State / CIA Director, Term 1)](../../../Departments/DOS.md); [Rex Tillerson (Secretary of State, Term 1)](../../../Departments/DOS.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/house-committee-impeachment-report-references-state-department-documents-obtained-by-american-oversight/)
@@ -195,6 +218,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): House Committee Impeachment Report Reference: Issue immediate revocation directive targeting American Oversight (Press-Release): House Committee Impeachment Report References [State Department](../../../Departments/DOS.md) Documents Obtained by American Oversight. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2019-06-18]](../chronological_timeline/2019-06.md#d-2019-06-18) [American Oversight (Press-Release): Groups Sue Pompeo for Refusing to Address Trump’s Unlawful Efforts to Hide Putin Meeting Notes](https://americanoversight.org/press-release/groups-sue-pompeo-for-refusing-to-address-trumps-unlawful-efforts-to-hide-putin-meeting-notes/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Mike Pompeo (Secretary of State / CIA Director, Term 1)](../../../Departments/DOS.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/groups-sue-pompeo-for-refusing-to-address-trumps-unlawful-efforts-to-hide-putin-meeting-notes/)
@@ -202,6 +226,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): Groups Sue Pompeo for Refusing to Address Tr: Issue immediate revocation directive targeting American Oversight (Press-Release): Groups Sue Pompeo for Refusing to Address Trump’s Unlawful Efforts to Hide Putin Meeting Notes. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2018-11-21]](../chronological_timeline/2018-11.md#d-2018-11-21) [American Oversight (Press-Release): OSC Opens Whitaker Case File in Response to American Oversight Request](https://americanoversight.org/press-release/new-letters-whitaker-disclosure-forms-raise-ethics-and-hatch-act-concerns/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/new-letters-whitaker-disclosure-forms-raise-ethics-and-hatch-act-concerns/)
@@ -209,6 +234,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): OSC Opens Whitaker Case File in Response to : Issue immediate revocation directive targeting American Oversight (Press-Release): OSC Opens Whitaker Case File in Response to American Oversight Request. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2018-08-22]](../chronological_timeline/2018-08.md#d-2018-08-22) [American Oversight (Press-Release): Court Grants American Oversight Motion, Orders 1999 Special Master’s Report Unsealed](https://americanoversight.org/press-release/court-grants-american-oversight-motion-orders-1999-special-masters-report-unsealed/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/court-grants-american-oversight-motion-orders-1999-special-masters-report-unsealed/)
@@ -216,6 +242,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): Court Grants American Oversight Motion, Orde: Issue immediate revocation directive targeting American Oversight (Press-Release): Court Grants American Oversight Motion, Orders 1999 Special Master’s Report Unsealed. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2017-05-17]](../chronological_timeline/2017-05.md#d-2017-05-17) [American Oversight (Press-Release): Watchdog Files Lawsuit to Obtain Ivanka Trump’s Emails](https://americanoversight.org/press-release/watchdog-files-lawsuit-to-obtain-ivanka-trumps-emails/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Ivanka Trump (Advisor to the President, Term 1)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Ivanka%20Trump%20%28Advisor%20to%20the%20President%2C%20Term%201%29); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/watchdog-files-lawsuit-to-obtain-ivanka-trumps-emails/)
@@ -223,6 +250,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): Watchdog Files Lawsuit to Obtain Ivanka Trum: Issue immediate revocation directive targeting American Oversight (Press-Release): Watchdog Files Lawsuit to Obtain Ivanka Trump’s Emails. Restore regulatory baselines and civil service protections in effect prior to action.
 
 ### [[2020-12-09]](../chronological_timeline/2020-12.md#d-2020-12-09) [American Oversight (Press-Release): American Oversight Sues for Trump Administration Communications with Pfizer](https://americanoversight.org/press-release/american-oversight-sues-for-trump-administration-communications-with-pfizer/)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
 - **Attributed Sources (3):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/american-oversight-sues-for-trump-administration-communications-with-pfizer/), [Brookings Treasury Outlay & Regulatory Tracker](https://www.brookings.edu)

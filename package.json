@@ -6,6 +6,7 @@
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
     "build": "NODE_OPTIONS=--max-old-space-size=6144 docusaurus build",
+    "lint:docs": "python scripts/lint_docs.py",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",

@@ -1,0 +1,9 @@
+{
+  "label": "Global Political Issues",
+  "position": 5,
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "Foreign Policy/Political Issues/index"
+  }
+}

@@ -1,3 +1,9 @@
+---
+title: "Combating Gender-Based Violence & Abuse"
+sidebar_label: "Gender-Based Violence & Abuse"
+sidebar_position: 3
+---
+
 # A Progressive Political Policy Platform to Combat Gender-Based Violence and Abuse in the United States (2025)
 
 <!-- IMPLEMENTATION_BANNER_START -->

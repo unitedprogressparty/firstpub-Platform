@@ -1,7 +1,8 @@
 ---
-title: "COVID-19 Rapid Antigen Testing: Deep Dive & History"
-sidebar_label: "COVID Antigen Tests (Deep)"
+title: "COVID-19 Testing & Immunology Deep Dive (Reference)"
+sidebar_label: "COVID Testing Deep Dive (Reference)"
 ---
+
 # COVID-19 Rapid Antigen Testing: Mechanism, History, and Development
 
 ## How Do COVID-19 Rapid Antigen Tests Work?

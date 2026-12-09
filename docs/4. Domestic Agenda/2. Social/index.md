@@ -1,5 +1,23 @@
 ---
-title: "   2. Social"
+title: "Social Policy"
+sidebar_label: "Overview"
+sidebar_position: 0
 ---
 
+# Social Policy
 
+Section overview and linked documents for **Social Policy**.
+
+## Contents
+
+- **[Civil & Constitutional Rights](./1.%20Rights/index.md)**
+- **[End Homelessness](./4.%20End%20Homelessness/index.md)**
+- **[Criminal Justice Reform](./5.%20Criminal%20Justice%20Reform/index.md)**
+- **[Improve Education](./6.%20Improve%20Education/index.md)**
+- **[Gun Violence & Gun Rights](./8.%20Gun%20Violence%20And%20Gun%20Rights/index.md)**
+- **[Anti-Corruption](./11.%20Corruption/index.md)**
+- [Combat Racial Inequality](./2.%20Combat%20Racial%20Inequality.md)
+- [Immigration Reform](./3.%20Immigration%20Reform.md)
+- [Tax Exe...anizations.](./7.%20Tax%20Exe...anizations..md)
+- [Marajuana](./9.%20Marajuana.md)
+- [Animal Rights](./10.%20Animal%20Rights.md)

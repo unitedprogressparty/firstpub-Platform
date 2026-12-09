@@ -1,6 +1,7 @@
 ---
 title: "Personal Notes on Political Philosophy"
 sidebar_label: "Personal Philosophical Notes"
+sidebar_position: 6
 ---
 
 # Personal Notes on Political Philosophy
@@ -42,3 +43,7 @@ These notes outline foundational personal models and philosophical concepts rega
 
 * **Cognitive Liberty & Free Expression:** Recognizing the natural human right to thought and expression, and rejecting attempts to regulate computational intelligence as an unconstitutional speech restriction (see [AI & Automation](../4.%20Domestic%20Agenda/5.%20Technology/4.%20Ai%20And%20Automation.md)).
 * **Strategic Sequencing & Systemic Restraint:** Acknowledging the limits of incremental regulatory bans and prioritizing fundamental structural reforms (see [Top Urgent Priorities](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)).
+
+---
+
+> **Related Platform Sections:** [Political Philosophy & Rights](./11.%20Political%20Philosophy.md)

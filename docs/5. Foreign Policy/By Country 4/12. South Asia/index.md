@@ -1,5 +1,5 @@
-﻿---
-title: 'Index'
+---
+title: "Index"
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -13,7 +13,7 @@ title: 'Index'
 
 ### 
 
-### **Preface**
+### Preface
 
 The relationship between the United States and South Asian countries, particularly India, Pakistan, and Bangladesh, has evolved considerably over the past few decades. Recent events have highlighted the region's strategic importance, with the U.S. seeking to balance its interests amid rising Chinese influence and regional instability. The U.S. has maintained strong ties with India, focusing on defense partnerships and economic collaboration, while navigating complex relationships with Pakistan and Bangladesh, which have their own unique challenges and opportunities.
 
@@ -39,7 +39,7 @@ Lastly, addressing climate change and environmental challenges in South Asia is 
 
 ---
 
-### **1. Overview**
+### 1. Overview
 
 **Country Profile:**
 
@@ -63,7 +63,7 @@ The political landscape in South Asia is marked by a mix of democratic and autho
 
 ---
 
-### **2. Strategic Importance**
+### 2. Strategic Importance
 
 **Economic Interests:**
 
@@ -91,7 +91,7 @@ The political landscape in South Asia is marked by a mix of democratic and autho
 
 ---
 
-### **3. Current Challenges and Opportunities**
+### 3. Current Challenges and Opportunities
 
 **Political & Governance Issues:**
 
@@ -141,7 +141,7 @@ The political landscape in South Asia is marked by a mix of democratic and autho
 
 ---
 
-### **4. Policy Goals**
+### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
 

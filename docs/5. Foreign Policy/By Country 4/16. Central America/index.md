@@ -1,6 +1,7 @@
-﻿---
-title: 'Index'
 ---
+title: "Index"
+---
+
 # Central America: Strategic U.S. Foreign Policy Analysis
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -10,7 +11,7 @@ title: 'Index'
 
 ---
 
-### **Preface**
+### Preface
 
 The United States maintains a complex relationship with Central America, characterized by both cooperation and tension. Recent events, including the 2021 U.S. efforts to address root causes of migration from Central American countries like Honduras, Guatemala, and El Salvador, mark significant developments in bilateral relations. These countries face internal challenges, such as corruption, violence, and economic instability, which have driven many to seek refuge in the United States. The Biden administration has focused on aid packages aimed at promoting stability and prosperity in the region, highlighting the need for collaborative approaches to address these issues.
 
@@ -50,7 +51,7 @@ Central America comprises several countries, including Guatemala, Honduras, El S
 
 **Importance to National/Global Interests:**
 
-Central Americaâ€™s strategic location is vital for U.S. national security, especially concerning drug trafficking and migration issues. The region serves as a transit route for illicit drugs entering the U.S., making the cooperation of Central American governments crucial in combating organized crime. Additionally, the humanitarian crisis stemming from migration flows poses significant challenges for the U.S. Border security and immigration policies are directly impacted by conditions in Central America. The U.S. has an interest in promoting stability and prosperity in the region to mitigate these challenges and foster a secure environment.
+Central America’s strategic location is vital for U.S. national security, especially concerning drug trafficking and migration issues. The region serves as a transit route for illicit drugs entering the U.S., making the cooperation of Central American governments crucial in combating organized crime. Additionally, the humanitarian crisis stemming from migration flows poses significant challenges for the U.S. Border security and immigration policies are directly impacted by conditions in Central America. The U.S. has an interest in promoting stability and prosperity in the region to mitigate these challenges and foster a secure environment.
 
 **Democracy Score:**
 
@@ -66,7 +67,7 @@ Previous partnerships include security cooperation agreements, trade agreements 
 
 ---
 
-### **2. Strategic Importance**
+### 2. Strategic Importance
 
 **Economic Interests:**
 
@@ -94,7 +95,7 @@ Central American countries can serve as mediators in regional conflicts and faci
 
 ---
 
-### **3. Current Challenges and Opportunities**
+### 3. Current Challenges and Opportunities
 
 **Political & Governance Issues:**
 
@@ -144,7 +145,7 @@ Environmental degradation can exacerbate conflicts and instability in Central Am
 
 ---
 
-### **4. Policy Goals**
+### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
 

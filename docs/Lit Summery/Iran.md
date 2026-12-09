@@ -2,11 +2,13 @@
 title: "Iran: Strategic Foreign Policy & Analysis"
 sidebar_label: "Iran Analysis"
 ---
+
 ### Current Foreign Policy Towards Iran
 
 ## 1. United States Policy
 
 ### A. Evolving Approaches and the Return of “Maximum Pressure”  
+
 Since the Obama administration negotiated the 2015 Joint Comprehensive Plan of Action (JCPOA), U.S. policy toward Iran has undergone dramatic changes:
 
 - **Obama Administration (2015 – 2017):** Pursued diplomatic engagement, resulting in the JCPOA. Critics argued that the sanctions relief granted under the deal would enable Iran to bolster its regional activities and infrastructure, although that point remains contested.  
@@ -15,6 +17,7 @@ Since the Obama administration negotiated the 2015 Joint Comprehensive Plan of A
 - **Trump Administration (Beginning 2025):** With President Trump’s return to the White House in January 2025, officials have signaled a renewed or intensified “maximum pressure” policy. Early indications suggest more aggressive sanctions, stricter export controls, and amplified rhetoric on preventing Iran from acquiring nuclear weapons.
 
 ### B. Tactical Moves and Negotiation Levers  
+
 Even amid the shift back to a “maximum pressure” posture, there have been short-term tactical deals—such as prisoner exchanges and limited asset access (restricted to humanitarian goods)—as a means to keep channels open while exerting economic pressure. Current U.S. messaging emphasizes a demand for a verifiable nuclear agreement, but the new administration’s stance appears harsher than that of the Biden years, with Washington hinting at greater secondary sanctions on third-country entities doing business with Iran and tougher enforcement in the financial and energy sectors.
 
 ---
@@ -22,12 +25,14 @@ Even amid the shift back to a “maximum pressure” posture, there have been sh
 ## 2. European Union Policy
 
 ### A. Balancing Sanctions with Diplomacy  
+
 The European Union remains committed to a dual-track approach. It has:
 
 - **Tried to preserve the JCPOA** by promoting limited sanctions relief and using legal tools like the updated 1996 blocking statute to protect EU businesses from U.S. secondary sanctions.  
 - **Imposed its own restrictive measures** on Iran in response to concerns about human rights, ballistic missile activities, and transfers of drone and missile technologies (particularly to Russia). Recent measures include targeted asset freezes and travel bans on Iranian officials and companies.
 
 ### B. Regional and Human Rights Concerns  
+
 EU policymakers emphasize that their actions reflect not only nuclear-proliferation issues but also concerns over Iran’s human rights record and its support for proxy or allied groups (such as Hezbollah). Some in the European Parliament have called for designating the Islamic Revolutionary Guard Corps (IRGC) as a terrorist organization, though EU Foreign Policy Chief Josep Borrell has stated that any such designation would require a legal determination by an EU member-state court. The EU seeks to balance pressure on Tehran with a willingness to engage diplomatically, hoping to keep negotiations possible for a future comprehensive agreement.
 
 ---
@@ -35,6 +40,7 @@ EU policymakers emphasize that their actions reflect not only nuclear-proliferat
 ## 3. Israel’s Policy
 
 ### A. Strategic Security and Preemptive Measures  
+
 Israel regards Iran as its principal security threat due to Iran’s nuclear program and support for regional groups hostile to Israel. Israeli leaders, including Prime Minister Benjamin Netanyahu, have frequently emphasized that:
 
 - A nuclear-armed Iran is unacceptable, reserving the possibility of military strikes if intelligence indicates an imminent threat to Israel’s security.  
@@ -43,6 +49,7 @@ Israel regards Iran as its principal security threat due to Iran’s nuclear pro
 Israel continues to advocate for the toughest possible sanctions and does not rule out unilateral action if it deems international efforts insufficient to curb Iran’s nuclear and missile activities.
 
 ### B. Diplomatic and Military Coordination  
+
 Israel actively shares intelligence with the United States regarding Iranian nuclear and regional activities and supports a hardline approach. This includes encouraging Washington to impose strict sanctions, maintain a credible military threat, and coordinate on potential strikes should Iran move closer to weaponizing its nuclear program.
 
 ---
@@ -50,9 +57,11 @@ Israel actively shares intelligence with the United States regarding Iranian nuc
 ## 4. Other Global and Regional Dynamics
 
 ### A. Regional Alliances and Rivalries  
+
 Saudi Arabia, the United Arab Emirates, Bahrain, and Egypt generally share the U.S. and Israeli concerns about Iran’s ambitions, backing tough sanctions and diplomatic isolation of Tehran. At the same time, Iran looks to Russia and China for diplomatic, economic, and, in some instances, military support, seeking to offset Western pressure with strategic partnerships that lessen the impact of U.S. and European sanctions.
 
 ### B. Global Economic and Security Implications  
+
 Countries aligned with the United States and the EU seek to prevent Iran’s nuclear and missile programs from advancing further. However, the reluctance of Russia and China to fully endorse Western-led sanctions often complicates attempts to present a unified international front. Consequently, many measures remain unilateral or limited to coalitions of like-minded governments.
 
 ---
@@ -60,9 +69,11 @@ Countries aligned with the United States and the EU seek to prevent Iran’s nuc
 ## 5. Challenges and Future Outlook
 
 ### A. Economic and Humanitarian Impact  
+
 All major sanctions regimes—whether imposed by the U.S. or the EU—have taken a toll on Iran’s economy. Currency devaluation, shrinking oil exports, and reduced external investment have caused widespread economic hardship. While sanctions are intended to change the regime’s behavior, they have also raised humanitarian concerns regarding access to medicines and other essentials.
 
 ### B. The Path Forward  
+
 - **U.S. “Maximum Pressure” Resurgence (2025 Onward):** With President Trump’s re-election, early policy statements suggest even tighter sanctions, tougher enforcement, and an explicit return to a hardline stance demanding comprehensive Iranian compliance on both nuclear and missile issues.  
 - **EU’s Dual-Track Engagement:** The EU is expected to continue pressuring Iran on human rights and military activities while maintaining a diplomatic door open for negotiations.  
 - **Israel’s Security Imperative:** Israel has reiterated its readiness to act preemptively should Iran move closer to a nuclear weapon capability.  
@@ -206,4 +217,6 @@ The history of U.S.-Iran educational exchanges during the Cold War era reveals m
 
 Iran's foreign policy has undergone a significant shift in recent years, moving away from confrontation with regional neighbors towards a more cooperative stance while maintaining hostility towards the U.S. and Israel[2]. This "charm offensive" towards Arab states aims to reduce their reliance on American security guarantees. Iran has proposed a regional forum excluding the U.S. and Israel, gaining some traction among Gulf countries. However, Tehran continues aggressive actions against U.S. interests, including naval harassment in the Persian Gulf and support for militant groups targeting American forces. This dual approach seeks to drive a wedge between Arab states and Iran's primary adversaries. The strategy reflects Iran's adaptation to changing regional dynamics, including diminished U.S. engagement in the Middle East and opportunities created by Arab-Israeli normalization efforts.
 
+---
 
+> **Related Platform Sections:** [Iran: U.S. Foreign Policy Profile](../5.%20Foreign%20Policy/By%20Country%204/14.%20Middle%20East/6.%20Iran.md)

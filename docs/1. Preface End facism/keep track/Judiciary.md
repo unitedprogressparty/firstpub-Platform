@@ -1,5 +1,5 @@
 ---
-title: 'Judiciary & Interstate Compacts — Reform & Litigation Ledger'
+title: "Judiciary & Interstate Compacts — Reform & Litigation Ledger"
 ---
 
 # Federal Judiciary & Interstate Compacts Mandate

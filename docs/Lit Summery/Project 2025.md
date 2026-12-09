@@ -2,11 +2,12 @@
 title: "Project 2025: Constitutional & Institutional Analysis"
 sidebar_label: "Project 2025 Overview"
 ---
+
 Project 2025 is touted by its architects as a visionary blueprint for
 radically restructuring American government, yet from a left”leaning
 perspective it stands as a dangerous, authoritarian manifesto designed
 to dismantle democratic norms and concentrate power in the hands of an
-ideologically rigid elite. The 900‑page "Mandate for Leadership"
+ideologically rigid elite. The 900-page "Mandate for Leadership"
 proposes a wholesale reclassification of tens of thousands---up to
 50,000 in some estimates---of federal **employees as political
 appointees so they can be swiftly replaced with loyalists**. This
@@ -152,3 +153,6 @@ Federal Register, "Donald J. Trump -- 2025 Executive Orders" (EO 14147
 Reuters; The New York Times; Politico; The Guardian; Wikipedia, "Mandate
 for Leadership" and "Project 2025."
 
+---
+
+> **Related Platform Sections:** [Project 2025 Implementation Tracker (321 Mandate Objectives)](../1.%20Preface%20End%20facism/keep%20track/project_2025/index.md)

@@ -2,7 +2,8 @@
 title: "Grassroots Resistance Tactics"
 sidebar_label: "Resistance Tactics"
 ---
-## **1. Grassroots Community Building and Base Organizing**
+
+## 1. Grassroots Community Building and Base Organizing
 
 -   **Permanent Structures:** Establishing ongoing local coalitions,
     community councils, and neighborhood assemblies that persist beyond
@@ -26,7 +27,7 @@ sidebar_label: "Resistance Tactics"
     labor, civic) and aligning them with the movement to broaden
     legitimacy.
 
-## **2. Conventional Mass Mobilization Tactics**
+## 2. Conventional Mass Mobilization Tactics
 
 -   **Large-Scale Protests and Marches:** Public gatherings that disrupt
     normal life and demand attention.
@@ -48,7 +49,7 @@ sidebar_label: "Resistance Tactics"
 -   **Mass Call-In Campaigns:** Deluging government or corporate offices
     with phone calls, overwhelming standard operations.
 
-## **3. Strikes, Boycotts, and Noncooperation**
+## 3. Strikes, Boycotts, and Noncooperation
 
 -   **Labor Strikes:** Coordinated work stoppages to pressure employers
     or government entities.
@@ -69,7 +70,7 @@ sidebar_label: "Resistance Tactics"
     demand, which, if unmet, continues to erode a target's legitimacy or
     finances.
 
-## **4. Civil Disobedience and Direct Disruption**
+## 4. Civil Disobedience and Direct Disruption
 
 -   **Sit-Ins and Lock-Ins:** Occupying offices, factories, or
     institutions, sometimes with lock-on devices to prevent easy
@@ -91,7 +92,7 @@ sidebar_label: "Resistance Tactics"
 -   **Lock-Downs with Devices:** Using specialized chains, tubes, or
     other gear to make removal by police logistically difficult.
 
-## **5. Creative, Theatrical, and Cultural Tactics**
+## 5. Creative, Theatrical, and Cultural Tactics
 
 -   **Satirical Pickets and Pranks:** Leveraging humor to mock officials
     or corporations, provoking overreaction.
@@ -115,7 +116,7 @@ sidebar_label: "Resistance Tactics"
     communal expression in unexpected places, injecting spontaneity into
     resistance.
 
-## **6. Sabotage and Covert Disruption**
+## 6. Sabotage and Covert Disruption
 
 *(Featured prominently in more radical texts; includes both
 property-focused sabotage and clandestine methods.)*
@@ -142,7 +143,7 @@ property-focused sabotage and clandestine methods.)*
 -   **Valve Turning:** Manually closing pipeline valves to halt the flow
     of oil or gas.
 
-## **7. Underground Organization and Security**
+## 7. Underground Organization and Security
 
 -   **Cell-Based Structure:** Small, autonomous groups operating
     independently to avoid mass infiltration.
@@ -163,7 +164,7 @@ property-focused sabotage and clandestine methods.)*
     coordinate via a "spokescouncil" for major decisions, retaining
     autonomy at the local level.
 
-## **8. Digital and Social Media Activism**
+## 8. Digital and Social Media Activism
 
 -   **Hashtag Campaigns:** Rapidly mobilizing large online followings to
     coordinate protests or boycotts.
@@ -183,7 +184,7 @@ property-focused sabotage and clandestine methods.)*
 -   **Flash Mobilization Apps:** Platforms that send real-time alerts
     for pop-up protests.
 
-## **9. Guerrilla Warfare and Armed Insurgency**
+## 9. Guerrilla Warfare and Armed Insurgency
 
 *(Drawn from texts focused on revolutionary conflict or extremist
 approaches.)*
@@ -207,7 +208,7 @@ approaches.)*
 -   **Secure Supply Lines:** Establishing local production of food,
     weapons, and medicines to sustain long campaigns.
 
-## **10. Psychological and Propaganda Warfare**
+## 10. Psychological and Propaganda Warfare
 
 -   **Encouraging Defections:** Appealing to soldiers or police to
     refuse orders or switch sides.
@@ -225,7 +226,7 @@ approaches.)*
 -   **Exposing Contradictions:** Publicly forcing opponents to adhere to
     their own rules or rhetoric to reveal hypocrisy.
 
-## **11. Mutual Aid, Logistics, and Support Systems**
+## 11. Mutual Aid, Logistics, and Support Systems
 
 -   **Action Camps and Medical Teams:** Establishing first-aid stations,
     safe spaces, and counseling for protest fatigue or trauma.
@@ -245,7 +246,7 @@ approaches.)*
 -   **Community Self-Policing:** Creating internal safety/security teams
     to handle conflicts without relying on external authorities.
 
-## **12. Lifestyle Resistance and Counterculture**
+## 12. Lifestyle Resistance and Counterculture
 
 -   **Squatting and Occupying Vacant Properties:** Turning abandoned
     spaces into communal housing or resource centers.
@@ -266,7 +267,7 @@ approaches.)*
 -   **Pirate Radio:** Broadcasting illegal or semi-legal radio signals
     to bypass mainstream media filters.
 
-## **13. Economic Disruption and Financial Tactics**
+## 13. Economic Disruption and Financial Tactics
 
 -   **Divestment Campaigns:** Convincing individuals, institutions, or
     pension funds to pull money from unethical industries.
@@ -284,7 +285,7 @@ approaches.)*
     institutions, under the rationale of undermining exploitative
     capitalism.
 
-## **14. Negotiation and Dialogue Strategies**
+## 14. Negotiation and Dialogue Strategies
 
 -   **Demand Formulation:** Crafting clear, specific objectives (policy
     reform, wage increases, etc.) so authorities know what must be met.
@@ -299,7 +300,7 @@ approaches.)*
 -   **Scripted Public Debates:** Forcing officials into debates on
     favorable terrain, using carefully planned rhetorical traps.
 
-## **15. Internal Movement Dynamics**
+## 15. Internal Movement Dynamics
 
 -   **Consensus-Based Decision Making:** Horizontal assemblies that
     deliberate until a group-wide agreement is reached.
@@ -320,7 +321,7 @@ approaches.)*
     groups convene to coordinate large-scale plans while preserving
     autonomy.
 
-## **16. Symbolic and Media-Oriented Tactics**
+## 16. Symbolic and Media-Oriented Tactics
 
 -   **Media Stunts and Public Spectacles:** Large, attention-grabbing
     events specifically timed to hijack news cycles.
@@ -337,7 +338,7 @@ approaches.)*
 -   **Story-Based Strategy:** Framing actions and messaging around
     compelling narratives that resonate with broader audiences.
 
-## **17. Escalation and "All Tools in the Toolbox"**
+## 17. Escalation and "All Tools in the Toolbox"
 
 -   **Layered Pressure:** Combining mild actions (petitions, small
     protests) with more forceful ones (blockades, sabotage) over time.
@@ -352,7 +353,7 @@ approaches.)*
     prevent the system from adjusting, thereby catalyzing widespread
     participation.
 
-## **18. Building Alternatives and Post-Victory Structures**
+## 18. Building Alternatives and Post-Victory Structures
 
 -   **Parallel Institutions:** Setting up community-led health clinics,
     schools, or dispute-resolution boards in lieu of state services.
@@ -367,3 +368,6 @@ approaches.)*
     creative, non-hierarchical communities as enduring alternatives to
     mainstream society.
 
+---
+
+> **Related Platform Sections:** [Peaceful Resistance Guide](../1.%20Preface%20End%20facism/10.%20Peaceful%20Resistance%20Guide.md)

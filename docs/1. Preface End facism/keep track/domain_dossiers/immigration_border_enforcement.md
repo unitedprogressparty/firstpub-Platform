@@ -32,6 +32,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 ## 2. Key High-Impact Actions (Inline Cross-Referenced)
 
 ### [[2026-01-24]](../chronological_timeline/2026-01.md#d-2026-01-24) [Fatal CBP Incident: Alex Pretti (Minneapolis, MN)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (4):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
@@ -40,6 +41,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Alex Pretti: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-11-14]](../chronological_timeline/2025-11.md#d-2025-11-14) [Fatal CBP Incident: Unknown (Imperial Beach, CA)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (4):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -48,6 +50,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Unknown: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-10-12]](../chronological_timeline/2025-10.md#d-2025-10-12) [Fatal CBP Incident: Manuel Mateo Lopez (El Paso, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (3):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -56,6 +59,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Manuel Mateo Lopez: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-03-28]](../chronological_timeline/2025-03.md#d-2025-03-28) [Fatal CBP Incident: Elena Catarina Morales-Chan (Edcouch, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (3):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -64,6 +68,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Elena Catarina Morales-Chan: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-01-20]](../chronological_timeline/2025-01.md#d-2025-01-20) Surge in ICE Detention Population and Highest In-Custody Mortality Rate in Two Decades
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Immigration and Customs Enforcement (ICE)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (3):** [Tracked Public Record](../trump-tracking-resources.md)
@@ -72,6 +77,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Terminate For-Profit Private Detention Contracts & Mandate In-Custody Death Investigations: Direct [DHS](../../../Departments/DHS.md)/ICE to begin phased cancellation of private prison contracts (GEO Group, CoreCivic). Reinstate Obama/Biden-era mandatory investigation protocols for deaths occurring within 90 days of release. Restore community-based Alternatives to Detention (ATD) for all non-violent individuals.
 
 ### [[2026-07-10]](../chronological_timeline/2026-07.md#d-2026-07-10) [Fatal CBP Incident: Unknown (Blythe, CA)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -80,6 +86,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Unknown: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2026-03-26]](../chronological_timeline/2026-03.md#d-2026-03-26) [Military Strike Casualty Report: More than 40% of U.S.-Mexico border has been handed over to the military](https://airwars.org/more-than-40-of-u-s-mexico-border-has-been-handed-over-to-the-military)
+
 - **Responsible Department:** [DoD](../../../Departments/DoD.md) (*U.S. Central Command (CENTCOM)*) | **Severity:** 5/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Pete Hegseth (Defense Secretary)](../../../Departments/DoD.md)
 - **Attributed Sources (2):** [Airwars US Military Strikes Tracker](https://airwars.org/more-than-40-of-u-s-mexico-border-has-been-handed-over-to-the-military)
@@ -87,6 +94,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Interactive map supports War Horse investigation into the Trump administration's policies along the southern border
 
 ### [[2026-03-04]](../chronological_timeline/2026-03.md#d-2026-03-04) [Fatal CBP Incident: James Douglas McMillan (Sierra Blanca, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -95,6 +103,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding James Douglas McMillan: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2026-02-19]](../chronological_timeline/2026-02.md#d-2026-02-19) [Fatal CBP Incident: Nurul Amin Shah Alam (Buffalo, NY)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -103,6 +112,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Nurul Amin Shah Alam: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2026-02-16]](../chronological_timeline/2026-02.md#d-2026-02-16) [Fatal CBP Incident: Linda Davis (Savannah, GA)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -111,6 +121,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Linda Davis: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2026-01-07]](../chronological_timeline/2026-01.md#d-2026-01-07) [Fatal CBP Incident: Renee Nicole Good (Minneapolis, MN)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -119,6 +130,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Renee Nicole Good: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-12-31]](../chronological_timeline/2025-12.md#d-2025-12-31) [Fatal CBP Incident: Keith Porter Jr. (South Padre Island, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -127,6 +139,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Keith Porter Jr.: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-12-25]](../chronological_timeline/2025-12.md#d-2025-12-25) [Fatal CBP Incident: Unknown (Del Rio, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -135,6 +148,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Unknown: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-12-11]](../chronological_timeline/2025-12.md#d-2025-12-11) [Fatal CBP Incident: Isaias Sanchez Barboza (Rio Grande City, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -143,6 +157,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Isaias Sanchez Barboza: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-10-25]](../chronological_timeline/2025-10.md#d-2025-10-25) [Fatal CBP Incident: Unknown (Santa Teresa, NM)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -151,6 +166,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Unknown: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2025-10-23]](../chronological_timeline/2025-10.md#d-2025-10-23) [Fatal CBP Incident: Josué Castro Rivera (Norfolk, VA)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kristi Noem (DHS Secretary)](../../../Departments/DHS.md); [Tom Homan (Border Czar)](../../../Departments/DHS.md)
 - **Attributed Sources (2):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -159,6 +175,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Reform Deadly Force & Pursuit Protocols at [CBP](../../../Departments/DHS.md) regarding Josué Castro Rivera: Issue Day-One Executive Order strictly curtailing high-speed vehicular pursuits by Border Patrol, mandating continuous body-worn camera operation in all civilian interactions, prohibiting deadly force against moving vehicles, and requiring independent [DOJ](../../../Departments/DOJ.md) Civil Rights Division prosecution referrals for fatal encounters.
 
 ### [[2020-12-27]](../chronological_timeline/2020-12.md#d-2020-12-27) [Fatal CBP/Border Patrol Encounter #148: Unknown (Laredo, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -166,6 +183,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Unknown. Cause of Death: Fatal Car Accident. Location: Laredo, TX ([2020-12-27](../chronological_timeline/2020-12.md#d-2020-12-27)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-12-22]](../chronological_timeline/2020-12.md#d-2020-12-22) [Fatal CBP/Border Patrol Encounter #147: Unknown (San Ysidro, CA)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -173,6 +191,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Unknown. Cause of Death: Medical. Location: San Ysidro, CA ([2020-12-22](../chronological_timeline/2020-12.md#d-2020-12-22)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-12-16]](../chronological_timeline/2020-12.md#d-2020-12-16) [Fatal CBP/Border Patrol Encounter #146: Benjamin Marley Manley (Truth and Consequences, NM)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -180,6 +199,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Benjamin Marley Manley. Cause of Death: Fatal shooting (Use of force). Location: Truth and Consequences, NM ([2020-12-16](../chronological_timeline/2020-12.md#d-2020-12-16)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-12-15]](../chronological_timeline/2020-12.md#d-2020-12-15) [Fatal CBP/Border Patrol Encounter #145: Unknown (Sanderson, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -187,6 +207,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Unknown. Cause of Death: Fatal car accident. Location: Sanderson, TX ([2020-12-15](../chronological_timeline/2020-12.md#d-2020-12-15)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-11-06]](../chronological_timeline/2020-11.md#d-2020-11-06) [Fatal CBP/Border Patrol Encounter #144: Heli Daniel Segura-Avina (Calexico, CA)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -194,6 +215,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Heli Daniel Segura-Avina. Cause of Death: Car crash (Vehicle collision). Location: Calexico, CA ([2020-11-06](../chronological_timeline/2020-11.md#d-2020-11-06)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-11-01]](../chronological_timeline/2020-11.md#d-2020-11-01) [Fatal CBP/Border Patrol Encounter #143: Unknown (Texas)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -201,6 +223,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Unknown. Cause of Death: Fatal car accident. Location: Texas ([2020-11-01](../chronological_timeline/2020-11.md#d-2020-11-01)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-10-23]](../chronological_timeline/2020-10.md#d-2020-10-23) [Fatal CBP/Border Patrol Encounter #142: David Angel Villalobos-Baldovinos (San Ysidro, CA)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -208,6 +231,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: David Angel Villalobos-Baldovinos. Cause of Death: Fatal shooting (Use of force). Location: San Ysidro, CA ([2020-10-23](../chronological_timeline/2020-10.md#d-2020-10-23)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-10-23]](../chronological_timeline/2020-10.md#d-2020-10-23) [Fatal CBP/Border Patrol Encounter #141: Unknown (Laredo, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -215,6 +239,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Unknown. Cause of Death: Fatal shooting (Use of force). Location: Laredo, TX ([2020-10-23](../chronological_timeline/2020-10.md#d-2020-10-23)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-10-15]](../chronological_timeline/2020-10.md#d-2020-10-15) [Fatal CBP/Border Patrol Encounter #140: Unknown (Laredo, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -222,6 +247,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Unknown. Cause of Death: Medical. Location: Laredo, TX ([2020-10-15](../chronological_timeline/2020-10.md#d-2020-10-15)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-09-30]](../chronological_timeline/2020-09.md#d-2020-09-30) [75 Adult Detainees Die in ICE Custody Across First Trump Term (FY2017–FY2020), Peaking During COVID-19](https://www.hrw.org/news/2020/04/30/us-new-report-shines-spotlight-abuses-and-growth-immigrant-detention-under-trump)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Immigration and Customs Enforcement (ICE)*) | **Severity:** 5/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Human Rights Watch Dying in Detention Reports](https://www.hrw.org/news/2020/04/30/us-new-report-shines-spotlight-abuses-and-growth-immigrant-detention-under-trump)
@@ -229,6 +255,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** AILA, Human Rights Watch, and ACLU audits of [DHS](../../../Departments/DHS.md) death reviews document 75 adult in-custody ICE detention deaths across FY2017–FY2020 (including 21 deaths in FY2020, the highest annual non-COVID/COVID combined toll in 15 years), driven by systemic medical neglect and refusal to release medically vulnerable detainees during the pandemic.
 
 ### [[2020-09-23]](../chronological_timeline/2020-09.md#d-2020-09-23) [Fatal CBP/Border Patrol Encounter #139: Norma Martinez (El Paso, TX)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)
@@ -236,6 +263,7 @@ title: "Policy Domain Dossier: Immigration & Border Enforcement"
 - **Summary:** Victim: Norma Martinez. Cause of Death: Off-Duty Homicide. Location: El Paso, TX ([2020-09-23](../chronological_timeline/2020-09.md#d-2020-09-23)). Documented by Southern Border Communities Coalition.
 
 ### [[2020-09-21]](../chronological_timeline/2020-09.md#d-2020-09-21) [Fatal CBP/Border Patrol Encounter #138: Name Withheld (Tucson, AZ)](https://www.southernborder.org/deaths_by_border_patrol)
+
 - **Responsible Department:** [DHS](../../../Departments/DHS.md) (*U.S. Customs and Border Protection (CBP)*) | **Severity:** 5/5
 - **Named Leadership:** [Kirstjen Nielsen (DHS Secretary, Term 1)](../../../Departments/DHS.md); [Chad Wolf (Unlawful Acting DHS Secretary, Term 1)](../../../Departments/DHS.md)
 - **Attributed Sources (1):** [Southern Border Communities Coalition / LA TACO](https://www.southernborder.org/deaths_by_border_patrol)

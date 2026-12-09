@@ -1,6 +1,6 @@
 ---
-title: "Cabinet, Agencies & Leadership Accountability Index (2016–2021 & 2024–Present)"
-sidebar_label: "Cabinet, Agencies & Officials"
+title: "Cabinet & Executive Leadership Tracker"
+sidebar_label: "Cabinet & Leadership Tracker"
 ---
 
 # Cabinet, Independent Agencies & Named Leadership Accountability Index

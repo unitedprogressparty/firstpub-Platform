@@ -1,8 +1,9 @@
 ---
-title: 'Trump Tracking Resources (2016–2021 & 2024–Present)'
+title: "Trump Tracking Resources (2016–2021 & 2024–Present)"
 ---
 
 # Master Directory: Trump Administration Trackers (2016–2021 & 2024–Present)
+
 *First-Term (2016–2021) & Second-Term (2024–Present) Day-by-Day Logs, Departmental/DOGE Actions, Litigation, and Lethal Force / Mortality Trackers*
 
 ---

@@ -62,49 +62,81 @@ const config = {
             label: 'Platform',
           },
           {
-            to: '/docs/Big Changes',
-            label: 'Big Changes',
+            type: 'dropdown',
+            label: 'Manifesto',
             position: 'left',
+            items: [
+              {
+                to: '/docs/Big Changes',
+                label: 'Big Changes',
+              },
+              {
+                to: '/docs/The Wonders We Have Made',
+                label: 'The Wonders We Have Made',
+              },
+              {
+                to: '/docs/Foreign Policy/Philosophy, Vision',
+                label: 'Vision',
+              },
+              {
+                to: '/docs/Preface End facism/Priority is to win back congress/How to win',
+                label: 'How to Win',
+              },
+            ],
           },
           {
-            to: '/docs/The Wonders We Have Made',
-            label: 'The Wonders',
+            type: 'dropdown',
+            label: 'Government',
             position: 'left',
+            items: [
+              {
+                to: '/docs/Departments',
+                label: 'Cabinet Departments',
+              },
+              {
+                to: '/docs/Agencies/Independent Agencies',
+                label: 'Independent Agencies',
+              },
+              {
+                to: '/docs/Branches',
+                label: 'Implementation Matrix',
+              },
+              {
+                to: '/docs/Officials',
+                label: 'Officials & Orbit',
+              },
+              {
+                to: '/docs/Endorsements/State By State',
+                label: 'States & Territories',
+              },
+            ],
           },
           {
-            to: '/docs/Foreign Policy/Philosophy, Vision',
-            label: 'Vision',
+            type: 'dropdown',
+            label: 'Accountability',
             position: 'left',
-          },
-          {
-            to: '/docs/Preface End facism/Priority is to win back congress/How to win',
-            label: 'How to win',
-            position: 'left',
-          },
-          {
-            to: '/docs/Departments',
-            label: 'Departments',
-            position: 'left',
-          },
-          {
-            to: '/docs/Officials',
-            label: 'Officials & Orbit',
-            position: 'left',
-          },
-          {
-            to: '/docs/Branches',
-            label: 'Implementation Matrix',
-            position: 'left',
-          },
-          {
-            to: '/docs/Endorsements/State By State',
-            label: 'States & Territories',
-            position: 'left',
-          },
-          {
-            href: 'https://unitedprogressparty.github.io/firstpub-Platform/explorer/',
-            label: 'Damage Explorer',
-            position: 'left',
+            items: [
+              {
+                href: 'https://unitedprogressparty.github.io/firstpub-Platform/explorer/',
+                label: 'Damage Explorer',
+              },
+              {
+                to: '/docs/Preface End facism/keep track/project_2025',
+                label: 'Project 2025 Tracker',
+              },
+              {
+                to: '/docs/Preface End facism/Executive Orders',
+                label: 'Executive Orders Archive',
+              },
+              {
+                to: '/docs/Preface End facism/keep track/chronological_timeline',
+                label: 'Chronological Timeline',
+              },
+              {
+                to: '/docs/Preface End facism/keep track/trump-tracking-resources',
+                label: 'Tracking Resources',
+              },
+            ],
           },
           {
             href: partyHome,

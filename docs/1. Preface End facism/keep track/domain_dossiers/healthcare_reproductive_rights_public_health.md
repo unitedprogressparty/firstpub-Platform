@@ -32,6 +32,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 ## 2. Key High-Impact Actions (Inline Cross-Referenced)
 
 ### [[2025-07-04]](../chronological_timeline/2025-07.md#d-2025-07-04) [Excess Mortality Tracker: Medicaid Impact Counter](https://medicaid.impactcounter.com)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 5/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (2):** [Impact Counter (BUSPH Brooke Nichols)](https://medicaid.impactcounter.com)
@@ -39,6 +40,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Summary:** Estimated annual mortality and 8.7 million individuals losing [Medicaid](../../../Departments/HHS.md) coverage following \$1 trillion in statutory program cuts.
 
 ### [[2025-04-18]](../chronological_timeline/2025-04.md#d-2025-04-18) [Preventable Maternal Fatality: Ciji Graham (NC)](https://www.propublica.org/article/north-carolina-abortion-laws-ciji-graham)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 5/5
 - **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/north-carolina-abortion-laws-ciji-graham)
@@ -47,6 +49,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Ciji Graham: Issue Day-One Executive Order directing [HHS](../../../Departments/HHS.md) and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
 ### [[2025-03-12]](../chronological_timeline/2025-03.md#d-2025-03-12) [Preventable Maternal Fatality: Tierra Walker (TX)](https://www.propublica.org/article/texas-abortion-ban-tierra-walker-preeclampsia)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 5/5
 - **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/texas-abortion-ban-tierra-walker-preeclampsia)
@@ -55,6 +58,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Tierra Walker: Issue Day-One Executive Order directing [HHS](../../../Departments/HHS.md) and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
 ### [[2025-01-25]](../chronological_timeline/2025-01.md#d-2025-01-25) [Preventable Maternal Fatality: Porsha Ngumezi (TX)](https://www.propublica.org/article/porsha-ngumezi-miscarriage-death-texas-abortion-ban)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 5/5
 - **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/porsha-ngumezi-miscarriage-death-texas-abortion-ban)
@@ -63,6 +67,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Porsha Ngumezi: Issue Day-One Executive Order directing [HHS](../../../Departments/HHS.md) and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
 ### [[2025-01-24]](../chronological_timeline/2025-01.md#d-2025-01-24) [Excess Mortality Tracker: Tuberculosis Impact Counter | Tracking TB Funding Impact](https://tb.impactcounter.com)
+
 - **Responsible Department:** [USAID](../../../Agencies/USAID.md) (*USAID & Global Humanitarian Programs*) | **Severity:** 5/5
 - **Named Leadership:** [Marco Rubio (Secretary of State / Acting USAID)](../../../Departments/DOS.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md)
 - **Attributed Sources (2):** [Impact Counter (BUSPH Brooke Nichols)](https://tb.impactcounter.com)
@@ -70,6 +75,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Summary:** Estimated cumulative TB excess mortality across 26 high-burden countries following [USAID](../../../Agencies/USAID.md) funding discontinuation.
 
 ### [[2024-11-28]](../chronological_timeline/2024-11.md#d-2024-11-28) [Preventable Maternal Fatality: Nevaeh Crain (TX)](https://www.propublica.org/article/nevaeh-crain-death-texas-abortion-ban-emtala)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 5/5
 - **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/nevaeh-crain-death-texas-abortion-ban-emtala)
@@ -78,6 +84,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Nevaeh Crain: Issue Day-One Executive Order directing [HHS](../../../Departments/HHS.md) and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
 ### [[2024-11-20]](../chronological_timeline/2024-11.md#d-2024-11-20) [Preventable Maternal Fatality: Josseli Barnica (TX)](https://www.propublica.org/article/josseli-barnica-death-miscarriage-texas-abortion-ban)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 5/5
 - **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/josseli-barnica-death-miscarriage-texas-abortion-ban)
@@ -86,6 +93,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Josseli Barnica: Issue Day-One Executive Order directing [HHS](../../../Departments/HHS.md) and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
 ### [[2024-11-15]](../chronological_timeline/2024-11.md#d-2024-11-15) [Preventable Maternal Fatality: Amber Nicole Thurman (GA)](https://www.propublica.org/article/georgia-abortion-ban-amber-thurman-death)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 5/5
 - **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/georgia-abortion-ban-amber-thurman-death)
@@ -94,6 +102,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Amber Nicole Thurman: Issue Day-One Executive Order directing [HHS](../../../Departments/HHS.md) and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
 ### [[2024-11-10]](../chronological_timeline/2024-11.md#d-2024-11-10) [Preventable Maternal Fatality: Candi Miller (GA)](https://www.propublica.org/article/candi-miller-abortion-ban-death-georgia)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 5/5
 - **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (2):** [ProPublica Life of the Mother / Maternal Mortality](https://www.propublica.org/article/candi-miller-abortion-ban-death-georgia)
@@ -102,6 +111,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Re-establish Federal [EMTALA](../transition_blueprints/day_one_omnibus_executive_orders.md) Emergency Abortion Preemption to Prevent Fatalities like Candi Miller: Issue Day-One Executive Order directing [HHS](../../../Departments/HHS.md) and CMS to enforce the Emergency Medical Treatment and Labor Act (EMTALA) across all Medicare-participating hospitals, asserting federal preemption over state abortion bans whenever a pregnant patient requires stabilizing emergency termination or D&C care, with immediate revocation of Medicare provider agreements for non-compliant hospitals.
 
 ### [[2025-02-10]](../chronological_timeline/2025-02.md#d-2025-02-10) [Federal Challenge: Association of American Universities, et al. v. Department of Health and Human Services, et al. (D. Mass.)1:25-cv-10346](https://www.fpds.gov/ezsearch/jsp/viewLinkController.jsp?agencyID=9100&PIID=91990019C0078&modNumber=P00009&idvAgencyID=&idvPIID=&contractType=AWARD)
+
 - **Responsible Department:** [Education](../../../Departments/ED.md) (*Office of the Secretary of Education*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Linda McMahon (Education Secretary)](../../../Departments/ED.md)
 - **Attributed Sources (57):** [DOGE Official Dashboard](https://www.fpds.gov/ezsearch/jsp/viewLinkController.jsp?agencyID=9100&PIID=91990019C0078&modNumber=P00009&idvAgencyID=&idvPIID=&contractType=AWARD)
@@ -109,6 +119,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Association of American Universities, et al. v. [Department of Health and Human Services](../../../Departments/HHS.md), et al. (D. : Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2025-02-10]](../chronological_timeline/2025-02.md#d-2025-02-10) [Federal Challenge: Commonwealth of Massachusetts v. National Institutes of Health (D. Mass.)1:25-cv-10338](https://www.courtlistener.com/docket/69625055/commonwealth-of-massachusetts/)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*National Institutes of Health (NIH)*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Elon Musk (DOGE)](../../../Agencies/DOGE_OPM_GSA.md); [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (10):** [DOGE Official Dashboard](https://www.courtlistener.com/docket/69625055/commonwealth-of-massachusetts/), [Just Security Litigation Tracker](https://www.justsecurity.org)
@@ -116,6 +127,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Commonwealth of Massachusetts v. [National Institutes of Health](../../../Departments/HHS.md) (D. Mass.)1:25-cv-10338: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions (NIH Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2025-09-04]](../chronological_timeline/2025-09.md#d-2025-09-04) [Federal Challenge: State of Rhode Island v. United States Department of the Interior (D.D.C.) 1:25-cv-04328](https://www.courtlistener.com/docket/72031164/state-of-rhode-island-v-united-states-department-of-the-interior/)
+
 - **Responsible Department:** [Interior](../../../Departments/DOI.md) (*Bureau of Ocean Energy Management (BOEM)*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Doug Burgum (Interior Secretary)](../../../Departments/DOI.md)
 - **Attributed Sources (5):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/72031164/state-of-rhode-island-v-united-states-department-of-the-interior/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
@@ -123,6 +135,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in State of Rhode Island v. United States [Department of the Interior](../../../Departments/DOI.md) (D.D.C.) 1:25-cv-04328: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Halting Wind Energy Approvals', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2025-02-01]](../chronological_timeline/2025-02.md#d-2025-02-01) [Mass Workforce Reduction and Agency Downsizing: Department of Health and Human Services (CDC / NIOSH)](https://www.openfeds.org/agencies/HHS)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Disease Control and Prevention (CDC)*) | **Severity:** 4/5
 - **Named Leadership:** [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (5):** [OpenFeds Workforce Reduction Tracker](https://www.openfeds.org/agencies/HHS)
@@ -130,6 +143,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 5 — Civil Service Reinstatement](../transition_blueprints/day_one_omnibus_executive_orders.md#executive-order-1-restoring-the-merit-civil-service-and-revoking-unlawful-workforce-dismantling)):** Rebuild and Restore Career Workforce at [Department of Health and Human Services](../../../Departments/HHS.md) (CDC / NIOSH): Issue executive order directing [OPM](../../../Agencies/DOGE_OPM_GSA.md) and Department of Health and Human Services (CDC / NIOSH) leadership to establish an expedited reinstatement and compensation pipeline for career civil servants improperly terminated via [Schedule F](../transition_blueprints/day_one_omnibus_executive_orders.md) or coerced buyouts. Re-fund critical compliance and research divisions.
 
 ### [[2026-02-18]](../chronological_timeline/2026-02.md#d-2026-02-18) [Federal Challenge: World Professional Association for Transgender Health v. Federal Trade Commission (D.D.C)1:26-cv-00532](https://storage.courtlistener.com/recap/gov.uscourts.dcd.289528/)
+
 - **Responsible Department:** [FTC / CFTC](../../../Agencies/Financial_and_Market_Regulators.md) (*Federal Trade Commission / CFTC*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Andrew Ferguson (FTC Chair)](../../../Agencies/Financial_and_Market_Regulators.md)
 - **Attributed Sources (4):** [Just Security Litigation Tracker](https://storage.courtlistener.com/recap/gov.uscourts.dcd.289528/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
@@ -137,6 +151,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in World Professional Association for Transgender Health v. [Federal Trade Commission](../../../Agencies/Financial_and_Market_Regulators.md) (D.D.C)1:26-cv-005: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Retaliation Against Protected Speech', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2025-04-14]](../chronological_timeline/2025-04.md#d-2025-04-14) [Federal Challenge: Association of American Universities v. Department of Energy (D. Mass.)1:25-cv-10912](https://www.courtlistener.com/docket/69896743/american-educational-research-association-v-us-department-of-education/)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*National Institutes of Health (NIH)*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (4):** [Democracy Forward Case Dockets](https://www.courtlistener.com/docket/69896743/american-educational-research-association-v-us-department-of-education/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
@@ -144,6 +159,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Association of American Universities v. [Department of Energy](../../../Departments/DOE.md) (D. Mass.)1:25-cv-10912: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Reduction of Indirect Cost Reimbursement Rate for Research Institutions ([NIH](../../../Departments/HHS.md) Guidance) (DOE Rate Cap Policy, April 11, 2025)', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2025-07-07]](../chronological_timeline/2025-07.md#d-2025-07-07) [Federal Challenge: American Academy of Pediatrics v. Robert F. Kennedy Jr. (D. Mass.)1:25-cv-11916](https://www.courtlistener.com/docket/70722326/american-academy-of-pediatrics-v-kennedy/)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Food and Drug Administration (FDA)*) | **Severity:** 4/5
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Robert F. Kennedy Jr. (HHS Secretary)](../../../Departments/HHS.md)
 - **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/70722326/american-academy-of-pediatrics-v-kennedy/)
@@ -151,6 +167,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in American Academy of Pediatrics v. Robert F. Kennedy Jr. (D. Mass.)1:25-cv-11916: Direct the [Solicitor General](../../../Departments/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Changes to Health Directives and Related Regulations', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2020-12-08]](../chronological_timeline/2020-12.md#d-2020-12-08) [Executive Order 13962: Ensuring Access to United States Government COVID-19 Vaccines](https://www.federalregister.gov/documents/2020/12/11/2020-27455/ensuring-access-to-united-states-government-covid-19-vaccines)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*HHS / FDA / CDC / NIH / CMS*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13962 Dossier](../../Executive%20Orders/13950-13984/EO-13962.md)
 - **Named Leadership:** [Alex Azar (HHS Secretary, Term 1)](../../../Departments/HHS.md); [Tom Price (HHS Secretary, Term 1)](../../../Departments/HHS.md)
@@ -159,6 +176,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13962](../../Executive%20Orders/13950-13984/EO-13962.md): Ensuring Access to United States Government COVID-19 Vaccines: Audit any surviving or re-enacted provisions of First-Term EO 13962 (Ensuring Access to United States Government COVID-19 Vaccines)
 
 ### [[2020-10-03]](../chronological_timeline/2020-10.md#d-2020-10-03) [Executive Order 13954: Saving Lives Through Increased Support for Mental- and Behavioral-Health Needs](https://www.federalregister.gov/documents/2020/10/08/2020-22510/saving-lives-through-increased-support-for-mental--and-behavioral-health-needs)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13954 Dossier](../../Executive%20Orders/13950-13984/EO-13954.md)
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
@@ -167,6 +185,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13954](../../Executive%20Orders/13950-13984/EO-13954.md): Saving Lives Through Increased Support for Mental- and Behavioral-Heal: Audit any surviving or re-enacted provisions of First-Term EO 13954 (Saving Lives Through Increased Support for Mental- and Behavioral-Health Needs)
 
 ### [[2020-09-24]](../chronological_timeline/2020-09.md#d-2020-09-24) [Executive Order 13951: An America-First Healthcare Plan](https://www.federalregister.gov/documents/2020/10/01/2020-21914/an-america-first-healthcare-plan)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13951 Dossier](../../Executive%20Orders/13950-13984/EO-13951.md)
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
@@ -175,6 +194,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13951](../../Executive%20Orders/13950-13984/EO-13951.md): An America-First Healthcare Plan: Audit any surviving or re-enacted provisions of First-Term EO 13951 (An America-First Healthcare Plan)
 
 ### [[2020-09-13]](../chronological_timeline/2020-09.md#d-2020-09-13) [Executive Order 13948: Lowering Drug Prices by Putting America First](https://www.federalregister.gov/documents/2020/09/23/2020-21129/lowering-drug-prices-by-putting-america-first)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13948 Dossier](../../Executive%20Orders/13900-13949/EO-13948.md)
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
@@ -183,6 +203,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13948](../../Executive%20Orders/13900-13949/EO-13948.md): Lowering Drug Prices by Putting America First: Audit any surviving or re-enacted provisions of First-Term EO 13948 (Lowering Drug Prices by Putting America First)
 
 ### [[2020-08-06]](../chronological_timeline/2020-08.md#d-2020-08-06) [Executive Order 13944: Combating Public Health Emergencies and Strengthening National Security by Ensuring Essential Medicines, Medical Countermeasures, and Critical Inputs Are Made in the United States](https://www.federalregister.gov/documents/2020/08/14/2020-18012/combating-public-health-emergencies-and-strengthening-national-security-by-ensuring-essential)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13944 Dossier](../../Executive%20Orders/13900-13949/EO-13944.md)
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
@@ -191,6 +212,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13944](../../Executive%20Orders/13900-13949/EO-13944.md): Combating Public Health Emergencies and Strengthening National Securit: Audit any surviving or re-enacted provisions of First-Term EO 13944 (Combating Public Health Emergencies and Strengthening National Security by Ensuring Essential Medicines, Medical Countermeasures, and Critical Inputs Are Made in the United States)
 
 ### [[2020-08-03]](../chronological_timeline/2020-08.md#d-2020-08-03) [Executive Order 13941: Improving Rural Health and Telehealth Access](https://www.federalregister.gov/documents/2020/08/06/2020-17364/improving-rural-health-and-telehealth-access)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13941 Dossier](../../Executive%20Orders/13900-13949/EO-13941.md)
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
@@ -199,6 +221,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13941](../../Executive%20Orders/13900-13949/EO-13941.md): Improving Rural Health and Telehealth Access: Audit any surviving or re-enacted provisions of First-Term EO 13941 (Improving Rural Health and Telehealth Access)
 
 ### [[2020-07-24]](../chronological_timeline/2020-07.md#d-2020-07-24) [Executive Order 13947: Lowering Drug Prices by Putting America First](https://www.federalregister.gov/documents/2020/09/18/2020-20887/lowering-drug-prices-by-putting-america-first)
+
 - **Responsible Department:** [White House / OMB](../../../Departments/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13947 Dossier](../../Executive%20Orders/13900-13949/EO-13947.md)
 - **Named Leadership:** [Donald Trump (President)](../../../Departments/White_House_EOP.md); [Stephen Miller (Senior Policy Advisor)](../../../Departments/White_House_EOP.md)
@@ -207,6 +230,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13947](../../Executive%20Orders/13900-13949/EO-13947.md): Lowering Drug Prices by Putting America First: Audit any surviving or re-enacted provisions of First-Term EO 13947 (Lowering Drug Prices by Putting America First)
 
 ### [[2020-03-27]](../chronological_timeline/2020-03.md#d-2020-03-27) [Executive Order 13911: Delegating Additional Authority Under the Defense Production Act With Respect to Health and Medical Resources To Respond to the Spread of COVID-19](https://www.federalregister.gov/documents/2020/04/01/2020-06969/delegating-additional-authority-under-the-defense-production-act-with-respect-to-health-and-medical)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*HHS / FDA / CDC / NIH / CMS*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13911 Dossier](../../Executive%20Orders/13900-13949/EO-13911.md)
 - **Named Leadership:** [Alex Azar (HHS Secretary, Term 1)](../../../Departments/HHS.md); [Tom Price (HHS Secretary, Term 1)](../../../Departments/HHS.md)
@@ -215,6 +239,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13911](../../Executive%20Orders/13900-13949/EO-13911.md): Delegating Additional Authority Under the Defense Production Act With : Audit any surviving or re-enacted provisions of First-Term EO 13911 (Delegating Additional Authority Under the Defense Production Act With Respect to Health and Medical Resources To Respond to the Spread of COVID-19)
 
 ### [[2020-03-23]](../chronological_timeline/2020-03.md#d-2020-03-23) [Executive Order 13910: Preventing Hoarding of Health and Medical Resources To Respond to the Spread of COVID-19](https://www.federalregister.gov/documents/2020/03/26/2020-06478/preventing-hoarding-of-health-and-medical-resources-to-respond-to-the-spread-of-covid-19)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*HHS / FDA / CDC / NIH / CMS*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13910 Dossier](../../Executive%20Orders/13900-13949/EO-13910.md)
 - **Named Leadership:** [Alex Azar (HHS Secretary, Term 1)](../../../Departments/HHS.md); [Tom Price (HHS Secretary, Term 1)](../../../Departments/HHS.md)
@@ -223,6 +248,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13910](../../Executive%20Orders/13900-13949/EO-13910.md): Preventing Hoarding of Health and Medical Resources To Respond to the : Audit any surviving or re-enacted provisions of First-Term EO 13910 (Preventing Hoarding of Health and Medical Resources To Respond to the Spread of COVID-19)
 
 ### [[2020-03-18]](../chronological_timeline/2020-03.md#d-2020-03-18) [Executive Order 13909: Prioritizing and Allocating Health and Medical Resources to Respond to the Spread of COVID-19](https://www.federalregister.gov/documents/2020/03/23/2020-06161/prioritizing-and-allocating-health-and-medical-resources-to-respond-to-the-spread-of-covid-19)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*HHS / FDA / CDC / NIH / CMS*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13909 Dossier](../../Executive%20Orders/13900-13949/EO-13909.md)
 - **Named Leadership:** [Alex Azar (HHS Secretary, Term 1)](../../../Departments/HHS.md); [Tom Price (HHS Secretary, Term 1)](../../../Departments/HHS.md)
@@ -231,6 +257,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13909](../../Executive%20Orders/13900-13949/EO-13909.md): Prioritizing and Allocating Health and Medical Resources to Respond to: Audit any surviving or re-enacted provisions of First-Term EO 13909 (Prioritizing and Allocating Health and Medical Resources to Respond to the Spread of COVID-19)
 
 ### [[2019-10-03]](../chronological_timeline/2019-10.md#d-2019-10-03) [Executive Order 13890: Protecting and Improving Medicare for Our Nation's Seniors](https://www.federalregister.gov/documents/2019/10/08/2019-22073/protecting-and-improving-medicare-for-our-nations-seniors)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*Centers for Medicare & Medicaid Services (CMS)*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13890 Dossier](../../Executive%20Orders/13850-13899/EO-13890.md)
 - **Named Leadership:** [Alex Azar (HHS Secretary, Term 1)](../../../Departments/HHS.md); [Tom Price (HHS Secretary, Term 1)](../../../Departments/HHS.md)
@@ -239,6 +266,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13890](../../Executive%20Orders/13850-13899/EO-13890.md): Protecting and Improving [Medicare](../../../Departments/HHS.md) for Our Nation's Seniors: Audit any surviving or re-enacted provisions of First-Term EO 13890 (Protecting and Improving Medicare for Our Nation's Seniors)
 
 ### [[2019-09-19]](../chronological_timeline/2019-09.md#d-2019-09-19) [Executive Order 13887: Modernizing Influenza Vaccines in the United States to Promote National Security and Public Health](https://www.federalregister.gov/documents/2019/09/24/2019-20804/modernizing-influenza-vaccines-in-the-united-states-to-promote-national-security-and-public-health)
+
 - **Responsible Department:** [HHS](../../../Departments/HHS.md) (*HHS / FDA / CDC / NIH / CMS*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13887 Dossier](../../Executive%20Orders/13850-13899/EO-13887.md)
 - **Named Leadership:** [Alex Azar (HHS Secretary, Term 1)](../../../Departments/HHS.md); [Tom Price (HHS Secretary, Term 1)](../../../Departments/HHS.md)

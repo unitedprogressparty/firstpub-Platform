@@ -1,5 +1,5 @@
-﻿---
-title: 'Index'
+---
+title: "Index"
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -11,7 +11,7 @@ title: 'Index'
 
 ---
 
-### **Preface**
+### Preface
 
 Current Relationship Description, including recent events
 
@@ -37,7 +37,7 @@ In conclusion, the Middle East presents both challenges and opportunities for U.
 
 ---
 
-### **1. Overview**
+### 1. Overview
 
 **Country Profile:**
 
@@ -61,7 +61,7 @@ The U.S. has established key partnerships with countries such as Saudi Arabia an
 
 ---
 
-### **2. Strategic Importance**
+### 2. Strategic Importance
 
 **Economic Interests:**
 
@@ -89,7 +89,7 @@ The Middle East presents opportunities for multilateral cooperation, particularl
 
 ---
 
-### **3. Current Challenges and Opportunities**
+### 3. Current Challenges and Opportunities
 
 **Political & Governance Issues:**
 
@@ -139,7 +139,7 @@ Environmental degradation and resource scarcity may fuel conflict and instabilit
 
 ---
 
-### **4. Policy Goals**
+### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
 Middle Eastern countries can contribute to U.S. regional goals by collaborating on counterterrorism efforts, promoting stability, and fostering economic partnerships. In the future, the U.S. would like to see increased cooperation in addressing shared challenges, such as climate change and human rights.

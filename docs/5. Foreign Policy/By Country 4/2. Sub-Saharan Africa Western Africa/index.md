@@ -1,7 +1,8 @@
-﻿---
-title: 'Index'
 ---
-# **Sub-Saharan Africa: Western Africa - Strategic U.S. Foreign Policy Analysis**
+title: "Index"
+---
+
+# Sub-Saharan Africa: Western Africa - Strategic U.S. Foreign Policy Analysis
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of African Affairs (AF)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
@@ -10,11 +11,11 @@ title: 'Index'
 
 ---
 
-### **Preface**
+### Preface
 
 Current Relationship Description, including recent events
 
-The United States has maintained a complex relationship with Western Africa, a region characterized by diverse cultures, political systems, and economic challenges. Countries like Nigeria, Ghana, Senegal, and CÃ´te d'Ivoire are pivotal to U.S. interests, particularly in areas such as counterterrorism, economic partnerships, and trade. Recently, the U.S. has taken a proactive stance in addressing security concerns, particularly in Nigeria, where Boko Haram and other insurgent groups pose significant threats. Moreover, the COVID-19 pandemic has highlighted the need for stronger health systems and economic resilience in the region, prompting increased U.S. engagement through health initiatives and economic support.
+The United States has maintained a complex relationship with Western Africa, a region characterized by diverse cultures, political systems, and economic challenges. Countries like Nigeria, Ghana, Senegal, and Côte d'Ivoire are pivotal to U.S. interests, particularly in areas such as counterterrorism, economic partnerships, and trade. Recently, the U.S. has taken a proactive stance in addressing security concerns, particularly in Nigeria, where Boko Haram and other insurgent groups pose significant threats. Moreover, the COVID-19 pandemic has highlighted the need for stronger health systems and economic resilience in the region, prompting increased U.S. engagement through health initiatives and economic support.
 
 ### **Crises**:
 
@@ -32,7 +33,7 @@ Looking ahead, climate change poses a significant risk to Western Africa, with i
 
 The Western African region has long been a focal point for U.S. foreign policy due to its strategic importance and the myriad challenges it faces. The U.S. has historically aimed to bolster democratic governance and promote economic development in the region, recognizing that stability in West Africa is vital for U.S. interests in counterterrorism, trade, and humanitarian assistance. In recent years, the resurgence of extremist violence has underscored the urgent need for a coordinated international response. The U.S. has been actively involved in training local security forces and providing intelligence support to combat terrorist groups, particularly in Nigeria and the Sahel region.
 
-Beyond security concerns, the U.S. has also prioritized economic partnerships with Western African nations. As countries like Ghana and CÃ´te d'Ivoire continue to grow economically, there are opportunities for the U.S. to engage in mutually beneficial trade agreements and investment opportunities. The African Growth and Opportunity Act (AGOA) has been instrumental in enhancing trade relations, but there is a pressing need to diversify these partnerships to ensure sustainable development. The U.S. aims to support economic diversification efforts, enabling these countries to build resilience against external shocks.
+Beyond security concerns, the U.S. has also prioritized economic partnerships with Western African nations. As countries like Ghana and Côte d'Ivoire continue to grow economically, there are opportunities for the U.S. to engage in mutually beneficial trade agreements and investment opportunities. The African Growth and Opportunity Act (AGOA) has been instrumental in enhancing trade relations, but there is a pressing need to diversify these partnerships to ensure sustainable development. The U.S. aims to support economic diversification efforts, enabling these countries to build resilience against external shocks.
 
 In addressing these challenges, the U.S. must also consider the broader social and governance issues that impact stability in the region. Issues such as corruption, human rights abuses, and lack of transparency are pervasive and hinder development efforts. The U.S. can play a crucial role in promoting good governance and accountability through diplomatic channels and support for civil society organizations. By addressing these underlying issues, the U.S. can help create an environment conducive to long-term stability and development.
 
@@ -40,7 +41,7 @@ Ultimately, the partnership between the U.S. and Western African nations must be
 
 ---
 
-### **1. Overview**
+### 1. Overview
 
 **Country Profile:**
 
@@ -64,12 +65,12 @@ The U.S. has engaged in various partnerships with Western Africa, particularly i
 
 ---
 
-### **2. Strategic Importance**
+### 2. Strategic Importance
 
 **Economic Interests:**
 
 **Trade Relationships:**  
-The trade relationship between the U.S. and Western Africa is characterized by significant exports from the U.S. to the region, including machinery, vehicles, and agricultural products. Conversely, the U.S. imports crude oil, cocoa, and gold from Western African countries. Key trade partnerships exist with Nigeria, Ghana, and CÃ´te d'Ivoire, where American companies have invested in various sectors. The implementation of AGOA has facilitated trade by providing duty-free access for eligible African countries, promoting economic growth.
+The trade relationship between the U.S. and Western Africa is characterized by significant exports from the U.S. to the region, including machinery, vehicles, and agricultural products. Conversely, the U.S. imports crude oil, cocoa, and gold from Western African countries. Key trade partnerships exist with Nigeria, Ghana, and Côte d'Ivoire, where American companies have invested in various sectors. The implementation of AGOA has facilitated trade by providing duty-free access for eligible African countries, promoting economic growth.
 
 **Strategic Resources and Economic Partnerships:**  
 Western Africa is rich in strategic resources, including oil, gold, and agricultural products, which are vital for U.S. economic interests. The region's agricultural potential offers opportunities for investment and trade diversification. The U.S. can collaborate with Western African nations to enhance sustainable agricultural practices and improve food security, which is increasingly critical in the face of climate change.
@@ -92,7 +93,7 @@ The U.S. should support Western African nations in their roles as mediators in r
 
 ---
 
-### **3. Current Challenges and Opportunities**
+### 3. Current Challenges and Opportunities
 
 **Political & Governance Issues:**
 
@@ -142,7 +143,7 @@ Environmental degradation, exacerbated by climate change, poses risks to stabili
 
 ---
 
-### **4. Policy Goals**
+### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
 

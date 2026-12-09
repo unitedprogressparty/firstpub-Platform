@@ -1,6 +1,6 @@
 ---
+title: "Platform outline"
 sidebar_position: 1
-title: Platform outline
 ---
 
 # Platform outline
