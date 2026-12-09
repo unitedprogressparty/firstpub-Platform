@@ -70,7 +70,7 @@ Every bilateral country strategy in `5. Foreign Policy/By Country 4/` is assigne
 | **18. South America** | Bureau of Western Hemisphere Affairs (WHA) | USAID, Commerce/USTR, EPA (Amazon), USDA | [Open 13 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/18.%20South%20America/index.md) |
 | **19. Oceania** | Bureau of East Asian and Pacific Affairs (EAP) | NOAA/EPA (Climate), USAID, DoD | [Open 5 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/19.%20Oceania/1.%20Australia.md) |
 
-### Supporting & Interagency Policy Mandates (28 Planks)
+### Supporting & Interagency Policy Mandates (29 Planks)
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
@@ -93,6 +93,7 @@ Every bilateral country strategy in `5. Foreign Policy/By Country 4/` is assigne
 | [**Reforming Economic Sanctions: Targeted Kleptocrat Penalties Over Broad Civilian Embargoes**](../5.%20Foreign%20Policy/4.%20Economic/10.%20Economic%20Sanctions%20And%20Their%20Effectiveness.md) | [Treasury / IRS](./Treasury.md) | Mandatory Humanitarian Carve-Outs, Sunset/Efficacy Audits & Targeted Magnitsky Asset Freezes |
 | [**Global Poverty Eradication, Living-Wage Supply Chains & Multilateral Finance**](../5.%20Foreign%20Policy/4.%20Economic/11.%20Poverty%20And%20Inequality.md) | [USAID](../Agencies/USAID.md) | Expanded IDA/Global-Fund Contributions, Debt Cancellation & International Labor Rights |
 | [**Holistic 21st-Century National Security Strategy (Diplomacy, Climate, Health & Cyber)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/5.%20Security.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Rebalanced National Security Strategy Shifting Resources from Military Posture to Non-Military Resilience |
+| [**Day-One Anti-Appeasement & Early Fascist Containment Protocol (Historical-Risk Allies)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Graduated NSC/NATO Article 2 Conditionality, IC Compartmentalization, Basing/FMS Leverage & OFAC Sanctions Triggers |
 | [**Supporting Sustainable, Transit-Rich & Climate-Resilient Global Cities**](../5.%20Foreign%20Policy/5.%20Political%20Issues/10.%20Urbanization.md) | [USAID](../Agencies/USAID.md) | UN-Habitat Partnership & Municipal Clean-Transit/Sanitation/Housing Technical Assistance |
 | [**Global Clean-Water Access (WASH) & Transboundary River-Basin Diplomacy**](../5.%20Foreign%20Policy/6.%20Social%20Issues/2.%20Water%20Management.md) | [USAID](../Agencies/USAID.md) | U.S. Global Water Strategy Grants & Cooperative River-Basin Treaties |
 | [**Global Food Security, Famine Prevention & Climate-Resilient Smallholder Farming**](../5.%20Foreign%20Policy/6.%20Social%20Issues/4.%20Food%20Security.md) | [USAID](../Agencies/USAID.md) | WFP Emergency Famine Relief + Open-Source Drought-Tolerant Seed & Local Storage Aid |

@@ -40,7 +40,7 @@ title: "Department of Justice (DOJ)"
 | **[**Cracking Down on Online Scams, Ransomware, Deepfake Fraud & Crypto Crime**](../4.%20Domestic%20Agenda/5.%20Technology/7.%20Enforcement.md)** | Computer Crime and Intellectual Property Section (CCIPS), FBI Cyber & FTC/CFPB | Dedicated Cyber-Fraud Task Forces, Carrier Scam-Call Blocking & Victim Restitution *(with [Fed / FTC / SEC / CFPB](../Agencies/Financial_and_Market_Regulators.md), [DHS (USCIS, FEMA, CISA)](./DHS.md), [Treasury / IRS](./Treasury.md))* | Modernize federal cyber-enforcement to prosecute organized online fraud, elder scam rings, non-consensual intimate deepfakes, and ransomware networks using existing fraud and criminal statutes. |
 | **[**Clinical Mental-Health & Addiction Treatment Inside Jails and Prisons**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/3.%20See%20Treatment%20In%20Prisons.md)** | Bureau of Prisons (BOP) Health Services + HHS/SAMHSA | Mandatory MAT/Psychiatric Care in Facilities, Ban Solitary for SMI & Pre-Arrest Diversion *(with [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md), [DOJ-OJP / OVW](../Agencies/11.%20Office%20of%20Justice%20Programs%20%28OJP%29.md))* | Divert people with severe mental illness out of jails into treatment courts/supportive care, end solitary confinement for mentally ill detainees, and guarantee full clinical and MAT care in custody. |
 
-### Supporting & Interagency Policy Mandates (32 Planks)
+### Supporting & Interagency Policy Mandates (33 Planks)
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
@@ -75,6 +75,7 @@ title: "Department of Justice (DOJ)"
 | [**International Cyber Norms, Critical-Infrastructure Defense & Ransomware Coalitions**](../5.%20Foreign%20Policy/5.%20Political%20Issues/6.%20Cybersecurity.md) | [State Department](./DOS.md) | Allied Cyber-Defense Pacts, Ban Spyware Proliferation & Protect Civilian Infrastructure Abroad |
 | [**Upholding International Law, Geneva Conventions & War-Crimes Accountability**](../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md) | [State Department](./DOS.md) | Treaty Ratification Push, ICC Atrocity Evidence Cooperation & Strict DoD Law-of-War Compliance |
 | [**Countering Transnational Authoritarianism, Kleptocracy & Foreign Repression**](../5.%20Foreign%20Policy/5.%20Political%20Issues/9.%20Authoritarianism.md) | [State Department](./DOS.md) | Crack Down on Shell-Company Kleptocrat Laundering, Transnational Repression & Censorship Tech Exports |
+| [**Day-One Anti-Appeasement & Early Fascist Containment Protocol (Historical-Risk Allies)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Graduated NSC/NATO Article 2 Conditionality, IC Compartmentalization, Basing/FMS Leverage & OFAC Sanctions Triggers |
 | [**Ending the Militarized Global War on Drugs in Favor of Public Health & Rural Livelihoods**](../5.%20Foreign%20Policy/6.%20Social%20Issues/18.%20drugs.md) | [State Department](./DOS.md) | End Crop-Fumigation/Militarized Aid; Target Cartel Money Laundering (FinCEN) & Fund Rural Alternative Crops |
 
 ---

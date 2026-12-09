@@ -36,7 +36,7 @@ title: "Department of the Treasury"
 | **[**Global Corporate Minimum Tax & Cracking Down on Offshore Tax Havens**](../5.%20Foreign%20Policy/4.%20Economic/9.%20Tax%20Competition.md)** | Office of International Tax Counsel & IRS FinCEN | OECD Pillar Two Global Minimum Tax Implementation & Beneficial-Ownership Transparency *(with [State Department](./DOS.md), [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md))* | End the global corporate tax race to the bottom by enforcing a strong global minimum corporate tax, country-by-country profit reporting, and anti-tax-haven sanctions. |
 | **[**Reforming Economic Sanctions: Targeted Kleptocrat Penalties Over Broad Civilian Embargoes**](../5.%20Foreign%20Policy/4.%20Economic/10.%20Economic%20Sanctions%20And%20Their%20Effectiveness.md)** | Office of Foreign Assets Control (OFAC) & State Office of Sanctions Coordination | Mandatory Humanitarian Carve-Outs, Sunset/Efficacy Audits & Targeted Magnitsky Asset Freezes *(with [State Department](./DOS.md), [USAID](../Agencies/USAID.md))* | Replace broad, civilian-starving country embargoes with surgical Magnitsky freezes on corrupt elites' assets, automatic food/medicine exemptions, and clear diplomatic off-ramps. |
 
-### Supporting & Interagency Policy Mandates (31 Planks)
+### Supporting & Interagency Policy Mandates (32 Planks)
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
@@ -69,6 +69,7 @@ title: "Department of the Treasury"
 | [**Global Poverty Eradication, Living-Wage Supply Chains & Multilateral Finance**](../5.%20Foreign%20Policy/4.%20Economic/11.%20Poverty%20And%20Inequality.md) | [USAID](../Agencies/USAID.md) | Expanded IDA/Global-Fund Contributions, Debt Cancellation & International Labor Rights |
 | [**Reinvesting in & Democratizing Multilateral Institutions (UN, WHO, WTO, ICC)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/4.%20International%20Institutions.md) | [State Department](./DOS.md) | Full UN/WHO Dues Payment, Multilateral Reform Diplomacy & International Court Cooperation |
 | [**Countering Transnational Authoritarianism, Kleptocracy & Foreign Repression**](../5.%20Foreign%20Policy/5.%20Political%20Issues/9.%20Authoritarianism.md) | [State Department](./DOS.md) | Crack Down on Shell-Company Kleptocrat Laundering, Transnational Repression & Censorship Tech Exports |
+| [**Day-One Anti-Appeasement & Early Fascist Containment Protocol (Historical-Risk Allies)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Graduated NSC/NATO Article 2 Conditionality, IC Compartmentalization, Basing/FMS Leverage & OFAC Sanctions Triggers |
 | [**Paris Agreement Leadership, Global Climate Finance & Loss-and-Damage Cooperation**](../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md) | [State Department](./DOS.md) | Ambitious U.S. Paris NDCs, Green Climate Fund Contributions & Global Methane/Coal Phaseout Pacts |
 | [**Ending the Militarized Global War on Drugs in Favor of Public Health & Rural Livelihoods**](../5.%20Foreign%20Policy/6.%20Social%20Issues/18.%20drugs.md) | [State Department](./DOS.md) | End Crop-Fumigation/Militarized Aid; Target Cartel Money Laundering (FinCEN) & Fund Rural Alternative Crops |
 
