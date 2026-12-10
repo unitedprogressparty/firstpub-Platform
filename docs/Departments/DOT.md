@@ -16,7 +16,7 @@ title: "Department of Transportation (DOT)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Modern multimodal public transit, intercity rail & active-mobility corridors, banning public subsidies/tax-exempt financing for private sports stadiums, and resilient port/freight logistics.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to Transportation (DOT) (3 Planks)
 
@@ -38,6 +38,8 @@ title: "Department of Transportation (DOT)"
 | [**Responsible Space Exploration, Earth Climate Observation & Orbital Debris Rules**](../4.%20Domestic%20Agenda/5.%20Technology/5.%20Space.md) | [NLRB / SSA / FEC / NASA / NSF / EEOC](../Agencies/Independent_Commissions_and_IC.md) | NASA Science/Climate/Planetary-Defense Budget Priority & Mandatory De-Orbit Debris Rules |
 | [**Military Posture Reform, Higher Enlisted Pay, Ending Air-Show Waste & Domestic Public Works**](../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md) | [Defense (DoD & Army Corps)](./DoD.md) | NDAA Posture Realignment, Enlisted Pay Raise, Ban Ceremonial Flyovers/Air Shows & Expand Civil Works |
 | [**Supporting Sustainable, Transit-Rich & Climate-Resilient Global Cities**](../5.%20Foreign%20Policy/5.%20Political%20Issues/10.%20Urbanization.md) | [USAID](../Agencies/USAID.md) | UN-Habitat Partnership & Municipal Clean-Transit/Sanitation/Housing Technical Assistance |
+
+---
 
 ---
 

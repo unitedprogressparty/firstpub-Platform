@@ -16,7 +16,7 @@ title: "Department of Agriculture (USDA)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Reforming farm subsidies toward nutrition & regenerative soil health, federal R&D for genetically engineered (GE) crops & cultivated meat, multi-benefit USFS land stewardship, SNAP security, and animal welfare enforcement.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to USDA (USFS, ARS, SNAP, APHIS) (6 Planks)
 
@@ -50,6 +50,8 @@ title: "Department of Agriculture (USDA)"
 | [**Regulating Foreign & Adversarial Ownership of U.S. Farmland and Critical Infrastructure**](../5.%20Foreign%20Policy/4.%20Economic/1.%20Foreign%20Ownership%20Of%20US%20land.md) | [Treasury / IRS](./Treasury.md) | Mandatory CFIUS Review & Ban on Foreign State-Owned Acquisition of Strategic Farmland/Water/Grid Assets |
 | [**Halting Global Deforestation & Banning Illegal-Timber/Deforestation Commodity Imports**](../5.%20Foreign%20Policy/6.%20Social%20Issues/3.%20Deforestation.md) | [State Department](./DOS.md) | Deforestation-Free Supply-Chain Import Rules & Tropical Forest Conservation Finance |
 | [**Global Food Security, Famine Prevention & Climate-Resilient Smallholder Farming**](../5.%20Foreign%20Policy/6.%20Social%20Issues/4.%20Food%20Security.md) | [USAID](../Agencies/USAID.md) | WFP Emergency Famine Relief + Open-Source Drought-Tolerant Seed & Local Storage Aid |
+
+---
 
 ---
 

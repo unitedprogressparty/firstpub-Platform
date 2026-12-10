@@ -16,7 +16,7 @@ title: "Department of Energy (DOE)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Next-generation nuclear power & SMR expansion, national HVDC/underground Supergrid buildout, managed fossil-gas phaseout, data-center grid capacity pricing, and nuclear non-proliferation.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to DOE (Nuclear, Grid, NNSA) (4 Planks)
 
@@ -46,6 +46,8 @@ title: "Department of Energy (DOE)"
 | [**Paris Agreement Leadership, Global Climate Finance & Loss-and-Damage Cooperation**](../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md) | [State Department](./DOS.md) | Ambitious U.S. Paris NDCs, Green Climate Fund Contributions & Global Methane/Coal Phaseout Pacts |
 | [**Universal Nuclear Dismantlement, Megatons-to-Megawatts 2.0 & Holdout Enforcement**](../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md) | [State Department](./DOS.md) | Universal Megatons-to-Megawatts 2.0, Satellite-Verified Open-Air Dismantlement, Unilateral Surplus Scrapping & Holdout Embargo/Naval Deterrence |
 | [**Global Clean-Energy Transition & Ending Energy Poverty**](../5.%20Foreign%20Policy/6.%20Social%20Issues/14.%20Energy.md) | [USAID](../Agencies/USAID.md) | Concessional Clean-Grid, Microgrid & Clean-Cooking Financing Across Developing Economies |
+
+---
 
 ---
 

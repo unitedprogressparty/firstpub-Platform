@@ -16,7 +16,7 @@ title: "Department of Veterans Affairs (VA)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Preserving and strengthening public VA healthcare while allowing veterans full access to all care options, expanding trauma/suicide-prevention behavioral care, and protecting mandatory veterans' benefits.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Supporting & Interagency Policy Mandates (9 Planks)
 
@@ -31,6 +31,8 @@ title: "Department of Veterans Affairs (VA)"
 | [**Treating Substance Use Disorder as a Health Issue, Not a Crime**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/5.%20Addiction%20Treatment.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | On-Demand Medication-Assisted Treatment (MAT), Harm Reduction & Overdose-Prevention Centers |
 | [**Refocusing the DEA & Reforming the FDA for Psychedelic/Mental-Health Therapeutics**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/10.%20Refocus%20Dea%20Fda.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Transfer Substance Scheduling Authority from DEA to HHS/FDA & Accelerate Breakthrough Psychedelic/SUD Trials |
 | [**Military Posture Reform, Higher Enlisted Pay, Ending Air-Show Waste & Domestic Public Works**](../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md) | [Defense (DoD & Army Corps)](./DoD.md) | NDAA Posture Realignment, Enlisted Pay Raise, Ban Ceremonial Flyovers/Air Shows & Expand Civil Works |
+
+---
 
 ---
 

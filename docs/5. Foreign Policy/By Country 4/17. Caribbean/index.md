@@ -115,7 +115,7 @@ Human rights issues persist in several Caribbean nations, with concerns over pol
 
 Political stability varies across the Caribbean, with some nations experiencing frequent changes in leadership and governance challenges. The U.S. must be prepared to adapt its strategies to support stable governance and continuity of policy in the region.
 
-**What agreements and treaties and organizations are we currently in together. List them all.**
+**Shared Agreements, Treaties, and International Organizations:**
 
 The U.S. engages with Caribbean nations through various agreements and organizations, including:
 

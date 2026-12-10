@@ -16,7 +16,7 @@ title: "Department of Labor (DOL)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Federal Jobs Programs & public-works employment, continuous national job-training pipelines, living minimum wage, mandatory paid time off (PTO), OSHA workplace safety, child-labor abolition, and pay equity.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to DOL (OSHA, WHD, ETA) (8 Planks)
 
@@ -43,7 +43,7 @@ title: "Department of Labor (DOL)"
 | [**Responsible Critical-Mineral Extraction, Recycling & Mine Reclamation**](../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/1.%20Mineral.md) | [Interior (BLM, BIA, USFWS, NPS)](./DOI.md) | 1872 Mining Law Reform, Full Reclamation Bonding & Urban E-Waste Mining |
 | [**Managed Phaseout of Natural Gas Extraction & Strict Methane Leak Rules**](../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md) | [DOE (Nuclear, Grid, NNSA)](./DOE.md) | End New Public-Land Gas Leases, Strict EPA Methane Fees & Worker Just Transition |
 | [**Dismantling Systemic Racial Disparities Across Wealth, Housing, Health & Justice**](../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | Cross-Agency Disparate-Impact Enforcement, Fair Lending & Community Wealth Investment |
-| [**Humane, Equitable & Orderly Comprehensive Immigration Reform**](../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) | [DHS (USCIS, FEMA, CISA)](./DHS.md) | Earned Pathway to Citizenship Statute, Independent Immigration Courts & End Private Detention |
+| [**Humane, Equitable & Orderly Comprehensive Immigration Reform**](../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) | [DHS (USCIS, FEMA, CISA)](./DHS.md) | Earned Pathway to Citizenship Statute, H-1B Abolition, Independent Immigration Courts & End Private Detention |
 | [**Comprehensive Criminal Rehabilitation and Reintegration Act (CCRRA)**](../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/3.%20Promote%20Rehabilitation.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | CCRRA Trauma-Informed Care, Pell/Vocational Training, Fair-Chance Hiring & Record Sealing |
 | [**Tuition-Free Public Higher Education, Trade Schools & Student Debt Relief**](../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/1.%20Tuition%20Free%20College.md) | [Education (ED)](./ED.md) | Federal-State Free Public Tuition Partnership & Predatory/Legacy Student Debt Cancellation |
 | [**Reversing Falling Academic Performance & Future-Ready Curriculum Reform**](../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/falling%20performance,%20prepare%20for%20the%20future.md) | [Education (ED)](./ED.md) | Evidence-Based Literacy/Math Tutoring Surge, Civics/Media/AI Fluency & Teacher Pay |
@@ -52,6 +52,8 @@ title: "Department of Labor (DOL)"
 | [**Transparent Trade Agreements Enforcing Labor, Wage & Climate Standards**](../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](./Commerce.md) | Eliminate ISDS Corporate Tribunals & Enforce Rapid-Response Labor/Environmental Trade Mechanisms |
 | [**Resilient, Friend-Shored & Forced-Labor-Free Critical Supply Chains**](../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](./Commerce.md) | Multi-Ally Supply-Chain Compacts, Strategic Medical/Chip Reserves & Forced-Labor Import Bans |
 | [**Global Poverty Eradication, Living-Wage Supply Chains & Multilateral Finance**](../5.%20Foreign%20Policy/4.%20Economic/11.%20Poverty%20And%20Inequality.md) | [USAID](../Agencies/USAID.md) | Expanded IDA/Global-Fund Contributions, Debt Cancellation & International Labor Rights |
+
+---
 
 ---
 

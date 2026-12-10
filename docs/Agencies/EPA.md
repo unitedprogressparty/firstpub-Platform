@@ -16,7 +16,7 @@ title: "Environmental Protection Agency (EPA)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Economy-wide Carbon Tax emissions accounting, Zero-Waste circular systems & ultra-filtered waste-to-energy standards, data-center water/power 'Village Well' commons fees, and transboundary pollution enforcement.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to EPA (4 Planks)
 
@@ -31,7 +31,7 @@ title: "Environmental Protection Agency (EPA)"
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
-| [**Seven Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Day-1 Omnibus Legislative & Budget Package |
+| [**Eight Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Day-1 Omnibus Legislative & Budget Package |
 | [**National Existential-Risk Preparedness Strategy**](../13.%20Existential%20threats%20to%20us%20quality%20of%20life%20and%20global%20hegemony.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Presidential National Security & Resilience Directive |
 | [**Blue-State Constitutional Bulwarks & Harm-Reduction Compacts**](../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md) | [Supreme Court / Judicial Conference / State Compacts](../Branches/Judiciary_and_State_Compacts.md) | Interstate Compacts & State Statutory Shield Laws |
 | [**Systematic Revocation of Authoritarian Executive Orders**](../1.%20Preface%20End%20facism/5.%20Undo%20Fascist%20policies.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Day-1 Omnibus Rescission Executive Orders & APA Rulemakings |
@@ -50,6 +50,8 @@ title: "Environmental Protection Agency (EPA)"
 | [**Transparent Trade Agreements Enforcing Labor, Wage & Climate Standards**](../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](../Departments/Commerce.md) | Eliminate ISDS Corporate Tribunals & Enforce Rapid-Response Labor/Environmental Trade Mechanisms |
 | [**Paris Agreement Leadership, Global Climate Finance & Loss-and-Damage Cooperation**](../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md) | [State Department](../Departments/DOS.md) | Ambitious U.S. Paris NDCs, Green Climate Fund Contributions & Global Methane/Coal Phaseout Pacts |
 | [**Global Clean-Water Access (WASH) & Transboundary River-Basin Diplomacy**](../5.%20Foreign%20Policy/6.%20Social%20Issues/2.%20Water%20Management.md) | [USAID](./USAID.md) | U.S. Global Water Strategy Grants & Cooperative River-Basin Treaties |
+
+---
 
 ---
 

@@ -9,14 +9,14 @@ const FeatureList = [
     title: 'Big Changes',
     to: '/docs/Big Changes',
     description:
-      'The six reforms this party is for: tax, carbon, UBI, popular vote, expand Congress and the Court, healthcare.',
+      'The eight structural reforms this party is for: progressive taxes, carbon tax, UBI, popular vote, expanding Congress and the Court, dual-track healthcare, ending H-1B abuse, and anti-fascist deterrence.',
   },
   {
     number: '02',
     title: 'Vision',
-    to: '/docs/Foreign Policy/Philosophy, Vision',
+    to: '/docs/Vision For Progress',
     description:
-      'What we owe people — starting with children — and the responsibility that comes with leadership.',
+      'What a democratic, prosperous, habitable society owes everyone — shared prosperity, universal essentials, clean abundance, and democratic self-rule.',
   },
   {
     number: '03',

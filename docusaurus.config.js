@@ -75,7 +75,7 @@ const config = {
                 label: 'The Wonders We Have Made',
               },
               {
-                to: '/docs/Foreign Policy/Philosophy, Vision',
+                to: '/docs/Vision For Progress',
                 label: 'Vision',
               },
               {
@@ -162,7 +162,7 @@ const config = {
               },
               {
                 label: 'Vision',
-                to: '/docs/Foreign Policy/Philosophy, Vision',
+                to: '/docs/Vision For Progress',
               },
               {
                 label: 'How to win',

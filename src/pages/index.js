@@ -25,7 +25,7 @@ function HomepageHeader() {
           </Link>
           <Link
             className="button button--secondary button--lg"
-            to="/docs/Foreign Policy/Philosophy, Vision">
+            to="/docs/Vision For Progress">
             Vision
           </Link>
           <Link

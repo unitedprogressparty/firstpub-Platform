@@ -122,7 +122,7 @@ Looking ahead, the U.S. should prioritize diplomatic engagement and support for 
 * **Government Stability and Policy Continuity:**  
   * Analysis of internal political dynamics, protests, or power shifts: Political instability, protests, and leadership changes can disrupt governance and policy continuity, impacting U.S. engagement in the region.
 
-* **What agreements and treaties and organizations are we currently in together. List them all:** The U.S. engages with Central African nations through various agreements, including the African Growth and Opportunity Act (AGOA), peacekeeping support, and humanitarian aid partnerships.
+* **Shared Agreements, Treaties, and International Organizations:** The U.S. engages with Central African nations through various agreements, including the African Growth and Opportunity Act (AGOA), peacekeeping support, and humanitarian aid partnerships.
 
 **Economic & Trade Concerns:**
 

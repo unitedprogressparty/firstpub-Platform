@@ -16,7 +16,7 @@ title: "Department of State (DOS)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Rebuilding alliance trust & multilateral institutions, ending endless wars, global child-wellbeing & human rights diplomacy, international climate/water/ocean/space treaties, nuclear arms control, and 19 regional country portfolios.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to State Department (21 Planks)
 
@@ -50,7 +50,7 @@ Every bilateral country strategy in `5. Foreign Policy/By Country 4/` is assigne
 
 | Regional Portfolio | Executing State Dept Bureau | Interagency Partners | Regional Dossiers |
 | :--- | :--- | :--- | :--- |
-| **1. Northern Africa** | Bureau of Near Eastern Affairs (NEA) | USAID, Treasury, Commerce | [Open 8 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/1.%20Northern%20Africa/1.%20Algeria.md) |
+| **1. Northern Africa** | Bureau of Near Eastern Affairs (NEA) | USAID, Treasury, Commerce | [Open 7 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/1.%20Northern%20Africa/1.%20Algeria.md) |
 | **2. Sub-Saharan Africa Western Africa** | Bureau of African Affairs (AF) | USAID, Commerce/DFC, HHS (PEPFAR) | [Open 16 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/2.%20Sub-Saharan%20Africa%20Western%20Africa/index.md) |
 | **3. Sub-Saharan Africa Eastern Africa** | Bureau of African Affairs (AF) | USAID, HHS (PEPFAR), USDA | [Open 18 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/3.%20Sub-Saharan%20Africa%20Eastern%20Africa/1.%20Burundi.md) |
 | **4. Sub-Saharan Africa Central Africa** | Bureau of African Affairs (AF) | USAID, EPA/OES (Congo Basin), HHS | [Open 9 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/4.%20Sub-Saharan%20Africa%20Central%20Africa/index.md) |
@@ -63,21 +63,21 @@ Every bilateral country strategy in `5. Foreign Policy/By Country 4/` is assigne
 | **11. Eastern Asia** | Bureau of East Asian and Pacific Affairs (EAP) | Commerce/USTR, DoD, DOE, Treasury | [Open 6 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/11.%20Eastern%20Asia/index.md) |
 | **12. South Asia** | Bureau of South and Central Asian Affairs (SCA) | USAID, Commerce, DOE, HHS | [Open 7 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/12.%20South%20Asia/index.md) |
 | **13. Southeast Asia** | Bureau of East Asian and Pacific Affairs (EAP) | Commerce/USTR, USAID, NOAA/Coast Guard | [Open 11 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/13.%20Southeast%20Asia/index.md) |
-| **14. Middle East** | Bureau of Near Eastern Affairs (NEA) | DoD, USAID, DOE, Treasury | [Open 23 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/14.%20Middle%20East/index.md) |
+| **14. Middle East** | Bureau of Near Eastern Affairs (NEA) | DoD, USAID, DOE, Treasury | [Open 18 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/14.%20Middle%20East/index.md) |
 | **15. North America** | Bureau of Western Hemisphere Affairs (WHA) | Commerce/USTR (USMCA), DHS, EPA, DOE | [Open 3 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/15.%20North%20America/1.%20Canada.md) |
 | **16. Central America** | Bureau of Western Hemisphere Affairs (WHA) | USAID, DHS (USCIS/PRM), DOL, DOJ | [Open 7 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/16.%20Central%20America/index.md) |
 | **17. Caribbean** | Bureau of Western Hemisphere Affairs (WHA) | USAID, FEMA/NOAA, Commerce, HHS | [Open 20 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/17.%20Caribbean/index.md) |
 | **18. South America** | Bureau of Western Hemisphere Affairs (WHA) | USAID, Commerce/USTR, EPA (Amazon), USDA | [Open 13 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/18.%20South%20America/index.md) |
 | **19. Oceania** | Bureau of East Asian and Pacific Affairs (EAP) | NOAA/EPA (Climate), USAID, DoD | [Open 5 Country Dossiers](../5.%20Foreign%20Policy/By%20Country%204/19.%20Oceania/1.%20Australia.md) |
 
-### Supporting & Interagency Policy Mandates (29 Planks)
+### Supporting & Interagency Policy Mandates (28 Planks)
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
 | [**National Existential-Risk Preparedness Strategy**](../13.%20Existential%20threats%20to%20us%20quality%20of%20life%20and%20global%20hegemony.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Presidential National Security & Resilience Directive |
 | [**Precautionary Ocean Resource Stewardship & Marine Sanctuary Protection**](../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](./Commerce.md) | Deep-Sea Mining Moratorium, Sustainable Fishery Quotas & Offshore Wind Siting |
 | [**Full LGBTQ+ Legal Equality, Healthcare Access & Hate-Crime Protection**](../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | Equality Act Codification, Section 1557 Healthcare Rules & Conversion-Therapy Ban |
-| [**Humane, Equitable & Orderly Comprehensive Immigration Reform**](../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) | [DHS (USCIS, FEMA, CISA)](./DHS.md) | Earned Pathway to Citizenship Statute, Independent Immigration Courts & End Private Detention |
+| [**Humane, Equitable & Orderly Comprehensive Immigration Reform**](../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) | [DHS (USCIS, FEMA, CISA)](./DHS.md) | Earned Pathway to Citizenship Statute, H-1B Abolition, Independent Immigration Courts & End Private Detention |
 | [**Countering Disinformation & Cyber Manipulation via Transparency & Media Literacy (Not Censorship)**](../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md) | [NLRB / SSA / FEC / NASA / NSF / EEOC](../Agencies/Independent_Commissions_and_IC.md) | Algorithmic/Bot Transparency, Foreign Cyber-Influence Defense & Public/School Media Literacy |
 | [**Responsible Space Exploration, Earth Climate Observation & Orbital Debris Rules**](../4.%20Domestic%20Agenda/5.%20Technology/5.%20Space.md) | [NLRB / SSA / FEC / NASA / NSF / EEOC](../Agencies/Independent_Commissions_and_IC.md) | NASA Science/Climate/Planetary-Defense Budget Priority & Mandatory De-Orbit Debris Rules |
 | [**Public-Health Infrastructure, Infectious-Disease Prevention & Pandemic Readiness**](../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Permanent Public-Health Trust Fund, Domestic PPE/Vaccine Stockpiles & WHO Early-Warning Partnership |
@@ -93,7 +93,6 @@ Every bilateral country strategy in `5. Foreign Policy/By Country 4/` is assigne
 | [**Reforming Economic Sanctions: Targeted Kleptocrat Penalties Over Broad Civilian Embargoes**](../5.%20Foreign%20Policy/4.%20Economic/10.%20Economic%20Sanctions%20And%20Their%20Effectiveness.md) | [Treasury / IRS](./Treasury.md) | Mandatory Humanitarian Carve-Outs, Sunset/Efficacy Audits & Targeted Magnitsky Asset Freezes |
 | [**Global Poverty Eradication, Living-Wage Supply Chains & Multilateral Finance**](../5.%20Foreign%20Policy/4.%20Economic/11.%20Poverty%20And%20Inequality.md) | [USAID](../Agencies/USAID.md) | Expanded IDA/Global-Fund Contributions, Debt Cancellation & International Labor Rights |
 | [**Holistic 21st-Century National Security Strategy (Diplomacy, Climate, Health & Cyber)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/5.%20Security.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Rebalanced National Security Strategy Shifting Resources from Military Posture to Non-Military Resilience |
-| [**Day-One Anti-Appeasement & Early Fascist Containment Protocol (Germany, Italy, Spain & Israel)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | 24% Government Representation (Parliamentary Seats / Executive Power) / 18-Month Deterrence & Automatic U.S. Protectorate Trigger, Title 18 U.S.C. Enforcement, Martial Law & Temporary Voting/Speech Restrictions |
 | [**Supporting Sustainable, Transit-Rich & Climate-Resilient Global Cities**](../5.%20Foreign%20Policy/5.%20Political%20Issues/10.%20Urbanization.md) | [USAID](../Agencies/USAID.md) | UN-Habitat Partnership & Municipal Clean-Transit/Sanitation/Housing Technical Assistance |
 | [**Global Clean-Water Access (WASH) & Transboundary River-Basin Diplomacy**](../5.%20Foreign%20Policy/6.%20Social%20Issues/2.%20Water%20Management.md) | [USAID](../Agencies/USAID.md) | U.S. Global Water Strategy Grants & Cooperative River-Basin Treaties |
 | [**Global Food Security, Famine Prevention & Climate-Resilient Smallholder Farming**](../5.%20Foreign%20Policy/6.%20Social%20Issues/4.%20Food%20Security.md) | [USAID](../Agencies/USAID.md) | WFP Emergency Famine Relief + Open-Source Drought-Tolerant Seed & Local Storage Aid |
@@ -103,6 +102,8 @@ Every bilateral country strategy in `5. Foreign Policy/By Country 4/` is assigne
 | [**Closing Global Health Disparities: Primary Care, Clean Water & Essential Medicines**](../5.%20Foreign%20Policy/6.%20Social%20Issues/13.%20Health%20Disparities.md) | [USAID](../Agencies/USAID.md) | Community Health-Worker Systems Financing & Generic Medicine Access |
 | [**Global Clean-Energy Transition & Ending Energy Poverty**](../5.%20Foreign%20Policy/6.%20Social%20Issues/14.%20Energy.md) | [USAID](../Agencies/USAID.md) | Concessional Clean-Grid, Microgrid & Clean-Cooking Financing Across Developing Economies |
 | [**Geneva-Style Rules of Restraint Against State Cyber Warfare on Civilian Infrastructure**](../5.%20Foreign%20Policy/3.%20Military/3.%20Cyber%20Warfare.md) | [Defense (DoD & Army Corps)](./DoD.md) | International Civilian-Infrastructure Cyber Off-Limits Accord & Joint Allied Attribution |
+
+---
 
 ---
 

@@ -16,7 +16,7 @@ title: "Department of Housing and Urban Development (HUD)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** 100% publicly owned & operated social housing (ASPHA — ending landlord voucher leakage), Smart Densification incentives, objective 'Shall-Issue' building permitting standards, fair housing enforcement, and ending homelessness.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to HUD (4 Planks)
 
@@ -54,6 +54,8 @@ title: "Department of Housing and Urban Development (HUD)"
 | [**Dignified Community-First Long-Term Mental Healthcare & Olmstead Enforcement**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/7.%20Long%20Term%20Care,.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Expanded HCBS Supportive Living + Strict Patient-Rights Oversight of Residential Facilities |
 | [**Specialized 24/7 Behavioral Health & Stabilization Emergency Centers**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/9.%20Mental%20Health%20Substance%20Er.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Federal Capital Grants & CMS Reimbursement for Dedicated Psychiatric/SUD Stabilization ERs |
 | [**Supporting Sustainable, Transit-Rich & Climate-Resilient Global Cities**](../5.%20Foreign%20Policy/5.%20Political%20Issues/10.%20Urbanization.md) | [USAID](../Agencies/USAID.md) | UN-Habitat Partnership & Municipal Clean-Transit/Sanitation/Housing Technical Assistance |
+
+---
 
 ---
 

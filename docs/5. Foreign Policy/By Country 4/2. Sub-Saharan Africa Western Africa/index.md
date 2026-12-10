@@ -103,7 +103,7 @@ The governance landscape in Western Africa is fraught with challenges, including
 **Government Stability and Policy Continuity:**  
 The stability of governments in Western Africa is often threatened by political unrest, protests, and coups. The U.S. must engage diplomatically to support stable governance and encourage inclusive political processes. Strengthening democratic institutions and civil society can contribute to long-term stability.
 
-**What agreements and treaties and organizations are we currently in together. List them all.**  
+**Shared Agreements, Treaties, and International Organizations:**  
 The U.S. is engaged in several agreements and partnerships with Western Africa, including AGOA, the Partnership for Growth, and various security cooperation agreements through regional organizations like ECOWAS. These agreements focus on trade, economic development, and security collaboration.
 
 **Economic & Trade Concerns:**

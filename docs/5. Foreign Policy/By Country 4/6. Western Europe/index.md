@@ -101,7 +101,7 @@ While Western Europe maintains high standards of human rights and rule of law, c
 **Government Stability and Policy Continuity:**
 Political polarization poses risks to government stability, with populist movements gaining traction in several countries. The U.S. must engage with European partners to promote policy continuity and democratic resilience.
 
-**What agreements and treaties and organizations are we currently in together. List them all.**
+**Shared Agreements, Treaties, and International Organizations:**
 The U.S. is engaged with Western Europe through various treaties and organizations, including NATO, the Paris Agreement on climate change, the Transatlantic Trade and Investment Partnership (TTIP), and the Organization for Security and Co-operation in Europe (OSCE).
 
 **Economic & Trade Concerns:**

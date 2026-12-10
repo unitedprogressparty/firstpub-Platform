@@ -16,7 +16,7 @@ title: "DOGE, Office of Personnel Management (OPM) & GSA"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Enforcing public-service anti-corruption, gift bans & revolving-door cooling-off rules (OGE), merit civil-service rebuilding (OPM), public-building & sustainable procurement modernization (GSA), and incubating public-option enterprises.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to OPM / GSA / OGE (2 Planks)
 
@@ -37,6 +37,8 @@ title: "DOGE, Office of Personnel Management (OPM) & GSA"
 | [**Eliminating 'Legal Bribes': Gift Bans, Lobbying Bundling & Dark-Money Loopholes**](../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) | [NLRB / SSA / FEC / NASA / NSF / EEOC](./Independent_Commissions_and_IC.md) | Zero-Tolerance Official Gift/Travel Ban, Real-Time Lobbyist Disclosure & Super-PAC Abolition |
 | [**Modernizing Congress: End Filibuster, Expand House/Senate, Ban Stock Trading & Secret Floor Votes**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md) | [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md) | Chamber Rules Overhaul, STOCK Act Trading Ban, Independent Redistricting & Constitutional Rebalancing |
 | [**At-Cost Sliding-Scale Government Health Insurance Public Option**](../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/1.%20Public%20Option.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../Departments/HHS.md) | National CMS At-Cost Public Option Open to All Individuals & Employers |
+
+---
 
 ---
 

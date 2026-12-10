@@ -16,7 +16,7 @@ title: "U.S. Agency for International Development (USAID)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Meeting every child's basic needs worldwide, eradicating global poverty & health disparities, international clean water/food/climate resilience programs, and supporting grassroots democracy, women's equality, and Indigenous rights.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to USAID (9 Planks)
 
@@ -54,6 +54,8 @@ title: "U.S. Agency for International Development (USAID)"
 | [**Implementing UNDRIP & Defending Indigenous Land and Cultural Rights Globally**](../5.%20Foreign%20Policy/6.%20Social%20Issues/12.%20Indigenous%20Rights.md) | [State Department](../Departments/DOS.md) | UNDRIP Implementation, Free Prior & Informed Consent (FPIC) on U.S.-Financed Projects & Land-Defender Protection |
 | [**Supporting Peaceful Regional Integration (AU, EU, ASEAN, Latin American & Caribbean Bodies)**](../5.%20Foreign%20Policy/6.%20Social%20Issues/16.%20Regional%20Integration.md) | [State Department](../Departments/DOS.md) | Support AfCFTA, Cross-Border Power/Rail Interconnectors & Regional Peacekeeping |
 | [**Ending the Militarized Global War on Drugs in Favor of Public Health & Rural Livelihoods**](../5.%20Foreign%20Policy/6.%20Social%20Issues/18.%20drugs.md) | [State Department](../Departments/DOS.md) | End Crop-Fumigation/Militarized Aid; Target Cartel Money Laundering (FinCEN) & Fund Rural Alternative Crops |
+
+---
 
 ---
 

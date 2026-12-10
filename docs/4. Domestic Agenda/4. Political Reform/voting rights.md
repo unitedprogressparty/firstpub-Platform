@@ -5,8 +5,8 @@ sidebar_position: 6
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->
-> **Assigned Implementing Agency / Branch:** [**Department of Justice (DOJ)**](../../Departments/DOJ.md) (*Civil Rights Division & Election Assistance Commission*) · **Partners:** [U.S. Congress (House & Senate)](../../Branches/Congress_Legislative_Mandate.md)  
-> **Execution Mechanism:** Democracy Restoration Act (Post-Release Voting Rights) & Minimum Polling-Place Standards · [Full Platform Implementation Matrix](../../Branches/index.md)
+> **Assigned Implementing Agency / Branch:** [**Department of Justice (DOJ)**](../../Departments/DOJ.md) (*Civil Rights Division & CISA/EAC Election Security*) · **Partners:** [U.S. Congress (House & Senate)](../../Branches/Congress_Legislative_Mandate.md) · [DHS (USCIS, FEMA, CISA)](../../Departments/DHS.md)  
+> **Execution Mechanism:** Federal Anti-Purge Standards, Nonpartisan Election Certification & Paper-Ballot Audits · [Full Platform Implementation Matrix](../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
 ## Ensuring Every Voice is Heard: A Foundation for Democracy

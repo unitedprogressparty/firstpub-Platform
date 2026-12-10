@@ -16,7 +16,7 @@ title: "Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Aligning Federal Reserve interest-rate & inflation policy with full employment, Shared-Risk Employee Equity & One Public Option per Major Industry, antitrust enforcement, strict FTC digital privacy protection, and corporate anti-corruption.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to Fed / FTC / SEC / CFPB (7 Planks)
 
@@ -38,6 +38,8 @@ title: "Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)"
 | [**Progressive Wealth and Income Tax Plan**](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) | [Treasury / IRS](../Departments/Treasury.md) | Internal Revenue Code Overhaul & High-Wealth IRS Audit Surge |
 | [**Reducing Regressive Tariffs, Distorting Subsidies & Licensing Barriers**](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/3.%20Reduce%20Protectionism.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](../Departments/Commerce.md) | Tariff Rollback Proclamations, Reciprocal Trade Negotiations &FTC Licensing Rules |
 | [**Cracking Down on Online Scams, Ransomware, Deepfake Fraud & Crypto Crime**](../4.%20Domestic%20Agenda/5.%20Technology/7.%20Enforcement.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) | Dedicated Cyber-Fraud Task Forces, Carrier Scam-Call Blocking & Victim Restitution |
+
+---
 
 ---
 

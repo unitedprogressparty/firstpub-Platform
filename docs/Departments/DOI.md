@@ -16,7 +16,7 @@ title: "Department of the Interior (DOI)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Honoring Native American treaties & tribal sovereignty, strategic multi-benefit release of non-sensitive federal resource lands for affordable housing, biodiversity restoration, and sustainable mineral extraction.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to Interior (BLM, BIA, USFWS, NPS) (5 Planks)
 
@@ -43,6 +43,8 @@ title: "Department of the Interior (DOI)"
 | [**Admission of Washington, D.C. and U.S. Territories as Equal States**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/1.%20Statehood.md) | [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md) | Article IV Admissions Statutes & Self-Determination Referenda (D.C., Puerto Rico, Guam, USVI, CNMI, American Samoa) |
 | [**Territorial Statehood Economic & Democratic Integration Analysis**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/1.%20Statehood.md) | [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md) | Equal SSI/Medicaid/SNAP Parity & Statehood Transition Act |
 | [**Implementing UNDRIP & Defending Indigenous Land and Cultural Rights Globally**](../5.%20Foreign%20Policy/6.%20Social%20Issues/12.%20Indigenous%20Rights.md) | [State Department](./DOS.md) | UNDRIP Implementation, Free Prior & Informed Consent (FPIC) on U.S.-Financed Projects & Land-Defender Protection |
+
+---
 
 ---
 

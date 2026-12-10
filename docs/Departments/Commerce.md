@@ -16,7 +16,7 @@ title: "Department of Commerce (DOC)"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Reducing protectionist tariffs & trade barriers, enforceable labor/climate trade agreements, regional economic equity (SEE by State), resilient supply chains, TRIPS/IP medicine access reform, sustainable ocean governance (NOAA), and open tech standards.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to Commerce (EDA, NOAA, NIST, USPTO) & USTR (8 Planks)
 
@@ -58,6 +58,8 @@ title: "Department of Commerce (DOC)"
 | [**Implementing UNDRIP & Defending Indigenous Land and Cultural Rights Globally**](../5.%20Foreign%20Policy/6.%20Social%20Issues/12.%20Indigenous%20Rights.md) | [State Department](./DOS.md) | UNDRIP Implementation, Free Prior & Informed Consent (FPIC) on U.S.-Financed Projects & Land-Defender Protection |
 | [**Closing Global Health Disparities: Primary Care, Clean Water & Essential Medicines**](../5.%20Foreign%20Policy/6.%20Social%20Issues/13.%20Health%20Disparities.md) | [USAID](../Agencies/USAID.md) | Community Health-Worker Systems Financing & Generic Medicine Access |
 | [**Supporting Peaceful Regional Integration (AU, EU, ASEAN, Latin American & Caribbean Bodies)**](../5.%20Foreign%20Policy/6.%20Social%20Issues/16.%20Regional%20Integration.md) | [State Department](./DOS.md) | Support AfCFTA, Cross-Border Power/Rail Interconnectors & Regional Peacekeeping |
+
+---
 
 ---
 

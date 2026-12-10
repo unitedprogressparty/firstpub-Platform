@@ -16,7 +16,7 @@ title: "Department of the Treasury"
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Progressive wealth & income taxation, Universal Basic Income (UBI) & Carbon Dividend disbursement, Land Value Tax reform, corporate surplus-extraction levies, CFIUS land screening, and humane targeted sanctions.  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to Treasury / IRS (13 Planks)
 
@@ -36,11 +36,11 @@ title: "Department of the Treasury"
 | **[**Global Corporate Minimum Tax & Cracking Down on Offshore Tax Havens**](../5.%20Foreign%20Policy/4.%20Economic/9.%20Tax%20Competition.md)** | Office of International Tax Counsel & IRS FinCEN | OECD Pillar Two Global Minimum Tax Implementation & Beneficial-Ownership Transparency *(with [State Department](./DOS.md), [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md))* | End the global corporate tax race to the bottom by enforcing a strong global minimum corporate tax, country-by-country profit reporting, and anti-tax-haven sanctions. |
 | **[**Reforming Economic Sanctions: Targeted Kleptocrat Penalties Over Broad Civilian Embargoes**](../5.%20Foreign%20Policy/4.%20Economic/10.%20Economic%20Sanctions%20And%20Their%20Effectiveness.md)** | Office of Foreign Assets Control (OFAC) & State Office of Sanctions Coordination | Mandatory Humanitarian Carve-Outs, Sunset/Efficacy Audits & Targeted Magnitsky Asset Freezes *(with [State Department](./DOS.md), [USAID](../Agencies/USAID.md))* | Replace broad, civilian-starving country embargoes with surgical Magnitsky freezes on corrupt elites' assets, automatic food/medicine exemptions, and clear diplomatic off-ramps. |
 
-### Supporting & Interagency Policy Mandates (34 Planks)
+### Supporting & Interagency Policy Mandates (32 Planks)
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
-| [**Seven Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Day-1 Omnibus Legislative & Budget Package |
+| [**Eight Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Day-1 Omnibus Legislative & Budget Package |
 | [**Progressive Balanced Federal Budget & Defense Reallocation**](../Federal%20budget.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Annual President's Budget & Congressional Budget Resolution |
 | [**Dismantling Oligarchic Capture, Cronyism & Privatization**](../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) | [Fed / FTC / SEC / CFPB](../Agencies/Financial_and_Market_Regulators.md) | Antitrust Structural Remedies, Wealth Taxation & Anti-Privatization Rules |
 | [**Working-Class Economic Delivery & Cost-of-Living Benchmark Tracking**](../1.%20Preface%20End%20facism/2.%20Priority%20is%20to%20win%20back%20congress/1.%20Post%20mortem%20analysis.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Quarterly Household Purchasing-Power & Housing/Wage Delivery Audits |
@@ -60,7 +60,6 @@ title: "Department of the Treasury"
 | [**Federal Cannabis Descheduling, Expungement & Equitable Regulation**](../4.%20Domestic%20Agenda/2.%20Social/9.%20Marajuana.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | Remove Cannabis from Controlled Substances Act, Mass Expungement & FDA/TTB Safety Labeling |
 | [**Territorial Statehood Economic & Democratic Integration Analysis**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/1.%20Statehood.md) | [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md) | Equal SSI/Medicaid/SNAP Parity & Statehood Transition Act |
 | [**Public Campaign Financing, Small-Donor Democracy Vouchers & Overturning Citizens United**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md) | [NLRB / SSA / FEC / NASA / NSF / EEOC](../Agencies/Independent_Commissions_and_IC.md) | Small-Donor Matching / Democracy Vouchers, Restructured odd-seat FEC Enforcement & Constitutional Amendment |
-| [**Guarantee Clause Federal Supremacy, Nullification Deterrence & Civil War Prevention**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | Grant/Little Rock Enforcement Precedent, Federal Grant Cutoffs, Judicial Receivership & Guarantee Clause Temporary Protectorate Rules |
 | [**AI & Automation: Absolute Cognitive Liberty + Progressive Taxation + Data-Center Commons Fee**](../4.%20Domestic%20Agenda/5.%20Technology/4.%20Ai%20And%20Automation.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Ban Code-Level Cognitive/Model Censorship; Fund UBI via Automation Windfall Taxes; Levy Data-Center Power/Water Externality Fees |
 | [**Cracking Down on Online Scams, Ransomware, Deepfake Fraud & Crypto Crime**](../4.%20Domestic%20Agenda/5.%20Technology/7.%20Enforcement.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | Dedicated Cyber-Fraud Task Forces, Carrier Scam-Call Blocking & Victim Restitution |
 | [**At-Cost Sliding-Scale Government Health Insurance Public Option**](../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/1.%20Public%20Option.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | National CMS At-Cost Public Option Open to All Individuals & Employers |
@@ -70,10 +69,11 @@ title: "Department of the Treasury"
 | [**Global Poverty Eradication, Living-Wage Supply Chains & Multilateral Finance**](../5.%20Foreign%20Policy/4.%20Economic/11.%20Poverty%20And%20Inequality.md) | [USAID](../Agencies/USAID.md) | Expanded IDA/Global-Fund Contributions, Debt Cancellation & International Labor Rights |
 | [**Reinvesting in & Democratizing Multilateral Institutions (UN, WHO, WTO, ICC)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/4.%20International%20Institutions.md) | [State Department](./DOS.md) | Full UN/WHO Dues Payment, Multilateral Reform Diplomacy & International Court Cooperation |
 | [**Countering Transnational Authoritarianism, Kleptocracy & Foreign Repression**](../5.%20Foreign%20Policy/5.%20Political%20Issues/9.%20Authoritarianism.md) | [State Department](./DOS.md) | Crack Down on Shell-Company Kleptocrat Laundering, Transnational Repression & Censorship Tech Exports |
-| [**Day-One Anti-Appeasement & Early Fascist Containment Protocol (Germany, Italy, Spain & Israel)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | 24% Government Representation (Parliamentary Seats / Executive Power) / 18-Month Deterrence & Automatic U.S. Protectorate Trigger, Title 18 U.S.C. Enforcement, Martial Law & Temporary Voting/Speech Restrictions |
 | [**Paris Agreement Leadership, Global Climate Finance & Loss-and-Damage Cooperation**](../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md) | [State Department](./DOS.md) | Ambitious U.S. Paris NDCs, Green Climate Fund Contributions & Global Methane/Coal Phaseout Pacts |
 | [**Universal Nuclear Dismantlement, Megatons-to-Megawatts 2.0 & Holdout Enforcement**](../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md) | [State Department](./DOS.md) | Universal Megatons-to-Megawatts 2.0, Satellite-Verified Open-Air Dismantlement, Unilateral Surplus Scrapping & Holdout Embargo/Naval Deterrence |
 | [**Ending the Militarized Global War on Drugs in Favor of Public Health & Rural Livelihoods**](../5.%20Foreign%20Policy/6.%20Social%20Issues/18.%20drugs.md) | [State Department](./DOS.md) | End Crop-Fumigation/Militarized Aid; Target Cartel Money Laundering (FinCEN) & Fund Rural Alternative Crops |
+
+---
 
 ---
 

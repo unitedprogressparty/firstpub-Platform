@@ -110,7 +110,7 @@ Human rights abuses in North Korea and China's repression of dissent in Hong Kon
 
 Internal political dynamics in Eastern Asia can lead to instability, as seen in Hong Kong protests and tensions between Taiwan and China. The U.S. must remain vigilant in monitoring these developments, supporting democratic movements, and promoting dialogue to ensure stability.
 
-**What agreements and treaties and organizations are we currently in together. List them all.**
+**Shared Agreements, Treaties, and International Organizations:**
 
 The U.S. is involved in several agreements and organizations with Eastern Asian countries, including:
 

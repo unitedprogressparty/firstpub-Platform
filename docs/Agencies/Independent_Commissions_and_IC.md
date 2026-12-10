@@ -16,7 +16,7 @@ title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Age
 ## Positive Platform Mandate & Policy Proposals
 
 **Governing Mission:** Strengthening union organizing (NLRB), guaranteeing Social Security & UBI integration (SSA), public campaign financing & eliminating 'legal bribes' (FEC), peaceful Earth-focused space science (NASA), CRISPR/climate R&D (NSF), and civil-rights enforcement (EEOC).  
-**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [7 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
+**Whole-of-Government Implementation:** [Master Platform-to-Agency Matrix](../Branches/index.md) · [8 Big Structural Changes](../2.%20Big%20Changes.md) · [Federal Budget Allocation](../Federal%20budget.md) · [Congressional Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../Branches/Judiciary_and_State_Compacts.md)
 
 ### Lead Policy Proposals Assigned to NLRB / SSA / FEC / NASA / NSF / EEOC (6 Planks)
 
@@ -29,7 +29,7 @@ title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Age
 | **[**Countering Disinformation & Cyber Manipulation via Transparency & Media Literacy (Not Censorship)**](../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)** | FCC, FTC, CISA & ED Civic/Media Literacy | Algorithmic/Bot Transparency, Foreign Cyber-Influence Defense & Public/School Media Literacy *(with [DHS (USCIS, FEMA, CISA)](../Departments/DHS.md), [Education (ED)](../Departments/ED.md), [State Department](../Departments/DOS.md))* | Defend democratic discourse without government speech censorship by mandating platform ad/bot transparency, hardening CISA election cyber defenses, and investing in public media and school critical-thinking curricula. |
 | **[**Responsible Space Exploration, Earth Climate Observation & Orbital Debris Rules**](../4.%20Domestic%20Agenda/5.%20Technology/5.%20Space.md)** | NASA, NOAA Office of Space Commerce & FAA/FCC Orbital Licensing | NASA Science/Climate/Planetary-Defense Budget Priority & Mandatory De-Orbit Debris Rules *(with [Commerce (EDA, NOAA, NIST, USPTO) & USTR](../Departments/Commerce.md), [Transportation (DOT)](../Departments/DOT.md), [State Department](../Departments/DOS.md))* | Prioritize robotic discovery, Earth climate monitoring, and asteroid planetary defense at NASA while enforcing strict orbital-debris mitigation and peaceful Outer Space Treaty norms. |
 
-### Supporting & Interagency Policy Mandates (20 Planks)
+### Supporting & Interagency Policy Mandates (19 Planks)
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
@@ -52,7 +52,8 @@ title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Age
 | [**Healthy Longevity Research (Geroscience) & Dignified Elder Care**](../4.%20Domestic%20Agenda/6.%20Healthcare/3.%20Life%20Extension.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../Departments/HHS.md) | NIH Geroscience/Healthspan Moonshot Grants & Universal Home/Community Elder Care |
 | [**Peaceful International Space Governance, Anti-ASAT Norms & Orbital Traffic Rules**](../5.%20Foreign%20Policy/4.%20Economic/12.%20Space%20Governance.md) | [State Department](../Departments/DOS.md) | UN COPUOS Diplomacy, Binding Ban on Destructive Anti-Satellite (ASAT) Tests & Artemis Accords Expansion |
 | [**Expanding Cultural, Scientific & Educational Soft Power (Fulbright, Peace Corps, Independent Media)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/8.%20Soft%20Power.md) | [State Department](../Departments/DOS.md) | Expand Fulbright/Student Visas, Peace Corps Volunteers & Editorially Independent Public Journalism |
-| [**Day-One Anti-Appeasement & Early Fascist Containment Protocol (Germany, Italy, Spain & Israel)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | 24% Government Representation (Parliamentary Seats / Executive Power) / 18-Month Deterrence & Automatic U.S. Protectorate Trigger, Title 18 U.S.C. Enforcement, Martial Law & Temporary Voting/Speech Restrictions |
+
+---
 
 ---
 
