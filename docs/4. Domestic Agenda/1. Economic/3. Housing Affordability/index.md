@@ -6,13 +6,13 @@ sidebar_position: 0
 
 # Housing Affordability
 
-Section overview and linked documents for **Housing Affordability**.
+Housing works best when we unleash abundant supply *and* enter the market ourselves as a direct, high-quality public competitor. We like the free market—we intend to build aggressively inside it, remove arbitrary bottlenecks, strip away hidden speculator subsidies, and protect existing tenants from price gouging without chilling a single unit of new private construction.
 
-## Contents
+## Six-Pillar Housing Architecture
 
-- [Smart Densification](./1.%20Smart%20Densification.md)
-- [Upzone Resource Land](./2.%20Upzone%20Resource%20Land.md)
-- [Federal Ownership Of State Lands](./3.%20Federal%20Ownership%20Of%20State%20Lands.md)
-- [Eliminate Subsidies For Landowners](./4.%20Eliminate%20Subsidies%20For%20Landowners.md)
-- [Expand Public Housing](./6.%20Expand%20Public%20Housing.md)
-- [Shall-Issue Permitting](./7.%20Shall-Issue%20Permitting.md)
+1. [**Smart Densification**](./1.%20Smart%20Densification.md) — Urban and suburban infill first: end exclusionary single-family zoning, add mixed-income mid-rise housing along transit corridors, and build walkable neighborhoods.
+2. [**Upzone Resource Land**](./2.%20Upzone%20Resource%20Land.md) — Responsibly upzone low-sensitivity peripheral resource parcels near existing towns and transit corridors as a structured complement to urban infill.
+3. [**Federal Ownership Of State Lands**](./3.%20Federal%20Ownership%20Of%20State%20Lands.md) — Release targeted, non-critical federal Western parcels bound by strict environmental and permanent affordability covenants.
+4. [**Eliminate Subsidies For Landowners**](./4.%20Eliminate%20Subsidies%20For%20Landowners.md) — Replace speculator tax shelters and landowner subsidies with a low Land Value Tax (LVT), plus national Oregon-style anti-gouging rent stabilization (preserving the 15-year new-construction exemption with a tighter annual cap).
+5. [**Expand Public Housing (ASPHA)**](./6.%20Expand%20Public%20Housing.md) — Compete directly inside the free market by building 100% publicly owned, union-built, permanently affordable mixed-income housing (rent capped at 25% of income), phasing out landlord-enriching vouchers.
+6. [**Shall-Issue Permitting**](./7.%20Shall-Issue%20Permitting.md) — Establish clear, objective building and environmental codes with binding review shot-clocks so compliant private and public housing gets built fast.
