@@ -5,7 +5,7 @@ sidebar_label: "Leonard Leo"
 
 # Leonard Leo
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DOJ](../../Departments/DOJ.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Leonard%20Leo)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Leonard%20Leo)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -13,7 +13,7 @@ sidebar_label: "Leonard Leo"
 | **Capacity** | Unofficial — Presidential Orbit / External Enabler |
 | **Role / Portfolio** | Federalist Society / Judicial Capture Architect |
 | **Administration Span** | Both Eras (2016–Present) |
-| **Primary Department / Jurisdiction** | [DOJ](../../Departments/DOJ.md) |
+| **Primary Department / Jurisdiction** | [DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) |
 | **Indexed Accountability Events** | **0 canonical events** (*Term 1: 0 · Term 2: 0*) |
 | **External Watchdog Investigations** | **1 report** (POGO / American Oversight / CREW) |
 | **Linked Federal Lawsuits** | **0 dockets** |

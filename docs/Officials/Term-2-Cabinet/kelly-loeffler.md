@@ -5,7 +5,7 @@ sidebar_label: "Kelly Loeffler"
 
 # Kelly Loeffler
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: Independent Agencies](../../Agencies/Independent_Commissions_and_IC.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Kelly%20Loeffler)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: Independent Agencies](../../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Kelly%20Loeffler)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -13,7 +13,7 @@ sidebar_label: "Kelly Loeffler"
 | **Capacity** | Official (Federal Officeholder) |
 | **Role / Portfolio** | SBA Administrator |
 | **Administration Span** | Term 2 (2025–Present) |
-| **Primary Department / Jurisdiction** | [Independent Agencies](../../Agencies/Independent_Commissions_and_IC.md) |
+| **Primary Department / Jurisdiction** | [Independent Agencies](../../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) |
 | **Indexed Accountability Events** | **0 canonical events** (*Term 1: 0 · Term 2: 0*) |
 | **External Watchdog Investigations** | **0 reports** (POGO / American Oversight / CREW) |
 | **Linked Federal Lawsuits** | **0 dockets** |

@@ -5,7 +5,7 @@ sidebar_label: "John Eastman"
 
 # John Eastman
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DOJ](../../Departments/DOJ.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Eastman%20%28Coup%20Memo%20/%20Unofficial%20Legal%20Orbit%29)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Eastman%20%28Coup%20Memo%20/%20Unofficial%20Legal%20Orbit%29)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -13,7 +13,7 @@ sidebar_label: "John Eastman"
 | **Capacity** | Unofficial — Presidential Orbit / External Enabler |
 | **Role / Portfolio** | Coup Memo / Unofficial Legal Orbit |
 | **Administration Span** | Both Eras (2016–Present) |
-| **Primary Department / Jurisdiction** | [DOJ](../../Departments/DOJ.md) |
+| **Primary Department / Jurisdiction** | [DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) |
 | **Indexed Accountability Events** | **2 canonical events** (*Term 1: 0 · Term 2: 2*) |
 | **External Watchdog Investigations** | **0 reports** (POGO / American Oversight / CREW) |
 | **Linked Federal Lawsuits** | **0 dockets** |
@@ -39,10 +39,10 @@ John Charles Eastman is an American legal scholar and disbarred lawyer. Eastman 
 
 ### A. Accountability Ledger Events & Primary Sources
 
-- **[[2026-10-29](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-29)] Democracy Forward [INVESTIGATIONS]: DOJ Election Monitors** (Severity 3/5 · [DOJ](../../Departments/DOJ.md) · [Justice, Civil Rights & Rule of Law](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md))
-  - [DOJ](../../Departments/DOJ.md) Election Monitors
+- **[[2026-10-29](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-29)] Democracy Forward [INVESTIGATIONS]: DOJ Election Monitors** (Severity 3/5 · [DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Justice, Civil Rights & Rule of Law](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md))
+  - [DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) Election Monitors
   - *Sources:* [Democracy Forward Case Dockets](https://democracyforward.org/work/investigations/doj-election-monitors/) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Democracy%20Forward%20%5BINVESTIGATIONS%5D%3A%20DOJ%20Elect)
-- **[[2025-09-05](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-05)] American Oversight [Press Release]: American Oversight Sharply Criticizes New York State Attorney Grievance Committee for Refusing to Investigate Emil Bove** (Severity 3/5 · [DOJ](../../Departments/DOJ.md) · [Justice, Civil Rights & Rule of Law](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md))
+- **[[2025-09-05](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2025-09.md#d-2025-09-05)] American Oversight [Press Release]: American Oversight Sharply Criticizes New York State Attorney Grievance Committee for Refusing to Investigate Emil Bove** (Severity 3/5 · [DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Justice, Civil Rights & Rule of Law](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md))
   - The committee responsible for investigating and prosecuting attorney misconduct has repeatedly refused to look into serious concerns about Bove’s conduct — at a moment marked by Trump’s and allies’ attacks on the legal profession.
   - *Sources:* [American Oversight Ethics Investigations](https://americanoversight.org/press-release/american-oversight-sharply-criticizes-new-york-state-attorney-grievance-committee-for-refusing-to-investigate-emil-bove/) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=American%20Oversight%20%5BPress%20Release%5D%3A%20American%20)
 

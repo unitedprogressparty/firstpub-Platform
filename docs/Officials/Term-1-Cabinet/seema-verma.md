@@ -5,7 +5,7 @@ sidebar_label: "Seema Verma"
 
 # Seema Verma
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: HHS](../../Departments/HHS.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Seema%20Verma%20%28CMS%20Administrator%2C%20Term%201%29)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: HHS](../../1.%20Preface%20End%20facism/keep%20track/by_agency/HHS.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Seema%20Verma%20%28CMS%20Administrator%2C%20Term%201%29)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -13,7 +13,7 @@ sidebar_label: "Seema Verma"
 | **Capacity** | Official (Federal Officeholder) |
 | **Role / Portfolio** | CMS Administrator, Term 1 |
 | **Administration Span** | Term 1 (2017–2021) |
-| **Primary Department / Jurisdiction** | [HHS](../../Departments/HHS.md) |
+| **Primary Department / Jurisdiction** | [HHS](../../1.%20Preface%20End%20facism/keep%20track/by_agency/HHS.md) |
 | **Indexed Accountability Events** | **2 canonical events** (*Term 1: 2 · Term 2: 0*) |
 | **External Watchdog Investigations** | **1 report** (POGO / American Oversight / CREW) |
 | **Linked Federal Lawsuits** | **0 dockets** |
@@ -40,11 +40,11 @@ Seema Verma is an American healthcare executive who is currently a general manag
 
 ### A. Accountability Ledger Events & Primary Sources
 
-- **[[2018-03-09](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2018-03.md#d-2018-03-09)] American Oversight (Press-Release): American Oversight Sues HHS and CMS for Verma Ethics Records** (Severity 3/5 · [HHS](../../Departments/HHS.md) · [Healthcare, Reproductive Rights & Public Health](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md))
-  - American Oversight Sues [HHS](../../Departments/HHS.md) and CMS for Verma Ethics Records
+- **[[2018-03-09](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2018-03.md#d-2018-03-09)] American Oversight (Press-Release): American Oversight Sues HHS and CMS for Verma Ethics Records** (Severity 3/5 · [HHS](../../1.%20Preface%20End%20facism/keep%20track/by_agency/HHS.md) · [Healthcare, Reproductive Rights & Public Health](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md))
+  - American Oversight Sues [HHS](../../1.%20Preface%20End%20facism/keep%20track/by_agency/HHS.md) and CMS for Verma Ethics Records
   - *Sources:* [American Oversight Ethics Investigations](https://americanoversight.org/press-release/american-oversight-sues-hhs-cms-verma-ethics-records/) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=American%20Oversight%20%28Press-Release%29%3A%20American%20)
-- **[[2019-03-29](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2019-03.md#d-2019-03-29)] WTFJHT First-Term Day 799 (2019-03-29): Not playing games.** (Severity 3/5 · [HHS](../../Departments/HHS.md) · [Healthcare, Reproductive Rights & Public Health](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md))
-  - 1/ **The [Justice Department](../../Departments/DOJ.md) plans to release a redacted copy of Robert Mueller's report "by mid-April, if not sooner,"** according to Attorney General William Barr. In a letter to the chairmen of the House and Senate judiciary committees, Barr noted that the report is "nearly 400 pages long" and the Justice Department needs to redact sensitive portions of it, including secret grand jury testimony, classified materials and information about other ongoing federal investigations. Barr added that the White House would not see the report before he sent it to Congress. Barr offered to testify after the report is released, suggesting May 1 for the Senate committee and May 2 for the House committee. (Washington Post / New York Times / Politico / CNN) / Reuters) 2/ **Trump repeated his threat to close the U.S.-Mexico border as early as "next week"** if the Mexican government doesn't "immediately"
+- **[[2019-03-29](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2019-03.md#d-2019-03-29)] WTFJHT First-Term Day 799 (2019-03-29): Not playing games.** (Severity 3/5 · [HHS](../../1.%20Preface%20End%20facism/keep%20track/by_agency/HHS.md) · [Healthcare, Reproductive Rights & Public Health](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/healthcare_reproductive_rights_public_health.md))
+  - 1/ **The [Justice Department](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) plans to release a redacted copy of Robert Mueller's report "by mid-April, if not sooner,"** according to Attorney General William Barr. In a letter to the chairmen of the House and Senate judiciary committees, Barr noted that the report is "nearly 400 pages long" and the Justice Department needs to redact sensitive portions of it, including secret grand jury testimony, classified materials and information about other ongoing federal investigations. Barr added that the White House would not see the report before he sent it to Congress. Barr offered to testify after the report is released, suggesting May 1 for the Senate committee and May 2 for the House committee. (Washington Post / New York Times / Politico / CNN) / Reuters) 2/ **Trump repeated his threat to close the U.S.-Mexico border as early as "next week"** if the Mexican government doesn't "immediately"
   - *Sources:* [What The Fuck Just Happened Today?](https://www.washingtonpost.com/world/national-security/mueller-report-will-be-delivered-by-mid-april-if-not-sooner-attorney-general-tells-congress/2019/03/29/288a3692-524c-11e9-a3f7-78b7525a8d5f_story.html) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=WTFJHT%20First-Term%20Day%20799%20%282019-03-29%29%3A%20Not%20p)
 
 ### B. External Watchdog Investigations (POGO, American Oversight & CREW)

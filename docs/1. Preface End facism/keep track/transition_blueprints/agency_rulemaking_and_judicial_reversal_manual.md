@@ -5,7 +5,7 @@ title: "Presidential Transition Blueprint: Agency Rulemaking & Judicial Reversal
 # Presidential Transition Blueprint: Agency Rulemaking & Judicial Reversal Manual
 
 <!-- CROSSLINK_BANNER_START -->
-> **Linked Department & Agency Dossiers:** [DHS](../../../Departments/DHS.md) · [HHS](../../../Departments/HHS.md) · [DOJ](../../../Departments/DOJ.md) · [DoD](../../../Departments/DoD.md) · [EPA](../../../Agencies/EPA.md) · [Interior](../../../Departments/DOI.md) · [Treasury](../../../Departments/Treasury.md) · [Education](../../../Departments/ED.md) · [DOL](../../../Departments/DOL.md) · [USDA](../../../Departments/USDA.md) · [CFPB](../../../Agencies/Financial_and_Market_Regulators.md) · [DOGE](../../../Agencies/DOGE_OPM_GSA.md)  
+> **Linked Department & Agency Dossiers:** [DHS](../by_agency/DHS.md) · [HHS](../by_agency/HHS.md) · [DOJ](../by_agency/DOJ.md) · [DoD](../by_agency/DoD.md) · [EPA](../by_agency/EPA.md) · [Interior](../by_agency/DOI.md) · [Treasury](../by_agency/Treasury.md) · [Education](../by_agency/ED.md) · [DOL](../by_agency/DOL.md) · [USDA](../by_agency/USDA.md) · [CFPB](../by_agency/Financial_and_Market_Regulators.md) · [DOGE](../by_agency/DOGE_OPM_GSA.md)  
 > **Full Catalogs:** [Master Cabinet & Officials Roster](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [13 Policy Domain Dossiers](../domain_dossiers/executive_action_general_governance.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
 <!-- CROSSLINK_BANNER_END -->
 

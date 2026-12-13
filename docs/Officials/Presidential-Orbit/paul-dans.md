@@ -5,7 +5,7 @@ sidebar_label: "Paul Dans"
 
 # Paul Dans
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: OPM](../../Agencies/DOGE_OPM_GSA.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Paul%20Dans)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: OPM](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOGE_OPM_GSA.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Paul%20Dans)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -13,7 +13,7 @@ sidebar_label: "Paul Dans"
 | **Capacity** | Unofficial — Presidential Orbit / External Enabler |
 | **Role / Portfolio** | Project 2025 Director / Heritage |
 | **Administration Span** | Both Eras (2016–Present) |
-| **Primary Department / Jurisdiction** | [OPM](../../Agencies/DOGE_OPM_GSA.md) |
+| **Primary Department / Jurisdiction** | [OPM](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOGE_OPM_GSA.md) |
 | **Indexed Accountability Events** | **0 canonical events** (*Term 1: 0 · Term 2: 0*) |
 | **External Watchdog Investigations** | **0 reports** (POGO / American Oversight / CREW) |
 | **Linked Federal Lawsuits** | **0 dockets** |

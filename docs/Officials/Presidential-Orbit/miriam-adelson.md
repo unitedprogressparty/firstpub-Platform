@@ -5,7 +5,7 @@ sidebar_label: "Miriam Adelson"
 
 # Miriam Adelson
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: State Dept.](../../Departments/DOS.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Miriam%20Adelson)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: State Dept.](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOS.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Miriam%20Adelson)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -13,7 +13,7 @@ sidebar_label: "Miriam Adelson"
 | **Capacity** | Unofficial — Presidential Orbit / External Enabler |
 | **Role / Portfolio** | Mega-Donor / Middle East Policy Orbit |
 | **Administration Span** | Both Eras (2016–Present) |
-| **Primary Department / Jurisdiction** | [State Dept.](../../Departments/DOS.md) |
+| **Primary Department / Jurisdiction** | [State Dept.](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOS.md) |
 | **Indexed Accountability Events** | **0 canonical events** (*Term 1: 0 · Term 2: 0*) |
 | **External Watchdog Investigations** | **0 reports** (POGO / American Oversight / CREW) |
 | **Linked Federal Lawsuits** | **0 dockets** |

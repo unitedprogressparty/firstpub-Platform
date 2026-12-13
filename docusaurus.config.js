@@ -102,10 +102,6 @@ const config = {
                 label: 'Implementation Matrix',
               },
               {
-                to: '/docs/Officials',
-                label: 'Officials & Orbit',
-              },
-              {
                 to: '/docs/Endorsements/State By State',
                 label: 'States & Territories',
               },
@@ -119,6 +115,14 @@ const config = {
               {
                 href: 'https://unitedprogressparty.github.io/firstpub-Platform/explorer/',
                 label: 'Damage Explorer',
+              },
+              {
+                to: '/docs/Preface End facism/keep track/by_agency',
+                label: 'Damage by Agency',
+              },
+              {
+                to: '/docs/Officials',
+                label: 'Officials & Orbit',
               },
               {
                 to: '/docs/Preface End facism/keep track/project_2025',

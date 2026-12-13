@@ -13,7 +13,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Centers for Disease Control and Prevention (8 Total: 2 Completed · 2 In Progress · 4 Not Started)
 
-*Department / Agency Accountability Dossier:* [Centers for Disease Control and Prevention Dossier](../../../Departments/HHS.md)
+*Department / Agency Accountability Dossier:* [Centers for Disease Control and Prevention Dossier](../by_agency/HHS.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -30,7 +30,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Centers for Medicare & Medicaid Services (7 Total: 2 Completed · 1 In Progress · 4 Not Started)
 
-*Department / Agency Accountability Dossier:* [Centers for Medicare & Medicaid Services Dossier](../../../Departments/HHS.md)
+*Department / Agency Accountability Dossier:* [Centers for Medicare & Medicaid Services Dossier](../by_agency/HHS.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Commodity Futures Trading Commission (1 Total: 1 Completed · 0 In Progress · 0 Not Started)
 
-*Department / Agency Accountability Dossier:* [Commodity Futures Trading Commission Dossier](../../../Agencies/Financial_and_Market_Regulators.md)
+*Department / Agency Accountability Dossier:* [Commodity Futures Trading Commission Dossier](../by_agency/Financial_and_Market_Regulators.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Consumer Financial Protection Bureau (1 Total: 0 Completed · 1 In Progress · 0 Not Started)
 
-*Department / Agency Accountability Dossier:* [Consumer Financial Protection Bureau Dossier](../../../Agencies/Financial_and_Market_Regulators.md)
+*Department / Agency Accountability Dossier:* [Consumer Financial Protection Bureau Dossier](../by_agency/Financial_and_Market_Regulators.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -66,7 +66,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Corporation for Public Broadcasting (1 Total: 1 Completed · 0 In Progress · 0 Not Started)
 
-*Department / Agency Accountability Dossier:* [Corporation for Public Broadcasting Dossier](../../../Agencies/Independent_Commissions_and_IC.md)
+*Department / Agency Accountability Dossier:* [Corporation for Public Broadcasting Dossier](../by_agency/Independent_Commissions_and_IC.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -76,7 +76,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Agriculture (17 Total: 6 Completed · 1 In Progress · 10 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Agriculture Dossier](../../../Departments/USDA.md)
+*Department / Agency Accountability Dossier:* [Dept. of Agriculture Dossier](../by_agency/USDA.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -102,7 +102,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Commerce (10 Total: 4 Completed · 4 In Progress · 2 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Commerce Dossier](../../../Departments/Commerce.md)
+*Department / Agency Accountability Dossier:* [Dept. of Commerce Dossier](../by_agency/Commerce.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -121,7 +121,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Defense (13 Total: 7 Completed · 3 In Progress · 3 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Defense Dossier](../../../Departments/DoD.md)
+*Department / Agency Accountability Dossier:* [Dept. of Defense Dossier](../by_agency/DoD.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -143,7 +143,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Education (23 Total: 8 Completed · 6 In Progress · 9 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Education Dossier](../../../Departments/ED.md)
+*Department / Agency Accountability Dossier:* [Dept. of Education Dossier](../by_agency/ED.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -175,7 +175,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Energy (19 Total: 9 Completed · 6 In Progress · 4 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Energy Dossier](../../../Departments/DOE.md)
+*Department / Agency Accountability Dossier:* [Dept. of Energy Dossier](../by_agency/DOE.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -203,7 +203,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Health and Human Services (23 Total: 8 Completed · 6 In Progress · 9 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Health and Human Services Dossier](../../../Departments/HHS.md)
+*Department / Agency Accountability Dossier:* [Dept. of Health and Human Services Dossier](../by_agency/HHS.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -235,7 +235,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Homeland Security (35 Total: 16 Completed · 11 In Progress · 8 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Homeland Security Dossier](../../../Departments/DHS.md)
+*Department / Agency Accountability Dossier:* [Dept. of Homeland Security Dossier](../by_agency/DHS.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -279,7 +279,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Justice (18 Total: 9 Completed · 3 In Progress · 6 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Justice Dossier](../../../Departments/DOJ.md)
+*Department / Agency Accountability Dossier:* [Dept. of Justice Dossier](../by_agency/DOJ.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -306,7 +306,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Labor (19 Total: 5 Completed · 3 In Progress · 11 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Labor Dossier](../../../Departments/DOL.md)
+*Department / Agency Accountability Dossier:* [Dept. of Labor Dossier](../by_agency/DOL.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -334,7 +334,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of State (11 Total: 8 Completed · 2 In Progress · 1 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of State Dossier](../../../Departments/DOS.md)
+*Department / Agency Accountability Dossier:* [Dept. of State Dossier](../by_agency/DOS.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -354,7 +354,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Transportation (7 Total: 2 Completed · 1 In Progress · 4 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Transportation Dossier](../../../Departments/DOT.md)
+*Department / Agency Accountability Dossier:* [Dept. of Transportation Dossier](../by_agency/DOT.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -370,7 +370,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of Veterans Affairs (5 Total: 1 Completed · 2 In Progress · 2 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of Veterans Affairs Dossier](../../../Departments/VA.md)
+*Department / Agency Accountability Dossier:* [Dept. of Veterans Affairs Dossier](../by_agency/VA.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -384,7 +384,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of the Interior (15 Total: 10 Completed · 2 In Progress · 3 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of the Interior Dossier](../../../Departments/DOI.md)
+*Department / Agency Accountability Dossier:* [Dept. of the Interior Dossier](../by_agency/DOI.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -408,7 +408,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Dept. of the Treasury (15 Total: 5 Completed · 3 In Progress · 7 Not Started)
 
-*Department / Agency Accountability Dossier:* [Dept. of the Treasury Dossier](../../../Departments/Treasury.md)
+*Department / Agency Accountability Dossier:* [Dept. of the Treasury Dossier](../by_agency/Treasury.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -432,7 +432,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Environmental Protection Agency (15 Total: 8 Completed · 2 In Progress · 5 Not Started)
 
-*Department / Agency Accountability Dossier:* [Environmental Protection Agency Dossier](../../../Agencies/EPA.md)
+*Department / Agency Accountability Dossier:* [Environmental Protection Agency Dossier](../by_agency/EPA.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -456,7 +456,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Federal Communications Commission (3 Total: 0 Completed · 1 In Progress · 2 Not Started)
 
-*Department / Agency Accountability Dossier:* [Federal Communications Commission Dossier](../../../Agencies/Independent_Commissions_and_IC.md)
+*Department / Agency Accountability Dossier:* [Federal Communications Commission Dossier](../by_agency/Independent_Commissions_and_IC.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -468,7 +468,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Federal Election Commission (2 Total: 0 Completed · 0 In Progress · 2 Not Started)
 
-*Department / Agency Accountability Dossier:* [Federal Election Commission Dossier](../../../Agencies/Independent_Commissions_and_IC.md)
+*Department / Agency Accountability Dossier:* [Federal Election Commission Dossier](../by_agency/Independent_Commissions_and_IC.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -479,7 +479,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Federal Reserve (2 Total: 0 Completed · 1 In Progress · 1 Not Started)
 
-*Department / Agency Accountability Dossier:* [Federal Reserve Dossier](../../../Agencies/Financial_and_Market_Regulators.md)
+*Department / Agency Accountability Dossier:* [Federal Reserve Dossier](../by_agency/Financial_and_Market_Regulators.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -490,7 +490,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Federal Trade Commission (2 Total: 0 Completed · 0 In Progress · 2 Not Started)
 
-*Department / Agency Accountability Dossier:* [Federal Trade Commission Dossier](../../../Agencies/Financial_and_Market_Regulators.md)
+*Department / Agency Accountability Dossier:* [Federal Trade Commission Dossier](../by_agency/Financial_and_Market_Regulators.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -501,7 +501,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Food and Drug Administration (1 Total: 0 Completed · 0 In Progress · 1 Not Started)
 
-*Department / Agency Accountability Dossier:* [Food and Drug Administration Dossier](../../../Departments/HHS.md)
+*Department / Agency Accountability Dossier:* [Food and Drug Administration Dossier](../by_agency/HHS.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -511,7 +511,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Housing and Urban Development (7 Total: 3 Completed · 2 In Progress · 2 Not Started)
 
-*Department / Agency Accountability Dossier:* [Housing and Urban Development Dossier](../../../Departments/HUD.md)
+*Department / Agency Accountability Dossier:* [Housing and Urban Development Dossier](../by_agency/HUD.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -527,7 +527,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Intelligence Community (5 Total: 2 Completed · 1 In Progress · 2 Not Started)
 
-*Department / Agency Accountability Dossier:* [Intelligence Community Dossier](../../../Agencies/Independent_Commissions_and_IC.md)
+*Department / Agency Accountability Dossier:* [Intelligence Community Dossier](../by_agency/Independent_Commissions_and_IC.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -541,7 +541,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## National Institutes of Health (1 Total: 1 Completed · 0 In Progress · 0 Not Started)
 
-*Department / Agency Accountability Dossier:* [National Institutes of Health Dossier](../../../Departments/HHS.md)
+*Department / Agency Accountability Dossier:* [National Institutes of Health Dossier](../by_agency/HHS.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -551,7 +551,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Personnel (7 Total: 4 Completed · 1 In Progress · 2 Not Started)
 
-*Department / Agency Accountability Dossier:* [Personnel Dossier](../../../Agencies/DOGE_OPM_GSA.md)
+*Department / Agency Accountability Dossier:* [Personnel Dossier](../by_agency/DOGE_OPM_GSA.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -567,7 +567,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Securities and Exchange Commission (4 Total: 1 Completed · 0 In Progress · 3 Not Started)
 
-*Department / Agency Accountability Dossier:* [Securities and Exchange Commission Dossier](../../../Agencies/Financial_and_Market_Regulators.md)
+*Department / Agency Accountability Dossier:* [Securities and Exchange Commission Dossier](../by_agency/Financial_and_Market_Regulators.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -580,7 +580,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## Small Business Administration (2 Total: 0 Completed · 1 In Progress · 1 Not Started)
 
-*Department / Agency Accountability Dossier:* [Small Business Administration Dossier](../../../Agencies/Independent_Commissions_and_IC.md)
+*Department / Agency Accountability Dossier:* [Small Business Administration Dossier](../by_agency/Independent_Commissions_and_IC.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -591,7 +591,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## U.S. Agency for Global Media (3 Total: 1 Completed · 2 In Progress · 0 Not Started)
 
-*Department / Agency Accountability Dossier:* [U.S. Agency for Global Media Dossier](../../../Agencies/Independent_Commissions_and_IC.md)
+*Department / Agency Accountability Dossier:* [U.S. Agency for Global Media Dossier](../by_agency/Independent_Commissions_and_IC.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -603,7 +603,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## USAID (6 Total: 6 Completed · 0 In Progress · 0 Not Started)
 
-*Department / Agency Accountability Dossier:* [USAID Dossier](../../../Agencies/USAID.md)
+*Department / Agency Accountability Dossier:* [USAID Dossier](../by_agency/USAID.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
@@ -618,7 +618,7 @@ All **321** tracked Project 2025 *Mandate for Leadership* objectives grouped by 
 
 ## White House (13 Total: 11 Completed · 2 In Progress · 0 Not Started)
 
-*Department / Agency Accountability Dossier:* [White House Dossier](../../../Departments/White_House_EOP.md)
+*Department / Agency Accountability Dossier:* [White House Dossier](../by_agency/White_House_EOP.md)
 
 | Status | Page | Project 2025 Objective | Subjects | Event / Source |
 | :--- | :---: | :--- | :--- | :--- |
