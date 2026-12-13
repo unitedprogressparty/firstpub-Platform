@@ -181,8 +181,8 @@ const config = {
                 to: '/docs/Preface End facism/Priority is to win back congress/How to win',
               },
               {
-                label: 'Full outline',
-                to: '/docs/intro',
+                label: 'Platform & Vision',
+                to: '/docs/platform-and-vision',
               },
             ],
           },

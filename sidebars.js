@@ -9,7 +9,6 @@ const sidebars = {
       link: {type: 'doc', id: 'platform-and-vision'},
       collapsed: false,
       items: [
-        'intro',
         'Big Changes',
         {
           type: 'category',

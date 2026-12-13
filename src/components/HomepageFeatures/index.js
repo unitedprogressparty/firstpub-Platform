@@ -48,7 +48,7 @@ export default function HomepageFeatures() {
         <p className={styles.intro}>
           Empty pages in this book are the outline: topics the party will fill.
           Start with the pages already written, then use{' '}
-          <Link to="/docs/intro">the full map</Link>.
+          <Link to="/docs/platform-and-vision">Platform &amp; Vision</Link>.
         </p>
         <div className="row">
           {FeatureList.map((props) => (

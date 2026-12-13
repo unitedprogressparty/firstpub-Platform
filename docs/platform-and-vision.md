@@ -10,7 +10,6 @@ Section overview and linked documents for **Platform & Vision**.
 
 ## Contents
 
-- [Platform outline](./intro.md)
 - [Big Changes](./2.%20Big%20Changes.md)
 - **[The Wonders We Have Made](./7.%20The%20Wonders%20We%20Have%20Made/index.md)**
 - **[Vision for Progress](./3.%20Vision%20For%20Progress/index.md)**
