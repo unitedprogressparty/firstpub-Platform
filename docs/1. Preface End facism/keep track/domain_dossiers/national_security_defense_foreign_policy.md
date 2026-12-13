@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: National Security, Defense & Foreign Policy"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,543 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) (*[Term 1: 615](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=1) · [Term 2: 928](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=2)*)  
 **Platform Policy Reform Counterpart:** [Foreign Policy & International Law Platform](../../../5.%20Foreign%20Policy/index.md)  
-**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 

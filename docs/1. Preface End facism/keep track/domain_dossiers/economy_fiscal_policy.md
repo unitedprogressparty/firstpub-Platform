@@ -5,8 +5,8 @@ title: "Policy Domain Dossier: Economy & Fiscal Policy"
 # Policy Domain Dossier: Economy & Fiscal Policy
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [517 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy) (*[Term 1: 169](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy&term=1) · [Term 2: 348](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy&term=2)*)  
-**Platform Policy Reform Counterpart:** [Federal Budget & Progressive Taxation](../../../Federal%20budget.md)  
-**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Platform Policy Reform Counterpart:** [Federal Budget & Progressive Taxation](../../../Federal%20budget.md) · [**Dedicated Sub-Topic: Tariffs & Trade Wars**](../tarrifs.md)  
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 

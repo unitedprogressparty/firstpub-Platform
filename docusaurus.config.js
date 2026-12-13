@@ -109,36 +109,44 @@ const config = {
           },
           {
             type: 'dropdown',
-            label: 'Accountability',
+            label: 'Keep Track',
             position: 'left',
             items: [
               {
+                to: '/docs/Preface End facism/keep track',
+                label: 'Keep Track Hub',
+              },
+              {
                 href: 'https://unitedprogressparty.github.io/firstpub-Platform/explorer/',
-                label: 'Damage Explorer',
+                label: 'Live Damage Explorer',
               },
               {
                 to: '/docs/Preface End facism/keep track/by_agency',
-                label: 'Damage by Agency',
+                label: 'By Agency',
+              },
+              {
+                to: '/docs/Preface End facism/Executive Orders',
+                label: 'By Executive Order',
+              },
+              {
+                to: '/docs/Preface End facism/keep track/tarrifs',
+                label: 'By Topic: Tariffs & Trade',
               },
               {
                 to: '/docs/Officials',
-                label: 'Officials & Orbit',
+                label: 'By Official',
+              },
+              {
+                to: '/docs/Preface End facism/keep track/chronological_timeline',
+                label: 'By Date (Timeline)',
+              },
+              {
+                to: '/docs/Preface End facism/keep track/by_solution',
+                label: 'By Solution & Reversal',
               },
               {
                 to: '/docs/Preface End facism/keep track/project_2025',
                 label: 'Project 2025 Tracker',
-              },
-              {
-                to: '/docs/Preface End facism/Executive Orders',
-                label: 'Executive Orders Archive',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/chronological_timeline',
-                label: 'Chronological Timeline',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/trump-tracking-resources',
-                label: 'Tracking Resources',
               },
             ],
           },

@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [525 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) (*[Term 1: 304](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press&term=1) · [Term 2: 221](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press&term=2)*)  
 **Platform Policy Reform Counterpart:** [Digital Privacy & Anti-Surveillance Platform](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)  
-**Cross-Site Navigation:** [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
 
 ---
 
