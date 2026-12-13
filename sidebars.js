@@ -6,6 +6,11 @@ const sidebars = {
     {
       type: 'category',
       label: 'Platform & Vision',
+      link: {
+        type: 'generated-index',
+        title: 'Platform & Vision',
+        slug: '/platform-and-vision',
+      },
       collapsed: false,
       items: [
         'intro',
