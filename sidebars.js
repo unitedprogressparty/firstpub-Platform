@@ -235,17 +235,6 @@ const sidebars = {
         'Lit Summery/Resistance Athu... Tactics Books',
         'Lit Summery/Smith vs Piketty',
         'Lit Summery/Trump-Russia Comprehensive Dossier',
-        {
-          type: 'category',
-          label: 'Archived Drafts & Unrelated Reference',
-          collapsed: true,
-          items: [
-            'Lit Summery/trumprussia01',
-            'Lit Summery/trumprussia03deep',
-            'Lit Summery/UNRELATED_how_covid_test_works',
-            'Lit Summery/UNRELATED_how_covid_test_works_DEEP',
-          ],
-        },
       ],
     },
     {

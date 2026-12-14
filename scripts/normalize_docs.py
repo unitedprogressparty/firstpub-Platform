@@ -75,14 +75,6 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "title": "Resistance & Anti-Authoritarianism Books (Extended Notes)",
         "sidebar_label": "Resistance Books (Extended Notes)",
     },
-    "Lit Summery/UNRELATED_how_covid_test_works.md": {
-        "title": "How COVID-19 Rapid Antigen Tests Work (Reference Note)",
-        "sidebar_label": "How COVID Tests Work (Reference)",
-    },
-    "Lit Summery/UNRELATED_how_covid_test_works_DEEP.md": {
-        "title": "COVID-19 Testing & Immunology Deep Dive (Reference)",
-        "sidebar_label": "COVID Testing Deep Dive (Reference)",
-    },
     "1. Preface End facism/keep track/cabniet.md": {
         "title": "Cabinet & Executive Leadership Tracker",
         "sidebar_label": "Cabinet & Leadership Tracker",

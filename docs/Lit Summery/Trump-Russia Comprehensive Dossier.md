@@ -8,7 +8,7 @@ sidebar_position: 1
 
 > **Platform Accountability Navigation:** [Literature Summaries Index](./index.md) · [Foundations of Geopolitics](./Foundations%20of%20Geopolitics.md) · [Officials & Presidential Orbit](../Officials/index.md) · [State Department Dossier](../Departments/DOS.md) · [DOJ Dossier](../Departments/DOJ.md) · [Two-Term Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md)
 
-This dossier consolidates and fact-checks the historical, financial, counterintelligence, and second-term policy record connecting Donald Trump and his political orbit to Russian state intelligence networks, post-Soviet oligarchic capital, and Kremlin strategic objectives from the 1980s through late 2026. It unifies the earlier two-part archive ([Part I](./trumprussia01.md) and [Part II](./trumprussia03deep.md)), corrects factual and chronological errors present in older drafts, and links key actors directly to their accountability dossiers and verified `damage_ledger.db` records.
+This dossier consolidates and fact-checks the historical, financial, counterintelligence, and second-term policy record connecting Donald Trump and his political orbit to Russian state intelligence networks, post-Soviet oligarchic capital, and Kremlin strategic objectives from the 1980s through late 2026. It consolidates and fact-checks the earlier draft archives, corrects factual and chronological errors present in older drafts, and links key actors directly to their accountability dossiers and verified `damage_ledger.db` records.
 
 ---
 
