@@ -31,7 +31,7 @@ Kevin David Roberts is an American political strategist and former historian who
 ## 2. Programmatic Wrongdoing & Accountability Summary
 
 - **Ledger Footprint:** Linked across **2 consolidated canonical events** (**0** in Term 1 `2016–2021`, **2** in Term 2 `2024–Present`), including **0 high-severity (Level 4–5) actions**.
-- **Primary Harm Domains:** [Intelligence, Surveillance & Freedom of the Press](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) (1) (*Platform reform: [Digital Privacy & Anti-Surveillance Platform](../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)*); [Immigration & Border Enforcement](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) (1) (*Platform reform: [Blue-State Bulwarks & Safe Haven Compacts](../../1.%20Preface%20End%20facism/3.%20Create%20bulwarks%20in%20blue%20states%20%28harm%20reduction%29.md)*).
+- **Primary Harm Domains:** [Intelligence, Surveillance & Freedom of the Press](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) (1) (*Platform reform: [Digital Privacy & Anti-Surveillance Platform](../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)*); [Immigration & Border Enforcement](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md) (1) (*Platform reform: [Humane Immigration Reform & Border Standards](../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)*).
 
 ---
 

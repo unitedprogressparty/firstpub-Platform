@@ -30,7 +30,7 @@ function HomepageHeader() {
           </Link>
           <Link
             className="button button--secondary button--lg"
-            to="/docs/Preface End facism/Priority is to win back congress/How to win">
+            to="/docs/Preface End facism/How to win">
             How to win
           </Link>
         </div>

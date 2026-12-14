@@ -28,7 +28,7 @@ title: "Department of Housing and Urban Development (HUD)"
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
-| [**Working-Class Economic Delivery & Cost-of-Living Benchmark Tracking**](../1.%20Preface%20End%20facism/2.%20Priority%20is%20to%20win%20back%20congress/1.%20Post%20mortem%20analysis.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Quarterly Household Purchasing-Power & Housing/Wage Delivery Audits |
+| [**Working-Class Economic Delivery & Cost-of-Living Benchmark Tracking**](../1.%20Preface%20End%20facism/1.%20Post%20mortem%20analysis.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Quarterly Household Purchasing-Power & Housing/Wage Delivery Audits |
 | [**Vision for Social Harmony, Universal Education & Healthcare**](../3.%20Vision%20For%20Progress/2.%20Social.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Universal Public Goods & Civil Rights Enforcement Mandate |
 | [**Targeted Regional Economic Equity ('SEE by State')**](../4.%20Domestic%20Agenda/1.%20Economic/8.%20Regional,%20SEE%20by%20state.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](./Commerce.md) | EDA Distressed-Region Place-Based Investment Grants |
 | [**Upzoning Non-Sensitive Resource Lands for Sustainable Communities**](../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/2.%20Upzone%20Resource%20Land.md) | [Interior (BLM, BIA, USFWS, NPS)](./DOI.md) | Federal Land-Use Reclassification & Infrastructure Readiness Grants |

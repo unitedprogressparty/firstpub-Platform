@@ -32,7 +32,7 @@ title: "Department of Commerce (DOC)"
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
-| [**Working-Class Economic Delivery & Cost-of-Living Benchmark Tracking**](../1.%20Preface%20End%20facism/2.%20Priority%20is%20to%20win%20back%20congress/1.%20Post%20mortem%20analysis.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Quarterly Household Purchasing-Power & Housing/Wage Delivery Audits |
+| [**Working-Class Economic Delivery & Cost-of-Living Benchmark Tracking**](../1.%20Preface%20End%20facism/1.%20Post%20mortem%20analysis.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Quarterly Household Purchasing-Power & Housing/Wage Delivery Audits |
 | [**Vision for Ecological Stewardship & a Habitable Planet**](../3.%20Vision%20For%20Progress/3.%20Environmental.md) | [EPA](../Agencies/EPA.md) | National Ecological Boundaries & Clean-Transition Mandate |
 | [**Shared-Risk Employee Equity & One Public Option per Major Industry**](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) | [Fed / FTC / SEC / CFPB](../Agencies/Financial_and_Market_Regulators.md) | SEC Corporate-Charter Rules, Antitrust Enforcement & Public-Option Charters |
 | [**Universal Accessible Job Training & Paid Apprenticeships**](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/2.%20Job%20Training.md) | [DOL (OSHA, WHD, ETA)](./DOL.md) | Expanded WIOA Grants & Paid Registered Apprenticeship Standards |

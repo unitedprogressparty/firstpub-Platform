@@ -32,7 +32,7 @@ title: "Department of Labor (DOL)"
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
-| [**Working-Class Economic Delivery & Cost-of-Living Benchmark Tracking**](../1.%20Preface%20End%20facism/2.%20Priority%20is%20to%20win%20back%20congress/1.%20Post%20mortem%20analysis.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Quarterly Household Purchasing-Power & Housing/Wage Delivery Audits |
+| [**Working-Class Economic Delivery & Cost-of-Living Benchmark Tracking**](../1.%20Preface%20End%20facism/1.%20Post%20mortem%20analysis.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Quarterly Household Purchasing-Power & Housing/Wage Delivery Audits |
 | [**Vision for Economic Fairness & Shared Prosperity**](../3.%20Vision%20For%20Progress/1.%20Economic.md) | [Treasury / IRS](./Treasury.md) | Macroeconomic Equity Framework & Fair-Share Tax Architecture |
 | [**Targeted Regional Economic Equity ('SEE by State')**](../4.%20Domestic%20Agenda/1.%20Economic/8.%20Regional,%20SEE%20by%20state.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](./Commerce.md) | EDA Distressed-Region Place-Based Investment Grants |
 | [**Reducing Regressive Tariffs, Distorting Subsidies & Licensing Barriers**](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/3.%20Reduce%20Protectionism.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](./Commerce.md) | Tariff Rollback Proclamations, Reciprocal Trade Negotiations &FTC Licensing Rules |

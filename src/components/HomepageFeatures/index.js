@@ -21,7 +21,7 @@ const FeatureList = [
   {
     number: '03',
     title: 'How to win',
-    to: '/docs/Preface End facism/Priority is to win back congress/How to win',
+    to: '/docs/Preface End facism/How to win',
     description:
       'How it was done before, how to do it now, and how a left party still shows up for everyone.',
   },

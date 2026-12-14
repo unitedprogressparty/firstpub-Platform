@@ -79,7 +79,7 @@ const config = {
                 label: 'Vision',
               },
               {
-                to: '/docs/Preface End facism/Priority is to win back congress/How to win',
+                to: '/docs/Preface End facism/How to win',
                 label: 'How to Win',
               },
             ],
@@ -178,7 +178,7 @@ const config = {
               },
               {
                 label: 'How to win',
-                to: '/docs/Preface End facism/Priority is to win back congress/How to win',
+                to: '/docs/Preface End facism/How to win',
               },
               {
                 label: 'Platform & Vision',
