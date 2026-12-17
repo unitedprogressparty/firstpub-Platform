@@ -6,10 +6,9 @@ const sidebars = {
     {
       type: 'category',
       label: 'Platform & Vision',
-      link: {type: 'doc', id: 'platform-and-vision'},
+      link: {type: 'doc', id: 'Big Changes'},
       collapsed: false,
       items: [
-        'Big Changes',
         {
           type: 'category',
           label: 'The Wonders We Have Made',

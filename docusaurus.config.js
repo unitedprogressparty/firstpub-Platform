@@ -39,6 +39,24 @@ const config = {
           sidebarPath: './sidebars.js',
           editUrl:
             'https://github.com/unitedprogressparty/firstpub-Platform/tree/main/',
+          async sidebarItemsGenerator({defaultSidebarItemsGenerator, ...args}) {
+            const items = await defaultSidebarItemsGenerator(args);
+            function stripLinkedIndexChildren(list) {
+              return list.map((item) => {
+                if (item.type === 'category' && Array.isArray(item.items)) {
+                  const linkedId = item.link?.type === 'doc' ? item.link.id : null;
+                  const cleaned = stripLinkedIndexChildren(item.items).filter(
+                    (child) => !(child.type === 'doc' && (child.id === linkedId || child.id.endsWith('/index'))),
+                  );
+                  return {...item, items: cleaned};
+                }
+                return item;
+              });
+            }
+            return stripLinkedIndexChildren(items).filter(
+              (item) => !(item.type === 'doc' && item.id.endsWith('/index')),
+            );
+          },
         },
         blog: false,
         theme: {
@@ -182,7 +200,7 @@ const config = {
               },
               {
                 label: 'Platform & Vision',
-                to: '/docs/platform-and-vision',
+                to: '/docs/Big Changes',
               },
             ],
           },
