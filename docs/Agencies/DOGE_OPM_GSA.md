@@ -26,7 +26,7 @@ title: "DOGE, Office of Personnel Management (OPM) & GSA"
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
-| [**Systematic Revocation of Authoritarian Executive Orders**](../1.%20Preface%20End%20facism/5.%20Undo%20Fascist%20policies.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Day-1 Omnibus Rescission Executive Orders & APA Rulemakings |
+| [**Systematic Revocation of Authoritarian Executive Orders**](../1.%20Preface%20End%20facism/index.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Day-1 Omnibus Rescission Executive Orders & APA Rulemakings |
 | [**Dismantling Oligarchic Capture, Cronyism & Privatization**](../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) | [Fed / FTC / SEC / CFPB](./Financial_and_Market_Regulators.md) | Antitrust Structural Remedies, Wealth Taxation & Anti-Privatization Rules |
 | [**Protecting Nonviolent Protest, Free Assembly & Whistleblowers**](../1.%20Preface%20End%20facism/10.%20Peaceful%20Resistance%20Guide.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) | First Amendment Enforcement Guidelines & Anti-SLAPP / Whistleblower Protections |
 | [**Shared-Risk Employee Equity & One Public Option per Major Industry**](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) | [Fed / FTC / SEC / CFPB](./Financial_and_Market_Regulators.md) | SEC Corporate-Charter Rules, Antitrust Enforcement & Public-Option Charters |

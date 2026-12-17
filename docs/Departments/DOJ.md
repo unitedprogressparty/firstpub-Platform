@@ -42,7 +42,7 @@ title: "Department of Justice (DOJ)"
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
 | [**Day-One Sweep Structural Power Reforms**](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md) | [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md) | Day-1 Chamber Rules Package, Judiciary Statute & Interstate Compacts |
-| [**Systematic Revocation of Authoritarian Executive Orders**](../1.%20Preface%20End%20facism/5.%20Undo%20Fascist%20policies.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Day-1 Omnibus Rescission Executive Orders & APA Rulemakings |
+| [**Systematic Revocation of Authoritarian Executive Orders**](../1.%20Preface%20End%20facism/index.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Day-1 Omnibus Rescission Executive Orders & APA Rulemakings |
 | [**Vision for Social Harmony, Universal Education & Healthcare**](../3.%20Vision%20For%20Progress/2.%20Social.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Universal Public Goods & Civil Rights Enforcement Mandate |
 | [**Comprehensive Bill of Natural, Civic & Economic Rights**](../3.%20Vision%20For%20Progress/11.%20Political%20Philosophy.md) | [Supreme Court / Judicial Conference / State Compacts](../Branches/Judiciary_and_State_Compacts.md) | Statutory Rights Charter & Constitutional Amendment Proposals |
 | [**Systemic Structural Resolution & Cognitive Liberty ('Cowlick' Principle)**](../3.%20Vision%20For%20Progress/Personal%20notes%20on%20political%20philosophy.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | OIRA Regulatory Restraint Standard & Cognitive Liberty Directive |

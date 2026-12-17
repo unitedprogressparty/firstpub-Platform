@@ -27,7 +27,7 @@ title: "Department of Homeland Security (DHS)"
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
-| [**Systematic Revocation of Authoritarian Executive Orders**](../1.%20Preface%20End%20facism/5.%20Undo%20Fascist%20policies.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Day-1 Omnibus Rescission Executive Orders & APA Rulemakings |
+| [**Systematic Revocation of Authoritarian Executive Orders**](../1.%20Preface%20End%20facism/index.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Day-1 Omnibus Rescission Executive Orders & APA Rulemakings |
 | [**Protecting Nonviolent Protest, Free Assembly & Whistleblowers**](../1.%20Preface%20End%20facism/10.%20Peaceful%20Resistance%20Guide.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | First Amendment Enforcement Guidelines & Anti-SLAPP / Whistleblower Protections |
 | [**Eradicating Child Labor Exploitation & Raising Penalties**](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/3.%20Child%20Protections.md) | [DOL (OSHA, WHD, ETA)](./DOL.md) | FLSA Hazardous-Work Bans, Supply-Chain Audits & Felony Corporate Fines |
 | [**Climate-Resilient Civil Infrastructure Standards**](../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md) | [Transportation (DOT)](./DOT.md) | Federal Flood/Heat Engineering Standards for All Funded Infrastructure |

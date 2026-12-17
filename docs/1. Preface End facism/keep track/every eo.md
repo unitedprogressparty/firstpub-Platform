@@ -7,7 +7,7 @@ sidebar_label: "All 513 Executive Orders"
 
 Complete official Federal Register ledger of **220 First-Term Executive Orders (`EO 13765–EO 13984`, 2017–2021)** and **293 Second-Term Executive Orders (`EO 14147–EO 14439`, 2025–Present)**, including **42 embedded deep-dive legal & fiscal audits (`★`)** and **195 linked federal court dockets**.
 
-> **Cross-Site Navigation:** [Executive Orders Directory & Deep-Dive Index](../Executive%20Orders/index.md) · [Cabinet & Officials Index](./cabniet.md) · [Day-by-Day Chronological Timeline](./chronological_timeline/index.md) · [Day-One Omnibus Revocation Orders](./transition_blueprints/day_one_omnibus_executive_orders.md) · [5. Undo Authoritarian Policies](../5.%20Undo%20Fascist%20policies.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
+> **Cross-Site Navigation:** [Executive Orders Directory & Deep-Dive Index](../Executive%20Orders/index.md) · [Cabinet & Officials Index](./cabniet.md) · [Day-by-Day Chronological Timeline](./chronological_timeline/index.md) · [Day-One Omnibus Revocation Orders](./transition_blueprints/day_one_omnibus_executive_orders.md) · [5. Undo Authoritarian Policies](../index.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
 
 ---
 
