@@ -160,7 +160,7 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: 'Government & Implementation',
+      label: 'Policy Agenda (by Department)',
       collapsed: true,
       items: [
         {
