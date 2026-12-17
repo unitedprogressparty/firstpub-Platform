@@ -28,7 +28,7 @@ title: "Department of Education (ED)"
 | **[**Reversing Falling Academic Performance & Future-Ready Curriculum Reform**](../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/falling%20performance,%20prepare%20for%20the%20future.md)** | Institute of Education Sciences (IES) & OESE | Evidence-Based Literacy/Math Tutoring Surge, Civics/Media/AI Fluency & Teacher Pay *(with [NLRB / SSA / FEC / NASA / NSF / EEOC](../Agencies/Independent_Commissions_and_IC.md), [DOL (OSHA, WHD, ETA)](./DOL.md))* | Reverse post-pandemic achievement declines with high-dosage tutoring, evidence-based reading/STEM pedagogy, media and civic literacy, and career-connected secondary pathways. |
 | **[**Universal K-12 & Campus School-Based Mental Health Clinicians**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/6.%20School-Based%20Mental%20Health%20Services.md)** | Office of Safe and Supportive Schools + HHS/SAMHSA | Federal Grants Meeting Recommended Counselor/Psychologist-to-Student Ratios in Every Public School *(with [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md))* | Embed licensed counselors, psychologists, and social workers directly inside every public K-12 school and public college campus. |
 
-### Supporting & Interagency Policy Mandates (17 Planks)
+### Supporting & Interagency Policy Mandates (16 Planks)
 
 | Platform Proposal | Lead Institution | Co-Implementation Role |
 | :--- | :--- | :--- |
@@ -36,7 +36,6 @@ title: "Department of Education (ED)"
 | [**Permanent Civic Engagement & Community Resilience Infrastructure**](../1.%20Preface%20End%20facism/7.%20What%20has%20defeated%20fascism.md) | [OPM / GSA / OGE](../Agencies/DOGE_OPM_GSA.md) | Participatory Civic Grantmaking & Public Education |
 | [**Constitutional Guardrails Against Authoritarian & Totalitarian Power**](../1.%20Preface%20End%20facism/9.%20why%20is%20fasicm%20bad.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | OLC Binding Opinions, Civic Curriculum & Statutory Checks |
 | [**Vision for Social Harmony, Universal Education & Healthcare**](../3.%20Vision%20For%20Progress/2.%20Social.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Universal Public Goods & Civil Rights Enforcement Mandate |
-| [**Integrated UBI, Universal Services & Clean-Abundance Blueprint**](../3.%20Vision%20For%20Progress/combined%20vision%20revison.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Cross-Cabinet Domestic Implementation Charter |
 | [**Universal Accessible Job Training & Paid Apprenticeships**](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/2.%20Job%20Training.md) | [DOL (OSHA, WHD, ETA)](./DOL.md) | Expanded WIOA Grants & Paid Registered Apprenticeship Standards |
 | [**Universal Civil Rights & Non-Discrimination Enforcement**](../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | Equality Act Enactment, ADA Modernization & Systemic Pattern-or-Practice Suits |
 | [**Full LGBTQ+ Legal Equality, Healthcare Access & Hate-Crime Protection**](../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](./DOJ.md) | Equality Act Codification, Section 1557 Healthcare Rules & Conversion-Therapy Ban |

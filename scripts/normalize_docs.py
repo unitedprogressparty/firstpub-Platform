@@ -89,11 +89,6 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "sidebar_label": "The Issues Aren't the Problem",
         "sidebar_position": 8,
     },
-    "3. Vision For Progress/combined vision revison.md": {
-        "title": "Combined Vision Overview",
-        "sidebar_label": "Combined Vision Overview",
-        "sidebar_position": 4,
-    },
     "3. Vision For Progress/11. Political Philosophy.md": {
         "title": "Political Philosophy & Rights",
         "sidebar_position": 5,

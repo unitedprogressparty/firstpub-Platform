@@ -15,4 +15,3 @@ Section overview and linked documents for **Vision For Progress**.
 - [Environmental](./3.%20Environmental.md)
 - [Political Philosophy](./11.%20Political%20Philosophy.md)
 - [Personal notes on political philosophy](./Personal%20notes%20on%20political%20philosophy.md)
-- [Combined Vision Revison](./combined%20vision%20revison.md)
