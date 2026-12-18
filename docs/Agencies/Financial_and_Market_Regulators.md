@@ -1,8 +1,8 @@
 ---
-title: "Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)"
+title: "Independent Financial Watchdogs (CFPB, SEC, FTC, Fed)"
 ---
 
-# Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed)
+# Independent Financial Watchdogs (CFPB, SEC, FTC, Fed)
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**289 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/Financial_and_Market_Regulators.md) · [Interactive Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB)
 

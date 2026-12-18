@@ -2,7 +2,7 @@
 title: "Department of Health and Human Services (HHS) — Accountability Ledger"
 ---
 
-# Department of Health and Human Services (HHS) — Accountability & Damage Ledger
+# Department of Health and Human Services (HHS) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `HHS` | **[Search All 1,079 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS)**  
 **Second-Term Leadership (2025–Present):** [Robert F. Kennedy Jr. (Secretary of Health and Human Services)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20F.%20Kennedy%20Jr.%20%28Secretary%20of%20Health%20and%20Human%20Services%29); [Mehmet Oz (CMS Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Mehmet%20Oz%20%28CMS%20Administrator%29); [Marty Makary (FDA Commissioner)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marty%20Makary%20%28FDA%20Commissioner%29); [Jay Bhattacharya (NIH Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Jay%20Bhattacharya%20%28NIH%20Director%29)  

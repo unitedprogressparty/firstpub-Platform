@@ -4,7 +4,7 @@ sidebar_label: "Keep Track Overview"
 sidebar_position: 0
 ---
 
-# Keep Track: Trump Administration Accountability Hub (2016–2021 & 2024–Present)
+# Keep Track: Trump Administration Accountability Hub (2016–2021, 2024–Present)
 
 Every documented action across both Trump administrations (**12,260 canonical events** — **3,846 Term 1** and **8,414 Term 2** — alongside **513 Executive Orders**, **1,034 federal lawsuits**, and **125 named officials & enablers**, deduplicated from [40 public trackers](./trump-tracking-resources.md)) is indexed here **six ways** so you can view the same underlying record from whichever angle you need—paired directly with the **United Progress Party solution**.
 

@@ -58,17 +58,17 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "sidebar_label": "Georgia (Country)",
     },
     "6. Endorsements/State By State/10. Georgia.md": {
-        "title": "Georgia (U.S. State) \u2014 Policy Report & Progressive Strategy",
+        "title": "Georgia (U.S. State) \u2014 Policy Report",
         "sidebar_label": "Georgia",
     },
     "Agencies/7. Independent Audit and Research Bodies.md": {
-        "title": "Independent Audit and Research Bodies",
-        "sidebar_label": "Independent Audit & Research Bodies",
+        "title": "Independent Audit, Research Bodies",
+        "sidebar_label": "Independent Audit, Research Bodies",
         "sidebar_position": 7,
     },
     "4. Domestic Agenda/1. Economic/4. Food Insecurity/4. SeeSoil..md": {
-        "title": "Soil Health & Regenerative Agriculture",
-        "sidebar_label": "Soil Health & Regenerative Agriculture",
+        "title": "Regenerative Soil Health",
+        "sidebar_label": "Regenerative Soil Health",
         "sidebar_position": 4,
     },
     "Lit Summery/Resistance Athu... Tactics Books.md": {
@@ -76,8 +76,8 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "sidebar_label": "Resistance Books (Extended Notes)",
     },
     "1. Preface End facism/keep track/cabniet.md": {
-        "title": "Cabinet & Executive Leadership Tracker",
-        "sidebar_label": "Cabinet & Leadership Tracker",
+        "title": "Cabinet, Agencies, Leadership Accountability Index (2016\u20132021, 2024\u2013Present)",
+        "sidebar_label": "Cabinet, Agencies, Officials",
     },
     "1. Preface End facism/9. why is fasicm bad.md": {
         "title": "Why Fascism Is Bad",
@@ -90,7 +90,7 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "sidebar_position": 8,
     },
     "3. Vision For Progress/11. Political Philosophy.md": {
-        "title": "Political Philosophy & Rights",
+        "title": "Political Philosophy",
         "sidebar_position": 5,
     },
     "3. Vision For Progress/Personal notes on political philosophy.md": {
@@ -119,13 +119,13 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "sidebar_position": 3,
     },
     "4. Domestic Agenda/6. Healthcare/4. Mental Health/4. See Universal Basic Income.md": {
-        "title": "Economic Security & Mental Health (UBI)",
-        "sidebar_label": "Economic Security & Mental Health",
+        "title": "Economic Security, Mental Health (UBI)",
+        "sidebar_label": "Economic Security (UBI)",
         "sidebar_position": 4,
     },
     "4. Domestic Agenda/4. Political Reform/voting rights.md": {
-        "title": "Voting Rights & Election Protection",
-        "sidebar_label": "Voting Rights & Election Protection",
+        "title": "Voting Rights",
+        "sidebar_label": "Voting Rights",
         "sidebar_position": 6,
     },
     "4. Domestic Agenda/2. Social/6. Improve Education/3. Vouchers.md": {
@@ -134,23 +134,23 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "sidebar_position": 3,
     },
     "4. Domestic Agenda/2. Social/6. Improve Education/4. Homeschool and Vouchers.md": {
-        "title": "Homeschool Standards & Vouchers",
-        "sidebar_label": "Homeschool Standards & Vouchers",
+        "title": "Homeschool Standards, Vouchers",
+        "sidebar_label": "Homeschool Standards, Vouchers",
         "sidebar_position": 4,
     },
     "5. Foreign Policy/3. Military/1. Nuclear Proliferation.md": {
-        "title": "Nuclear Proliferation & Universal Disarmament",
-        "sidebar_label": "Nuclear Proliferation & Disarmament",
+        "title": "Nuclear Proliferation \u2014 Universal Disarmament",
+        "sidebar_label": "Nuclear Proliferation \u2014 Disarmament",
         "sidebar_position": 1,
     },
     "5. Foreign Policy/3. Military/2. Cyber Warfare.md": {
-        "title": "Cyber Warfare & Civilian Infrastructure Restraint",
-        "sidebar_label": "Cyber Warfare & Restraint",
+        "title": "Cyber Warfare \u2014 Civilian Infrastructure Restraint",
+        "sidebar_label": "Cyber Warfare Restraint",
         "sidebar_position": 2,
     },
     "4. Domestic Agenda/2. Social/1. Rights/4. Women\u2019s Rights/gender based v2.md": {
-        "title": "Combating Gender-Based Violence & Abuse",
-        "sidebar_label": "Gender-Based Violence & Abuse",
+        "title": "Combating Gender-Based Violence",
+        "sidebar_label": "Gender-Based Violence (v2)",
         "sidebar_position": 3,
     },
     "12. SEE Comparison To Other Parties.md": {

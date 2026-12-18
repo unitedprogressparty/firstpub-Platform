@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Labor & Worker Rights"
+title: "Policy Domain Dossier: Labor, Worker Rights"
 ---
 
-# Policy Domain Dossier: Labor & Worker Rights
+# Policy Domain Dossier: Labor, Worker Rights
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [137 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights) (*[Term 1: 41](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights&term=1) · [Term 2: 96](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights&term=2)*)  
 **Platform Policy Reform Counterpart:** [Worker Rights, Unions & Employment Agenda](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)  

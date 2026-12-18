@@ -2,7 +2,7 @@
 title: "Department of State (DOS) — Accountability Ledger"
 ---
 
-# Department of State (DOS) — Accountability & Damage Ledger
+# Department of State (DOS) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `STATE` | **[Search All 296 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE)**  
 **Second-Term Leadership (2025–Present):** [Marco Rubio (Secretary of State & Acting USAID Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marco%20Rubio%20%28Secretary%20of%20State%20%26%20Acting%20USAID%20Administrator%29); [Christopher Landau (Deputy Secretary of State)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Christopher%20Landau%20%28Deputy%20Secretary%20of%20State%29)  

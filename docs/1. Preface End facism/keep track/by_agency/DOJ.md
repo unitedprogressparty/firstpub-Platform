@@ -2,7 +2,7 @@
 title: "Department of Justice (DOJ) — Accountability Ledger"
 ---
 
-# Department of Justice (DOJ) — Accountability & Damage Ledger
+# Department of Justice (DOJ) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `DOJ` | **[Search All 1,215 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ)**  
 **Second-Term Leadership (2025–Present):** [Pam Bondi (Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pam%20Bondi%20%28Attorney%20General%29); [Todd Blanche (Deputy Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Todd%20Blanche%20%28Deputy%20Attorney%20General%29); [Emil Bove (Principal Associate Deputy Attorney General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Emil%20Bove%20%28Principal%20Associate%20Deputy%20Attorney%20General%29); [Kash Patel (FBI Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kash%20Patel%20%28FBI%20Director%29); [John Sauer (Solicitor General)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Sauer%20%28Solicitor%20General%29); [Harmeet Dhillon (Assistant AG for Civil Rights)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Harmeet%20Dhillon%20%28Assistant%20AG%20for%20Civil%20Rights%29)  

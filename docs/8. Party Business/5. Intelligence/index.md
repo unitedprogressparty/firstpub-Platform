@@ -1,10 +1,10 @@
 ---
-title: "Polling & Voter Research"
+title: "Polling"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Polling & Voter Research
+# Polling
 
 Internal party operational outline for **Polling & Voter Research**.
 

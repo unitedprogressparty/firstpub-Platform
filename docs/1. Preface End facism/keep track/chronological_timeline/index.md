@@ -1,5 +1,5 @@
 ---
-title: "Day-by-Day Chronological Timeline (2016–2021 & 2024–Present)"
+title: "Day-by-Day Chronological Timeline (2016–2021, 2024–Present)"
 sidebar_label: "Chronological Timeline (Overview)"
 sidebar_position: 1
 ---

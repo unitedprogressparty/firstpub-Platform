@@ -2,7 +2,7 @@
 title: "Department of Energy (DOE) — Accountability Ledger"
 ---
 
-# Department of Energy (DOE) — Accountability & Damage Ledger
+# Department of Energy (DOE) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `ENERGY` | **[Search All 119 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY)**  
 **Second-Term Leadership (2025–Present):** [Chris Wright (Secretary of Energy)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Chris%20Wright%20%28Secretary%20of%20Energy%29)  

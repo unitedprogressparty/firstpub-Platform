@@ -2,7 +2,7 @@
 title: "Department of Agriculture (USDA) — Accountability Ledger"
 ---
 
-# Department of Agriculture (USDA) — Accountability & Damage Ledger
+# Department of Agriculture (USDA) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `USDA` | **[Search All 113 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA)**  
 **Second-Term Leadership (2025–Present):** [Brooke Rollins (Secretary of Agriculture)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brooke%20Rollins%20%28Secretary%20of%20Agriculture%29)  

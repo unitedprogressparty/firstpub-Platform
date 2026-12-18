@@ -2,7 +2,7 @@
 title: "Department of the Treasury — Accountability Ledger"
 ---
 
-# Department of the Treasury — Accountability & Damage Ledger
+# Department of the Treasury — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `TREASURY` | **[Search All 191 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY)**  
 **Second-Term Leadership (2025–Present):** [Scott Bessent (Secretary of the Treasury)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Bessent%20%28Secretary%20of%20the%20Treasury%29); [Michael Faulkender (Deputy Secretary)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Michael%20Faulkender%20%28Deputy%20Secretary%29)  

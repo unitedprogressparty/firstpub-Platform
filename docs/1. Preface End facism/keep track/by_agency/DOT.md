@@ -2,7 +2,7 @@
 title: "Department of Transportation (DOT) — Accountability Ledger"
 ---
 
-# Department of Transportation (DOT) — Accountability & Damage Ledger
+# Department of Transportation (DOT) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `DOT` | **[Search All 114 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT)**  
 **Second-Term Leadership (2025–Present):** [Sean Duffy (Secretary of Transportation)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Duffy%20%28Secretary%20of%20Transportation%29)  

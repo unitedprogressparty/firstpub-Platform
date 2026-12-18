@@ -1,5 +1,5 @@
 ---
-title: "Corey Lewandowski — Campaign & DHS Unofficial Advisor"
+title: "Corey Lewandowski — Unofficial DHS Advisor"
 sidebar_label: "Corey Lewandowski"
 ---
 

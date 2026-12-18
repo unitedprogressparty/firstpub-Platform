@@ -1,10 +1,10 @@
 ---
-title: "Mental Health & Addiction Treatment"
+title: "Behavioral Health"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Mental Health & Addiction Treatment
+# Behavioral Health
 
 Section overview and linked documents for **Mental Health & Addiction Treatment**.
 

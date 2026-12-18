@@ -1,8 +1,8 @@
 ---
-title: 'Judiciary — Federal Litigation & Court Accountability Ledger'
+title: "Judiciary — Federal Litigation Accountability Ledger"
 ---
 
-# Federal Judiciary: Litigation & Rule-of-Law Accountability Ledger
+# Federal Judiciary: Litigation Accountability Ledger
 
 > **Separate UPP Policy Agenda:** Looking for our positive court-reform platform (Supreme Court expansion to 24–45+ seats, 18-year term limits, binding Ethics Board, interstate compacts)? See [**Federal Judiciary & Interstate Compacts Mandate**](../../Branches/Judiciary_and_State_Compacts.md) and the [**Master Platform-to-Agency Matrix**](../../Branches/index.md).
 

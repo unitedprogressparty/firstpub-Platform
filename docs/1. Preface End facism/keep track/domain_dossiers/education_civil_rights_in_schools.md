@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Education & Civil Rights in Schools"
+title: "Policy Domain Dossier: Education, School Civil Rights"
 ---
 
-# Policy Domain Dossier: Education & Civil Rights in Schools
+# Policy Domain Dossier: Education, School Civil Rights
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [256 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools) (*[Term 1: 47](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools&term=1) · [Term 2: 209](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools&term=2)*)  
 **Platform Policy Reform Counterpart:** [Department of Education Protection & Reform](../../../Departments/ED.md)  

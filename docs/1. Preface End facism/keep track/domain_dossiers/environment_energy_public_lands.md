@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Environment, Energy & Public Lands"
+title: "Policy Domain Dossier: Environment, Energy, Public Lands"
 ---
 
-# Policy Domain Dossier: Environment, Energy & Public Lands
+# Policy Domain Dossier: Environment, Energy, Public Lands
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,119 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands) (*[Term 1: 369](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands&term=1) · [Term 2: 750](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands&term=2)*)  
 **Platform Policy Reform Counterpart:** [Environmental Protection & Climate Mitigation](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)  

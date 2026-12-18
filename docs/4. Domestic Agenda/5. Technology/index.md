@@ -1,10 +1,10 @@
 ---
-title: "Technology & Innovation"
+title: "Technology"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Technology & Innovation
+# Technology
 
 Section overview and linked documents for **Technology & Innovation**.
 

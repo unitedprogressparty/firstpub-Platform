@@ -121,7 +121,7 @@ const config = {
               },
               {
                 to: '/docs/Endorsements/State By State',
-                label: 'States & Territories',
+                label: 'By State',
               },
             ],
           },
@@ -148,7 +148,7 @@ const config = {
               },
               {
                 to: '/docs/Preface End facism/keep track/tarrifs',
-                label: 'By Topic: Tariffs & Trade',
+                label: 'By Topic: Tariffs',
               },
               {
                 to: '/docs/Officials',
@@ -160,7 +160,7 @@ const config = {
               },
               {
                 to: '/docs/Preface End facism/keep track/by_solution',
-                label: 'By Solution & Reversal',
+                label: 'By Solution',
               },
               {
                 to: '/docs/Preface End facism/keep track/project_2025',

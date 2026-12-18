@@ -1,8 +1,8 @@
 ---
-title: "Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed) — Accountability Ledger"
+title: "Independent Financial Watchdogs (CFPB, SEC, FTC, Fed) — Accountability Ledger"
 ---
 
-# Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed) — Accountability & Damage Ledger
+# Independent Financial Watchdogs (CFPB, SEC, FTC, Fed) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `CFPB, SEC, FTC, FED` | **[Search All 289 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB)**  
 **Second-Term Leadership (2025–Present):** [Russell Vought (Acting CFPB Director)](./White_House_EOP.md); [Paul Atkins (SEC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Paul%20Atkins%20%28SEC%20Chair%29); [Andrew Ferguson (FTC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrew%20Ferguson%20%28FTC%20Chair%29); [Jerome Powell (Federal Reserve Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Jerome%20Powell%20%28Federal%20Reserve%20Chair%29)  

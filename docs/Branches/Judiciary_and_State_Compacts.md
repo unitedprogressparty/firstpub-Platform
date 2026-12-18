@@ -1,10 +1,10 @@
 ---
-title: "Federal Judiciary & Interstate Compacts Mandate"
-sidebar_label: "Judiciary & State Compacts"
+title: "Federal Judiciary — Interstate Compacts Mandate"
+sidebar_label: "Federal Judiciary, State Compacts"
 sidebar_position: 3
 ---
 
-# Federal Judiciary & Interstate Compacts Mandate
+# Federal Judiciary — Interstate Compacts Mandate
 
 > **Navigation:** [Platform Implementation Matrix](./index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Congressional Mandate](./Congress_Legislative_Mandate.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 

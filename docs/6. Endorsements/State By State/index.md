@@ -1,10 +1,10 @@
 ---
-title: "State & Territory Dossiers (50 States, D.C. & 5 Territories)"
-sidebar_label: "State & Territory Overview"
+title: "State Dossiers (50 States, D.C., 5 Territories)"
+sidebar_label: "By State Overview"
 sidebar_position: 1
 ---
 
-# State & Territory Policy, Accountability & Electoral Dossiers
+# State, Territory Policy Dossiers
 
 Comprehensive, standardized eight-part strategic reports covering **all 50 U.S. states, Washington, D.C., and all 5 inhabited U.S. territories** (**56 dossiers**, **273,726+ words**). Every dossier pairs local economic, housing, utility, healthcare, education, climate, and governance realities with verified First- and Second-Term federal harms from our [12,260-event Accountability Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/), an unapologetically structural, anti-oligarchic [United Progress Party platform blueprint](../../Branches/index.md) (unleashing housing supply with Smart Densification and Shall-Issue Permitting while competing in the free market with ASPHA public housing, low LVT + zero landowner subsidies, and Oregon-style lower-cap rent stabilization; dual-track Free National Healthcare keeping existing insurance alongside free federal clinics/hospitals; public power and banking; reclaiming railroad land and upgrading existing rail without HSR boondoggles; wealth taxation; and unconditional UBI), and anti-corporate primary and electoral strategies.
 

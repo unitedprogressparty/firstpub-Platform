@@ -1,5 +1,5 @@
 ---
-title: "David Sacks — AI & Crypto Czar / Tech Orbit"
+title: "David Sacks — AI, Crypto Czar / Tech Orbit"
 sidebar_label: "David Sacks"
 ---
 

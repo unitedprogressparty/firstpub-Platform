@@ -2,7 +2,7 @@
 title: "Department of Education (ED) — Accountability Ledger"
 ---
 
-# Department of Education (ED) — Accountability & Damage Ledger
+# Department of Education (ED) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `ED` | **[Search All 149 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED)**  
 **Second-Term Leadership (2025–Present):** [Linda McMahon (Secretary of Education)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Linda%20McMahon%20%28Secretary%20of%20Education%29)  

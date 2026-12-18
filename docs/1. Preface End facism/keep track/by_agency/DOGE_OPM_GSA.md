@@ -1,8 +1,8 @@
 ---
-title: "DOGE, Office of Personnel Management (OPM) & GSA — Accountability Ledger"
+title: "DOGE, Office of Personnel Management (OPM), GSA — Accountability Ledger"
 ---
 
-# DOGE, Office of Personnel Management (OPM) & GSA — Accountability & Damage Ledger
+# DOGE, Office of Personnel Management (OPM), GSA — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `DOGE, OPM, GSA` | **[Search All 240 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE)**  
 **Second-Term Leadership (2025–Present):** [Elon Musk (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Elon%20Musk%20%28DOGE%29); [Amy Gleason (Acting DOGE Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Amy%20Gleason%20%28Acting%20DOGE%20Administrator%29); [Russell Vought (OMB Director)](./White_House_EOP.md); [Charles Ezell (Acting OPM Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Charles%20Ezell%20%28Acting%20OPM%20Director%29); [Stephen Ehikian (Acting GSA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Ehikian%20%28Acting%20GSA%20Administrator%29)  

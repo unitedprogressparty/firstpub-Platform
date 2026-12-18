@@ -1,10 +1,10 @@
 ---
-title: "U.S. Congress — Legislative & Structural Reform Mandate"
+title: "U.S. Congress — Legislative Reform Mandate"
 sidebar_label: "Congressional Mandate"
 sidebar_position: 2
 ---
 
-# U.S. Congress — Legislative & Structural Reform Mandate
+# U.S. Congress — Legislative Reform Mandate
 
 > **Navigation:** [Platform Implementation Matrix](./index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Judiciary & State Compacts](./Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 

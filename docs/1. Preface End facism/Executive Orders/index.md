@@ -1,10 +1,10 @@
 ---
-title: "Executive Orders Accountability Catalog (2017–2021 & 2025–Present)"
-sidebar_label: "Overview & Deep-Dive Index (513 EOs)"
+title: "Executive Orders Catalog (2017–2021, 2025–Present)"
+sidebar_label: "Executive Orders Overview (513 EOs)"
 sidebar_position: 1
 ---
 
-# Trump Executive Orders Catalog: First & Second Administrations (513 Official Orders)
+# Trump Executive Orders Catalog: Two Administrations (513 Official Orders)
 
 Canonical accountability dossiers for all **513 official Trump Executive Orders** across both terms—**220 First-Term Orders (`EO 13765–EO 13984`, 2017–2021)** and **293 Second-Term Orders (`EO 14147–EO 14439`, 2025–Present)**—cross-referenced with [42 Comprehensive Legal & Fiscal Deep-Dive Audits](#2-comprehensive-in-depth-legal-institutional--fiscal-audits-42-orders), [Accountability by Agency](../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md).
 

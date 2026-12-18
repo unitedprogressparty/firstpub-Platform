@@ -1,8 +1,8 @@
 ---
-title: "Trump Damage Ledger: Master Implementation & Database Audit Report"
+title: "Trump Damage Ledger: Master Database Audit Report"
 ---
 
-# Trump Damage Ledger: Master Implementation & Database Audit Report
+# Trump Damage Ledger: Master Database Audit Report
 
 **Date Horizon:** First Administration & Transition (`2016-11-08` – `2021-01-20`) + Second Administration & Transition (`2024-11-05` – Present)  
 **Standalone Repository:** [unitedprogressparty/trump-damage-db](https://github.com/unitedprogressparty/trump-damage-db)  

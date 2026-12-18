@@ -2,7 +2,7 @@
 title: "Department of the Interior (DOI) — Accountability Ledger"
 ---
 
-# Department of the Interior (DOI) — Accountability & Damage Ledger
+# Department of the Interior (DOI) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `INTERIOR` | **[Search All 273 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR)**  
 **Second-Term Leadership (2025–Present):** [Doug Burgum (Secretary of the Interior & Chair of National Energy Dominance Council)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Burgum%20%28Secretary%20of%20the%20Interior%20%26%20Chair%20of%20National%20Energy%20Dominance%20Council%29)  

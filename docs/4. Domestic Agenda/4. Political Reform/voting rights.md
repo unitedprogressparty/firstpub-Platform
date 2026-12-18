@@ -1,6 +1,6 @@
 ---
-title: "Voting Rights & Election Protection"
-sidebar_label: "Voting Rights & Election Protection"
+title: "Voting Rights"
+sidebar_label: "Voting Rights"
 sidebar_position: 6
 ---
 

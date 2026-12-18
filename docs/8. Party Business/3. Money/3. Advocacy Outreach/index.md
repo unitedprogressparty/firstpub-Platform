@@ -1,10 +1,10 @@
 ---
-title: "Advocacy & Outreach"
+title: "Advocacy"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Advocacy & Outreach
+# Advocacy
 
 Internal party operational outline for **Advocacy & Outreach**.
 

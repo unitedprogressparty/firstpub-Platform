@@ -2,7 +2,7 @@
 title: "Department of Veterans Affairs (VA) — Accountability Ledger"
 ---
 
-# Department of Veterans Affairs (VA) — Accountability & Damage Ledger
+# Department of Veterans Affairs (VA) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `VA` | **[Search All 23 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=VA)**  
 **Second-Term Leadership (2025–Present):** [Doug Collins (Secretary of Veterans Affairs)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Doug%20Collins%20%28Secretary%20of%20Veterans%20Affairs%29)  

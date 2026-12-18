@@ -1,10 +1,10 @@
 ---
-title: "By Solution & Reversal — Mapping Harms to UPP Policy"
-sidebar_label: "By Solution & Reversal"
+title: "By Solution — Mapping Harms to UPP Policy"
+sidebar_label: "By Solution"
 sidebar_position: 0
 ---
 
-# Trump-Era Harms Organized by UPP Solution & Reversal Mechanism
+# Trump-Era Harms Organized by UPP Solution
 
 Instead of treating accountability and positive policy as disconnected lists, this index groups all **12,260 documented Trump-era harms** directly by the **United Progress Party platform solution** and **five-tier transition reversal mechanism** that undo and permanently prevent them.
 

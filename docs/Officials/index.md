@@ -1,9 +1,9 @@
 ---
-title: "Officials & Presidential Orbit Accountability Index (2016–2021 & 2024–Present)"
-sidebar_label: "Officials & Orbit Index"
+title: "Officials Accountability Index (2016–2021, 2024–Present)"
+sidebar_label: "Officials Index"
 ---
 
-# Administration Officials & Presidential Orbit Accountability Directory
+# Administration Officials Accountability Directory
 
 Individual public biographies, statutory roles, external watchdog investigations (**POGO**, **American Oversight**, **CREW**), federal litigation dockets, and cross-referenced accountability ledgers for **125 named individuals** across both Trump administrations (**44 Term-2 officials**, **55 Term-1 officials**, and **26 unofficial Presidential Orbit / Project 2025 / Shadow Enabler figures**), linked to **12,260 canonical events**.
 

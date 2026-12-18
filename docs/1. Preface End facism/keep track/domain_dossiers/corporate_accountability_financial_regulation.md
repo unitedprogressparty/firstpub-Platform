@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Corporate Accountability & Financial Regulation"
+title: "Policy Domain Dossier: Corporate Accountability, Financial Regulation"
 ---
 
-# Policy Domain Dossier: Corporate Accountability & Financial Regulation
+# Policy Domain Dossier: Corporate Accountability, Financial Regulation
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,087 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Corporate%20Accountability%20%26%20Financial%20Regulation) (*[Term 1: 362](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Corporate%20Accountability%20%26%20Financial%20Regulation&term=1) · [Term 2: 725](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Corporate%20Accountability%20%26%20Financial%20Regulation&term=2)*)  
 **Platform Policy Reform Counterpart:** [Anti-Monopoly & Corporate Accountability Agenda](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)  

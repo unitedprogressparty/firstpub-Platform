@@ -2,7 +2,7 @@
 title: "U.S. Agency for International Development (USAID) — Accountability Ledger"
 ---
 
-# U.S. Agency for International Development (USAID) — Accountability & Damage Ledger
+# U.S. Agency for International Development (USAID) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `USAID` | **[Search All 48 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID)**  
 **Second-Term Leadership (2025–Present):** [Marco Rubio (Acting USAID Administrator)](./DOS.md); [Pete Marocco (Director of Foreign Assistance)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pete%20Marocco%20%28Director%20of%20Foreign%20Assistance%29); [Elon Musk (DOGE)](./DOGE_OPM_GSA.md)  

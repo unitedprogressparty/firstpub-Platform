@@ -1,10 +1,10 @@
 ---
-title: "Investment & Debt"
+title: "Global Debt"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Investment & Debt
+# Global Debt
 
 Section overview and linked documents for **Investment & Debt**.
 

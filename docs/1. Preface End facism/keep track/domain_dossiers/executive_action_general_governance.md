@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Executive Action & General Governance"
+title: "Policy Domain Dossier: Executive Action, General Governance"
 ---
 
-# Policy Domain Dossier: Executive Action & General Governance
+# Policy Domain Dossier: Executive Action, General Governance
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,959 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Executive%20Action%20%26%20General%20Governance) (*[Term 1: 907](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Executive%20Action%20%26%20General%20Governance&term=1) · [Term 2: 1,052](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Executive%20Action%20%26%20General%20Governance&term=2)*)  
 **Platform Policy Reform Counterpart:** [Top Urgent Post-Sweep Structural Priorities](../../4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)  

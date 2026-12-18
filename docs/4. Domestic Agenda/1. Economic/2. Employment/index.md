@@ -1,10 +1,10 @@
 ---
-title: "Employment & Labor"
+title: "Labor"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Employment & Labor
+# Labor
 
 Section overview and linked documents for **Employment & Labor**.
 

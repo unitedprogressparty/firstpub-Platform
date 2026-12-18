@@ -2,7 +2,7 @@
 title: "Department of Housing and Urban Development (HUD) — Accountability Ledger"
 ---
 
-# Department of Housing and Urban Development (HUD) — Accountability & Damage Ledger
+# Department of Housing and Urban Development (HUD) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `HUD` | **[Search All 60 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD)**  
 **Second-Term Leadership (2025–Present):** [Scott Turner (Secretary of Housing and Urban Development)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Scott%20Turner%20%28Secretary%20of%20Housing%20and%20Urban%20Development%29)  

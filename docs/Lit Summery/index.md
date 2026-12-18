@@ -1,9 +1,9 @@
 ---
-title: "Literature Summaries & Research Library"
-sidebar_label: "Literature Summaries Index"
+title: "Research Library"
+sidebar_label: "Research Library"
 ---
 
-# Literature Summaries & Research Library
+# Research Library
 
 This research library brings together primary background analyses, historical resistance readings, geopolitical primers, budget mechanics, and investigative archives informing the United Progress Party platform. Every topic is preserved intact, cleaned of encoding glitches, and indexed below.
 

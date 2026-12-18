@@ -1,8 +1,8 @@
 ---
-title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies — Accountability Ledger"
+title: "Independent Commissions, Labor Boards, SSA, Intelligence — Accountability Ledger"
 ---
 
-# Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies — Accountability & Damage Ledger
+# Independent Commissions, Labor Boards, SSA, Intelligence — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `NLRB, EEOC, FCC, FERC, SSA, INTELLIGENCE, INDEPENDENT_AGENCY` | **[Search All 417 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB)**  
 **Second-Term Leadership (2025–Present):** [Tulsi Gabbard (DNI)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tulsi%20Gabbard%20%28DNI%29); [John Ratcliffe (CIA Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=John%20Ratcliffe%20%28CIA%20Director%29); [Brendan Carr (FCC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Brendan%20Carr%20%28FCC%20Chair%29); [Andrea Lucas (Acting EEOC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Andrea%20Lucas%20%28Acting%20EEOC%20Chair%29); [Marvin Kaplan (NLRB Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Marvin%20Kaplan%20%28NLRB%20Chair%29); [Mark Christie (FERC Chair)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Mark%20Christie%20%28FERC%20Chair%29); [Frank Bisignano / Leland Dudek (SSA)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%29); [Kari Lake (USAGM)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kari%20Lake%20%28USAGM%29)  

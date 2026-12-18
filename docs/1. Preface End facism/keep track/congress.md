@@ -1,8 +1,8 @@
 ---
-title: 'Congress — Accountability & Executive Usurpation Ledger'
+title: "Congress — Executive Usurpation Accountability Ledger"
 ---
 
-# U.S. Congress: Accountability & Executive Usurpation Ledger
+# U.S. Congress: Executive Usurpation Accountability Ledger
 
 > **Separate UPP Policy Agenda:** Looking for our positive Congressional reform platform (ending the filibuster, expanding the House, secret floor votes, banning stock trading)? See [**U.S. Congress — Legislative & Structural Reform Mandate**](../../Branches/Congress_Legislative_Mandate.md) and the [**Master Platform-to-Agency Matrix**](../../Branches/index.md).
 

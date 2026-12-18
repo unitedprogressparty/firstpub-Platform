@@ -2,7 +2,7 @@
 title: "Department of Homeland Security (DHS) — Accountability Ledger"
 ---
 
-# Department of Homeland Security (DHS) — Accountability & Damage Ledger
+# Department of Homeland Security (DHS) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `DHS` | **[Search All 1,909 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS)**  
 **Second-Term Leadership (2025–Present):** [Kristi Noem (Secretary of Homeland Security)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kristi%20Noem%20%28Secretary%20of%20Homeland%20Security%29); [Tom Homan (White House Border Czar)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tom%20Homan%20%28White%20House%20Border%20Czar%29); [Caleb Vitello / Todd Lyons (Acting ICE Directors)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Caleb%20Vitello%20/%20Todd%20Lyons%20%28Acting%20ICE%20Directors%29); [Rodney Scott (CBP Commissioner Nominee)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Rodney%20Scott%20%28CBP%20Commissioner%20Nominee%29)  

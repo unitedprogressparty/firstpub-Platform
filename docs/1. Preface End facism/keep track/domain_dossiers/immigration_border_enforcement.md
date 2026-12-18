@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Immigration & Border Enforcement"
+title: "Policy Domain Dossier: Immigration, Border Enforcement"
 ---
 
-# Policy Domain Dossier: Immigration & Border Enforcement
+# Policy Domain Dossier: Immigration, Border Enforcement
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [2,158 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Immigration%20%26%20Border%20Enforcement) (*[Term 1: 356](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Immigration%20%26%20Border%20Enforcement&term=1) · [Term 2: 1,802](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Immigration%20%26%20Border%20Enforcement&term=2)*)  
 **Platform Policy Reform Counterpart:** [Humane Immigration Reform & Border Standards](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)  

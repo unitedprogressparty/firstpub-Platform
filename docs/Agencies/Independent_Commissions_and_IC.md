@@ -1,8 +1,8 @@
 ---
-title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies"
+title: "Independent Commissions, Labor Boards, SSA, Intelligence"
 ---
 
-# Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies
+# Independent Commissions, Labor Boards, SSA, Intelligence
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**417 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Interactive Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB)
 

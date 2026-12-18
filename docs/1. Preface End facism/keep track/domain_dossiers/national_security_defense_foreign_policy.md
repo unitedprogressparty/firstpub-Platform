@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: National Security, Defense & Foreign Policy"
+title: "Policy Domain Dossier: National Security, Defense, Foreign Policy"
 ---
 
-# Policy Domain Dossier: National Security, Defense & Foreign Policy
+# Policy Domain Dossier: National Security, Defense, Foreign Policy
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,543 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) (*[Term 1: 615](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=1) · [Term 2: 928](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=2)*)  
 **Platform Policy Reform Counterpart:** [Foreign Policy & International Law Platform](../../../5.%20Foreign%20Policy/index.md)  

@@ -1,9 +1,9 @@
 ---
-title: "Cabinet, Agencies & Leadership Accountability Index (2016–2021 & 2024–Present)"
-sidebar_label: "Cabinet, Agencies & Officials"
+title: "Cabinet, Agencies, Leadership Accountability Index (2016–2021, 2024–Present)"
+sidebar_label: "Cabinet, Agencies, Officials"
 ---
 
-# Cabinet, Independent Agencies & Named Leadership Accountability Index
+# Cabinet, Independent Agencies, Named Leadership Accountability Index
 
 All **12,260 canonical events** documented across both Trump Administrations (**2016–2021** and **2024–Present**) from [40 external trackers](./trump-tracking-resources.md) are cross-referenced inline across every axis of the platform:
 1. **By Department, Agency & Named Official:** [Officials & Presidential Orbit Dossiers](../../Officials/index.md) · [Accountability by Department & Agency](./by_agency/index.md) · Separate UPP Policy Mandates ([Executive Departments](../../Departments/index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md))

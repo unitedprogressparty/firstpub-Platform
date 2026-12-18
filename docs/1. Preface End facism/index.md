@@ -1,10 +1,10 @@
 ---
-title: "End Fascism & Keep Track"
+title: "End Fascism"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# End Fascism & Keep Track
+# End Fascism
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Executive Office of the President (White House, OMB, OSTP, NSC)**](../Departments/White_House_EOP.md) (*White House Counsel & OMB Office of Information and Regulatory Affairs (OIRA)*) · **Partners:** [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) · [DHS (USCIS, FEMA, CISA)](../Departments/DHS.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../Departments/HHS.md) · [EPA](../Agencies/EPA.md) · [OPM / GSA / OGE](../Agencies/DOGE_OPM_GSA.md)  

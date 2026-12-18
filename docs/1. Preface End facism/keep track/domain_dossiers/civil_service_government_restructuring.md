@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Civil Service & Government Restructuring"
+title: "Policy Domain Dossier: Civil Service Restructuring"
 ---
 
-# Policy Domain Dossier: Civil Service & Government Restructuring
+# Policy Domain Dossier: Civil Service Restructuring
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [527 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring) (*[Term 1: 47](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=1) · [Term 2: 480](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=2)*)  
 **Platform Policy Reform Counterpart:** [Executive Branch & Civil Service Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)  

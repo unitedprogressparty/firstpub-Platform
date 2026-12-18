@@ -1,8 +1,8 @@
 ---
-title: "Presidential Transition Blueprint: Agency Rulemaking & Judicial Reversal Manual"
+title: "Presidential Transition Blueprint: Agency Rulemaking, Judicial Reversal Manual"
 ---
 
-# Presidential Transition Blueprint: Agency Rulemaking & Judicial Reversal Manual
+# Presidential Transition Blueprint: Agency Rulemaking, Judicial Reversal Manual
 
 <!-- CROSSLINK_BANNER_START -->
 > **Linked Department & Agency Dossiers:** [DHS](../by_agency/DHS.md) · [HHS](../by_agency/HHS.md) · [DOJ](../by_agency/DOJ.md) · [DoD](../by_agency/DoD.md) · [EPA](../by_agency/EPA.md) · [Interior](../by_agency/DOI.md) · [Treasury](../by_agency/Treasury.md) · [Education](../by_agency/ED.md) · [DOL](../by_agency/DOL.md) · [USDA](../by_agency/USDA.md) · [CFPB](../by_agency/Financial_and_Market_Regulators.md) · [DOGE](../by_agency/DOGE_OPM_GSA.md)  

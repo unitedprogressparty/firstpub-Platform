@@ -2,7 +2,7 @@
 title: "Environmental Protection Agency (EPA) — Accountability Ledger"
 ---
 
-# Environmental Protection Agency (EPA) — Accountability & Damage Ledger
+# Environmental Protection Agency (EPA) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `EPA` | **[Search All 442 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA)**  
 **Second-Term Leadership (2025–Present):** [Lee Zeldin (EPA Administrator)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lee%20Zeldin%20%28EPA%20Administrator%29)  

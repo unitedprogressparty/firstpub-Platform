@@ -2,7 +2,7 @@
 title: "Department of Commerce (DOC) — Accountability Ledger"
 ---
 
-# Department of Commerce (DOC) — Accountability & Damage Ledger
+# Department of Commerce (DOC) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `COMMERCE` | **[Search All 111 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE)**  
 **Second-Term Leadership (2025–Present):** [Howard Lutnick (Secretary of Commerce)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Howard%20Lutnick%20%28Secretary%20of%20Commerce%29)  

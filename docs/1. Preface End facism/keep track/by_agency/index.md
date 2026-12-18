@@ -1,10 +1,10 @@
 ---
-title: "Accountability by Department & Agency"
+title: "Accountability by Agency"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Trump-Era Accountability by Department & Independent Agency
+# Trump-Era Accountability by Federal Agency
 
 Every Cabinet Department and Independent Agency accountability ledger tracks First-Term (`2016–2021`) and Second-Term (`2024–Present`) documented harms (**12,260 canonical events** deduplicated across [40 public trackers](../trump-tracking-resources.md)), named leadership, DOGE cuts, lawsuits, and human casualties. Looking for what a **United Progress Party administration will actually do** with these institutions? See [**Cabinet Department Mandates**](../../../Departments/index.md), [**Independent Agency Mandates**](../../../Agencies/2.%20Independent%20Agencies.md), and the [**Platform Implementation Matrix**](../../../Branches/index.md).
 

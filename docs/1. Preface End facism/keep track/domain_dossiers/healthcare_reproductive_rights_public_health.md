@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health"
+title: "Policy Domain Dossier: Healthcare, Reproductive Rights, Public Health"
 ---
 
-# Policy Domain Dossier: Healthcare, Reproductive Rights & Public Health
+# Policy Domain Dossier: Healthcare, Reproductive Rights, Public Health
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,165 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) (*[Term 1: 274](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health&term=1) · [Term 2: 891](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health&term=2)*)  
 **Platform Policy Reform Counterpart:** [Universal Healthcare & Public Health Agenda](../../../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)  

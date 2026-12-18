@@ -1,10 +1,10 @@
 ---
-title: "Civil & Constitutional Rights"
+title: "Civil Rights"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Civil & Constitutional Rights
+# Civil Rights
 
 Section overview and linked documents for **Civil & Constitutional Rights**.
 

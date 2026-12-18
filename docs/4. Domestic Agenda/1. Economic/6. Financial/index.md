@@ -1,10 +1,10 @@
 ---
-title: "Financial Regulation & Debt"
+title: "Finance"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Financial Regulation & Debt
+# Finance
 
 Section overview and linked documents for **Financial Regulation & Debt**.
 

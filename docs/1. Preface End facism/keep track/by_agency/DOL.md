@@ -2,7 +2,7 @@
 title: "Department of Labor (DOL) — Accountability Ledger"
 ---
 
-# Department of Labor (DOL) — Accountability & Damage Ledger
+# Department of Labor (DOL) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `DOL` | **[Search All 72 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL)**  
 **Second-Term Leadership (2025–Present):** [Lori Chavez-DeRemer (Secretary of Labor)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Lori%20Chavez-DeRemer%20%28Secretary%20of%20Labor%29); [Keith Sonderling (Deputy Secretary of Labor)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Keith%20Sonderling%20%28Deputy%20Secretary%20of%20Labor%29)  

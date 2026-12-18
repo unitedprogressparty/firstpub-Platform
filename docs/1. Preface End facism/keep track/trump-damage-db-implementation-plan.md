@@ -2,7 +2,7 @@
 title: "Trump Damage DB Implementation Plan"
 ---
 
-# Master Implementation Plan: Trump Administration Damage & Accountability Database (`trump-damage-db`)
+# Master Implementation Plan: Trump Administration Damage Database (`trump-damage-db`)
 
 **Scope:** Second Term & Transition Only (`2024-11-05` to Present)  
 **Database Engine:** Local SQLite (`damage_ledger.db`) with `WAL` mode, Foreign Keys, JSON1, and `FTS5` Full-Text Search  

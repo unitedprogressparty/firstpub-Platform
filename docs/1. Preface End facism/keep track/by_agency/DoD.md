@@ -2,7 +2,7 @@
 title: "Department of Defense (DoD) — Accountability Ledger"
 ---
 
-# Department of Defense (DoD) — Accountability & Damage Ledger
+# Department of Defense (DoD) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `DOD` | **[Search All 1,099 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD)**  
 **Second-Term Leadership (2025–Present):** [Pete Hegseth (Secretary of Defense)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pete%20Hegseth%20%28Secretary%20of%20Defense%29); [Stephen Feinberg (Deputy Secretary of Defense)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Feinberg%20%28Deputy%20Secretary%20of%20Defense%29); [Gen. Dan Caine (Chairman of the Joint Chiefs of Staff)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Gen.%20Dan%20Caine%20%28Chairman%20of%20the%20Joint%20Chiefs%20of%20Staff%29)  

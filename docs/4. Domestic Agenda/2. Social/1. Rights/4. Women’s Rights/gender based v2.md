@@ -1,10 +1,10 @@
 ---
-title: "Combating Gender-Based Violence & Abuse"
-sidebar_label: "Gender-Based Violence & Abuse"
+title: "Combating Gender-Based Violence"
+sidebar_label: "Gender-Based Violence (v2)"
 sidebar_position: 3
 ---
 
-# A Progressive Political Policy Platform to Combat Gender-Based Violence and Abuse in the United States (2025)
+# Progressive Policy Platform to Combat Gender-Based Violence (2025)
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Department of Justice (DOJ)**](../../../../Departments/DOJ.md) (*Office on Violence Against Women (OVW), OJP & CDC Injury Prevention*) · **Partners:** [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../../../../Departments/HHS.md) · [Education (ED)](../../../../Departments/ED.md)  

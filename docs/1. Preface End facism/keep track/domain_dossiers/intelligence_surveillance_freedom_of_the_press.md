@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press"
+title: "Policy Domain Dossier: Intelligence, Surveillance, Press Freedom"
 ---
 
-# Policy Domain Dossier: Intelligence, Surveillance & Freedom of the Press
+# Policy Domain Dossier: Intelligence, Surveillance, Press Freedom
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [525 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) (*[Term 1: 304](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press&term=1) · [Term 2: 221](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press&term=2)*)  
 **Platform Policy Reform Counterpart:** [Digital Privacy & Anti-Surveillance Platform](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)  

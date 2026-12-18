@@ -1,5 +1,5 @@
 ---
-title: "Laura Loomer — Unofficial Security & Loyalty Enforcer"
+title: "Laura Loomer — Unofficial Loyalty Enforcer"
 sidebar_label: "Laura Loomer"
 ---
 

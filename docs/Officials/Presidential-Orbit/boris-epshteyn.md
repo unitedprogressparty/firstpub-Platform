@@ -1,5 +1,5 @@
 ---
-title: "Boris Epshteyn — Shadow Legal & Transition Strategist"
+title: "Boris Epshteyn — Shadow Legal Strategist"
 sidebar_label: "Boris Epshteyn"
 ---
 

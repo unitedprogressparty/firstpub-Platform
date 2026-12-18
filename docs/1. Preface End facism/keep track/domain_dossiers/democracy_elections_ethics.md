@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Democracy, Elections & Ethics"
+title: "Policy Domain Dossier: Democracy, Elections, Ethics"
 ---
 
-# Policy Domain Dossier: Democracy, Elections & Ethics
+# Policy Domain Dossier: Democracy, Elections, Ethics
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [192 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Democracy%2C%20Elections%20%26%20Ethics) (*[Term 1: 46](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Democracy%2C%20Elections%20%26%20Ethics&term=1) · [Term 2: 146](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Democracy%2C%20Elections%20%26%20Ethics&term=2)*)  
 **Platform Policy Reform Counterpart:** [Campaign Finance, Voting Rights & Ethics Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)  

@@ -1,8 +1,8 @@
 ---
-title: "Policy Domain Dossier: Economy & Fiscal Policy"
+title: "Policy Domain Dossier: Economy, Fiscal Policy"
 ---
 
-# Policy Domain Dossier: Economy & Fiscal Policy
+# Policy Domain Dossier: Economy, Fiscal Policy
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [517 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy) (*[Term 1: 169](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy&term=1) · [Term 2: 348](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy&term=2)*)  
 **Platform Policy Reform Counterpart:** [Federal Budget & Progressive Taxation](../../../Federal%20budget.md) · [**Dedicated Sub-Topic: Tariffs & Trade Wars**](../tarrifs.md)  

@@ -1,10 +1,10 @@
 ---
-title: "Military & Defense"
+title: "Defense"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Military & Defense
+# Defense
 
 Section overview and linked documents for **Military & Defense**.
 

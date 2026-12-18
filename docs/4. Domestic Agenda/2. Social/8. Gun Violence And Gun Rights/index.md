@@ -1,10 +1,10 @@
 ---
-title: "Gun Violence & Gun Rights"
+title: "Gun Rights"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Gun Violence & Gun Rights
+# Gun Rights
 
 Section overview and linked documents for **Gun Violence & Gun Rights**.
 

@@ -1,9 +1,9 @@
 ---
-title: "Public Statements, Threats & Conduct — Accountability & Solution"
-sidebar_label: "Public Statements & Conduct"
+title: "Public Statements, Threats, Conduct — Accountability Ledger"
+sidebar_label: "Public Statements"
 ---
 
-# Topic Dossier: Public Statements, Threats & Official Conduct (2016–Present)
+# Topic Dossier: Public Statements, Threats, Official Conduct (2016–Present)
 
 Tracking **1,832 documented statements, threats, press/whistleblower retaliation incidents, and norms violations** across both Trump administrations—projected by **sub-topic over time** and linked directly to **Officials**, **Agencies**, **Timeline Dates**, and **UPP Accountability Reforms**.
 

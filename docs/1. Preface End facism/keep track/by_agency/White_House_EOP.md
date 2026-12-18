@@ -1,8 +1,8 @@
 ---
-title: "Executive Office of the President (White House & OMB) — Accountability Ledger"
+title: "Executive Office of the President (White House, OMB) — Accountability Ledger"
 ---
 
-# Executive Office of the President (White House & OMB) — Accountability & Damage Ledger
+# Executive Office of the President (White House, OMB) — Accountability Ledger
 
 **Accountability Scope:** [Two-Term Chronological Timeline (2016–2021 & 2024–Present)](../chronological_timeline/index.md) | **Database Code(s):** `WHITE_HOUSE` | **[Search All 4,001 Events Live in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE)**  
 **Second-Term Leadership (2025–Present):** [Donald Trump (President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Donald%20Trump%20%28President%29); [JD Vance (Vice President)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=JD%20Vance%20%28Vice%20President%29); [Susie Wiles (Chief of Staff)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Susie%20Wiles%20%28Chief%20of%20Staff%29); [Stephen Miller (Deputy Chief of Staff for Policy)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Miller%20%28Deputy%20Chief%20of%20Staff%20for%20Policy%29); [Russell Vought (OMB Director)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Russell%20Vought%20%28OMB%20Director%29); [Jamieson Greer (U.S. Trade Representative)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Jamieson%20Greer%20%28U.S.%20Trade%20Representative%29)  

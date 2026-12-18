@@ -1,10 +1,10 @@
 ---
-title: "Global Social & Climate Issues"
+title: "Global Issues"
 sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
-# Global Social & Climate Issues
+# Global Issues
 
 Section overview and linked documents for **Global Social & Climate Issues**.
 

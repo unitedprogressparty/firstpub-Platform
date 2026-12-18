@@ -1,9 +1,9 @@
 ---
-title: "Tariffs & Trade Wars — Topic Accountability & Solution"
-sidebar_label: "Tariffs & Trade Wars"
+title: "Tariffs, Trade Wars — Topic Accountability"
+sidebar_label: "Tariffs"
 ---
 
-# Topic Dossier: Tariffs & Trade Wars (2017–2021 & 2025–Present)
+# Topic Dossier: Tariffs, Trade Wars (2017–2021, 2025–Present)
 
 Cross-referencing **756 tariff and trade-war actions** (**252 Term 1** · **504 Term 2**; **2017**: 21, **2018**: 64, **2019**: 62, **2020**: 94, **2021**: 11, **2024**: 14, **2025**: 292, **2026**: 198) from our consolidated catalog—projected here by **sub-topic over time**, linked across **Agencies**, **Executive Orders**, **Officials**, and **Timeline Dates**, and paired directly with our **United Progress Party solution**.
 
