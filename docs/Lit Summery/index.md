@@ -12,9 +12,9 @@ This research library brings together primary background analyses, historical re
 ## 1. Trump–Russia Investigation & Geopolitical Threat Dossiers
 
 - [**Trump–Russia Comprehensive Dossier (1980s–2026)**](./Trump-Russia%20Comprehensive%20Dossier.md) — Flagship unified, fact-checked account spanning 1980s real-estate laundering, Bayrock/Mogilevich, the Mueller and Senate Intelligence investigations, corrected 2024 records, and verified 2025–2026 actions cross-linked to [Officials & Orbit](../Officials/index.md).
-- [**Foundations of Geopolitics (Dugin Analysis)**](./Foundations%20of%20Geopolitics.md) — In-depth breakdown of Aleksandr Dugin's 1997 Kremlin geopolitical doctrine targeting NATO, Eastern Europe, and American domestic polarization.
+- [**<u>Foundations of Geopolitics</u> (Dugin Analysis)**](./Foundations%20of%20Geopolitics.md) — In-depth breakdown of Aleksandr Dugin's 1997 Kremlin geopolitical doctrine targeting NATO, Eastern Europe, and American domestic polarization.
 - [**Iran: Strategic Foreign Policy & Analysis**](./Iran.md) — Analysis of nuclear diplomacy, JCPOA vs. "maximum pressure," regional proxies, and democratic solidarity.
-- [**The Network State: Crypto Colonialism & VC Governance**](./Network%20State.md) — Critical examination of billionaire exit-state ideology, company towns, and private-capital governance schemes.
+- [**<u>The Network State</u>: Crypto Colonialism & VC Governance**](./Network%20State.md) — Critical examination of billionaire exit-state ideology, company towns, and private-capital governance schemes.
 - [**Project 2025 Overview**](./Project%202025.md) — Institutional analysis of Heritage's executive-consolidation blueprint (paired with our live line-by-line [**Project 2025 Tracker**](../1.%20Preface%20End%20facism/keep%20track/project_2025/index.md)).
 
 ## 2. Democratic Resistance, Organizing & Political Economy

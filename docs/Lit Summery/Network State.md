@@ -472,41 +472,34 @@ The ideological blueprint for the Network State is rooted in a diverse
 body of literature and thought that challenges traditional notions of
 democracy and statehood. Key influential works include:
 
--   **\"The Network State\" by Balaji Srinivasan:\
-    ** This book outlines a vision of a new form of sovereignty built on
+-   **<u>The Network State</u> by Balaji Srinivasan:** This book outlines a vision of a new form of sovereignty built on
     distributed, digital communities. Srinivasan argues that technology
     and cryptocurrency can be harnessed to create self-governing
     entities that bypass traditional state structures.
 
--   **\"Zero to One\" by Peter Thiel:\
-    ** Thiel's work emphasizes the transformative potential of
+-   **<u>Zero to One</u> by Peter Thiel:** Thiel's work emphasizes the transformative potential of
     technology and innovation. It lays the groundwork for rethinking
     state and economic models, suggesting that groundbreaking innovation
     can disrupt established institutions.
 
--   **\"The Dark Enlightenment\" by Nick Land:\
-    ** Although controversial, this essay has influenced a segment of
+-   **<u>The Dark Enlightenment</u> by Nick Land:** Although controversial, this essay has influenced a segment of
     Silicon Valley's intellectual milieu by promoting anti-democratic,
     neoreactionary ideas. Its advocacy for "exit" strategies and
     skepticism toward democratic processes resonate with the more
     radical visions of the Network State.
 
--   **\"Patchwork: A Political System for the 21st Century\" by Curtis
-    Yarvin:\
-    ** Yarvin's work argues for the creation of micro-states or
+-   **<u>Patchwork: A Political System for the 21st Century</u> by Curtis Yarvin:** Yarvin's work argues for the creation of micro-states or
     "patchworks" run by corporate entities. It envisions a political
     system where dissatisfied citizens can "exit" from traditional
     democracies and join independent, corporate-backed enclaves.
 
--   **\"The Techno-Optimist Manifesto\" by Marc Andreessen:\
-    ** This manifesto extols the virtues of unrestrained technological
+-   **<u>The Techno-Optimist Manifesto</u> by Marc Andreessen:** This manifesto extols the virtues of unrestrained technological
     innovation as the key to overcoming societal stagnation. Its
     underlying belief that technology can and should reshape governance
     is central to the Network State ideology.
 
 -   **Additional Works:\
-    ** Other writings, such as Saifedean Ammous's \"The Bitcoin
-    Standard,\" provide an economic rationale for the transformative
+    ** Other writings, such as Saifedean Ammous's <u>The Bitcoin Standard</u>, provide an economic rationale for the transformative
     power of cryptocurrency, while academic analyses on decentralization
     and digital governance further reinforce the theoretical foundation
     behind these new models.

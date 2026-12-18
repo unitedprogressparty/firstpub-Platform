@@ -7,7 +7,7 @@ Project 2025 is touted by its architects as a visionary blueprint for
 radically restructuring American government, yet from a left”leaning
 perspective it stands as a dangerous, authoritarian manifesto designed
 to dismantle democratic norms and concentrate power in the hands of an
-ideologically rigid elite. The 900-page "Mandate for Leadership"
+ideologically rigid elite. The 900-page <u>Mandate for Leadership</u>
 proposes a wholesale reclassification of tens of thousands---up to
 50,000 in some estimates---of federal **employees as political
 appointees so they can be swiftly replaced with loyalists**. This
@@ -97,7 +97,7 @@ perspectives and enforce a singular, regressive worldview.
 
 Ideologically, the document is steeped in Christian nationalist rhetoric
 and builds upon decades of conservative policy literature, notably the
-Heritage Foundation's Mandate for Leadership series. While these texts
+Heritage Foundation's <u>Mandate for Leadership</u> series. While these texts
 have shaped conservative governance, they have also historically
 provided the ideological cover for the centralization of power. The
 embrace of unitary executive theory within this framework has been used

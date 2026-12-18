@@ -3,7 +3,7 @@ title: "Resistance & Anti-Authoritarianism Books (Extended Notes)"
 sidebar_label: "Resistance Books (Extended Notes)"
 ---
 
-# RULES FOR RADICALS
+# <u>RULES FOR RADICALS</u>
 
 ## The Necessity of Organized Communities
 
@@ -125,7 +125,7 @@ gains. A carefully choreographed interplay between aggressive tactics
 and willingness to negotiate often compels the other side to act in good
 faith.
 
-# THIS IS AN UPRISING
+# <u>THIS IS AN UPRISING</u>
 
 ## The Power of Mass Mobilization
 
@@ -250,7 +250,7 @@ engagement cements the gains and wards off complacency, ensuring that a
 successful uprising truly ushers in a new era rather than a brief
 episode of change.
 
-# WHY CIVIL RESISTANCE WORKS
+# <u>WHY CIVIL RESISTANCE WORKS</u>
 
 ## Empirical Evidence of Nonviolent Efficacy
 
@@ -380,7 +380,7 @@ finds itself scrutinized on a world stage. The synergy of local bravery
 and global solidarity cements the argument that civil resistance stands
 on firm ethical and strategic ground.
 
-# BLUEPRINT FOR REVOLUTION
+# <u>BLUEPRINT FOR REVOLUTION</u>
 
 ## Creative Provocation
 
@@ -507,7 +507,7 @@ structure finds itself perpetually on the defensive. At a critical
 juncture, widespread participation peaks, and a decisive confrontation
 can topple the old order or force systemic reform.
 
-# SHUT IT DOWN
+# <u>SHUT IT DOWN</u>
 
 ## Embodiment of Confrontation
 
@@ -631,7 +631,7 @@ forcing accountability. Each wave of mobilization sends the same
 message: ordinary routines will not resume until justice is served, and
 real solutions replace platitudes.
 
-# THE ANARCHIST COOKBOOK
+# <u>THE ANARCHIST COOKBOOK</u>
 
 ## Rejection of Mainstream Institutions
 
@@ -759,7 +759,7 @@ grows, sabotage aims to clear away the old apparatus, paving a path for
 these grassroots solutions to become the norm rather than a subculture
 fringe.
 
-# STEAL THIS BOOK
+# <u>STEAL THIS BOOK</u>
 
 ## Emphasis on Living Outside Conventional Systems
 
@@ -886,7 +886,7 @@ Ultimately, proponents see in these webs of solidarity a blueprint for a
 post-consumerist world rooted in trust, creativity, and shared
 abundance.
 
-# ON GUERRILLA WARFARE
+# <u>ON GUERRILLA WARFARE</u>
 
 ## Peasant-Focused Revolution
 
@@ -1014,7 +1014,7 @@ accomplishments in rebuilding a fractured society. This broader
 acceptance helps deter external powers from undermining the newly formed
 government.
 
-# DAYS OF WAR, NIGHTS OF LOVE
+# <u>DAYS OF WAR, NIGHTS OF LOVE</u>
 
 ## Total Rejection of Capitalist Norms
 
@@ -1142,7 +1142,7 @@ In this sense, personal life becomes a frontier for exploring how to
 break from capitalist values that reduce human intimacy to ownership or
 transaction.
 
-# THE TURNER DIARIES
+# <u>THE TURNER DIARIES</u>
 
 ## Vision of Apocalyptic Conflict
 
@@ -1260,7 +1260,7 @@ internal brutality may deter fence-sitters. Ultimately, robust social
 movements rooted in tolerance and equity form a counterweight, offering
 alternative channels for discontent rather than violent scapegoating.
 
-# WAGING NONVIOLENT STRUGGLE
+# <u>WAGING NONVIOLENT STRUGGLE</u>
 
 ## Systematic Analysis of Past Campaigns
 
@@ -1376,7 +1376,7 @@ structured, historically informed context. This legacy extends beyond a
 single campaign or leader, morphing into a living tradition of
 resistance that outlives any one era.
 
-# BEAUTIFUL TROUBLE
+# <u>BEAUTIFUL TROUBLE</u>
 
 ## Compilation of Action Frameworks
 
@@ -1497,7 +1497,7 @@ society's hierarchies. Intersectionality does more than expand numbers;
 it enriches the movement's moral fabric, demonstrating a profound
 commitment to holistic liberation.
 
-# DIRECT ACTION
+# <u>DIRECT ACTION</u>
 
 ## Defining Militancy in Modern Movements
 
@@ -1614,7 +1614,7 @@ Victories, even partial ones, fuel further waves of disruption. A
 self-sustaining cycle forms: direct action begets tangible wins, which
 embolden participants to push for broader systemic changes.
 
-# FULL SPECTRUM RESISTANCE
+# <u>FULL SPECTRUM RESISTANCE</u>
 
 ## All-Encompassing Approach
 
@@ -1759,7 +1759,7 @@ months or even years, this measured approach molds a determined and
 adaptable force, steadily advancing toward the goal of systemic
 liberation.
 
-# TWITTER AND TEAR GAS
+# <u>TWITTER AND TEAR GAS</u>
 
 ## Networked Mobilization
 
@@ -1876,7 +1876,7 @@ into methodical planning, training, and resource allocation. The digital
 realm thus becomes a preliminary staging ground for robust campaigns
 that eventually manifest on streets, workplaces, and legislative halls.
 
-# HOW TO BLOW UP A PIPELINE
+# <u>HOW TO BLOW UP A PIPELINE</u>
 
 ## Moral Justification for Property Destruction
 
