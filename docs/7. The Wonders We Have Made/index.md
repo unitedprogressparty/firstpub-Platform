@@ -8,13 +8,15 @@ sidebar_label: "The Wonders We Have Made"
 > *"Yet we stand outcast and starving 'midst the wonders we have made."*  
 > — Ralph Chaplin, *Solidarity Forever*
 
-Every movement eventually faces the real question: once you stop the bleeding, what kind of daily life are we actually trying to build?
+Every serious movement eventually has to stop talking only about what hurts and answer the real question: once you stop the bleeding, what kind of life are we actually walking into?
 
-Workers, scientists, teachers, mechanics, farmers, nurses, builders, and artists have already engineered a civilization of staggering abundance. We keep continents lit at three in the morning, pipe clean water at the twist of a handle, cure plagues in public labs, carry human knowledge in pocket glass, harvest enough grain to feed humanity twice over, and bridge oceans and skies.
+Look around before sunrise. Workers, nurses, linemen, farmers, machinists, teachers, scientists, and artists have already built a civilization of staggering, ridiculous abundance. We keep entire continents humming with light at three in the morning. We pipe clean drinking water into millions of kitchens at the twist of a handle. We cure ancient plagues in public labs, carry all human libraries inside pocket glass, harvest enough grain to feed humanity twice over, and throw steel spans and silver wings across oceans.
 
-Yet the people who built and run these wonders still lose Tuesdays to rent panic, ration insulin, crawl through traffic, drown in student debt, and dread growing old. That contradiction is not a law of physics. *Homo sapiens*—and Americans in particular—sit at the top of the food chain as the unmatched apex force of both destruction and creation in the known universe. We remake and even wreck ecosystems accidentally like Lennie in *Of Mice and Men*, let alone on purpose; we face zero physical blockers and zero invincible enemies. The oligarchy and ownership class exist strictly under the people's consent, holding nothing we did not build and hand them—meaning we can dismantle a broken order and build a humane one whenever we choose.
+And yet the people who built every inch of it still wake up on Tuesdays clutching their chests over rent, rationing insulin, crawling through highway smog, drowning in student debt at twenty-three, and terrified of growing old.
 
-These five chapters lay out the full case—what we already built, how an ordinary free week feels, the public cathedrals worth raising next, how art and discovery flourish without desperation, and why nothing rotten is permanent—alongside the concrete legal framework in [Big Changes](../2.%20Big%20Changes.md) and our [Domestic Policy Agenda](../4.%20Domestic%20Agenda/index.md).
+Stop calling that tragedy normal. It isn't weather, and it isn't physics. *Homo sapiens*—and Americans in particular—sit at the apex of the food chain as the unmatched force of both destruction and creation in the known universe. We remake continents and wreck ecosystems like Lennie in *Of Mice and Men* even when we aren't trying, let alone when we mean to. We have zero physical blockers and zero invincible enemies. The oligarchy and ownership class exist strictly under the people's consent, holding nothing we did not build and hand to them. We can crash a rotten order to the floor and build a humane one in a single day by choice whenever we decide we are done waiting.
+
+Don't read these five chapters like a museum plaque. Read them like an inventory of what already belongs to you—backed by the legal machinery in [Big Changes](../2.%20Big%20Changes.md) and our [Domestic Policy Agenda](../4.%20Domestic%20Agenda/index.md)—and decide what you're ready to claim.
 
 ## Chapters
 
