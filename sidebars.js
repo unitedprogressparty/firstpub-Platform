@@ -5,7 +5,7 @@ const sidebars = {
   tutorialSidebar: [
     {
       type: 'category',
-      label: 'Platform & Vision',
+      label: 'Vision for the Future',
       link: {type: 'doc', id: 'Big Changes'},
       collapsed: false,
       items: [

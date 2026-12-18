@@ -199,7 +199,7 @@ const config = {
                 to: '/docs/Preface End facism/How to win',
               },
               {
-                label: 'Platform & Vision',
+                label: 'Vision for the Future',
                 to: '/docs/Big Changes',
               },
             ],
