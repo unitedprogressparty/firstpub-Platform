@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Environment, Energy, Public Lands"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,119 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands) (*[Term 1: 369](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands&term=1) · [Term 2: 750](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Environment%2C%20Energy%20%26%20Public%20Lands&term=2)*)  
 **Platform Policy Reform Counterpart:** [Environmental Protection & Climate Mitigation](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 
@@ -23,9 +23,9 @@ title: "Policy Domain Dossier: Environment, Energy, Public Lands"
 | [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **28** | [Filter 28 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
 | [**Department of Commerce (DOC)**](../by_agency/Commerce.md) | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
 | [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FERC&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
 | [**Department of the Treasury**](../by_agency/Treasury.md) | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
 | [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FERC&domain=Environment%2C%20Energy%20%26%20Public%20Lands) |
 
 ---
 

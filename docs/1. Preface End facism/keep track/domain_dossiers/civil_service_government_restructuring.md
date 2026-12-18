@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Civil Service Restructuring"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [527 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring) (*[Term 1: 47](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=1) · [Term 2: 480](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=2)*)  
 **Platform Policy Reform Counterpart:** [Executive Branch & Civil Service Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Civil Service Restructuring"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
+| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **172** | [Filter 172 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 | [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **87** | [Filter 87 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **83** | [Filter 83 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **71** | [Filter 71 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **61** | [Filter 61 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 | [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **42** | [Filter 42 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 | [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **24** | [Filter 24 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **18** | [Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=GSA&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **17** | [Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=SSA&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../by_agency/Financial_and_Market_Regulators.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FTC&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 | [**Department of Education (ED)**](../by_agency/ED.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **15** | [Filter 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 | [**Department of Defense (DoD)**](../by_agency/DoD.md) | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 | [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**U.S. Agency for International Development (USAID)**](../by_agency/USAID.md) | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 
 ---
 
@@ -78,14 +78,12 @@ title: "Policy Domain Dossier: Civil Service Restructuring"
 - **Responsible Department:** [White House / OMB](../by_agency/White_House_EOP.md) (*White House Counsel, Pardons & Ethics*) | **Severity:** 4/5
 - **Named Leadership:** [Pam Bondi (Attorney General)](../by_agency/DOJ.md); [Donald Trump (President)](../by_agency/White_House_EOP.md); [Russell Vought (OMB Director)](../by_agency/White_House_EOP.md)
 - **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-bondi-firing/), [Democracy Forward Case Dockets](https://democracyforward.org)
-- **Summary:** The post CREW statement on &lt;span class="dewidow"&gt;Bondi firing&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on Bondi firing: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../by_agency/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2025-12-18]](../chronological_timeline/2025-12.md#d-2025-12-18) [Ethics/Rule of Law Investigation: DC Circuit unanimously denies DOGE effort to block discovery in CREW FOIA lawsuit](https://www.citizensforethics.org/news/press-releases/dc-circuit-unanimously-denies-doge-effort-to-block-discovery-in-crew-foia-lawsuit/)
 - **Responsible Department:** [DOGE](../by_agency/DOGE_OPM_GSA.md) (*Department of Government Efficiency (DOGE)*) | **Severity:** 4/5
 - **Named Leadership:** [Elon Musk (DOGE)](../by_agency/DOGE_OPM_GSA.md); [Russell Vought (OMB Director)](../by_agency/White_House_EOP.md)
 - **Attributed Sources (3):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/dc-circuit-unanimously-denies-doge-effort-to-block-discovery-in-crew-foia-lawsuit/), [Democracy Forward Case Dockets](https://democracyforward.org)
-- **Summary:** The post DC Circuit unanimously denies [DOGE](../by_agency/DOGE_OPM_GSA.md) effort to block discovery in CREW &lt;span class="dewidow"&gt;FOIA lawsuit&lt;/span&gt; appeared first on CREW | Citizens for Responsibility and Ethics in Washington.
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in DC Circuit unanimously denies [DOGE](../by_agency/DOGE_OPM_GSA.md) effort to block discovery in CREW FOIA lawsui: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../by_agency/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
 ### [[2025-11-06]](../chronological_timeline/2025-11.md#d-2025-11-06) [Federal Challenge: American Federation of Government Employees, AFL-CIO v. Kupor (D. Mass.)1:25-cv-13305](https://www.courtlistener.com/docket/71884278/american-federation-of-government-employees-afl-cio-v-kupor/)

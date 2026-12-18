@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Labor, Worker Rights"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [137 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights) (*[Term 1: 41](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights&term=1) · [Term 2: 96](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights&term=2)*)  
 **Platform Policy Reform Counterpart:** [Worker Rights, Unions & Employment Agenda](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [All 513 Executive Orders](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 
@@ -17,15 +17,15 @@ title: "Policy Domain Dossier: Labor, Worker Rights"
 | [**Department of Labor (DOL)**](../by_agency/DOL.md) | **31** | [Filter 31 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&domain=Labor%20%26%20Worker%20Rights) |
 | [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **25** | [Filter 25 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Labor%20%26%20Worker%20Rights) |
 | [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **21** | [Filter 21 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Labor%20%26%20Worker%20Rights) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Labor%20%26%20Worker%20Rights) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Labor%20%26%20Worker%20Rights) |
+| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Labor%20%26%20Worker%20Rights) |
 | [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Labor%20%26%20Worker%20Rights) |
 | [**Department of Education (ED)**](../by_agency/ED.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Labor%20%26%20Worker%20Rights) |
 | [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Labor%20%26%20Worker%20Rights) |
 | [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Labor%20%26%20Worker%20Rights) |
 | [**Department of the Treasury**](../by_agency/Treasury.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Labor%20%26%20Worker%20Rights) |
 | [**Department of State (DOS)**](../by_agency/DOS.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Labor%20%26%20Worker%20Rights) |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Labor%20%26%20Worker%20Rights) |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Labor%20%26%20Worker%20Rights) |
 
 ---
 
