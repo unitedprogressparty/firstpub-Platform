@@ -333,3 +333,29 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Office of Labor-Management Standards (OLMS)
 - Office of Disability Employment Policy (ODEP) & Women's Bureau
 - Office of Workers' Compensation Programs (OWCP)
+
+---
+
+## Individual Harms Tracked by Topic (8)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+
+- [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (5)
+
+- [**Blocking Overtime Pay Protections for Millions of Salaried Workers**](../by_topic/labor-unions-and-consumer-protection/gutting-overtime-pay-eligibility-for-millions-of-workers.md) *(Both Terms)* — Solution: [Enforce Strict 1.5x Overtime Over 8 Hours/Day & 40 Hours/Week](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/4.%20PTO,%20Safety.md)
+- [**Gutting OSHA Inspections, Injury Reporting & Extreme-Heat Protections**](../by_topic/labor-unions-and-consumer-protection/gutting-osha-workplace-and-heat-safety-enforcement.md) *(Both Terms)* — Solution: [Triple OSHA Enforcement, Binding Heat Standards & Paid Leave](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/4.%20PTO,%20Safety.md)
+- [**Weakening Independent-Contractor & Joint-Employer Wage-Theft Rules**](../by_topic/labor-unions-and-consumer-protection/enabling-gig-worker-misclassification-and-wage-theft.md) *(Both Terms)* — Solution: [National ABC Test Against Misclassification & Living Minimum Wage](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md)
+- [**Repealing the Federal Contractor \$17.75 Minimum Wage & Prevailing-Wage Rules**](../by_topic/labor-unions-and-consumer-protection/repealing-federal-contractor-minimum-wage-and-labor-standards.md) *(Term 2 (2025–Present))* — Solution: [Index Federal & Contractor Minimum Wage to a True Living Wage](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md)
+- [**Pausing Coal-Miner Black-Lung Silica Protections & Closing MSHA Safety Offices**](../by_topic/labor-unions-and-consumer-protection/weakening-mine-safety-silica-rules-and-child-labor-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Enforce Strict Mine Safety, Black-Lung Care & Zero-Tolerance Child-Labor Laws](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/3.%20Child%20Protections.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Revoking LBJ's 1965 Civil-Rights Order (EO 11246) & Purging Federal DEI**](../by_topic/civil-rights-women-and-lgbtq/repealing-1965-equal-employment-order-and-dismantling-dei.md) *(Term 2 (2025–Present))* — Solution: [Restore Equal-Opportunity Contracting & Anti-Discrimination Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
+
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (1)
+
+- [**Repealing Net Neutrality & Threatening Independent Federal Economic Statistics**](../by_topic/press-freedom-and-censorship/repealing-net-neutrality-and-suppressing-economic-data.md) *(Both Terms)* — Solution: [Restore Net Neutrality & Statutory Independence of Federal Data Agencies](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)

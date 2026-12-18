@@ -337,3 +337,31 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Maritime Administration (MARAD)
 - Surface Transportation Board (STB)
 - Office of Inspector General (OIG)
+
+---
+
+## Individual Harms Tracked by Topic (7)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
+
+- [**Elon Musk & DOGE Conflicts Across Agencies Regulating SpaceX, Tesla & xAI**](../by_topic/corruption-and-self-dealing/musk-doge-conflicts-of-interest.md) *(Term 2 (2025–Present))* — Solution: [Ban Special-Government-Employee Contractor Self-Dealing](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**White House South Lawn Tesla Infomercial & Federal Starlink Steering**](../by_topic/corruption-and-self-dealing/white-house-tesla-infomercial-and-starlink-federal-push.md) *(Term 2 (2025–Present))* — Solution: [Strict Federal Procurement Ethics & Ban on Executive Commercial Endorsements](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+
+- [**Reckless Firings at FAA Aviation Safety, NOAA Weather & NNSA Nuclear Security**](../by_topic/doge-and-civil-service-purges/purging-faa-noaa-and-nuclear-safety-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect Public-Safety Scientific Agencies From Political Purges](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (2)
+
+- [**Rolling Back Clean-Car Tailpipe Emissions & Fuel-Economy Rules**](../by_topic/climate-epa-and-public-lands/rolling-back-clean-car-tailpipe-and-ev-standards.md) *(Both Terms)* — Solution: [Strict Tailpipe Standards, Electrification & Public Rail Investment](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
+- [**Attacking California & Multi-State Clean Air Act Vehicle Waivers**](../by_topic/climate-epa-and-public-lands/revoking-california-clean-air-act-waiver.md) *(Both Terms)* — Solution: [Protect State Clean Air Authority & National Zero-Emission Floors](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (1)
+
+- [**Freezing & Politicizing DOT Transit, Rail & Bridge Infrastructure Grants**](../by_topic/taxes-debt-and-safety-net-cuts/starving-public-transit-rail-and-local-infrastructure-grants.md) *(Term 2 (2025–Present))* — Solution: [Reclaim Public Rail Rights-of-Way & Expand Reliable Public Transit](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+
+- [**Undercutting the FTC Noncompete Ban & Airline Consumer Compensation**](../by_topic/labor-unions-and-consumer-protection/blocking-federal-noncompete-ban-and-airline-refund-protections.md) *(Term 2 (2025–Present))* — Solution: [Statutorily Ban Noncompetes & Enforce Strict Passenger Rights](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)

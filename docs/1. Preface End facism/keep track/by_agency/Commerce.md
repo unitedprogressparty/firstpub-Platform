@@ -334,3 +334,52 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Economic Development Administration (EDA)
 - Minority Business Development Agency (MBDA)
 - U.S. Patent and Trademark Office (USPTO)
+
+---
+
+## Individual Harms Tracked by Topic (22)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (4)
+
+- [**Fast-Tracked Chinese Trademarks for Ivanka Trump**](../by_topic/corruption-and-self-dealing/ivanka-trump-china-trademarks.md) *(Term 1 (2017–2021))* — Solution: [Anti-Nepotism Enforcement & Family Divestiture Rules](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Term 1 Cabinet Ethics Scandals (Price, Zinke, Ross & Carson)**](../by_topic/corruption-and-self-dealing/cabinet-ethics-scandals-price-zinke-ross-carson.md) *(Term 1 (2017–2021))* — Solution: [Strict Cabinet Financial Disclosure & Inspector General Independence](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Arbitrary Tariff Exemptions Rewarding Political Donors & Allies**](../by_topic/corruption-and-self-dealing/tariff-exemption-pay-to-play.md) *(Both Terms)* — Solution: [End Unilateral Executive Tariff Patronage & Mandate Transparency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**White House South Lawn Tesla Infomercial & Federal Starlink Steering**](../by_topic/corruption-and-self-dealing/white-house-tesla-infomercial-and-starlink-federal-push.md) *(Term 2 (2025–Present))* — Solution: [Strict Federal Procurement Ethics & Ban on Executive Commercial Endorsements](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (1)
+
+- [**2020 Census Manipulation & Attempted Exclusion of Residents From Apportionment**](../by_topic/election-subversion-and-jan-6/2020-census-citizenship-question-and-undercount.md) *(Term 1 (2017–2021))* — Solution: [Independent Non-Partisan Census Bureau & House Expansion](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+
+- [**Reckless Firings at FAA Aviation Safety, NOAA Weather & NNSA Nuclear Security**](../by_topic/doge-and-civil-service-purges/purging-faa-noaa-and-nuclear-safety-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect Public-Safety Scientific Agencies From Political Purges](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
+
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (10)
+
+- [**Term 1 Section 232 Steel & Aluminum Tariffs on Democratic Allies**](../by_topic/tariffs-and-trade-wars/term1-section-232-steel-aluminum-tariffs.md) *(Term 1 (2017–2021))* — Solution: [End Abusive Section 232 Tariffs on Allies & Negotiate Green-Steel Standards](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
+- [**Term 1 Section 301 China Trade War Taxing \$360B+ in Goods**](../by_topic/tariffs-and-trade-wars/term1-section-301-china-trade-war.md) *(Term 1 (2017–2021))* — Solution: [Targeted Friend-Shoring & Domestic Investment Over Regressive Consumer Tariffs](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+- [**Retaliatory Farm Export Collapse & \$28 Billion Taxpayer Bailouts**](../by_topic/tariffs-and-trade-wars/term1-farm-retaliation-and-28-billion-bailouts.md) *(Term 1 (2017–2021))* — Solution: [Stable Family-Farm Parity & Predictable Export Trade Policy](../../../4.%20Domestic%20Agenda/1.%20Economic/4.%20Food%20Insecurity/1.%20Agricultural%20Subsidies.md)
+- [**2025 IEEPA Emergency 25% Tariffs on Canada & Mexico**](../by_topic/tariffs-and-trade-wars/term2-ieepa-canada-mexico-25-percent-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Day-One Rescission of Unlawful IEEPA Blanket Tariffs](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+- [**'Liberation Day' Universal 10% & Reciprocal Global Tariffs**](../by_topic/tariffs-and-trade-wars/term2-liberation-day-global-reciprocal-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Repeal Regressive Blanket Tariffs & Restore Congressional Trade Authority](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+- [**Abrupt Repeal of Duty-Free De Minimis Treatment for Everyday Parcels**](../by_topic/tariffs-and-trade-wars/de-minimis-exemption-repeal.md) *(Term 2 (2025–Present))* — Solution: [Targeted Forced-Labor & Safety Customs Rules Without Regressive Fees](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+- [**2025–2026 Sectoral Tariffs on Autos, Steel, Aluminum, Copper & Generic Drugs**](../by_topic/tariffs-and-trade-wars/term2-sectoral-auto-metals-pharma-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Public Domestic Generic-Drug Manufacturing Instead of Medicine Tariffs](../../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
+- [**50% Coercive Tariffs on Canada Tied to '51st State' Annexation Threats**](../by_topic/tariffs-and-trade-wars/canada-50-percent-tariff-coercion-and-51st-state.md) *(Term 2 (2025–Present))* — Solution: [Restore Respectful North American Trade & Labor/Climate Standards](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
+- [**Unlawful Executive Tariff Overreach Challenged in Court of International Trade**](../by_topic/tariffs-and-trade-wars/court-of-international-trade-tariff-overreach.md) *(Term 2 (2025–Present))* — Solution: [Reclaim Congressional Constitutional Authority Over Tariffs & Taxes](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)
+- [**Paralyzing the WTO Appellate Body & Breaking Rules-Based Trade Enforcement**](../by_topic/tariffs-and-trade-wars/paralyzing-wto-appellate-body-and-trade-dispute-rules.md) *(Term 1 (2017–2021))* — Solution: [Reform Global Trade Arbitration Around Labor, Climate & Fair Competition](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (4)
+
+- [**Halting Offshore Wind Leasing & Freezing Federal Renewable Permits**](../by_topic/climate-epa-and-public-lands/halting-offshore-and-onshore-wind-permitting.md) *(Term 2 (2025–Present))* — Solution: [Fast-Track Wind, Solar, Storage & Modern Grid Permitting](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Gutting Endangered Species Act Habitat & Listing Rules**](../by_topic/climate-epa-and-public-lands/gutting-endangered-species-act-protections.md) *(Both Terms)* — Solution: [Strengthen the Endangered Species Act & 30x30 Habitat Restoration](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
+- [**Censoring Climate Science & Slashing NOAA Weather & Climate Staff**](../by_topic/climate-epa-and-public-lands/censoring-federal-climate-science-and-noaa-cuts.md) *(Both Terms)* — Solution: [Protect Scientific Integrity & Fully Fund NOAA & Climate Research](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
+- [**Fast-Tracking Deep-Sea Seabed Mining & Gutting Appliance Efficiency Standards**](../by_topic/climate-epa-and-public-lands/deep-sea-mining-and-repealing-appliance-efficiency-standards.md) *(Both Terms)* — Solution: [Enforce Ocean Ecosystem Moratoriums & Modern Efficiency Standards](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Eliminating Minority Business Development Agency & Slashing USDA Civil Rights**](../by_topic/civil-rights-women-and-lgbtq/canceling-minority-business-and-black-farmer-relief.md) *(Term 2 (2025–Present))* — Solution: [Close the Racial Wealth Gap & Enforce Equitable Economic Access](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
+
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (1)
+
+- [**Repealing Net Neutrality & Threatening Independent Federal Economic Statistics**](../by_topic/press-freedom-and-censorship/repealing-net-neutrality-and-suppressing-economic-data.md) *(Both Terms)* — Solution: [Restore Net Neutrality & Statutory Independence of Federal Data Agencies](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)

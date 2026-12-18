@@ -381,3 +381,67 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Countering Weapons of Mass Destruction Office (CWMD)
 - Office of Intelligence and Analysis (I&A)
 - Management Directorate
+
+---
+
+## Individual Harms Tracked by Topic (31)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+
+- [**Mar-a-Lago & Bedminster Secret Service Overcharging**](../by_topic/corruption-and-self-dealing/mar-a-lago-secret-service-overcharging.md) *(Both Terms)* — Solution: [Prohibit Federal Spending at Presidential Properties](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (4)
+
+- [**Firing CISA Director Chris Krebs & Dismantling Election-Security Defense**](../by_topic/election-subversion-and-jan-6/firing-cisa-director-chris-krebs-and-gutting-election-security.md) *(Both Terms)* — Solution: [Restore CISA Election Defense & Independent Cybersecurity Audits](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
+- [**EO 14248 Unlawful Presidential Overhaul of Voter Registration & Mail Ballots**](../by_topic/election-subversion-and-jan-6/eo-14248-voting-restrictions-and-citizenship-barriers.md) *(Term 2 (2025–Present))* — Solution: [Automatic Voter Registration, VRA Restoration & Federal Ballot Access](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
+- [**Demanding Sensitive State Voter Rolls & Intimidating Local Election Workers**](../by_topic/election-subversion-and-jan-6/demanding-state-voter-rolls-and-prosecuting-election-officials.md) *(Term 2 (2025–Present))* — Solution: [Protect Voter Data Privacy & Shield Local Election Workers](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
+- [**Draft Executive Order Ordering the Military to Seize State Voting Machines**](../by_topic/election-subversion-and-jan-6/draft-executive-order-to-seize-voting-machines.md) *(Term 1 (2017–2021))* — Solution: [Constitutional Guardrails Prohibiting Military Interference in Elections](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md)
+
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (17)
+
+- [**Muslim Travel Ban (EO 13769 & EO 13780)**](../by_topic/immigration-and-border-abuses/muslim-travel-ban-eo-13769.md) *(Term 1 (2017–2021))* — Solution: [NO BAN Act Codification & Non-Discriminatory Legal Pathways](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**'Zero Tolerance' Policy Forcibly Separating 5,500+ Migrant Children**](../by_topic/immigration-and-border-abuses/zero-tolerance-family-separation.md) *(Term 1 (2017–2021))* — Solution: [Permanent Statutory Ban on Family Separation & DOJ Prosecution of Abuses](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**'Remain in Mexico' (MPP) Forcing Asylum Seekers Into Cartel Danger**](../by_topic/immigration-and-border-abuses/remain-in-mexico-mpp.md) *(Both Terms)* — Solution: [Fair Domestic Asylum Adjudication & Legal Counsel Access](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Abusing Title 42 Public-Health Authority to Expel Asylum Seekers**](../by_topic/immigration-and-border-abuses/title-42-asylum-expulsions.md) *(Term 1 (2017–2021))* — Solution: [Statutory Bar Against Abusing Public-Health Law to Suspend Asylum](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Fake National Emergency to Divert \$10B+ Pentagon Funds to Border Wall**](../by_topic/immigration-and-border-abuses/border-wall-pentagon-fund-diversion.md) *(Term 1 (2017–2021))* — Solution: [Reform National Emergencies Act & Enforce Congressional Power of the Purse](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Attempting to Terminate DACA & Strip Protections From 700,000+ Dreamers**](../by_topic/immigration-and-border-abuses/daca-termination-and-dreamer-targeting.md) *(Both Terms)* — Solution: [Permanent Pathway to Citizenship for Dreamers & Long-Term Residents](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Invoking 1798 Alien Enemies Act & Renditioning Migrants to El Salvador's CECOT**](../by_topic/immigration-and-border-abuses/alien-enemies-act-and-cecot-renditions.md) *(Term 2 (2025–Present))* — Solution: [Repeal Alien Enemies Act Abuse & Prosecute Unlawful Renditions](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Wrongful Rendition of Kilmar Abrego Garcia & Defying Supreme Court Return Order**](../by_topic/immigration-and-border-abuses/defying-abrego-garcia-court-orders.md) *(Term 2 (2025–Present))* — Solution: [Prosecute Current ICE/CBP Officials & Enforce Contempt Sanctions](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Unconstitutional Order Stripping 14th Amendment Birthright Citizenship (EO 14160)**](../by_topic/immigration-and-border-abuses/birthright-citizenship-revocation-eo-14160.md) *(Term 2 (2025–Present))* — Solution: [Immediate Rescission & Unconditional Defense of the 14th Amendment](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Using Guantanamo Bay Military Base as a Migrant Detention Camp**](../by_topic/immigration-and-border-abuses/guantanamo-bay-migrant-detention-camp.md) *(Term 2 (2025–Present))* — Solution: [Close Offshore Migrant Detention & End Militarized Immigration Custody](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Authorizing ICE Raids Inside Schools, Churches & Hospitals**](../by_topic/immigration-and-border-abuses/rescinding-sensitive-locations-school-church-hospital-raids.md) *(Term 2 (2025–Present))* — Solution: [Codify Sensitive-Locations Protections & Prosecute Unlawful Raids](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Mass Revocation of Temporary Protected Status (TPS) & CHNV Humanitarian Parole**](../by_topic/immigration-and-border-abuses/stripping-tps-and-humanitarian-parole.md) *(Term 2 (2025–Present))* — Solution: [Restore TPS, Humanitarian Parole & ~1M/Year Legal Immigration Pathways](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Indefinite Suspension of U.S. Refugee Resettlement & Abandoning Afghan Allies**](../by_topic/immigration-and-border-abuses/dismantling-us-refugee-resettlement.md) *(Both Terms)* — Solution: [Restore Vetted Refugee Admissions & Honor Afghan Ally Commitments](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Surge in ICE In-Custody Deaths & For-Profit Private Detention Expansion**](../by_topic/immigration-and-border-abuses/ice-in-custody-deaths-and-private-prison-expansion.md) *(Both Terms)* — Solution: [Ban Private Detention Contracts & Prosecute ICE/Contractor Neglect](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Fatal CBP Shootings, High-Speed Pursuits & Border Patrol Impunity**](../by_topic/immigration-and-border-abuses/fatal-cbp-pursuits-and-use-of-force-impunity.md) *(Both Terms)* — Solution: [Prosecute Current ICE & CBP Officials, End Qualified Immunity & Reform Use of Force](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Handing Over 40%+ of the Southern Border to Active-Duty Military Zones**](../by_topic/immigration-and-border-abuses/militarizing-southern-border-and-domestic-troops.md) *(Term 2 (2025–Present))* — Solution: [Restore Posse Comitatus Firewall & Civilian Border Stewardship](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Deporting U.S. Citizen Children & Wrongfully Detaining American Citizens**](../by_topic/immigration-and-border-abuses/deporting-us-citizen-children-and-arresting-citizens.md) *(Term 2 (2025–Present))* — Solution: [Criminal Prosecution of Unlawful ICE Detentions & Ironclad Due Process](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
+
+- [**Canceling FEMA BRIC Pre-Disaster Grants & Hollowing Out Disaster Response**](../by_topic/doge-and-civil-service-purges/gutting-fema-disaster-mitigation-and-bric.md) *(Term 2 (2025–Present))* — Solution: [Expand BRIC Pre-Mitigation & Fast Direct Household Disaster Recovery](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
+- [**Unlawful DOGE Pooling of IRS, SSA, Healthcare & Immigration Databases**](../by_topic/doge-and-civil-service-purges/doge-cross-agency-surveillance-data-pooling.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Privacy Act Enforcement & Prohibition on Domestic Data Pooling](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
+
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (2)
+
+- [**2025 IEEPA Emergency 25% Tariffs on Canada & Mexico**](../by_topic/tariffs-and-trade-wars/term2-ieepa-canada-mexico-25-percent-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Day-One Rescission of Unlawful IEEPA Blanket Tariffs](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+- [**Abrupt Repeal of Duty-Free De Minimis Treatment for Everyday Parcels**](../by_topic/tariffs-and-trade-wars/de-minimis-exemption-repeal.md) *(Term 2 (2025–Present))* — Solution: [Targeted Forced-Labor & Safety Customs Rules Without Regressive Fees](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (2)
+
+- [**Stripping Security Details & Clearances From Former Officials & Critics**](../by_topic/weaponized-doj-and-rule-of-law/stripping-security-protection-from-critics.md) *(Term 2 (2025–Present))* — Solution: [Threat-Based Non-Partisan Protective Detail Decisions](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Deploying Unmarked Federal Agents in Portland & Federalizing Troops in Los Angeles**](../by_topic/weaponized-doj-and-rule-of-law/deploying-unmarked-federal-agents-portland-and-la-troops.md) *(Both Terms)* — Solution: [Outlaw Secret Police Tactics & Strictly Restrict Domestic Military Deployment](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
+
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+
+- [**Forcing States Into PPE Bidding Wars & Seizing Hospital Medical Supplies**](../by_topic/healthcare-covid-and-public-health/covid-ppe-hoarding-and-state-bidding-wars.md) *(Term 1 (2017–2021))* — Solution: [Public Domestic Medical Manufacturing & Strategic Reserves](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+
+- [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) *(Both Terms)* — Solution: [Codify Unconditional Federal & Public-Sector Collective Bargaining](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
+
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (1)
+
+- [**Mass Revocation of International Student Visas Over Campus Speech**](../by_topic/education-and-campus-attacks/revoking-international-student-visas-and-sevis-records.md) *(Term 2 (2025–Present))* — Solution: [First Amendment Due Process & Open Scholarly Exchange](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)

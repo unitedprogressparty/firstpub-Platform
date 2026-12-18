@@ -369,3 +369,32 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Office of Enforcement and Compliance Assurance (OECA)
 - Office of Research and Development (ORD)
 - Office of Environmental Justice and External Civil Rights (Terminated / Restructured)
+
+---
+
+## Individual Harms Tracked by Topic (14)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
+
+- [**EPA Administrator Scott Pruitt Condo, Travel & Lobbyist Graft**](../by_topic/corruption-and-self-dealing/scott-pruitt-epa-corruption.md) *(Term 1 (2017–2021))* — Solution: [Independent OGE Enforcement & Cabinet Ethics Standards](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+
+- [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (11)
+
+- [**Withdrawing the United States from the Paris Climate Agreement (Twice)**](../by_topic/climate-epa-and-public-lands/withdrawing-from-paris-climate-agreement-twice.md) *(Both Terms)* — Solution: [Rejoin Global Climate Treaties & Binding Carbon Commitments](../../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
+- [**Repealing the Clean Power Plan & Biden Power-Plant Carbon Standards**](../by_topic/climate-epa-and-public-lands/repealing-clean-power-plan-and-power-plant-carbon-rules.md) *(Both Terms)* — Solution: [Restore Clean Air Act Carbon Caps & Zero-Carbon Grid Mandate](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Rolling Back Clean-Car Tailpipe Emissions & Fuel-Economy Rules**](../by_topic/climate-epa-and-public-lands/rolling-back-clean-car-tailpipe-and-ev-standards.md) *(Both Terms)* — Solution: [Strict Tailpipe Standards, Electrification & Public Rail Investment](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
+- [**Attacking California & Multi-State Clean Air Act Vehicle Waivers**](../by_topic/climate-epa-and-public-lands/revoking-california-clean-air-act-waiver.md) *(Both Terms)* — Solution: [Protect State Clean Air Authority & National Zero-Emission Floors](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Gutting Clean Water Act Protections for Wetlands & Drinking-Water Streams**](../by_topic/climate-epa-and-public-lands/gutting-clean-water-act-wetlands-and-streams.md) *(Both Terms)* — Solution: [Restore Full Clean Water Act Coverage for Wetlands & Tributaries](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Weakening PFAS, Mercury, Soot & Toxic Chemical Pollution Limits**](../by_topic/climate-epa-and-public-lands/weakening-pfas-mercury-soot-and-toxic-chemical-limits.md) *(Both Terms)* — Solution: [Strict PFAS Bans, Polluter-Pays Cleanup & Toxic Chemical Standards](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Illegally Freezing & Repealing IRA Clean-Energy & Grid Grants**](../by_topic/climate-epa-and-public-lands/freezing-and-repealing-ira-clean-energy-investments.md) *(Term 2 (2025–Present))* — Solution: [Build the National Clean Supergrid & Public Clean-Energy Investment](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/supergrid.md)
+- [**Repealing Oil & Gas Methane-Leak Standards & Waste Fees**](../by_topic/climate-epa-and-public-lands/repealing-methane-leak-and-flaring-rules.md) *(Both Terms)* — Solution: [Enforce Progressive Carbon & Methane Pollution Pricing](../../../4.%20Domestic%20Agenda/3.%20Environmental/2.%20Carbon%20Tax.md)
+- [**Censoring Climate Science & Slashing NOAA Weather & Climate Staff**](../by_topic/climate-epa-and-public-lands/censoring-federal-climate-science-and-noaa-cuts.md) *(Both Terms)* — Solution: [Protect Scientific Integrity & Fully Fund NOAA & Climate Research](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
+- [**Declaring a Fake 'Energy Emergency' for Coal Bailouts & LNG Exports**](../by_topic/climate-epa-and-public-lands/fast-tracking-lng-exports-and-coal-bailouts.md) *(Term 2 (2025–Present))* — Solution: [Phase Out Coal & Pair Clean Renewables With Safe Modern Nuclear](../../../4.%20Domestic%20Agenda/3.%20Environmental/3.%20Nuclear%20Energy.md)
+- [**Shutting Down EPA Environmental Justice Offices & Halting Polluter Enforcement**](../by_topic/climate-epa-and-public-lands/dismantling-epa-environmental-justice-and-superfund-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Restore Environmental Justice Enforcement & Polluter-Pays Superfund Cleanup](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)

@@ -357,3 +357,36 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Federal Trade Commission (FTC)
 - Commodity Futures Trading Commission (CFTC)
 - Federal Reserve System, FDIC, & NCUA
+
+---
+
+## Individual Harms Tracked by Topic (15)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (7)
+
+- [**\$TRUMP & \$MELANIA Memecoin Launch & Presidential Profiteering**](../by_topic/corruption-and-self-dealing/trump-memecoin-and-melania-crypto-profiteering.md) *(Term 2 (2025–Present))* — Solution: [Ban Presidential Crypto Ventures & Financial Self-Dealing](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Selling Presidential Dinners to Top \$TRUMP Memecoin Holders**](../by_topic/corruption-and-self-dealing/crypto-dinner-white-house-access-sales.md) *(Term 2 (2025–Present))* — Solution: [Strict Anti-Bribery, Disclosure & Foreign-Emoluments Ban](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**World Liberty Financial & Pausing SEC Fraud Case Against Justin Sun**](../by_topic/corruption-and-self-dealing/world-liberty-financial-and-justin-sun-sec-pause.md) *(Term 2 (2025–Present))* — Solution: [Independent SEC Enforcement & Anti-Corruption Clawbacks](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
+- [**Suspending Foreign Corrupt Practices Act (FCPA) Anti-Bribery Enforcement**](../by_topic/corruption-and-self-dealing/suspending-fcpa-foreign-bribery-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Restore Full FCPA Prosecution & Anti-Bribery Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
+- [**Halting DOJ, SEC & CFPB Enforcement Against Major Inaugural Donors**](../by_topic/corruption-and-self-dealing/dropping-corporate-cases-for-inaugural-donors.md) *(Term 2 (2025–Present))* — Solution: [Mandatory Public Enforcement Ledgers & Corporate Clawbacks](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
+- [**Elon Musk & DOGE Conflicts Across Agencies Regulating SpaceX, Tesla & xAI**](../by_topic/corruption-and-self-dealing/musk-doge-conflicts-of-interest.md) *(Term 2 (2025–Present))* — Solution: [Ban Special-Government-Employee Contractor Self-Dealing](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Shutting Down DOJ Crypto Enforcement Unit & Binance Leniency**](../by_topic/corruption-and-self-dealing/binance-and-crypto-enforcement-dismantling.md) *(Term 2 (2025–Present))* — Solution: [Restore Crypto Anti-Money-Laundering & Fraud Prosecution](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
+
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (1)
+
+- [**EO 14147 'Ending Weaponization' Retribution Directive Against Investigators**](../by_topic/weaponized-doj-and-rule-of-law/eo-14147-weaponization-retribution-order.md) *(Term 2 (2025–Present))* — Solution: [Day-One Rescission of EO 14147 & Whistleblower/Prosecutor Shields](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (1)
+
+- [**Intimidating the Federal Reserve & Threatening to Fire Chair Powell**](../by_topic/taxes-debt-and-safety-net-cuts/attacking-federal-reserve-independence.md) *(Both Terms)* — Solution: [Protect Central Bank Independence With Full-Employment Accountability](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/5.%20Federal%20reserve.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (6)
+
+- [**Shutting Down the Consumer Financial Protection Bureau (CFPB)**](../by_topic/labor-unions-and-consumer-protection/shutting-down-cfpb-and-halting-consumer-protection.md) *(Both Terms)* — Solution: [Fully Fund & Empower the CFPB Against Predatory Finance](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [**Killing the \$5 Bank Overdraft Cap & \$8 Credit-Card Late-Fee Limit**](../by_topic/labor-unions-and-consumer-protection/repealing-bank-overdraft-and-credit-card-late-fee-caps.md) *(Term 2 (2025–Present))* — Solution: [Statutorily Ban Junk Fees, Usurious Rates & Predatory Banking](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [**Killing the Ban on Putting Medical Debt on Consumer Credit Reports**](../by_topic/labor-unions-and-consumer-protection/killing-medical-debt-credit-reporting-ban.md) *(Term 2 (2025–Present))* — Solution: [Eliminate Medical Bankruptcy & Ban Medical Debt Credit Reporting](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
+- [**Firing Democratic FTC Commissioners & Weakening Consumer Watchdogs**](../by_topic/labor-unions-and-consumer-protection/firing-democratic-ftc-commissioners-and-halting-consumer-cases.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Independent Anti-Monopoly Regulators & Break Up Monopolies](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [**Dropping CFPB Fraud Lawsuits Against Capital One, Big Banks & Predatory Lenders**](../by_topic/labor-unions-and-consumer-protection/dropping-cfpb-lawsuits-against-capital-one-zelle-and-lenders.md) *(Term 2 (2025–Present))* — Solution: [Re-File Dropped Fraud Cases & Enforce Criminal Liability for Bank Executives](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
+- [**Undercutting the FTC Noncompete Ban & Airline Consumer Compensation**](../by_topic/labor-unions-and-consumer-protection/blocking-federal-noncompete-ban-and-airline-refund-protections.md) *(Term 2 (2025–Present))* — Solution: [Statutorily Ban Noncompetes & Enforce Strict Passenger Rights](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)

@@ -355,3 +355,70 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Bureau of Intelligence and Research (INR)
 - Bureau of International Narcotics and Law Enforcement Affairs (INL)
 - Office of the Legal Adviser & Office of the Inspector General (OIG)
+
+---
+
+## Individual Harms Tracked by Topic (34)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (6)
+
+- [**Attempting to Award the G7 Summit to Trump National Doral**](../by_topic/corruption-and-self-dealing/doral-g7-summit-self-dealing.md) *(Term 1 (2017–2021))* — Solution: [Strict Federal Conflict-of-Interest & Divestiture Statute](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Jared Kushner \$2 Billion Saudi Sovereign Wealth Fund Deal**](../by_topic/corruption-and-self-dealing/kushner-2-billion-saudi-fund.md) *(Term 1 (2017–2021))* — Solution: [Ban Post-Government Foreign Sovereign Wealth Payments](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Trump Organization Middle East Real-Estate Deals & Trump Media Financing**](../by_topic/corruption-and-self-dealing/trump-media-and-foreign-real-estate-deals-term2.md) *(Term 2 (2025–Present))* — Solution: [Ban Sitting Presidents & Families From Foreign State-Linked Deals](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**White House South Lawn Tesla Infomercial & Federal Starlink Steering**](../by_topic/corruption-and-self-dealing/white-house-tesla-infomercial-and-starlink-federal-push.md) *(Term 2 (2025–Present))* — Solution: [Strict Federal Procurement Ethics & Ban on Executive Commercial Endorsements](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Systemic Hatch Act Violations & Staging the 2020 RNC on the White House Lawn**](../by_topic/corruption-and-self-dealing/hatch-act-serial-violations-white-house-rnc.md) *(Both Terms)* — Solution: [Enforce Automatic Financial Penalties & Removal for Hatch Act Violations](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (6)
+
+- [**Muslim Travel Ban (EO 13769 & EO 13780)**](../by_topic/immigration-and-border-abuses/muslim-travel-ban-eo-13769.md) *(Term 1 (2017–2021))* — Solution: [NO BAN Act Codification & Non-Discriminatory Legal Pathways](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**'Remain in Mexico' (MPP) Forcing Asylum Seekers Into Cartel Danger**](../by_topic/immigration-and-border-abuses/remain-in-mexico-mpp.md) *(Both Terms)* — Solution: [Fair Domestic Asylum Adjudication & Legal Counsel Access](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Invoking 1798 Alien Enemies Act & Renditioning Migrants to El Salvador's CECOT**](../by_topic/immigration-and-border-abuses/alien-enemies-act-and-cecot-renditions.md) *(Term 2 (2025–Present))* — Solution: [Repeal Alien Enemies Act Abuse & Prosecute Unlawful Renditions](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Wrongful Rendition of Kilmar Abrego Garcia & Defying Supreme Court Return Order**](../by_topic/immigration-and-border-abuses/defying-abrego-garcia-court-orders.md) *(Term 2 (2025–Present))* — Solution: [Prosecute Current ICE/CBP Officials & Enforce Contempt Sanctions](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Unconstitutional Order Stripping 14th Amendment Birthright Citizenship (EO 14160)**](../by_topic/immigration-and-border-abuses/birthright-citizenship-revocation-eo-14160.md) *(Term 2 (2025–Present))* — Solution: [Immediate Rescission & Unconditional Defense of the 14th Amendment](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Indefinite Suspension of U.S. Refugee Resettlement & Abandoning Afghan Allies**](../by_topic/immigration-and-border-abuses/dismantling-us-refugee-resettlement.md) *(Both Terms)* — Solution: [Restore Vetted Refugee Admissions & Honor Afghan Ally Commitments](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+
+- [**Unlawful Shutdown & Dismantling of USAID**](../by_topic/doge-and-civil-service-purges/unlawful-dismantling-of-usaid.md) *(Term 2 (2025–Present))* — Solution: [Restore Statutory USAID & Rebuild Global Humanitarian Relief](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (2)
+
+- [**50% Coercive Tariffs on Canada Tied to '51st State' Annexation Threats**](../by_topic/tariffs-and-trade-wars/canada-50-percent-tariff-coercion-and-51st-state.md) *(Term 2 (2025–Present))* — Solution: [Restore Respectful North American Trade & Labor/Climate Standards](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
+- [**Paralyzing the WTO Appellate Body & Breaking Rules-Based Trade Enforcement**](../by_topic/tariffs-and-trade-wars/paralyzing-wto-appellate-body-and-trade-dispute-rules.md) *(Term 1 (2017–2021))* — Solution: [Reform Global Trade Arbitration Around Labor, Climate & Fair Competition](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
+
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+
+- [**Pulling the United States Out of the World Health Organization (Twice)**](../by_topic/healthcare-covid-and-public-health/withdrawing-from-world-health-organization.md) *(Both Terms)* — Solution: [Rejoin WHO & Strengthen Global Open Disease Surveillance](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (1)
+
+- [**Withdrawing the United States from the Paris Climate Agreement (Twice)**](../by_topic/climate-epa-and-public-lands/withdrawing-from-paris-climate-agreement-twice.md) *(Both Terms)* — Solution: [Rejoin Global Climate Treaties & Binding Carbon Commitments](../../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
+
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (1)
+
+- [**Mass Revocation of International Student Visas Over Campus Speech**](../by_topic/education-and-campus-attacks/revoking-international-student-visas-and-sevis-records.md) *(Term 2 (2025–Present))* — Solution: [First Amendment Due Process & Open Scholarly Exchange](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (2)
+
+- [**Reinstating the Global Gag Rule & Freezing Title X Domestic Family-Planning Grants**](../by_topic/civil-rights-women-and-lgbtq/global-gag-rule-and-title-x-family-planning-cuts.md) *(Both Terms)* — Solution: [Permanently Repeal the Global Gag Rule & Fully Fund Title X](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/1.%20Body%20autonomy%20abortion.md)
+- [**Erasing Transgender & Nonbinary Passport Markers & Federal Identity Recognition**](../by_topic/civil-rights-women-and-lgbtq/revoking-transgender-passports-and-federal-id-recognition.md) *(Term 2 (2025–Present))* — Solution: [Codify Legal Self-Identification & Dignity in All Federal Documents & Custody](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
+
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (14)
+
+- [**Helsinki Summit: Siding With Vladimir Putin Over U.S. Intelligence Agencies**](../by_topic/foreign-policy-nato-and-wars/helsinki-summit-siding-with-putin-over-us-intelligence.md) *(Term 1 (2017–2021))* — Solution: [Firm Anti-Appeasement Strategy & Democratic Counter-Intelligence](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md)
+- [**Extorting Ukraine by Freezing Military Aid for Dirt on Biden (Impeachment 1)**](../by_topic/foreign-policy-nato-and-wars/ukraine-military-aid-extortion-impeachment-1.md) *(Term 1 (2017–2021))* — Solution: [End Personal Foreign-Policy Extortion & Enforce Impoundment Law](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md)
+- [**Term 2 Ukraine Aid & Intelligence Freeze, Oval Office Ambush & Kremlin Alignment**](../by_topic/foreign-policy-nato-and-wars/term-2-ukraine-aid-freeze-and-oval-office-ambush.md) *(Term 2 (2025–Present))* — Solution: [Unwavering Support for Democratic Sovereignty & Just Peace in Ukraine](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
+- [**Threatening to Abandon NATO Allies & Encouraging Russian Attacks**](../by_topic/foreign-policy-nato-and-wars/threatening-to-abandon-nato-and-article-5-mutual-defense.md) *(Both Terms)* — Solution: [Reaffirm Ironclad NATO Article 5 Deterrence & Democratic Alliances](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md)
+- [**Threatening Military Force & Economic Coercion Against Greenland, Panama & Canada**](../by_topic/foreign-policy-nato-and-wars/imperialist-threats-against-greenland-panama-and-canada.md) *(Term 2 (2025–Present))* — Solution: [Uphold Territorial Sovereignty, UN Charter Norms & Good-Neighbor Diplomacy](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md)
+- [**Tearing Up the Iran Nuclear Deal (JCPOA) & Enabling Breakout Enrichment**](../by_topic/foreign-policy-nato-and-wars/withdrawing-from-iran-nuclear-deal-jcpoa.md) *(Term 1 (2017–2021))* — Solution: [Verifiable Diplomatic Non-Proliferation & Multilateral Arms Control](../../../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md)
+- [**Abandoning Kurdish SDF Allies in Northern Syria After a Call With Erdogan**](../by_topic/foreign-policy-nato-and-wars/abandoning-kurdish-allies-in-northern-syria.md) *(Term 1 (2017–2021))* — Solution: [Honor Security Commitments to Democratic Partners & Civilians](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md)
+- [**Signing the Doha Deal With the Taliban & Freeing 5,000 Taliban Fighters**](../by_topic/foreign-policy-nato-and-wars/doha-taliban-deal-bypassing-afghan-government.md) *(Term 1 (2017–2021))* — Solution: [Responsible Diplomatic Transitions Protecting Allies & Refugees](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
+- [**Proposing Forced Displacement of Gaza's Population & Lifting Bomb Restraints**](../by_topic/foreign-policy-nato-and-wars/gaza-forced-displacement-plan-and-lifting-weapons-restraints.md) *(Term 2 (2025–Present))* — Solution: [Enforce Leahy Law Human-Rights Conditions & Negotiated Palestinian/Israeli Peace](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
+- [**Sanctioning International Criminal Court Prosecutors & Quitting UN Rights Bodies**](../by_topic/foreign-policy-nato-and-wars/sanctioning-international-criminal-court-and-quitting-un-bodies.md) *(Both Terms)* — Solution: [Support International War-Crimes Accountability & Strengthen UN Institutions](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/4.%20International%20Institutions.md)
+- [**Freezing PEPFAR HIV Medicine, Malaria & Global Famine Relief**](../by_topic/foreign-policy-nato-and-wars/dismantling-pepfar-and-global-humanitarian-aid.md) *(Term 2 (2025–Present))* — Solution: [Fully Restore PEPFAR, Global Health Diplomacy & Humane Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [**Withdrawing from the INF & Open Skies Nuclear Arms-Control Treaties**](../by_topic/foreign-policy-nato-and-wars/tearing-up-inf-and-open-skies-arms-control-treaties.md) *(Term 1 (2017–2021))* — Solution: [Revive Verifiable Arms Control & Nuclear De-Escalation Treaties](../../../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md)
+- [**Embracing Dictators & Shielding Mohammed bin Salman After Khashoggi's Murder**](../by_topic/foreign-policy-nato-and-wars/embracing-autocrats-and-shielding-khashoggi-murder.md) *(Both Terms)* — Solution: [End Autocrat Appeasement & Condition Partnerships on Human Rights](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/9.%20Authoritarianism.md)
+- [**Unauthorized Military Strikes on Iran & Lethal Strikes on Unverified Maritime Vessels**](../by_topic/foreign-policy-nato-and-wars/unilateral-strikes-on-iran-and-unauthorized-caribbean-strikes.md) *(Term 2 (2025–Present))* — Solution: [Strict War Powers Enforcement, Repeal Zombie AUMFs & Enforce Maritime Law](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/3.%20Preventing%20Future%20Wars.md)

@@ -347,3 +347,43 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Agricultural Marketing Service (AMS)
 - Rural Development (RBS, RHS, RUS)
 - Foreign Agricultural Service (FAS) & Risk Management Agency (RMA)
+
+---
+
+## Individual Harms Tracked by Topic (10)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+
+- [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+
+- [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
+
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (1)
+
+- [**Retaliatory Farm Export Collapse & \$28 Billion Taxpayer Bailouts**](../by_topic/tariffs-and-trade-wars/term1-farm-retaliation-and-28-billion-bailouts.md) *(Term 1 (2017–2021))* — Solution: [Stable Family-Farm Parity & Predictable Export Trade Policy](../../../4.%20Domestic%20Agenda/1.%20Economic/4.%20Food%20Insecurity/1.%20Agricultural%20Subsidies.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (2)
+
+- [**Opening the Arctic National Wildlife Refuge & Public Lands to Drilling**](../by_topic/climate-epa-and-public-lands/opening-anwr-and-public-lands-to-fossil-fuel-drilling.md) *(Both Terms)* — Solution: [End New Fossil-Fuel Leasing on Public Lands & Waters](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md)
+- [**Mass Firings Across the National Park Service & U.S. Forest Service**](../by_topic/climate-epa-and-public-lands/gutting-national-park-service-and-forest-service-staff.md) *(Term 2 (2025–Present))* — Solution: [Fully Staff Public Lands, Rangers & Federal Wildfire Corps](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
+
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (2)
+
+- [**2025 'One Big Beautiful Bill' Extending Billionaire Cuts via Safety-Net Austerity**](../by_topic/taxes-debt-and-safety-net-cuts/2025-reconciliation-tax-and-austerity-bill.md) *(Term 2 (2025–Present))* — Solution: [Balanced Progressive Federal Budget Taxing Concentrated Wealth](../../../Federal%20budget.md)
+- [**Slashing SNAP Food Assistance for Low-Income Families & Seniors**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-snap-food-assistance-for-working-families.md) *(Both Terms)* — Solution: [Universal Basic Income & Fully Funded Nutrition Security](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/2.%20Establish%20Ubi.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+
+- [**Gutting OSHA Inspections, Injury Reporting & Extreme-Heat Protections**](../by_topic/labor-unions-and-consumer-protection/gutting-osha-workplace-and-heat-safety-enforcement.md) *(Both Terms)* — Solution: [Triple OSHA Enforcement, Binding Heat Standards & Paid Leave](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/4.%20PTO,%20Safety.md)
+
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (1)
+
+- [**Freezing Head Start Preschool Funding & Slashing Local School-Meal Grants**](../by_topic/education-and-campus-attacks/cutting-head-start-and-free-school-meal-programs.md) *(Term 2 (2025–Present))* — Solution: [Universal Free Public Childcare, Pre-K & Free School Meals](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Eliminating Minority Business Development Agency & Slashing USDA Civil Rights**](../by_topic/civil-rights-women-and-lgbtq/canceling-minority-business-and-black-farmer-relief.md) *(Term 2 (2025–Present))* — Solution: [Close the Racial Wealth Gap & Enforce Equitable Economic Access](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)

@@ -347,3 +347,71 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Unified Combatant Commands (SOUTHCOM, CENTCOM, AFRICOM, NORTHCOM, EUCOM, INDOPACOM, SOCOM, CYBERCOM, STRATCOM, SPACECOM, TRANSCOM)
 - Joint Chiefs of Staff & Judge Advocate General (JAG) Corps
 - Defense Agencies (DARPA, DIA, NSA, NGA, NRO, DISA, DLA, MDA, DHA, DCAA, DeCA)
+
+---
+
+## Individual Harms Tracked by Topic (32)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (4)
+
+- [**Diverting U.S. Air Force Crews to Trump Turnberry Resort**](../by_topic/corruption-and-self-dealing/turnberry-military-stopover-funneling.md) *(Term 1 (2017–2021))* — Solution: [Mandatory Divestiture & Pentagon Contracting Audits](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Firing Pandemic Oversight Chair & Stripping \$2T Relief Transparency**](../by_topic/corruption-and-self-dealing/ppp-pandemic-oversight-gutting.md) *(Term 1 (2017–2021))* — Solution: [Real-Time Public Federal Spending Ledgers & Protected IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Accepting a \$400 Million Qatari Royal Boeing 747 Jet**](../by_topic/corruption-and-self-dealing/qatari-400-million-boeing-747-jet-gift.md) *(Term 2 (2025–Present))* — Solution: [Enforce Foreign Emoluments Clause & Ban Personal Asset Transfers](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (2)
+
+- [**Inciting the January 6 Capitol Insurrection & 187 Minutes of Inaction**](../by_topic/election-subversion-and-jan-6/january-6-capitol-attack-and-187-minutes.md) *(Term 1 (2017–2021))* — Solution: [Enforce 14th Amendment Insurrection Disqualification & Anti-Fascist Safeguards](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md)
+- [**Draft Executive Order Ordering the Military to Seize State Voting Machines**](../by_topic/election-subversion-and-jan-6/draft-executive-order-to-seize-voting-machines.md) *(Term 1 (2017–2021))* — Solution: [Constitutional Guardrails Prohibiting Military Interference in Elections](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md)
+
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (3)
+
+- [**Fake National Emergency to Divert \$10B+ Pentagon Funds to Border Wall**](../by_topic/immigration-and-border-abuses/border-wall-pentagon-fund-diversion.md) *(Term 1 (2017–2021))* — Solution: [Reform National Emergencies Act & Enforce Congressional Power of the Purse](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Using Guantanamo Bay Military Base as a Migrant Detention Camp**](../by_topic/immigration-and-border-abuses/guantanamo-bay-migrant-detention-camp.md) *(Term 2 (2025–Present))* — Solution: [Close Offshore Migrant Detention & End Militarized Immigration Custody](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+- [**Handing Over 40%+ of the Southern Border to Active-Duty Military Zones**](../by_topic/immigration-and-border-abuses/militarizing-southern-border-and-domestic-troops.md) *(Term 2 (2025–Present))* — Solution: [Restore Posse Comitatus Firewall & Civilian Border Stewardship](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (4)
+
+- [**Tear-Gassing Peaceful Lafayette Square Protesters for a Photo-Op**](../by_topic/weaponized-doj-and-rule-of-law/lafayette-square-peaceful-protester-assault.md) *(Term 1 (2017–2021))* — Solution: [FPAUDJA: End Qualified Immunity, Demilitarize Police & Protect Peaceful Assembly](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
+- [**Stripping Security Details & Clearances From Former Officials & Critics**](../by_topic/weaponized-doj-and-rule-of-law/stripping-security-protection-from-critics.md) *(Term 2 (2025–Present))* — Solution: [Threat-Based Non-Partisan Protective Detail Decisions](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Deploying Unmarked Federal Agents in Portland & Federalizing Troops in Los Angeles**](../by_topic/weaponized-doj-and-rule-of-law/deploying-unmarked-federal-agents-portland-and-la-troops.md) *(Both Terms)* — Solution: [Outlaw Secret Police Tactics & Strictly Restrict Domestic Military Deployment](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
+- [**Purging Joint Chiefs Chair Gen. CQ Brown & Top Pentagon JAG Legal Officers**](../by_topic/weaponized-doj-and-rule-of-law/purging-joint-chiefs-and-top-military-jag-lawyers.md) *(Term 2 (2025–Present))* — Solution: [Protect Apolitical Military Leadership & Independent JAG Legal Review](../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (1)
+
+- [**Gutting Clean Water Act Protections for Wetlands & Drinking-Water Streams**](../by_topic/climate-epa-and-public-lands/gutting-clean-water-act-wetlands-and-streams.md) *(Both Terms)* — Solution: [Restore Full Clean Water Act Coverage for Wetlands & Tributaries](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+
+- [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) *(Both Terms)* — Solution: [Codify Unconditional Federal & Public-Sector Collective Bargaining](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
+
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (1)
+
+- [**Threatening K–12 Schools Over History Curriculum & Banning Books on Military Bases**](../by_topic/education-and-campus-attacks/federal-curriculum-censorship-and-k12-book-bans.md) *(Both Terms)* — Solution: [Outlaw Ideological Censorship & Guarantee Honest History Instruction](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Banning & Purging Transgender Service Members from the U.S. Military**](../by_topic/civil-rights-women-and-lgbtq/banning-transgender-service-members-from-us-military.md) *(Both Terms)* — Solution: [Guarantee Full Open Military Service & Equal Benefits for LGBTQ+ Troops](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
+
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (3)
+
+- [**Purging Thousands of Federal Health, Climate, Civil-Rights & History Webpages**](../by_topic/press-freedom-and-censorship/purging-federal-websites-datasets-and-historical-archives.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Open Public Datasets & Independent Archival Integrity](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
+- [**Retaliating Against Whistleblowers & Gutting the Office of Special Counsel**](../by_topic/press-freedom-and-censorship/retaliating-against-government-whistleblowers.md) *(Both Terms)* — Solution: [Ironclad Whistleblower Protections & Independent Special Counsel](../../10.%20Peaceful%20Resistance%20Guide.md)
+- [**Evicting Legacy Newsrooms from Pentagon Desks & Restricting Military Reporting**](../by_topic/press-freedom-and-censorship/pentagon-press-office-evictions-and-access-restrictions.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Nonpartisan Press Access Across Defense & Executive Agencies](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (12)
+
+- [**Extorting Ukraine by Freezing Military Aid for Dirt on Biden (Impeachment 1)**](../by_topic/foreign-policy-nato-and-wars/ukraine-military-aid-extortion-impeachment-1.md) *(Term 1 (2017–2021))* — Solution: [End Personal Foreign-Policy Extortion & Enforce Impoundment Law](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md)
+- [**Term 2 Ukraine Aid & Intelligence Freeze, Oval Office Ambush & Kremlin Alignment**](../by_topic/foreign-policy-nato-and-wars/term-2-ukraine-aid-freeze-and-oval-office-ambush.md) *(Term 2 (2025–Present))* — Solution: [Unwavering Support for Democratic Sovereignty & Just Peace in Ukraine](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
+- [**Threatening to Abandon NATO Allies & Encouraging Russian Attacks**](../by_topic/foreign-policy-nato-and-wars/threatening-to-abandon-nato-and-article-5-mutual-defense.md) *(Both Terms)* — Solution: [Reaffirm Ironclad NATO Article 5 Deterrence & Democratic Alliances](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md)
+- [**Threatening Military Force & Economic Coercion Against Greenland, Panama & Canada**](../by_topic/foreign-policy-nato-and-wars/imperialist-threats-against-greenland-panama-and-canada.md) *(Term 2 (2025–Present))* — Solution: [Uphold Territorial Sovereignty, UN Charter Norms & Good-Neighbor Diplomacy](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md)
+- [**Assassinating Iranian Gen. Qasem Soleimani Without Congressional Authorization**](../by_topic/foreign-policy-nato-and-wars/soleimani-assassination-and-escalation-without-congress.md) *(Term 1 (2017–2021))* — Solution: [Strict War Powers Enforcement & Congressional Consent for Force](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/3.%20Preventing%20Future%20Wars.md)
+- [**Escalating Airstrikes, Relaxing Civilian-Harm Rules & Revoking Casualty Reporting**](../by_topic/foreign-policy-nato-and-wars/escalating-civilian-airstrikes-and-revoking-casualty-reporting.md) *(Both Terms)* — Solution: [Mandatory Civilian-Harm Accountability & International Humanitarian Law](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md)
+- [**Abandoning Kurdish SDF Allies in Northern Syria After a Call With Erdogan**](../by_topic/foreign-policy-nato-and-wars/abandoning-kurdish-allies-in-northern-syria.md) *(Term 1 (2017–2021))* — Solution: [Honor Security Commitments to Democratic Partners & Civilians](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md)
+- [**Signing the Doha Deal With the Taliban & Freeing 5,000 Taliban Fighters**](../by_topic/foreign-policy-nato-and-wars/doha-taliban-deal-bypassing-afghan-government.md) *(Term 1 (2017–2021))* — Solution: [Responsible Diplomatic Transitions Protecting Allies & Refugees](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
+- [**Proposing Forced Displacement of Gaza's Population & Lifting Bomb Restraints**](../by_topic/foreign-policy-nato-and-wars/gaza-forced-displacement-plan-and-lifting-weapons-restraints.md) *(Term 2 (2025–Present))* — Solution: [Enforce Leahy Law Human-Rights Conditions & Negotiated Palestinian/Israeli Peace](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
+- [**Withdrawing from the INF & Open Skies Nuclear Arms-Control Treaties**](../by_topic/foreign-policy-nato-and-wars/tearing-up-inf-and-open-skies-arms-control-treaties.md) *(Term 1 (2017–2021))* — Solution: [Revive Verifiable Arms Control & Nuclear De-Escalation Treaties](../../../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md)
+- [**Signalgate: Leaking Live Yemen War Plans in an Unsecured Commercial Signal Chat**](../by_topic/foreign-policy-nato-and-wars/hegseth-signalgate-classified-war-plans-leak.md) *(Term 2 (2025–Present))* — Solution: [Enforce Strict Operational Security & Accountability for Senior Command](../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md)
+- [**Unauthorized Military Strikes on Iran & Lethal Strikes on Unverified Maritime Vessels**](../by_topic/foreign-policy-nato-and-wars/unilateral-strikes-on-iran-and-unauthorized-caribbean-strikes.md) *(Term 2 (2025–Present))* — Solution: [Strict War Powers Enforcement, Repeal Zombie AUMFs & Enforce Maritime Law](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/3.%20Preventing%20Future%20Wars.md)

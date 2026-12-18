@@ -329,3 +329,23 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Advanced Research Projects Agency-Energy (ARPA-E)
 - Energy Information Administration (EIA)
 - Power Marketing Administrations (BPA, SEPA, SWPA, WAPA)
+
+---
+
+## Individual Harms Tracked by Topic (8)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
+
+- [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
+- [**Reckless Firings at FAA Aviation Safety, NOAA Weather & NNSA Nuclear Security**](../by_topic/doge-and-civil-service-purges/purging-faa-noaa-and-nuclear-safety-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect Public-Safety Scientific Agencies From Political Purges](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (6)
+
+- [**Repealing the Clean Power Plan & Biden Power-Plant Carbon Standards**](../by_topic/climate-epa-and-public-lands/repealing-clean-power-plan-and-power-plant-carbon-rules.md) *(Both Terms)* — Solution: [Restore Clean Air Act Carbon Caps & Zero-Carbon Grid Mandate](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Opening the Arctic National Wildlife Refuge & Public Lands to Drilling**](../by_topic/climate-epa-and-public-lands/opening-anwr-and-public-lands-to-fossil-fuel-drilling.md) *(Both Terms)* — Solution: [End New Fossil-Fuel Leasing on Public Lands & Waters](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md)
+- [**Illegally Freezing & Repealing IRA Clean-Energy & Grid Grants**](../by_topic/climate-epa-and-public-lands/freezing-and-repealing-ira-clean-energy-investments.md) *(Term 2 (2025–Present))* — Solution: [Build the National Clean Supergrid & Public Clean-Energy Investment](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/supergrid.md)
+- [**Halting Offshore Wind Leasing & Freezing Federal Renewable Permits**](../by_topic/climate-epa-and-public-lands/halting-offshore-and-onshore-wind-permitting.md) *(Term 2 (2025–Present))* — Solution: [Fast-Track Wind, Solar, Storage & Modern Grid Permitting](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Declaring a Fake 'Energy Emergency' for Coal Bailouts & LNG Exports**](../by_topic/climate-epa-and-public-lands/fast-tracking-lng-exports-and-coal-bailouts.md) *(Term 2 (2025–Present))* — Solution: [Phase Out Coal & Pair Clean Renewables With Safe Modern Nuclear](../../../4.%20Domestic%20Agenda/3.%20Environmental/3.%20Nuclear%20Energy.md)
+- [**Fast-Tracking Deep-Sea Seabed Mining & Gutting Appliance Efficiency Standards**](../by_topic/climate-epa-and-public-lands/deep-sea-mining-and-repealing-appliance-efficiency-standards.md) *(Both Terms)* — Solution: [Enforce Ocean Ecosystem Moratoriums & Modern Efficiency Standards](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md)

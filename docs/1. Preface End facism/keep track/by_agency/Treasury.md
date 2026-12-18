@@ -355,3 +355,55 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Alcohol and Tobacco Tax and Trade Bureau (TTB)
 - Bureau of Engraving and Printing (BEP) & U.S. Mint
 - Office of Inspector General (OIG) & TIGTA
+
+---
+
+## Individual Harms Tracked by Topic (22)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (4)
+
+- [**Jared Kushner \$2 Billion Saudi Sovereign Wealth Fund Deal**](../by_topic/corruption-and-self-dealing/kushner-2-billion-saudi-fund.md) *(Term 1 (2017–2021))* — Solution: [Ban Post-Government Foreign Sovereign Wealth Payments](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Firing Pandemic Oversight Chair & Stripping \$2T Relief Transparency**](../by_topic/corruption-and-self-dealing/ppp-pandemic-oversight-gutting.md) *(Term 1 (2017–2021))* — Solution: [Real-Time Public Federal Spending Ledgers & Protected IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Gutting Beneficial-Ownership Shell-Company Anti-Laundering Rules**](../by_topic/corruption-and-self-dealing/gutting-corporate-transparency-act-shell-companies.md) *(Term 2 (2025–Present))* — Solution: [Mandatory Public Beneficial-Ownership Registry & FinCEN Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
+- [**Arbitrary Tariff Exemptions Rewarding Political Donors & Allies**](../by_topic/corruption-and-self-dealing/tariff-exemption-pay-to-play.md) *(Both Terms)* — Solution: [End Unilateral Executive Tariff Patronage & Mandate Transparency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (3)
+
+- [**DOGE Seizure of Treasury's \$6 Trillion Federal Payment System**](../by_topic/doge-and-civil-service-purges/doge-treasury-payment-system-seizure.md) *(Term 2 (2025–Present))* — Solution: [Lock Down Federal Payment Privacy & Criminalize Unauthorized Access](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
+- [**Unlawful OMB Blanket Freeze of Federal Grants, Medicaid Portals & Loans**](../by_topic/doge-and-civil-service-purges/unlawful-omb-federal-grant-freeze-impoundment.md) *(Term 2 (2025–Present))* — Solution: [Enforce Impoundment Control Act With Automatic Judicial Remedies](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Unlawful DOGE Pooling of IRS, SSA, Healthcare & Immigration Databases**](../by_topic/doge-and-civil-service-purges/doge-cross-agency-surveillance-data-pooling.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Privacy Act Enforcement & Prohibition on Domestic Data Pooling](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
+
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (3)
+
+- [**Term 1 Section 301 China Trade War Taxing \$360B+ in Goods**](../by_topic/tariffs-and-trade-wars/term1-section-301-china-trade-war.md) *(Term 1 (2017–2021))* — Solution: [Targeted Friend-Shoring & Domestic Investment Over Regressive Consumer Tariffs](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+- [**2025 IEEPA Emergency 25% Tariffs on Canada & Mexico**](../by_topic/tariffs-and-trade-wars/term2-ieepa-canada-mexico-25-percent-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Day-One Rescission of Unlawful IEEPA Blanket Tariffs](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+- [**'Liberation Day' Universal 10% & Reciprocal Global Tariffs**](../by_topic/tariffs-and-trade-wars/term2-liberation-day-global-reciprocal-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Repeal Regressive Blanket Tariffs & Restore Congressional Trade Authority](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
+
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+
+- [**Sabotaging the Affordable Care Act & Pushing Junk Health Plans**](../by_topic/healthcare-covid-and-public-health/aca-sabotage-and-junk-insurance-plans.md) *(Both Terms)* — Solution: [Keep Private/Public Insurance Robust + Build Free Federal Hospitals Alongside](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (1)
+
+- [**Illegally Freezing & Repealing IRA Clean-Energy & Grid Grants**](../by_topic/climate-epa-and-public-lands/freezing-and-repealing-ira-clean-energy-investments.md) *(Term 2 (2025–Present))* — Solution: [Build the National Clean Supergrid & Public Clean-Energy Investment](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/supergrid.md)
+
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (6)
+
+- [**2017 Tax Cuts and Jobs Act (TCJA) Billionaire & Corporate Giveaway**](../by_topic/taxes-debt-and-safety-net-cuts/2017-tax-cuts-and-jobs-act-billionaire-giveaway.md) *(Term 1 (2017–2021))* — Solution: [Repeal Billionaire Giveaways & Enact Progressive Wealth/Corporate Taxes](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md)
+- [**Adding \$7.8 Trillion to the National Debt in Term 1**](../by_topic/taxes-debt-and-safety-net-cuts/7-8-trillion-term-1-national-debt-explosion.md) *(Term 1 (2017–2021))* — Solution: [Responsible Progressive Revenue & Productive Public Investment](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/1.%20National%20Debt.md)
+- [**2025 'One Big Beautiful Bill' Extending Billionaire Cuts via Safety-Net Austerity**](../by_topic/taxes-debt-and-safety-net-cuts/2025-reconciliation-tax-and-austerity-bill.md) *(Term 2 (2025–Present))* — Solution: [Balanced Progressive Federal Budget Taxing Concentrated Wealth](../../../Federal%20budget.md)
+- [**Killing Free IRS Direct File & Firing Billionaire Tax Auditors**](../by_topic/taxes-debt-and-safety-net-cuts/killing-free-irs-direct-file-and-gutting-billionaire-audits.md) *(Term 2 (2025–Present))* — Solution: [Permanent Free Direct File & Mandatory Ultra-Wealthy Audits](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md)
+- [**Withdrawing from the OECD Global Corporate Minimum Tax Accord**](../by_topic/taxes-debt-and-safety-net-cuts/sabotaging-global-corporate-minimum-tax-treaty.md) *(Term 2 (2025–Present))* — Solution: [Enforce Global Corporate Minimum Taxes & Shut Down Tax Havens](../../../5.%20Foreign%20Policy/4.%20Economic/9.%20Tax%20Competition.md)
+- [**Excluding Poorest Families From Child Tax Credits & Starving Childcare Grants**](../by_topic/taxes-debt-and-safety-net-cuts/blocking-refundable-child-tax-credit-and-childcare-aid.md) *(Both Terms)* — Solution: [Universal Basic Income, Fully Refundable Child Credits & Universal Childcare](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/2.%20Establish%20Ubi.md)
+
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (2)
+
+- [**Pushing Federal Tax-Credit & Public-Fund Vouchers for Private & Religious Schools**](../by_topic/education-and-campus-attacks/diverting-public-school-money-to-private-religious-vouchers.md) *(Both Terms)* — Solution: [Ban All Public Dollars & Tax-Credit Vouchers for Private Schools](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/3.%20Vouchers.md)
+- [**Resuming Forced Wage, Tax-Refund & Social Security Garnishments on Student Borrowers**](../by_topic/education-and-campus-attacks/resuming-student-loan-wage-and-social-security-garnishments.md) *(Term 2 (2025–Present))* — Solution: [End Debt Garnishment & Fund Higher Education as a Public Right](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/1.%20Tuition%20Free%20College.md)
+
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (2)
+
+- [**Tearing Up the Iran Nuclear Deal (JCPOA) & Enabling Breakout Enrichment**](../by_topic/foreign-policy-nato-and-wars/withdrawing-from-iran-nuclear-deal-jcpoa.md) *(Term 1 (2017–2021))* — Solution: [Verifiable Diplomatic Non-Proliferation & Multilateral Arms Control](../../../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md)
+- [**Sanctioning International Criminal Court Prosecutors & Quitting UN Rights Bodies**](../by_topic/foreign-policy-nato-and-wars/sanctioning-international-criminal-court-and-quitting-un-bodies.md) *(Both Terms)* — Solution: [Support International War-Crimes Accountability & Strengthen UN Institutions](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/4.%20International%20Institutions.md)

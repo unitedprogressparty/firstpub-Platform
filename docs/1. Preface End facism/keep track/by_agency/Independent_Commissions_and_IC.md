@@ -380,3 +380,59 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Federal Energy Regulatory Commission (FERC) & Nuclear Regulatory Commission (NRC)
 - Intelligence Community (ODNI, CIA, USAGM / Voice of America)
 - Scientific, Cultural & Civic Agencies (NSF, NASA, IMLS, NEA, NEH, AmeriCorps, NARA, USIP, FEC, USPS)
+
+---
+
+## Individual Harms Tracked by Topic (23)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
+
+- [**Elon Musk & DOGE Conflicts Across Agencies Regulating SpaceX, Tesla & xAI**](../by_topic/corruption-and-self-dealing/musk-doge-conflicts-of-interest.md) *(Term 2 (2025–Present))* — Solution: [Ban Special-Government-Employee Contractor Self-Dealing](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**\$239 Million Corporate Inaugural Fund Shakedown**](../by_topic/corruption-and-self-dealing/239-million-corporate-inaugural-fund-shakedown.md) *(Term 2 (2025–Present))* — Solution: [Cap Inaugural Donations & Ban Corporate Dark Money](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
+
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (3)
+
+- [**USPS Mail-Sorting Machine Dismantling Ahead of 2020 Election**](../by_topic/election-subversion-and-jan-6/usps-dejoy-2020-mail-ballot-sabotage.md) *(Term 1 (2017–2021))* — Solution: [Universal Vote-by-Mail Standards & Postal Service Protection](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
+- [**EO 14248 Unlawful Presidential Overhaul of Voter Registration & Mail Ballots**](../by_topic/election-subversion-and-jan-6/eo-14248-voting-restrictions-and-citizenship-barriers.md) *(Term 2 (2025–Present))* — Solution: [Automatic Voter Registration, VRA Restoration & Federal Ballot Access](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
+- [**Firing FEC Chair Ellen Weintraub & Asserting Direct White House Control Over FEC**](../by_topic/election-subversion-and-jan-6/seizing-fec-and-paralyzing-campaign-finance-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Independent Empowered FEC, Dark-Money Ban & Public Financing](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (3)
+
+- [**DOGE Police Break-In at U.S. Institute of Peace & Slashing 85% of AmeriCorps**](../by_topic/doge-and-civil-service-purges/doge-hostile-takeover-of-usip-and-americorps.md) *(Term 2 (2025–Present))* — Solution: [Restore Independent Statutory Institutes & Expand National Civic Service](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Unlawfully Firing MSPB & FLRA Chairs to Strip Fired Workers of Legal Appeals**](../by_topic/doge-and-civil-service-purges/unlawful-firing-of-mspb-and-flra-merit-board-chairs.md) *(Term 2 (2025–Present))* — Solution: [Enforce For-Cause Removal Shields for Independent Merit & Labor Boards](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Unlawful DOGE Pooling of IRS, SSA, Healthcare & Immigration Databases**](../by_topic/doge-and-civil-service-purges/doge-cross-agency-surveillance-data-pooling.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Privacy Act Enforcement & Prohibition on Domestic Data Pooling](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
+
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (1)
+
+- [**EO 14147 'Ending Weaponization' Retribution Directive Against Investigators**](../by_topic/weaponized-doj-and-rule-of-law/eo-14147-weaponization-retribution-order.md) *(Term 2 (2025–Present))* — Solution: [Day-One Rescission of EO 14147 & Whistleblower/Prosecutor Shields](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (1)
+
+- [**Gutting Social Security Administration Staff, Phone Access & Field Offices**](../by_topic/taxes-debt-and-safety-net-cuts/gutting-social-security-administration-offices-and-staff.md) *(Term 2 (2025–Present))* — Solution: [Scrap the Payroll Tax Cap & Expand Social Security Benefits](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/3.%20Social%20Security.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (2)
+
+- [**Unlawfully Firing NLRB Member Gwynne Wilcox & Paralyzing Labor Law**](../by_topic/labor-unions-and-consumer-protection/unlawful-firing-of-nlrb-member-gwynne-wilcox.md) *(Term 2 (2025–Present))* — Solution: [Pass the PRO Act, Restore Independent NLRB & Ban Captive-Audience Union Busting](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
+- [**Weakening Independent-Contractor & Joint-Employer Wage-Theft Rules**](../by_topic/labor-unions-and-consumer-protection/enabling-gig-worker-misclassification-and-wage-theft.md) *(Both Terms)* — Solution: [National ABC Test Against Misclassification & Living Minimum Wage](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Halting EEOC Pay-Data Collection & Dropping Transgender Worker Suits**](../by_topic/civil-rights-women-and-lgbtq/rolling-back-eeoc-workplace-harassment-and-pay-equity.md) *(Both Terms)* — Solution: [Mandate Transparent Pay Equity Reporting & Full EEOC Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/4.%20Pay%20inequality.md)
+
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (6)
+
+- [**Dismantling Voice of America, Radio Free Europe & Radio Free Asia**](../by_topic/press-freedom-and-censorship/dismantling-voice-of-america-and-radio-free-asia.md) *(Term 2 (2025–Present))* — Solution: [Protect Firewall-Protected Independent International Broadcasting](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
+- [**Ordering the Defunding of NPR, PBS & the Corporation for Public Broadcasting**](../by_topic/press-freedom-and-censorship/defunding-cpb-npr-and-pbs-public-broadcasting.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Independent, Politically Insulated Public Media Funding](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)
+- [**Weaponizing FCC Investigations & Broadcast-License Threats Against Networks**](../by_topic/press-freedom-and-censorship/weaponizing-fcc-broadcast-license-and-merger-threats.md) *(Term 2 (2025–Present))* — Solution: [Bar Partisan FCC Content Retaliation & Break Up Media Monopolies](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)
+- [**Seizing the Kennedy Center & Ordering Ideological Purges at the Smithsonian**](../by_topic/press-freedom-and-censorship/seizing-kennedy-center-and-attacking-smithsonian-museums.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Nonpartisan Governance for Public Museums & Cultural Institutions](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
+- [**Gutting Federal Library (IMLS), Museum, Arts (NEA) & Humanities (NEH) Agencies**](../by_topic/press-freedom-and-censorship/gutting-imls-libraries-museums-nea-and-neh.md) *(Term 2 (2025–Present))* — Solution: [Protect & Expand Federal Funding for Public Libraries, Arts & Humanities](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
+- [**Repealing Net Neutrality & Threatening Independent Federal Economic Statistics**](../by_topic/press-freedom-and-censorship/repealing-net-neutrality-and-suppressing-economic-data.md) *(Both Terms)* — Solution: [Restore Net Neutrality & Statutory Independence of Federal Data Agencies](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
+
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (4)
+
+- [**Helsinki Summit: Siding With Vladimir Putin Over U.S. Intelligence Agencies**](../by_topic/foreign-policy-nato-and-wars/helsinki-summit-siding-with-putin-over-us-intelligence.md) *(Term 1 (2017–2021))* — Solution: [Firm Anti-Appeasement Strategy & Democratic Counter-Intelligence](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md)
+- [**Term 2 Ukraine Aid & Intelligence Freeze, Oval Office Ambush & Kremlin Alignment**](../by_topic/foreign-policy-nato-and-wars/term-2-ukraine-aid-freeze-and-oval-office-ambush.md) *(Term 2 (2025–Present))* — Solution: [Unwavering Support for Democratic Sovereignty & Just Peace in Ukraine](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
+- [**Escalating Airstrikes, Relaxing Civilian-Harm Rules & Revoking Casualty Reporting**](../by_topic/foreign-policy-nato-and-wars/escalating-civilian-airstrikes-and-revoking-casualty-reporting.md) *(Both Terms)* — Solution: [Mandatory Civilian-Harm Accountability & International Humanitarian Law](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md)
+- [**Signalgate: Leaking Live Yemen War Plans in an Unsecured Commercial Signal Chat**](../by_topic/foreign-policy-nato-and-wars/hegseth-signalgate-classified-war-plans-leak.md) *(Term 2 (2025–Present))* — Solution: [Enforce Strict Operational Security & Accountability for Senior Command](../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md)

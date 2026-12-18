@@ -240,3 +240,26 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - National Cemetery Administration (NCA)
 - Board of Veterans' Appeals
 - VA Office of Inspector General (OIG)
+
+---
+
+## Individual Harms Tracked by Topic (5)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+
+- [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
+
+- [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
+- [**Firing VA Healthcare Workers & Pushing 80,000-Position VA Cuts**](../by_topic/doge-and-civil-service-purges/gutting-va-healthcare-and-crisis-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect & Fully Staff Public VA Hospitals Alongside Universal Healthcare](../../../Departments/VA.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+
+- [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) *(Both Terms)* — Solution: [Codify Unconditional Federal & Public-Sector Collective Bargaining](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Ordering Federal Funding Bans Against Hospitals Providing Gender-Affirming Care**](../by_topic/civil-rights-women-and-lgbtq/attacking-gender-affirming-healthcare-for-youth-and-adults.md) *(Term 2 (2025–Present))* — Solution: [Protect Evidence-Based Gender-Affirming Care Under Universal Healthcare](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)

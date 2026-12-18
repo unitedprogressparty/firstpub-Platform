@@ -323,3 +323,22 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Office of Policy Development and Research (PD&R)
 - Office of Lead Hazard Control and Healthy Homes
 - Office of Inspector General (OIG)
+
+---
+
+## Individual Harms Tracked by Topic (4)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
+
+- [**Term 1 Cabinet Ethics Scandals (Price, Zinke, Ross & Carson)**](../by_topic/corruption-and-self-dealing/cabinet-ethics-scandals-price-zinke-ross-carson.md) *(Term 1 (2017–2021))* — Solution: [Strict Cabinet Financial Disclosure & Inspector General Independence](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (1)
+
+- [**Slashing HUD Staff, Section 8 Vouchers & Homelessness Grants**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-hud-section-8-and-homelessness-housing-aid.md) *(Both Terms)* — Solution: [Massive Public Housing Expansion, Rent Caps & Housing First](../../../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/6.%20Expand%20Public%20Housing.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Repealing Fair Housing Segregation & Disparate-Impact Protections**](../by_topic/civil-rights-women-and-lgbtq/gutting-fair-housing-disparate-impact-and-affh-rules.md) *(Both Terms)* — Solution: [Enforce Strict Fair Housing & Disparate-Impact Civil-Rights Remedies](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)

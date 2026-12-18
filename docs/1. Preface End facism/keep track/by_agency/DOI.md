@@ -356,3 +356,43 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 - Bureau of Indian Affairs (BIA) & Bureau of Indian Education (BIE)
 - Office of Surface Mining Reclamation and Enforcement (OSMRE)
 - Office of Insular Affairs (OIA)
+
+---
+
+## Individual Harms Tracked by Topic (13)
+
+Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+
+- [**Term 1 Cabinet Ethics Scandals (Price, Zinke, Ross & Carson)**](../by_topic/corruption-and-self-dealing/cabinet-ethics-scandals-price-zinke-ross-carson.md) *(Term 1 (2017–2021))* — Solution: [Strict Cabinet Financial Disclosure & Inspector General Independence](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (1)
+
+- [**Handing Over 40%+ of the Southern Border to Active-Duty Military Zones**](../by_topic/immigration-and-border-abuses/militarizing-southern-border-and-domestic-troops.md) *(Term 2 (2025–Present))* — Solution: [Restore Posse Comitatus Firewall & Civilian Border Stewardship](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
+
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+
+- [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
+
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (1)
+
+- [**Tear-Gassing Peaceful Lafayette Square Protesters for a Photo-Op**](../by_topic/weaponized-doj-and-rule-of-law/lafayette-square-peaceful-protester-assault.md) *(Term 1 (2017–2021))* — Solution: [FPAUDJA: End Qualified Immunity, Demilitarize Police & Protect Peaceful Assembly](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (7)
+
+- [**Slashing Bears Ears & Grand Staircase-Escalante National Monuments**](../by_topic/climate-epa-and-public-lands/slashing-bears-ears-and-grand-staircase-monuments.md) *(Both Terms)* — Solution: [Permanent Monument Protections & Co-Management With Tribal Nations](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
+- [**Opening the Arctic National Wildlife Refuge & Public Lands to Drilling**](../by_topic/climate-epa-and-public-lands/opening-anwr-and-public-lands-to-fossil-fuel-drilling.md) *(Both Terms)* — Solution: [End New Fossil-Fuel Leasing on Public Lands & Waters](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md)
+- [**Halting Offshore Wind Leasing & Freezing Federal Renewable Permits**](../by_topic/climate-epa-and-public-lands/halting-offshore-and-onshore-wind-permitting.md) *(Term 2 (2025–Present))* — Solution: [Fast-Track Wind, Solar, Storage & Modern Grid Permitting](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Gutting Endangered Species Act Habitat & Listing Rules**](../by_topic/climate-epa-and-public-lands/gutting-endangered-species-act-protections.md) *(Both Terms)* — Solution: [Strengthen the Endangered Species Act & 30x30 Habitat Restoration](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
+- [**Repealing Oil & Gas Methane-Leak Standards & Waste Fees**](../by_topic/climate-epa-and-public-lands/repealing-methane-leak-and-flaring-rules.md) *(Both Terms)* — Solution: [Enforce Progressive Carbon & Methane Pollution Pricing](../../../4.%20Domestic%20Agenda/3.%20Environmental/2.%20Carbon%20Tax.md)
+- [**Mass Firings Across the National Park Service & U.S. Forest Service**](../by_topic/climate-epa-and-public-lands/gutting-national-park-service-and-forest-service-staff.md) *(Term 2 (2025–Present))* — Solution: [Fully Staff Public Lands, Rangers & Federal Wildfire Corps](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
+- [**Fast-Tracking Deep-Sea Seabed Mining & Gutting Appliance Efficiency Standards**](../by_topic/climate-epa-and-public-lands/deep-sea-mining-and-repealing-appliance-efficiency-standards.md) *(Both Terms)* — Solution: [Enforce Ocean Ecosystem Moratoriums & Modern Efficiency Standards](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Undermining Indigenous Treaties, Sacred Sites & Tribal Sovereignty**](../by_topic/civil-rights-women-and-lgbtq/undermining-indigenous-treaties-and-tribal-sovereignty.md) *(Both Terms)* — Solution: [Honor All Tribal Treaties, Sacred Lands & Fully Fund Tribal Services](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md)
+
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (1)
+
+- [**Purging Thousands of Federal Health, Climate, Civil-Rights & History Webpages**](../by_topic/press-freedom-and-censorship/purging-federal-websites-datasets-and-historical-archives.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Open Public Datasets & Independent Archival Integrity](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
