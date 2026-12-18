@@ -19,7 +19,7 @@ title: "Department of Homeland Security (DHS) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**1,909 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS)** (*[Term 1: 318](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&term=1) · [Term 2: 1,591](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&term=2)*) | [Interactive Public Explorer (DHS)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS) |
+| **Total Canonical Events (Both Terms)** | [**1,909 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS) (*[Term 1: 318](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&term=1) · [Term 2: 1,591](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&term=2)*) | [Interactive Public Explorer (DHS)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS) |
 | **DOGE Terminated Contracts / Leases** | **9** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Regulatory & Enforcement Rollbacks** | **8 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

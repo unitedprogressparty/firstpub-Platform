@@ -19,7 +19,7 @@ title: "U.S. Agency for International Development (USAID) — Accountability Led
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**48 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID)** (*[Term 1: 6](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&term=1) · [Term 2: 42](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&term=2)*) | [Interactive Public Explorer (USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID) |
+| **Total Canonical Events (Both Terms)** | [**48 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID) (*[Term 1: 6](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&term=1) · [Term 2: 42](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&term=2)*) | [Interactive Public Explorer (USAID)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID) |
 | **DOGE Terminated Contracts / Leases** | **147** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | **7,800** | [Civil Service Restructuring Dossier](../domain_dossiers/civil_service_government_restructuring.md) |
 | **Regulatory & Enforcement Rollbacks** | **1 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

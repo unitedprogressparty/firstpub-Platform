@@ -15,5 +15,5 @@ Section overview and linked documents for **Technology & Innovation**.
 - [Protect Privacy](./3.%20Protect%20Privacy.md)
 - [Ai And Automation](./4.%20Ai%20And%20Automation.md)
 - [Space](./5.%20Space.md)
-- [Genetic...ngineering.](./6.%20Genetic...ngineering..md)
+- [Genetic Engineering](./6.%20Genetic%20Engineering.md)
 - [Enforcement](./7.%20Enforcement.md)

@@ -7,7 +7,7 @@ sidebar_position: 3
 # A Progressive Political Policy Platform to Combat Gender-Based Violence and Abuse in the United States (2025)
 
 <!-- IMPLEMENTATION_BANNER_START -->
-> **Assigned Implementing Agency / Branch:** [**Office of Justice Programs (OJP, BJA, NIJ, OVW)**](../../../../Agencies/11.%20Office%20of%20Justice%20Programs%20%28OJP%29.md) (*Office on Violence Against Women (OVW) & CDC Injury Prevention*) · **Partners:** [DOJ (Civil Rights, BOP, DEA, ATF)](../../../../Departments/DOJ.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../../../../Departments/HHS.md) · [Education (ED)](../../../../Departments/ED.md)  
+> **Assigned Implementing Agency / Branch:** [**Department of Justice (DOJ)**](../../../../Departments/DOJ.md) (*Office on Violence Against Women (OVW), OJP & CDC Injury Prevention*) · **Partners:** [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../../../../Departments/HHS.md) · [Education (ED)](../../../../Departments/ED.md)  
 > **Execution Mechanism:** Interagency GBV Prevention Grants, Title IX Protections & Culturally Specific Services · [Full Platform Implementation Matrix](../../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 

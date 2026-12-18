@@ -19,7 +19,7 @@ title: "Department of Commerce (DOC) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**111 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE)** (*[Term 1: 55](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&term=1) · [Term 2: 56](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&term=2)*) | [Interactive Public Explorer (COMMERCE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE) |
+| **Total Canonical Events (Both Terms)** | [**111 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE) (*[Term 1: 55](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&term=1) · [Term 2: 56](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&term=2)*) | [Interactive Public Explorer (COMMERCE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE) |
 | **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Regulatory & Enforcement Rollbacks** | **9 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

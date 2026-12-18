@@ -19,7 +19,7 @@ title: "Department of Housing and Urban Development (HUD) — Accountability Led
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**60 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD)** (*[Term 1: 21](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&term=1) · [Term 2: 39](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&term=2)*) | [Interactive Public Explorer (HUD)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD) |
+| **Total Canonical Events (Both Terms)** | [**60 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD) (*[Term 1: 21](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&term=1) · [Term 2: 39](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&term=2)*) | [Interactive Public Explorer (HUD)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD) |
 | **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Regulatory & Enforcement Rollbacks** | **0 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

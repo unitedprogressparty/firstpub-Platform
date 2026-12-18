@@ -172,6 +172,7 @@ const sidebars = {
         {
           type: 'category',
           label: 'Independent Agencies',
+          link: {type: 'doc', id: 'Agencies/Independent Agencies'},
           collapsed: true,
           items: [
             'Agencies/DOGE_OPM_GSA',
@@ -181,16 +182,14 @@ const sidebars = {
             'Agencies/USAID',
             {
               type: 'category',
-              label: 'Federal Entity Types & Structure',
+              label: 'Specialized Federal Bodies & Public Corporations',
               collapsed: true,
               items: [
-                'Agencies/Independent Agencies',
                 'Agencies/Government-Sponsored Enterprises (GSEs)',
                 'Agencies/Federally Chartered Corporations',
                 'Agencies/Quasi-Governmental Organizations',
-                'Agencies/Non-Pro...onnections.',
+                'Agencies/Independent Audit and Research Bodies',
                 'Agencies/Federally Funded Research and Development Centers (FFRDCs)',
-                'Agencies/Office of Justice Programs (OJP)',
               ],
             },
           ],

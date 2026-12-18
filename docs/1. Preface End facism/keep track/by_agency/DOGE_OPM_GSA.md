@@ -19,7 +19,7 @@ title: "DOGE, Office of Personnel Management (OPM) & GSA — Accountability Ledg
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**240 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE)** (*[Term 1: 24](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&term=1) · [Term 2: 216](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&term=2)*) | [Interactive Public Explorer (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE) |
+| **Total Canonical Events (Both Terms)** | [**240 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE) (*[Term 1: 24](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&term=1) · [Term 2: 216](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&term=2)*) | [Interactive Public Explorer (DOGE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE) |
 | **DOGE Terminated Contracts / Leases** | **620** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | **640,000** | [Civil Service Restructuring Dossier](../domain_dossiers/civil_service_government_restructuring.md) |
 | **Regulatory & Enforcement Rollbacks** | **15 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

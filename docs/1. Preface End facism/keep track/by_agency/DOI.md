@@ -19,7 +19,7 @@ title: "Department of the Interior (DOI) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**273 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR)** (*[Term 1: 86](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&term=1) · [Term 2: 187](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&term=2)*) | [Interactive Public Explorer (INTERIOR)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR) |
+| **Total Canonical Events (Both Terms)** | [**273 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR) (*[Term 1: 86](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&term=1) · [Term 2: 187](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&term=2)*) | [Interactive Public Explorer (INTERIOR)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR) |
 | **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | **287** | [Civil Service Restructuring Dossier](../domain_dossiers/civil_service_government_restructuring.md) |
 | **Regulatory & Enforcement Rollbacks** | **65 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

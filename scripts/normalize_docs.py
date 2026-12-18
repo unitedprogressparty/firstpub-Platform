@@ -61,9 +61,9 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "title": "Georgia (U.S. State) \u2014 Policy Report & Progressive Strategy",
         "sidebar_label": "Georgia",
     },
-    "Agencies/7. Non-Pro...onnections..md": {
-        "title": "Non-Profits & Private Sector Connections",
-        "sidebar_label": "Non-Profits & Private Connections",
+    "Agencies/7. Independent Audit and Research Bodies.md": {
+        "title": "Independent Audit and Research Bodies",
+        "sidebar_label": "Independent Audit & Research Bodies",
         "sidebar_position": 7,
     },
     "4. Domestic Agenda/1. Economic/4. Food Insecurity/4. SeeSoil..md": {

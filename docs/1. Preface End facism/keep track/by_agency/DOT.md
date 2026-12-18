@@ -19,7 +19,7 @@ title: "Department of Transportation (DOT) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**114 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT)** (*[Term 1: 47](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&term=1) · [Term 2: 67](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&term=2)*) | [Interactive Public Explorer (DOT)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT) |
+| **Total Canonical Events (Both Terms)** | [**114 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT) (*[Term 1: 47](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&term=1) · [Term 2: 67](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&term=2)*) | [Interactive Public Explorer (DOT)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT) |
 | **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Regulatory & Enforcement Rollbacks** | **28 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

@@ -19,7 +19,7 @@ title: "Executive Office of the President (White House & OMB) — Accountability
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**4,001 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE)** (*[Term 1: 1,245](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&term=1) · [Term 2: 2,756](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&term=2)*) | [Interactive Public Explorer (WHITE_HOUSE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE) |
+| **Total Canonical Events (Both Terms)** | [**4,001 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE) (*[Term 1: 1,245](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&term=1) · [Term 2: 2,756](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&term=2)*) | [Interactive Public Explorer (WHITE_HOUSE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE) |
 | **DOGE Terminated Contracts / Leases** | **41** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | **800,005** | [Civil Service Restructuring Dossier](../domain_dossiers/civil_service_government_restructuring.md) |
 | **Dropped Corporate Penalties / Fines** | **\$11,000,000,000** | [Corporate Accountability Dossier](../domain_dossiers/corporate_accountability_financial_regulation.md) · [Financial Watchdogs](./Financial_and_Market_Regulators.md) |

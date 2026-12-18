@@ -19,7 +19,7 @@ title: "Department of Defense (DoD) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**1,099 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD)** (*[Term 1: 398](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&term=1) · [Term 2: 701](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&term=2)*) | [Interactive Public Explorer (DOD)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD) |
+| **Total Canonical Events (Both Terms)** | [**1,099 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD) (*[Term 1: 398](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&term=1) · [Term 2: 701](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&term=2)*) | [Interactive Public Explorer (DOD)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD) |
 | **DOGE Terminated Contracts / Leases** | **5** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Regulatory & Enforcement Rollbacks** | **1 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

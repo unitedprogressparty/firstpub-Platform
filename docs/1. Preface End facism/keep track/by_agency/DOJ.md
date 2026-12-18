@@ -19,7 +19,7 @@ title: "Department of Justice (DOJ) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**1,215 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ)** (*[Term 1: 492](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&term=1) · [Term 2: 723](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&term=2)*) | [Interactive Public Explorer (DOJ)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ) |
+| **Total Canonical Events (Both Terms)** | [**1,215 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ) (*[Term 1: 492](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&term=1) · [Term 2: 723](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&term=2)*) | [Interactive Public Explorer (DOJ)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ) |
 | **DOGE Terminated Contracts / Leases** | **17** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Dropped Corporate Penalties / Fines** | **\$5,131,553,017** | [Corporate Accountability Dossier](../domain_dossiers/corporate_accountability_financial_regulation.md) · [Financial Watchdogs](./Financial_and_Market_Regulators.md) |

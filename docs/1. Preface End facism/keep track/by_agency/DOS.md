@@ -19,7 +19,7 @@ title: "Department of State (DOS) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**296 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE)** (*[Term 1: 164](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&term=1) · [Term 2: 132](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&term=2)*) | [Interactive Public Explorer (STATE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE) |
+| **Total Canonical Events (Both Terms)** | [**296 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE) (*[Term 1: 164](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&term=1) · [Term 2: 132](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&term=2)*) | [Interactive Public Explorer (STATE)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE) |
 | **DOGE Terminated Contracts / Leases** | **7** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Regulatory & Enforcement Rollbacks** | **4 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

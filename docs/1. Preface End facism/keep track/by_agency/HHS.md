@@ -19,7 +19,7 @@ title: "Department of Health and Human Services (HHS) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**1,079 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS)** (*[Term 1: 399](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&term=1) · [Term 2: 680](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&term=2)*) | [Interactive Public Explorer (HHS)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS) |
+| **Total Canonical Events (Both Terms)** | [**1,079 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS) (*[Term 1: 399](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&term=1) · [Term 2: 680](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&term=2)*) | [Interactive Public Explorer (HHS)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS) |
 | **DOGE Terminated Contracts / Leases** | **9** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | **24,000** | [Civil Service Restructuring Dossier](../domain_dossiers/civil_service_government_restructuring.md) |
 | **Regulatory & Enforcement Rollbacks** | **106 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

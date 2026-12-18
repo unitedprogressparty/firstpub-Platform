@@ -18,6 +18,6 @@ Section overview and linked documents for **Social Policy**.
 - **[Anti-Corruption](./11.%20Corruption/index.md)**
 - [Combat Racial Inequality](./2.%20Combat%20Racial%20Inequality.md)
 - [Immigration Reform](./3.%20Immigration%20Reform.md)
-- [Tax Exe...anizations.](./7.%20Tax%20Exe...anizations..md)
+- [Tax-Exempt Organizations](./7.%20Tax%20Exempt%20Organizations.md)
 - [Marajuana](./9.%20Marajuana.md)
 - [Animal Rights](./10.%20Animal%20Rights.md)

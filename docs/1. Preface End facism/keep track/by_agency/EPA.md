@@ -19,7 +19,7 @@ title: "Environmental Protection Agency (EPA) — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**442 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA)** (*[Term 1: 197](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&term=1) · [Term 2: 245](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&term=2)*) | [Interactive Public Explorer (EPA)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA) |
+| **Total Canonical Events (Both Terms)** | [**442 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA) (*[Term 1: 197](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&term=1) · [Term 2: 245](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&term=2)*) | [Interactive Public Explorer (EPA)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA) |
 | **DOGE Terminated Contracts / Leases** | **17** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | **5,300** | [Civil Service Restructuring Dossier](../domain_dossiers/civil_service_government_restructuring.md) |
 | **Dropped Corporate Penalties / Fines** | **\$480,000,000** | [Corporate Accountability Dossier](../domain_dossiers/corporate_accountability_financial_regulation.md) · [Financial Watchdogs](./Financial_and_Market_Regulators.md) |

@@ -19,7 +19,7 @@ title: "Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed) — Acc
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**289 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB)** (*[Term 1: 49](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB&term=1) · [Term 2: 240](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB&term=2)*) | [Interactive Public Explorer (CFPB)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB) |
+| **Total Canonical Events (Both Terms)** | [**289 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB) (*[Term 1: 49](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB&term=1) · [Term 2: 240](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB&term=2)*) | [Interactive Public Explorer (CFPB)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=CFPB) |
 | **DOGE Terminated Contracts / Leases** | **6** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Dropped Corporate Penalties / Fines** | **\$1,856,500,000** | [Corporate Accountability Dossier](../domain_dossiers/corporate_accountability_financial_regulation.md) · [Financial Watchdogs](./Financial_and_Market_Regulators.md) |

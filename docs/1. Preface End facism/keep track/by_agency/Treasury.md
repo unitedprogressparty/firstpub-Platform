@@ -19,7 +19,7 @@ title: "Department of the Treasury — Accountability Ledger"
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**191 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY)** (*[Term 1: 82](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&term=1) · [Term 2: 109](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&term=2)*) | [Interactive Public Explorer (TREASURY)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY) |
+| **Total Canonical Events (Both Terms)** | [**191 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY) (*[Term 1: 82](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&term=1) · [Term 2: 109](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&term=2)*) | [Interactive Public Explorer (TREASURY)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY) |
 | **DOGE Terminated Contracts / Leases** | **0** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | **21,500** | [Civil Service Restructuring Dossier](../domain_dossiers/civil_service_government_restructuring.md) |
 | **Regulatory & Enforcement Rollbacks** | **15 itemized actions** | [Agency Rulemaking Reversal Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |

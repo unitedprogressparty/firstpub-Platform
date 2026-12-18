@@ -19,7 +19,7 @@ title: "Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Age
 
 | Metric | Documented Count / Scale | Cross-Referenced Source & Ledger |
 | :--- | :--- | :--- |
-| **Total Canonical Events (Both Terms)** | **[**417 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB)** (*[Term 1: 96](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&term=1) · [Term 2: 321](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&term=2)*) | [Interactive Public Explorer (NLRB)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB) |
+| **Total Canonical Events (Both Terms)** | [**417 events**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB) (*[Term 1: 96](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&term=1) · [Term 2: 321](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&term=2)*) | [Interactive Public Explorer (NLRB)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB) |
 | **DOGE Terminated Contracts / Leases** | **298** | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Recorded Workforce Reductions** | Tracked under government-wide RIFs | [DOGE, OPM & GSA Dossier](./DOGE_OPM_GSA.md) |
 | **Dropped Corporate Penalties / Fines** | **\$37,000,000** | [Corporate Accountability Dossier](../domain_dossiers/corporate_accountability_financial_regulation.md) · [Financial Watchdogs](./Financial_and_Market_Regulators.md) |
