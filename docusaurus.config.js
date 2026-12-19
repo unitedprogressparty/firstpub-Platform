@@ -8,8 +8,6 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
-const partyHome = 'https://unitedprogressparty.com/';
-
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'United Progress Party',
@@ -86,7 +84,7 @@ const config = {
             items: [
               {
                 to: '/docs/Big Changes',
-                label: 'Big Changes',
+                label: 'The United Progress Party',
               },
               {
                 to: '/docs/The Wonders We Have Made',
@@ -139,39 +137,34 @@ const config = {
                 label: 'Live Damage Explorer',
               },
               {
+                to: '/docs/Preface End facism/keep track/by_topic',
+                label: 'By Topic (212 Harms)',
+              },
+              {
                 to: '/docs/Preface End facism/keep track/by_agency',
                 label: 'By Agency',
-              },
-              {
-                to: '/docs/Preface End facism/Executive Orders',
-                label: 'By Executive Order',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/tarrifs',
-                label: 'By Topic: Tariffs',
-              },
-              {
-                to: '/docs/Officials',
-                label: 'By Official',
               },
               {
                 to: '/docs/Preface End facism/keep track/chronological_timeline',
                 label: 'By Date (Timeline)',
               },
               {
+                to: '/docs/Officials',
+                label: 'By Official',
+              },
+              {
                 to: '/docs/Preface End facism/keep track/by_solution',
                 label: 'By Solution',
+              },
+              {
+                to: '/docs/Preface End facism/Executive Orders',
+                label: 'Executive Orders',
               },
               {
                 to: '/docs/Preface End facism/keep track/project_2025',
                 label: 'Project 2025 Tracker',
               },
             ],
-          },
-          {
-            href: partyHome,
-            label: 'Party home',
-            position: 'right',
           },
           {
             href: 'https://github.com/unitedprogressparty/firstpub-Platform',
@@ -187,20 +180,20 @@ const config = {
             title: 'Start here',
             items: [
               {
-                label: 'Big Changes',
+                label: 'The United Progress Party',
                 to: '/docs/Big Changes',
               },
               {
-                label: 'Vision',
+                label: 'The Wonders We Have Made',
+                to: '/docs/The Wonders We Have Made',
+              },
+              {
+                label: 'Vision for Progress',
                 to: '/docs/Vision For Progress',
               },
               {
-                label: 'How to win',
+                label: 'How to Win',
                 to: '/docs/Preface End facism/How to win',
-              },
-              {
-                label: 'Vision for the Future',
-                to: '/docs/Big Changes',
               },
             ],
           },
@@ -208,8 +201,12 @@ const config = {
             title: 'The party',
             items: [
               {
-                label: 'unitedprogressparty.com',
-                href: partyHome,
+                label: 'Bylaws',
+                to: '/docs/Bylaws',
+              },
+              {
+                label: 'Comparison to Other Parties',
+                to: '/docs/SEE Comparison To Other Parties',
               },
               {
                 label: 'GitHub',
