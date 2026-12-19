@@ -6,7 +6,7 @@ title: "Trump Damage Ledger: Master Database Audit Report"
 
 **Date Horizon:** First Administration & Transition (`2016-11-08` – `2021-01-20`) + Second Administration & Transition (`2024-11-05` – Present)  
 **Standalone Repository:** [unitedprogressparty/trump-damage-db](https://github.com/unitedprogressparty/trump-damage-db)  
-**Interactive Public Explorer:** [Launch Public Accountability & Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)  
+**Interactive Public Explorer:** [Launch Public Accountability & Damage Explorer](https://unitedprogressparty.com/explorer/)  
 **Database Engine:** SQLite WAL mode + FTS5 full-text search (`db/damage_ledger.db` & `db/consolidated_damage_catalog.db`)  
 **Offline Raw Evidence Vault:** 795 content-addressed SHA-256 snapshots stored in `raw_vault/blobs`
 

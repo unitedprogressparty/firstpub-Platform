@@ -30,7 +30,7 @@ Under Betsy DeVos in Term 1, repealed the Gainful Employment rule and stonewalle
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=for-profit%20college):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=for-profit%20college):
 
 - **[2018-12-20](../../chronological_timeline/2018-12.md#d-2018-12-20) — [American Oversight (Press-Release): Betsy DeVos’ Delayed Financial Disclosures Heighten Accountability Concerns](https://americanoversight.org/press-release/betsy-devos-delayed-financial-disclosures-heighten-accountability-concerns/)** ([Education](../../by_agency/ED.md)): Betsy DeVos’ Delayed Financial Disclosures Heighten Accountability Concerns
 - **[2018-11-09](../../chronological_timeline/2018-11.md#d-2018-11-09) — [American Oversight (Press-Release): American Oversight Sues Education Department for Borrower Defense Records](https://americanoversight.org/press-release/american-oversight-sues-education-department-for-borrower-defense-records/)** ([Education](../../by_agency/ED.md)): American Oversight Sues Education Department for Borrower Defense Records

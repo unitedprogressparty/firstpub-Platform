@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance, Press Freedom"
 
 # Policy Domain Dossier: Intelligence, Surveillance, Press Freedom
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [525 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) (*[Term 1: 304](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press&term=1) · [Term 2: 221](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [525 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) (*[Term 1: 304](https://unitedprogressparty.com/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press&term=1) · [Term 2: 221](https://unitedprogressparty.com/explorer/?domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press&term=2)*)  
 **Platform Policy Reform Counterpart:** [Digital Privacy & Anti-Surveillance Platform](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Intelligence, Surveillance, Press Freedom"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **262** | [Filter 262 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **70** | [Filter 70 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **65** | [Filter 65 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **26** | [Filter 26 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **25** | [Filter 25 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **23** | [Filter 23 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Department of Housing and Urban Development (HUD)**](../by_agency/HUD.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=GSA&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
-| [**Department of Education (ED)**](../by_agency/ED.md) | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **262** | [Filter 262 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **70** | [Filter 70 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **65** | [Filter 65 events](https://unitedprogressparty.com/explorer/?dept=INTELLIGENCE&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **26** | [Filter 26 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **25** | [Filter 25 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **23** | [Filter 23 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **16** | [Filter 16 events](https://unitedprogressparty.com/explorer/?dept=DOD&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **11** | [Filter 11 events](https://unitedprogressparty.com/explorer/?dept=EPA&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Department of Housing and Urban Development (HUD)**](../by_agency/HUD.md) | **7** | [Filter 7 events](https://unitedprogressparty.com/explorer/?dept=HUD&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **6** | [Filter 6 events](https://unitedprogressparty.com/explorer/?dept=GSA&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **4** | [Filter 4 events](https://unitedprogressparty.com/explorer/?dept=USDA&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
+| [**Department of Education (ED)**](../by_agency/ED.md) | **4** | [Filter 4 events](https://unitedprogressparty.com/explorer/?dept=ED&domain=Intelligence%2C%20Surveillance%20%26%20Freedom%20of%20the%20Press) |
 
 ---
 
@@ -78,7 +78,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance, Press Freedom"
 
 ### [[2026-06-30]](../chronological_timeline/2026-06.md#d-2026-06-30) [Ethics/Rule of Law Investigation: CREW statement on NRSC v FEC](https://www.citizensforethics.org/news/press-releases/crew-statement-on-nrsc-v-fec/)
 - **Responsible Department:** [Independent Agencies](../by_agency/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
-- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.com/explorer/?official=Appointed%20Agency%20Leadership)
 - **Attributed Sources (2):** [Citizens for Responsibility and Ethics in Washington](https://www.citizensforethics.org/news/press-releases/crew-statement-on-nrsc-v-fec/)
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Address Ethics Misconduct in CREW statement on NRSC v FEC: Issue Day-One Executive Order establishing stringent new federal ethics rules, prohibiting White House interference with [DOJ](../by_agency/DOJ.md) civil rights and voting rights enforcement, strengthening the Office of Government Ethics (OGE), and restoring independent Inspector General authorities across all executive agencies.
 
@@ -204,7 +204,7 @@ title: "Policy Domain Dossier: Intelligence, Surveillance, Press Freedom"
 
 ### [[2017-05-17]](../chronological_timeline/2017-05.md#d-2017-05-17) [American Oversight (Press-Release): Watchdog Files Lawsuit to Obtain Ivanka Trump’s Emails](https://americanoversight.org/press-release/watchdog-files-lawsuit-to-obtain-ivanka-trumps-emails/)
 - **Responsible Department:** [White House / OMB](../by_agency/White_House_EOP.md) (*Executive Office of the President*) | **Severity:** 3/5
-- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Ivanka Trump (Advisor to the President, Term 1)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Ivanka%20Trump%20%28Advisor%20to%20the%20President%2C%20Term%201%29); [Stephen Miller (Senior Policy Advisor)](../by_agency/White_House_EOP.md)
+- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Ivanka Trump (Advisor to the President, Term 1)](https://unitedprogressparty.com/explorer/?official=Ivanka%20Trump%20%28Advisor%20to%20the%20President%2C%20Term%201%29); [Stephen Miller (Senior Policy Advisor)](../by_agency/White_House_EOP.md)
 - **Attributed Sources (4):** [American Oversight Ethics Investigations](https://americanoversight.org/press-release/watchdog-files-lawsuit-to-obtain-ivanka-trumps-emails/)
 - **Summary:** Watchdog Files Lawsuit to Obtain Ivanka Trump’s Emails
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: American Oversight (Press-Release): Watchdog Files Lawsuit to Obtain Ivanka Trum: Issue immediate revocation directive targeting American Oversight (Press-Release): Watchdog Files Lawsuit to Obtain Ivanka Trump’s Emails. Restore regulatory baselines and civil service protections in effect prior to action.

@@ -34,5 +34,5 @@ Executive Orders are kept here as a **standalone primary-source library** coveri
 
 ## Live Interactive Search & Branch Ledgers
 
-- **Interactive Public Damage Explorer:** Filter live across terms, agencies, officials, domains, lawsuits & DOGE cuts at [**unitedprogressparty.github.io/firstpub-Platform/explorer/**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
+- **Interactive Public Damage Explorer:** Filter live across terms, agencies, officials, domains, lawsuits & DOGE cuts at [**unitedprogressparty.com/explorer/**](https://unitedprogressparty.com/explorer/)
 - **Branch Accountability Hubs:** [**Congressional Usurpation Ledger**](./congress.md) · [**Federal Litigation & Judiciary Ledger**](./Judiciary.md) · [**Master Database Report & Casualty Ledger**](./trump-damage-db-master-report.md)

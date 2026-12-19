@@ -30,7 +30,7 @@ Ordered a 90-day global foreign-aid freeze (EO 14169) and terminated over 80% of
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=pepfar):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=pepfar):
 
 - **[2025-01-30](../../chronological_timeline/2025-01.md#d-2025-01-30) — [Reevaluating and Realigning United States Foreign Aid](https://www.federalregister.gov/documents/2025/01/30/2025-02091/reevaluating-and-realigning-united-states-foreign-aid)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14169 Dossier](../../../Executive%20Orders/14147-14199/EO-14169.md)): Presidential Executive Order 14169 ("Reevaluating and Realigning United States Foreign Aid"), signed 2025-01-20 and published in the Federal Register (90 FR 8619) on 2025-01-30.
 - **[2025-01-25](../../chronological_timeline/2025-01.md#d-2025-01-25) — [TAT #40: State Department issued a stop work order for all existing foreign aid government grants and contracts. The stop work or...](https://www.iasociety.org/ias-statement/pepfar-freeze-threatens-millions-lives)** ([USAID](../../by_agency/USAID.md)): State Department issued a stop work order for all existing foreign aid government grants and contracts. The stop work order includes pausing all funding for the U.S. President's Emergency Plan for AIDS Relief (PEPFAR), which provides lifesaving antiretrovirals for 20 million people with HIV.

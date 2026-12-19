@@ -30,7 +30,7 @@ Installed prominent anti-vaccine activist Robert F. Kennedy Jr. to run HHS—who
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=kennedy):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=kennedy):
 
 - **[2026-08-28](../../chronological_timeline/2026-08.md#d-2026-08-28) — [TAT #3811: Vaccine misinformation spreads as Health Secretary RFK Jr (Kennedy Jr) suggests two measles deaths were ‘fabricated’...](https://www.theguardian.com/us-news/2026/aug/28/vaccine-misinformation-rfk-jr-measles-deaths-pennsylvania)** ([HHS](../../by_agency/HHS.md)): Vaccine misinformation spreads as Health Secretary RFK Jr (Kennedy Jr) suggests two measles deaths were ‘fabricated’
 - **[2025-06-09](../../chronological_timeline/2025-06.md#d-2025-06-09) — [TAT #515: Department of Health and Human Services (HHS) Secretary Robert F. Kennedy, Jr. (RFK Jr) fired all 17 members of the Cent...](https://www.nytimes.com/2025/06/09/health/rfk-jr-cdc-vaccine-panel.html)** ([HHS](../../by_agency/HHS.md)): Department of Health and Human Services (HHS) Secretary Robert F. Kennedy, Jr. (RFK Jr) fired all 17 members of the Centers for Disease Control and Prevention (CDC) Advisory Committee on Immunization. This committee has enormous influence, carefully reviewing scientific evidence on vaccines and vacc

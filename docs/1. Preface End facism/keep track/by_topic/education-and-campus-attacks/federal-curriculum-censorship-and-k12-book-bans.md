@@ -30,7 +30,7 @@ Signed EO 14190 threatening to yank federal funds from public schools teaching h
 
 ## Verified Tracked Records & Primary Sources (5 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14190):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=14190):
 
 - **[2025-02-03](../../chronological_timeline/2025-02.md#d-2025-02-03) — [Ending Radical Indoctrination in K-12 Schooling](https://www.federalregister.gov/documents/2025/02/03/2025-02232/ending-radical-indoctrination-in-k-12-schooling)** ([Education](../../by_agency/ED.md) · [EO 14190 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14190.md)): Presidential Executive Order 14190 ("Ending Radical Indoctrination in K-12 Schooling"), signed 2025-01-29 and published in the Federal Register (90 FR 8853) on 2025-02-03.
 - **[2020-11-02](../../chronological_timeline/2020-11.md#d-2020-11-02) — [Executive Order 13958: Establishing the President's Advisory 1776 Commission](https://www.federalregister.gov/documents/2020/11/05/2020-24793/establishing-the-presidents-advisory-1776-commission)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 13958 Dossier](../../../Executive%20Orders/13950-13984/EO-13958.md)): Presidential Executive Order 13958 ("Establishing the President's Advisory 1776 Commission", First Term), signed 2020-11-02 and published in the Federal Register (85 FR 70951) on 2020-11-05.

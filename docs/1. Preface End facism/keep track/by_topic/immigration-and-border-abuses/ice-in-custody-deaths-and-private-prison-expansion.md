@@ -30,7 +30,7 @@ Expanded ICE detention to 68,000+ beds heavily contracted to private prison gian
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=in-custody):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=in-custody):
 
 - **[2025-01-20](../../chronological_timeline/2025-01.md#d-2025-01-20) — Surge in ICE Detention Population and Highest In-Custody Mortality Rate in Two Decades** ([DHS](../../by_agency/DHS.md)): ICE detention expanded to 68,000+ detainees, resulting in 61 recorded fatalities across 2025–2026 amid medical neglect and rolling back death reporting requirements.
 - **[2025-01-20](../../chronological_timeline/2025-01.md#d-2025-01-20) — [AILA, HRW & ACLU: Record Spikes in ICE In-Custody Deaths (2025–2026)](https://www.aila.org/library/ice-detention-mortality-and-oversight-rollbacks)** ([DHS](../../by_agency/DHS.md)): AILA, HRW, and TRAC report documenting 61 deaths in ICE detention during the second term, systemic medical neglect, and regulatory evasion of post-release death reporting.

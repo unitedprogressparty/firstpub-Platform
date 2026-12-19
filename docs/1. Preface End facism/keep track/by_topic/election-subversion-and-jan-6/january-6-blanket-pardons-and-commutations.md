@@ -30,7 +30,7 @@ On Day One of his second term, granted blanket pardons or commutations to roughl
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=january%206):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=january%206):
 
 - **[2025-01-21](../../chronological_timeline/2025-01.md#d-2025-01-21) — [Ethics/Rule of Law Investigation: CREW statement on January 6th pardons](https://www.citizensforethics.org/news/press-releases/crew-statement-on-january-6th-pardons/)** ([White House / OMB](../../by_agency/White_House_EOP.md))
 - **[2026-01-17](../../chronological_timeline/2026-01.md#d-2026-01-17) — [TAT #2298: Donald Trump has pardoned a woman who ended up imprisoned for fraud a second time after he afforded her clemency during ...](https://www.theguardian.com/us-news/2026/jan/17/trump-pardon-woman-repeat-fraud)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Donald Trump has pardoned a woman who ended up imprisoned for fraud a second time after he afforded her clemency during his first presidency. The Camberoses were among 13 pardons Trump issued on Thursday, along with eight commutations. Others were for the father of a large donor to his super PAC and

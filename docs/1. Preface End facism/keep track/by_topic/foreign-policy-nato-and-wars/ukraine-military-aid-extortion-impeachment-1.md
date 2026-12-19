@@ -30,7 +30,7 @@ Illegally froze \$391 million in congressionally appropriated military aid to Uk
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=ukraine):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=ukraine):
 
 - **[2019-10-22](../../chronological_timeline/2019-10.md#d-2019-10-22) — [WTFJHT First-Term Day 1006 (2019-10-22): Direct line.](https://www.politico.com/news/2019/10/22/william-taylor-ukraine-testimony-trump-054259)** ([State Dept.](../../by_agency/DOS.md)): 1/ **The top U.S. diplomat in Ukraine told House impeachment investigators that Trump held up security aid and refused a White House meeting with Ukraine's president until he agreed to investigate Tump's political rivals**. Bill Taylor said he was told that "everything" Ukraine wanted — a one-on-...
 - **[2019-10-23](../../chronological_timeline/2019-10.md#d-2019-10-23) — [WTFJHT First-Term Day 1007 (2019-10-23): Ukraine knew that Trump had frozen \$391 million in security assistance by early August](https://www.nytimes.com/2019/10/23/us/politics/ukraine-aid-freeze-impeachment.html)** ([State Dept.](../../by_agency/DOS.md)): 1/ **Ukraine knew that Trump had frozen \$391 million in security assistance by early August**. The disclosure that the Ukrainians knew of the freeze by early August corroborates the claim made by the CIA whistleblower complaint. Trump and his allies have repeatedly claimed there could not have be...

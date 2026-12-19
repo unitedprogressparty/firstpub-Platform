@@ -12,4 +12,4 @@ This accountability hub tracks federal court challenges, injunctions, DOJ politi
 - **Justice, Civil Rights & Rule of Law Domain:** [**Domain Damage Dossier**](./domain_dossiers/justice_civil_rights_rule_of_law.md)
 - **DOJ & Agency Accountability:** [**Department of Justice Damage Ledger**](./by_agency/DOJ.md) · [**All 21 Agency Damage Ledgers**](./by_agency/index.md)
 - **Officials & Enablers:** [**Officials & Presidential Orbit Accountability Index**](../../Officials/index.md)
-- **Interactive Filter:** [**Search All Court Dockets & Events in the Live Explorer**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
+- **Interactive Filter:** [**Search All Court Dockets & Events in the Live Explorer**](https://unitedprogressparty.com/explorer/)

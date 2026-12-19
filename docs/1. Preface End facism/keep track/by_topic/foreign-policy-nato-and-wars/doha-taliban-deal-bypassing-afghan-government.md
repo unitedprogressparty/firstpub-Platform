@@ -30,7 +30,7 @@ Negotiated directly with the Taliban while sidelining the elected Afghan governm
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=doha):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=doha):
 
 - **[2020-10-05](../../chronological_timeline/2020-10.md#d-2020-10-05) — [POGO [Policy Letter]: Broad Coalition Urges Congress to Preserve Robust Afghanistan Oversight](https://www.pogo.org/policy-letters/broad-coalition-urges-congress-to-preserve-robust-afghanistan-oversight)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Policy Letter] Broad Coalition Urges Congress to Preserve Robust Afghanistan Oversight. A broad coalition asked Congress to reject a provision in the National Defense Authorization Act for fiscal year 2021 that would limit the ability of the Special Inspector General for Afghanistan Reconstructi...
 - **[2019-05-13](../../chronological_timeline/2019-05.md#d-2019-05-13) — [POGO [Policy Letter]: Civil Society Urges Defense Department to Release Information on Afghanistan War](https://www.pogo.org/policy-letters/civil-society-urges-defense-department-to-release-information-on-afghanistan-war)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Policy Letter] Civil Society Urges Defense Department to Release Information on Afghanistan War. The decision to stop collecting and releasing information on stability in Afghanistan decreases accountability and transparency.

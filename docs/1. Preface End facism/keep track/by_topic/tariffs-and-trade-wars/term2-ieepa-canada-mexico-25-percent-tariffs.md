@@ -30,7 +30,7 @@ Invoked the 1977 International Emergency Economic Powers Act (never before used 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=ieepa):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=ieepa):
 
 - **[2025-02-07](../../chronological_timeline/2025-02.md#d-2025-02-07) — [Imposing Duties To Address the Situation at Our Southern Border](https://www.federalregister.gov/documents/2025/02/07/2025-02407/imposing-duties-to-address-the-situation-at-our-southern-border)** ([DHS](../../by_agency/DHS.md) · [EO 14194 Dossier](../../../Executive%20Orders/14147-14199/EO-14194.md)): Presidential Executive Order 14194 ("Imposing Duties To Address the Situation at Our Southern Border"), signed 2025-02-01 and published in the Federal Register (90 FR 9117) on 2025-02-07.
 - **[2025-02-07](../../chronological_timeline/2025-02.md#d-2025-02-07) — [Imposing Duties To Address the Flow of Illicit Drugs Across Our Northern Border](https://www.federalregister.gov/documents/2025/02/07/2025-02406/imposing-duties-to-address-the-flow-of-illicit-drugs-across-our-northern-border)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14193 Dossier](../../../Executive%20Orders/14147-14199/EO-14193.md)): Presidential Executive Order 14193 ("Imposing Duties To Address the Flow of Illicit Drugs Across Our Northern Border"), signed 2025-02-01 and published in the Federal Register (90 FR 9113) on 2025-02-07.

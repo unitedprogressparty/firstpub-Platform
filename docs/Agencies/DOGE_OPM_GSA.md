@@ -4,7 +4,7 @@ title: "DOGE, Office of Personnel Management (OPM), GSA"
 
 # DOGE, Office of Personnel Management (OPM), GSA
 
-> **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**240 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**DOGE, Office of Personnel Management (OPM) & GSA — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOGE_OPM_GSA.md) · [Interactive Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE)
+> **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**240 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**DOGE, Office of Personnel Management (OPM) & GSA — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOGE_OPM_GSA.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOGE)
 
 > **Navigation:** [Platform Implementation Matrix](../Branches/index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](./2.%20Independent%20Agencies.md) · [Congress](../Branches/Congress_Legislative_Mandate.md) · [Judiciary](../Branches/Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 

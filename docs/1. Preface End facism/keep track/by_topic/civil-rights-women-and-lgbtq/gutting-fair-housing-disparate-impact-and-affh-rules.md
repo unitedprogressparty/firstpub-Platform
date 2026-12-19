@@ -30,7 +30,7 @@ Scrapped HUD's Affirmatively Furthering Fair Housing rule in both terms and sign
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=fair%20housing):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=fair%20housing):
 
 - **[2025-03-03](../../chronological_timeline/2025-03.md#d-2025-03-03) — [[COMPLETED] Housing and Urban Development: Repeal the Affirmatively Furthering Fair Housing (AFFH), which requires HUD to actively address historical patterns of segregation.](https://www.hud.gov/news/hud-no-25-034)** ([HUD](../../by_agency/HUD.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Housing and Urban Development. Page: 509. Notes: .
 - **[2020-09-24](../../chronological_timeline/2020-09.md#d-2020-09-24) — [Significant Final Rule (Housing and Urban Development Department): HUD's Implementation of the Fair Housing Act's Disparate Impact Standard](https://www.federalregister.gov/documents/2020/09/24/2020-19887/huds-implementation-of-the-fair-housing-acts-disparate-impact-standard)** ([HUD](../../by_agency/HUD.md)): HUD has long interpreted the Fair Housing Act ("the Act") to create liability for practices with an unjustified discriminatory effect, even if those practices were not motivated by discriminatory intent. This rule amends HUD's 2013 disparate impact standard regulation to better reflect the Suprem...

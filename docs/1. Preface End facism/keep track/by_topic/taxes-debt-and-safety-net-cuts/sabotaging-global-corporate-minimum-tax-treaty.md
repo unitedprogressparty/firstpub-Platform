@@ -30,6 +30,6 @@ Issued a Day-1 memorandum repudiating the 140-nation OECD 15% global corporate m
 
 ## Verified Tracked Records & Primary Sources (1 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=oecd):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=oecd):
 
 - **[2025-01-30](../../chronological_timeline/2025-01.md#d-2025-01-30) — [The Organization for Economic Co-Operation and Development (OECD) Global Tax Deal (Global Tax Deal)](https://www.federalregister.gov/documents/2025/01/30/2025-02043/the-organization-for-economic-co-operation-and-development-oecd-global-tax-deal-global-tax-deal)** ([White House / OMB](../../by_agency/White_House_EOP.md))

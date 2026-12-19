@@ -22,7 +22,7 @@ Across both Trump administrations (`2016–2021` and `2024–Present`), our [**K
 - **By Topic & Sub-Topic Over Time** — [**Tariffs & Trade Wars**](./keep%20track/tarrifs.md) · [**Public Statements & Conduct**](./keep%20track/Statements%20and%20Behavior.md) · [**Project 2025 Tracker (321 Objectives)**](./keep%20track/project_2025/index.md) · [**13 Policy Domain Dossiers**](./keep%20track/domain_dossiers/economy_fiscal_policy.md).
 - [**By Official & Presidential Orbit (125 Dossiers)**](../Officials/index.md) — Cabinet officials, White House enablers, and outside orbit actors ([Cabinet & Agency Roster](./keep%20track/cabniet.md)).
 - [**By Date (Chronological Timeline)**](./keep%20track/chronological_timeline/index.md) — Month-by-month, day-by-day record from `2016–2021` and `2024–Present`.
-- [**By Solution & Reversal Blueprint**](./keep%20track/by_solution/index.md) — Every documented harm paired directly with its UPP policy solution and Five-Tier Reversal mechanism, plus the [**Live Public Damage Explorer**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/).
+- [**By Solution & Reversal Blueprint**](./keep%20track/by_solution/index.md) — Every documented harm paired directly with its UPP policy solution and Five-Tier Reversal mechanism, plus the [**Live Public Damage Explorer**](https://unitedprogressparty.com/explorer/).
 
 ---
 

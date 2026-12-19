@@ -30,7 +30,7 @@ Locked Head Start preschools out of federal payment portals during the OMB fundi
 
 ## Verified Tracked Records & Primary Sources (6 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=head%20start):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=head%20start):
 
 - **[2025-04-28](../../chronological_timeline/2025-04.md#d-2025-04-28) — [Federal Challenge: Washington State Association of Head Start and Early Childhood Assistance and Education Program, et al, v. Robert F. Kennedy, Jr., et al (W.D. Wash.)2:25-cv-00781](https://www.courtlistener.com/docket/69962650/washington-state-association-of-head-start-and-early-childhood-education/)** ([HHS](../../by_agency/HHS.md)): Litigation challenging 'Dismantling of Head Start' in W.D. Wash.. Status: Government Action Temporarily Blocked.
 - **[2026-10-06](../../chronological_timeline/2026-10.md#d-2026-10-06) — [ACLU: Civil Rights Groups Oppose Proposed Changes That Would Illegally Dismantle the Head Start Program](https://www.aclu.org/press-releases/civil-rights-groups-oppose-proposed-changes-that-would-illegally-dismantle-the-head-start-program)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Civil Rights Groups Oppose Proposed Changes That Would Illegally Dismantle the Head Start Program

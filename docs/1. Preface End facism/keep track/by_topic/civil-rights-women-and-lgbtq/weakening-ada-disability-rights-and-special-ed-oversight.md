@@ -30,7 +30,7 @@ Dismantled HHS's Administration for Community Living, rescinded DOJ ADA accessib
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=disability):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=disability):
 
 - **[2026-06-22](../../chronological_timeline/2026-06.md#d-2026-06-22) — [STAT News [POLITICS]: Trump administration targets disability integration mandate in DOJ memo](https://www.statnews.com/2026/06/22/doj-memo-targets-disability-integration-olmstead-mandate/?utm_campaign=rss)** ([DOJ](../../by_agency/DOJ.md)): A new memo from the Department of Justice seeks to upend landmark disability laws and court rulings.
 - **[2025-11-13](../../chronological_timeline/2025-11.md#d-2025-11-13) — [TAT #1798: A secret Justice Department memo blessing President Trump’s boat strikes as lawful hangs on the idea that the United Sta...](https://www.nytimes.com/2025/11/13/us/politics/boat-strikes-doj-memo-trump.html)** ([DOJ](../../by_agency/DOJ.md)): A secret Justice Department memo blessing President Trump’s boat strikes as lawful hangs on the idea that the United States and its allies are legally in a state of armed conflict with drug cartels, a premise that derives heavily from assertions that the White House itself has put forward

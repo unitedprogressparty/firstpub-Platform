@@ -30,7 +30,7 @@ Declared a bogus 'National Energy Emergency' (EO 14156) despite record U.S. oil 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=energy%20emergency):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=energy%20emergency):
 
 - **[2025-01-29](../../chronological_timeline/2025-01.md#d-2025-01-29) — [Declaring a National Energy Emergency](https://www.federalregister.gov/documents/2025/01/29/2025-02003/declaring-a-national-energy-emergency)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14156 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14156.md)): Presidential Executive Order 14156 ("Declaring a National Energy Emergency"), signed 2025-01-20 and published in the Federal Register (90 FR 8433) on 2025-01-29.
 - **[2025-02-03](../../chronological_timeline/2025-02.md#d-2025-02-03) — [Climate Deregulation: DOI Issues Secretarial Order on Trump's Declared National Energy Emergency](https://climate.law.columbia.edu/content/doi-issues-secretarial-order-trumps-declared-national-energy-emergency)** ([Interior](../../by_agency/DOI.md) · [EO 14156 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14156.md)): DOI - The Secretary of the Interior issued a Secretarial Order to implement Executive Order 14156 (Declaring a National Energy Emergency).

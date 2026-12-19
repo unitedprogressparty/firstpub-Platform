@@ -30,7 +30,7 @@ After serving as senior White House Middle East adviser—shielding Crown Prince
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=kushner):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=kushner):
 
 - **[2019-09-12](../../chronological_timeline/2019-09.md#d-2019-09-12) — [American Oversight (Press-Release): New Lawsuit Seeks State Department Records of Jared Kushner’s Middle East Trips](https://americanoversight.org/press-release/new-lawsuit-seeks-state-department-records-of-foreign-policy-and-jared-kushners-middle-east-trips/)** ([State Dept.](../../by_agency/DOS.md)): New Lawsuit Seeks State Department Records of Jared Kushner’s Middle East Trips
 - **[2020-03-12](../../chronological_timeline/2020-03.md#d-2020-03-12) — [American Oversight (Press-Release): American Oversight Sues Trump, Kushner for Transparency in Clemency Process](https://americanoversight.org/press-release/american-oversight-sues-trump-kushner-for-transparency-in-clemency-process/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): American Oversight Sues Trump, Kushner for Transparency in Clemency Process

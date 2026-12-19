@@ -30,7 +30,7 @@ Issued EO 14243 ordering agencies to strip Privacy Act firewalls and merge confi
 
 ## Verified Tracked Records & Primary Sources (4 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=data%20silo):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=data%20silo):
 
 - **[2025-03-25](../../chronological_timeline/2025-03.md#d-2025-03-25) — [Stopping Waste, Fraud, and Abuse by Eliminating Information Silos](https://www.federalregister.gov/documents/2025/03/25/2025-05214/stopping-waste-fraud-and-abuse-by-eliminating-information-silos)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14243 Dossier](../../../Executive%20Orders/14200-14249/EO-14243.md)): Presidential Executive Order 14243 ("Stopping Waste, Fraud, and Abuse by Eliminating Information Silos"), signed 2025-03-20 and published in the Federal Register (90 FR 13681) on 2025-03-25.
 - **[2025-08-20](../../chronological_timeline/2025-08.md#d-2025-08-20) — [Democracy Forward [PRESS-RELEASES]: Tax Experts and Advocates, Small Businesses, and Unions Ask for Urgent Intervention to Stop Unprecedented Breach of IRS Data](https://democracyforward.org/news/press-releases/ctr-irs-lawsuit/)** ([DHS](../../by_agency/DHS.md)): Tax Experts and Advocates, Small Businesses, and Unions Ask for Urgent Intervention to Stop Unprecedented Breach of IRS Data

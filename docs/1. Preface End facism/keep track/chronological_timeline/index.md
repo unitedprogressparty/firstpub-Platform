@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Every documented First-Term (`2016–2021`) and Second-Term (`2024–Present`) action (**12,260 canonical events** from [40 public trackers](../trump-tracking-resources.md)) organized chronologically across **76 monthly logs**, cross-linked inline with our [Department & Named Official Dossiers](../cabniet.md), [13 Policy Domain Dossiers](../domain_dossiers/immigration_border_enforcement.md), and [513 Executive Order Dossiers](../../Executive%20Orders/index.md).
 
-> **Search Live in Browser:** Filter all 12,260 events across both administrations by term, keyword, date, department, named official, policy domain, or reversal tier in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/).
+> **Search Live in Browser:** Filter all 12,260 events across both administrations by term, keyword, date, department, named official, policy domain, or reversal tier in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.com/explorer/).
 
 ## 1. Second Trump Administration & Transition (Nov 2024 – Present — 8,414 Events)
 

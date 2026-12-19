@@ -5,7 +5,7 @@ sidebar_label: "Frank Bisignano"
 
 # Frank Bisignano
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: SSA](../../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20%28SSA%20Commissioner%29)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: SSA](../../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=Frank%20Bisignano%20%28SSA%20Commissioner%29)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -42,10 +42,10 @@ Frank J. Bisignano is an American businessman who has served as the commissioner
 
 - **[[2026-08-31](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-08.md#d-2026-08-31)] Federal Challenge: Electronic Privacy Information Center v. U.S. Citizenship and Immigration Services (D. Md.)8:26-cv-03457** (Severity 3/5 · [SSA](../../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Immigration & Border Enforcement](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/immigration_border_enforcement.md))
   - Litigation challenging 'Election Law' in D. Md.. Status: Case Pending.
-  - *Sources:* [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74728821/electronic-privacy-information-center-v-us-citizenship-and-immigration/) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Federal%20Challenge%3A%20Electronic%20Privacy%20Informa)
+  - *Sources:* [Just Security Litigation Tracker](https://www.courtlistener.com/docket/74728821/electronic-privacy-information-center-v-us-citizenship-and-immigration/) · [Explorer Record](https://unitedprogressparty.com/explorer/?q=Federal%20Challenge%3A%20Electronic%20Privacy%20Informa)
 - **[[2026-05-22](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-05.md#d-2026-05-22)] Federal Challenge: Citizens for Responsibility and Ethics in Washington v. U.S. Department of Justice (D.D.C.)1:26-cv-01789** (Severity 3/5 · [DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Economy & Fiscal Policy](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/economy_fiscal_policy.md))
   - Litigation challenging 'Anti-Weaponization Fund' in D.D.C.. Status: Temporary Block of Government Action Denied.
-  - *Sources:* [Tracked Public Record](../../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Federal%20Challenge%3A%20Citizens%20for%20Responsibilit)
+  - *Sources:* [Tracked Public Record](../../1.%20Preface%20End%20facism/keep%20track/trump-tracking-resources.md) · [Explorer Record](https://unitedprogressparty.com/explorer/?q=Federal%20Challenge%3A%20Citizens%20for%20Responsibilit)
 
 ### B. External Watchdog Investigations (POGO, American Oversight & CREW)
 

@@ -30,7 +30,7 @@ Fired CISA Director Chris Krebs in 2020 for certifying the election as the most 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=cisa):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=cisa):
 
 - **[2025-02-10](../../chronological_timeline/2025-02.md#d-2025-02-10) — [[COMPLETED] Dept. of Homeland Security: Terminate CISA's counter-mis/disinformation efforts.](https://archive.ph/0xFEW)** ([DHS](../../by_agency/DHS.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Homeland Security. Page: 155. Notes: CISA has frozen all of its election security work; many of CISA's misinformation team were put on leave; CISA is "writing off the 2026 election cycle," according to Dem officials..
 - **[2025-03-31](../../chronological_timeline/2025-03.md#d-2025-03-31) — [TAT #211: Trump administration places the Cybersecurity and Infrastructure Security Agency's (CISA) programs on hold, which leaves...](https://www.politico.com/news/2025/03/31/trump-admin-cut-election-security-funds-00258787)** ([DHS](../../by_agency/DHS.md)): Trump administration places the Cybersecurity and Infrastructure Security Agency's (CISA) programs on hold, which leaves states and localities without funds for physical and cyber security during the voting process.

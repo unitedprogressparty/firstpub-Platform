@@ -30,7 +30,7 @@ Issued anti-union executive orders in Term 1 restricting union representation, t
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=collective%20bargaining):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=collective%20bargaining):
 
 - **[2018-05-25](../../chronological_timeline/2018-05.md#d-2018-05-25) — [Executive Order 13836: Developing Efficient, Effective, and Cost- Reducing Approaches To Federal Sector Collective Bargaining](https://www.federalregister.gov/documents/2018/06/01/2018-11913/developing-efficient-effective-and-cost--reducing-approaches-to-federal-sector-collective-bargaining)** ([NLRB / FLRA](../../by_agency/Independent_Commissions_and_IC.md) · [EO 13836 Dossier](../../../Executive%20Orders/13800-13849/EO-13836.md)): Presidential Executive Order 13836 ("Developing Efficient, Effective, and Cost- Reducing Approaches To Federal Sector Collective Bargaining", First Term), signed 2018-05-25 and published in the Federal Register (83 FR 25329) on 2018-06-01.
 - **[2025-08-08](../../chronological_timeline/2025-08.md#d-2025-08-08) — [TAT #949: EPA (Environmental Protection Agency) cancels federal union contracts in push to end collective bargaining...](https://www.nytimes.com/2025/08/08/us/politics/trump-epa-union-contracts.html?smid=url-share)** ([EPA](../../by_agency/EPA.md)): EPA (Environmental Protection Agency) cancels federal union contracts in push to end collective bargaining

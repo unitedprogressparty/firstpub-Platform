@@ -30,7 +30,7 @@ Halted EEOC corporate pay-gap data collection in Term 1, then illegally fired tw
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=eeoc):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=eeoc):
 
 - **[2025-03-12](../../chronological_timeline/2025-03.md#d-2025-03-12) — [Ethics/Rule of Law Investigation: President Trump’s firing spree includes his illegal removal of two EEOC Commissioners, undermining protections for Ameri](https://www.citizensforethics.org/news/analysis/president-trumps-firing-spree-includes-his-illegal-removal-of-two-eeoc-commissioners-undermining-protections-for-american-workers/)** ([EEOC](../../by_agency/Independent_Commissions_and_IC.md))
 - **[2025-02-15](../../chronological_timeline/2025-02.md#d-2025-02-15) — [Corporate Leniency / Enforcement Halted: Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn (EEOC)](https://www.eeoc.gov/newsroom/eeoc-sues-boxwood-and-related-hotel-franchises-discriminating-against-transgender-employee)** ([EEOC](../../by_agency/Independent_Commissions_and_IC.md)): EEOC enforcement against Boxwood Hotels LLC, Holiday Inn Express and Hampton Inn (Entertainment / Hospitality) halted: Dismissal reportedly sought by Trump administration.. Category: Civil case dismissed.

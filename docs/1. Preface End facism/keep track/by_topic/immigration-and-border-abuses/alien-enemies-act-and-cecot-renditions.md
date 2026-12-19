@@ -30,7 +30,7 @@ Invoked the wartime 1798 Alien Enemies Act during peacetime to summarily fly hun
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=alien%20enemies%20act):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=alien%20enemies%20act):
 
 - **[2025-06-04](../../chronological_timeline/2025-06.md#d-2025-06-04) — [Democracy Forward [PRESS-RELEASES]: Federal Court Finds Alien Enemies Act Removals Unlawful, Orders Access to Judicial Process for Venezuelans Sent to Notorious CECOT Prison in March](https://democracyforward.org/news/press-releases/federal-court-finds-alien-enemies-act-removals-unlawful-orders-access-to-judicial-process-for-venezuelans-sent-to-notorious-cecot-prison-in-march/)** ([DHS](../../by_agency/DHS.md)): Federal Court Finds Alien Enemies Act Removals Unlawful, Orders Access to Judicial Process for Venezuelans Sent to Notorious CECOT Prison in March
 - **[2025-04-15](../../chronological_timeline/2025-04.md#d-2025-04-15) — [TAT #258: Nineteen year old Mervil Gutierrez, a Venezuelan asylum seeker with no ties to gangs was deported to El Salvador's CECOT...](https://www.theguardian.com/us-news/2025/apr/15/merwil-gutierrez-venezuelan-teen-deported-el-salvador)** ([DHS](../../by_agency/DHS.md)): Nineteen year old Mervil Gutierrez, a Venezuelan asylum seeker with no ties to gangs was deported to El Salvador's CECOT (Terrorism Confinement Center) prison by Immigration and Customs Enforcement (ICE) even though they knew he had no gang history.

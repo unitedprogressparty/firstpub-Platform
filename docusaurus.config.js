@@ -16,8 +16,8 @@ const config = {
   tagline: 'A public home for participation, policy, and practical progress.',
   favicon: 'img/favicon.ico',
 
-  url: 'https://unitedprogressparty.github.io',
-  baseUrl: '/firstpub-Platform/',
+  url: 'https://unitedprogressparty.com',
+  baseUrl: '/',
 
   organizationName: 'unitedprogressparty',
   projectName: 'firstpub-Platform',
@@ -135,7 +135,7 @@ const config = {
                 label: 'Keep Track Hub',
               },
               {
-                href: 'https://unitedprogressparty.github.io/firstpub-Platform/explorer/',
+                href: 'https://unitedprogressparty.com/explorer/',
                 label: 'Live Damage Explorer',
               },
               {

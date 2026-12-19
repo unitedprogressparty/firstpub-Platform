@@ -30,6 +30,6 @@ Signed a Congressional Review Act repeal killing the CFPB's \$5 bank overdraft-f
 
 ## Verified Tracked Records & Primary Sources (1 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=overdraft):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=overdraft):
 
 - **[2025-04-28](../../chronological_timeline/2025-04.md#d-2025-04-28) — [Democracy Forward [LEGAL]: Coalition Moves to Protect Overdraft Protection Rule For American Consumers](https://democracyforward.org/work/legal/coalition-moves-to-protect-overdraft-protection-rule-for-american-consumers/)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): Coalition Moves to Protect Overdraft Protection Rule For American Consumers

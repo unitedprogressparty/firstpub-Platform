@@ -30,7 +30,7 @@ Targeted thousands of IRS revenue agents hired specifically to audit ultra-wealt
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=irs):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=irs):
 
 - **[2026-02-17](../../chronological_timeline/2026-02.md#d-2026-02-17) — [Ethics/Rule of Law Investigation: Trump is suing the IRS for \$10 billion. Here’s what that actually means.](https://www.citizensforethics.org/news/analysis/trump-is-suing-the-irs-for-10-billion-heres-what-that-actually-means/)** ([Treasury](../../by_agency/Treasury.md))
 - **[2026-05-18](../../chronological_timeline/2026-05.md#d-2026-05-18) — [Ethics/Rule of Law Investigation: CREW statement on Trump-IRS settlement](https://www.citizensforethics.org/news/press-releases/crew-statement-on-trump-irs-settlement/)** ([Treasury](../../by_agency/Treasury.md))

@@ -30,6 +30,6 @@ DOGE terminated nearly \$900 million in Institute of Education Sciences contract
 
 ## Verified Tracked Records & Primary Sources (1 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=institute%20of%20education%20sciences):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=institute%20of%20education%20sciences):
 
 - **[2025-10-13](../../chronological_timeline/2025-10.md#d-2025-10-13) — [TAT #1543: Dept of Education (DoE) lays off majority of special education staff including in the Office of Special Education and Re...](https://www.theguardian.com/us-news/2025/oct/13/special-education-department-layoffs)** ([Education](../../by_agency/ED.md)): Dept of Education (DoE) lays off majority of special education staff including in the Office of Special Education and Rehabilitative Services, which oversees programs that support millions of children and adults with disabilities nationwide

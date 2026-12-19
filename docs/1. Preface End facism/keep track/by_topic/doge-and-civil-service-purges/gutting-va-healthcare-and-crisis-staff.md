@@ -30,7 +30,7 @@ Fired over 2,400 VA employees—including Veterans Crisis Line staff, cancer res
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=veterans%20affairs):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=veterans%20affairs):
 
 - **[2025-12-23](../../chronological_timeline/2025-12.md#d-2025-12-23) — [TAT #2117: Dept of Justice (DoJ) bans US Department of Veterans Affairs (VA) from providing abortions for veterans, including in c...](https://www.theguardian.com/us-news/2025/dec/23/trump-administration-abortion-veterans-affairs)** ([VA](../../by_agency/VA.md)): Dept of Justice (DoJ) bans US Department of Veterans Affairs (VA) from providing abortions for veterans, including in cases of rape or incest, after claiming that the practice was not legally sound.
 - **[2025-06-01](../../chronological_timeline/2025-06.md#d-2025-06-01) — [TAT #481: U.S. Veterans Affairs officials orders Veterans Administration (VA) physicians and scientists to seek permission from th...](https://www.theguardian.com/us-news/2025/jun/01/us-veterans-affairs-agency-doctors-scientists-research)** ([VA](../../by_agency/VA.md)): U.S. Veterans Affairs officials orders Veterans Administration (VA) physicians and scientists to seek permission from the Trump administration prior to publishing in medical journals or speaking to the public.

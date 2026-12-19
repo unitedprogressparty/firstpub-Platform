@@ -5,7 +5,7 @@ sidebar_label: "Paul Dans"
 
 # Paul Dans
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: OPM](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOGE_OPM_GSA.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Paul%20Dans)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: OPM](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOGE_OPM_GSA.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?q=Paul%20Dans)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -30,7 +30,7 @@ Paul Edouard Dans is an American lawyer, political operative, and politician who
 
 ## 2. Programmatic Wrongdoing & Accountability Summary
 
-- **Ledger Footprint:** Currently **0 canonical events** are tagged under explicit portfolio actor strings in `consolidated_damage_catalog.db`; oversight coverage below reflects external watchdog imports and [Tracker Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Paul%20Dans).
+- **Ledger Footprint:** Currently **0 canonical events** are tagged under explicit portfolio actor strings in `consolidated_damage_catalog.db`; oversight coverage below reflects external watchdog imports and [Tracker Search](https://unitedprogressparty.com/explorer/?q=Paul%20Dans).
 
 ---
 

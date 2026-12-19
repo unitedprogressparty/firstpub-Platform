@@ -30,7 +30,7 @@ Escalated tariffs to 25%–50% on imported vehicles, auto parts, steel, aluminum
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=25%25%20tariff):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=25%25%20tariff):
 
 - **[2025-09-26](../../chronological_timeline/2025-09.md#d-2025-09-26) — [TAT #1401: The Trump administration announced that the FDA had approved leucovorin, a generic drug, as a treatment for autism. The ...](https://www.theguardian.com/wellness/2025/sep/26/what-is-leucovorin-autism-drug)** ([HHS](../../by_agency/HHS.md)): The Trump administration announced that the FDA had approved leucovorin, a generic drug, as a treatment for autism. The announcement shocked health experts because the FDA’s usual approval process, which is lengthy and rigorous, has been bypassed. While a small number of studies have shown some impr
 - **[2025-07-30](../../chronological_timeline/2025-07.md#d-2025-07-30) — [TAT #873: Trump threatens India with 25% tariffs, including a penalty "secondary tariff" for oils and military equipment purchases...](https://www.nytimes.com/2025/07/30/us/politics/india-tariffs-trump-russia.html?smid=url-share)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump threatens India with 25% tariffs, including a penalty "secondary tariff" for oils and military equipment purchases from Russia

@@ -30,7 +30,7 @@ Repealed EPA limits on coal and gas power-plant carbon emissions in Term 1, then
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=clean%20power%20plan):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=clean%20power%20plan):
 
 - **[2026-02-12](../../chronological_timeline/2026-02.md#d-2026-02-12) — [Climate Deregulation: EPA Repeals Greenhouse Gas Endangerment Finding](https://climate.law.columbia.edu/content/epa-repeals-greenhouse-gas-endangerment-finding)** ([EPA](../../by_agency/EPA.md)): EPA - EPA repealed its 2009 GHG endangerment finding, which the agency had used to justify regulating GHG emissions under the Clean Air Act.
 - **[2019-07-08](../../chronological_timeline/2019-07.md#d-2019-07-08) — [Federal Constitutional/APA Challenge: American Lung Association v. Environmental Protection Agency (D.C. Cir. 19-1140)](https://climate.law.columbia.edu)** ([EPA](../../by_agency/EPA.md) · [EO 13783 Dossier](../../../Executive%20Orders/13765-13799/EO-13783.md)): D.C. Circuit vacated the Trump EPA's Affordable Clean Energy (ACE) rule and repeal of the Clean Power Plan on the final full day of Trump's first term, holding EPA relied on a fundamental misconstruction of the Clean Air Act.

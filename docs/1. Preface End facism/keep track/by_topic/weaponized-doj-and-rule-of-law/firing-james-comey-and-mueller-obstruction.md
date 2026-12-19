@@ -30,7 +30,7 @@ Fired FBI Director James Comey explicitly over 'this Russia thing,' then committ
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=comey):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=comey):
 
 - **[2019-05-28](../../chronological_timeline/2019-05.md#d-2019-05-28) — [WTFJHT First-Term Day 859 (2019-05-28): Robert Mueller reportedly drafted a three-count obstruction of justice indictment against Trump before decidin](https://amzn.to/2WaZLrJ)** ([DOJ](../../by_agency/DOJ.md)): 1/ **Robert Mueller reportedly drafted a three-count obstruction of justice indictment against Trump before deciding to shelve it**. In his new book, *Siege: Trump Under Fire*, Michael Wolff writes that his findings on the Mueller investigation are "based on internal documents given to me by sour...
 - **[2018-08-20](../../chronological_timeline/2018-08.md#d-2018-08-20) — [WTFJHT First-Term Day 578 (2018-08-20): Trump's lawyers don't know just how much Don McGahn has told Mueller's investigators](https://www.nytimes.com/2018/08/18/us/politics/don-mcgahn-mueller-investigation.html)** ([DOJ](../../by_agency/DOJ.md)): 1/ **White House counsel Don McGahn has cooperated extensively with Robert Mueller's obstruction of justice investigation and Trump's lawyers don't know what he's told the special counsel**. McGahn has given investigators at least three voluntary interviews lasting a total of 30 hours over the la...

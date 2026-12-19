@@ -5,7 +5,7 @@ sidebar_label: "William Perry Pendley"
 
 # William Perry Pendley
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: Interior](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOI.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=William%20Perry%20Pendley%20%28Unlawful%20Acting%20BLM%20Director%2C%20Term%201%29)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: Interior](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOI.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=William%20Perry%20Pendley%20%28Unlawful%20Acting%20BLM%20Director%2C%20Term%201%29)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -42,7 +42,7 @@ William Perry Pendley is an American attorney, conservative activist, political 
 
 - **[[2020-07-20](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2020-07.md#d-2020-07-20)] Federal Constitutional/APA Challenge: Bullock v. Bureau of Land Management (D. Mont. 4:20-cv-00062)** (Severity 4/5 · [Interior](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOI.md) · [Executive Action & General Governance](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/executive_action_general_governance.md))
   - Federal judge removed [William Perry Pendley](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOI.md) after 424 days serving unlawfully as Acting BLM Director without Senate confirmation in violation of the Federal Vacancies Reform Act.
-  - *Sources:* [Just Security Litigation Tracker](https://earthjustice.org) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Federal%20Constitutional/APA%20Challenge%3A%20Bullock)
+  - *Sources:* [Just Security Litigation Tracker](https://earthjustice.org) · [Explorer Record](https://unitedprogressparty.com/explorer/?q=Federal%20Constitutional/APA%20Challenge%3A%20Bullock)
 
 ### B. External Watchdog Investigations (POGO, American Oversight & CREW)
 

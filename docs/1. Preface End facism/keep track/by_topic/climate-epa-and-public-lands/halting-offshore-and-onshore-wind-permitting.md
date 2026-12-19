@@ -30,7 +30,7 @@ Issued a sweeping Day-1 moratorium halting all new federal offshore wind leasing
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=offshore%20wind):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=offshore%20wind):
 
 - **[2025-08-07](../../chronological_timeline/2025-08.md#d-2025-08-07) — [Climate Deregulation: DOI to Reconsider All Offshore Wind Energy Regulations](https://climate.law.columbia.edu/content/doi-reconsider-all-offshore-wind-energy-regulations)** ([Interior](../../by_agency/DOI.md)): DOI - DOI is launching a "full review of offshore wind energy regulations to ensure alignment with the Outer Continental Shelf Lands Act and America’s energy priorities under President Donald J. Trump."
 - **[2025-01-20](../../chronological_timeline/2025-01.md#d-2025-01-20) — [Climate Deregulation: DOI Issues Secretarial Order to Halt Permitting of Wind Energy Projects](https://www.npr.org/sections/goats-and-soda/2025/01/24/g-s1-44643/trump-foreign-aid-assistance-pause)** ([Interior](../../by_agency/DOI.md)): DOI - The Secretary of the Interior issued a Secretarial Order to temporarily suspend the agency's authority to authorize onshore or offshore wind energy projects, consistent with President Trump's executive orders.

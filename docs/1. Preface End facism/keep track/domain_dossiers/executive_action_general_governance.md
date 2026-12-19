@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: Executive Action, General Governance"
 
 # Policy Domain Dossier: Executive Action, General Governance
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,959 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Executive%20Action%20%26%20General%20Governance) (*[Term 1: 907](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Executive%20Action%20%26%20General%20Governance&term=1) · [Term 2: 1,052](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Executive%20Action%20%26%20General%20Governance&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,959 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Executive%20Action%20%26%20General%20Governance) (*[Term 1: 907](https://unitedprogressparty.com/explorer/?domain=Executive%20Action%20%26%20General%20Governance&term=1) · [Term 2: 1,052](https://unitedprogressparty.com/explorer/?domain=Executive%20Action%20%26%20General%20Governance&term=2)*)  
 **Platform Policy Reform Counterpart:** [Top Urgent Post-Sweep Structural Priorities](../../4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Executive Action, General Governance"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **1,616** | [Filter 1,616 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **45** | [Filter 45 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **41** | [Filter 41 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FCC&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **33** | [Filter 33 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of the Interior (DOI)**](../by_agency/DOI.md) | **31** | [Filter 31 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of the Treasury**](../by_agency/Treasury.md) | **20** | [Filter 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of Energy (DOE)**](../by_agency/DOE.md) | **20** | [Filter 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of Commerce (DOC)**](../by_agency/Commerce.md) | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **18** | [Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **18** | [Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of Transportation (DOT)**](../by_agency/DOT.md) | **18** | [Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Executive%20Action%20%26%20General%20Governance) |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **1,616** | [Filter 1,616 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **45** | [Filter 45 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **41** | [Filter 41 events](https://unitedprogressparty.com/explorer/?dept=FCC&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **33** | [Filter 33 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of the Interior (DOI)**](../by_agency/DOI.md) | **31** | [Filter 31 events](https://unitedprogressparty.com/explorer/?dept=INTERIOR&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of the Treasury**](../by_agency/Treasury.md) | **20** | [Filter 20 events](https://unitedprogressparty.com/explorer/?dept=TREASURY&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of Energy (DOE)**](../by_agency/DOE.md) | **20** | [Filter 20 events](https://unitedprogressparty.com/explorer/?dept=ENERGY&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of Commerce (DOC)**](../by_agency/Commerce.md) | **19** | [Filter 19 events](https://unitedprogressparty.com/explorer/?dept=COMMERCE&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **18** | [Filter 18 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **18** | [Filter 18 events](https://unitedprogressparty.com/explorer/?dept=DOD&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of Transportation (DOT)**](../by_agency/DOT.md) | **18** | [Filter 18 events](https://unitedprogressparty.com/explorer/?dept=DOT&domain=Executive%20Action%20%26%20General%20Governance) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **16** | [Filter 16 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=Executive%20Action%20%26%20General%20Governance) |
 
 ---
 

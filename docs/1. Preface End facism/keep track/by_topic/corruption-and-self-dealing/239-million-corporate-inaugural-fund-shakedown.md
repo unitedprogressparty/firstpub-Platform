@@ -30,7 +30,7 @@ Extracted a record \$239 million—more than double any inauguration in U.S. his
 
 ## Verified Tracked Records & Primary Sources (2 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=inaugural%20fund):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=inaugural%20fund):
 
 - **[2025-05-09](../../chronological_timeline/2025-05.md#d-2025-05-09) — Corporate Leniency / Enforcement Halted: Scale AI (DOL)** ([White House / OMB](../../by_agency/White_House_EOP.md)): DOL enforcement against Scale AI (Technology) halted: Investigation closed. Category: Civil investigation closed. Documented Trump ties: ScaleAI donated \$125,000 to Trump's inaugural fund. Trump nominated former Scale AI executive Michael Kratsios to be director of the White House’s Office of Sci...
 - **[2025-03-19](../../chronological_timeline/2025-03.md#d-2025-03-19) — Corporate Leniency / Enforcement Halted: GEO Group (NLRB)** ([NLRB / FLRA](../../by_agency/Independent_Commissions_and_IC.md)): NLRB enforcement against GEO Group (Government Contractor) halted: Case reportedly withdrawn. Category: Civil case dismissed. Documented Trump ties: GEO Group donated \$1 million to a super PAC backing Trump for president and \$500,000 to Trump's inaugural committee..

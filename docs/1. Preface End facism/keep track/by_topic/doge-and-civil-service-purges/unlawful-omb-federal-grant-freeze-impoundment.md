@@ -30,7 +30,7 @@ OMB issued Memo M-25-13 abruptly freezing trillions in congressionally appropria
 
 ## Verified Tracked Records & Primary Sources (5 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=m-25-13):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=m-25-13):
 
 - **[2025-02-04](../../chronological_timeline/2025-02.md#d-2025-02-04) — Ethics/Rule of Law Investigation: Why Trump’s confusion about the Impoundment Control Act is a problem for him, for Congress and for everyday Americans** ([White House / OMB](../../by_agency/White_House_EOP.md))
 - **[2026-02-10](../../chronological_timeline/2026-02.md#d-2026-02-10) — [Climate Deregulation: EPA Extends RCRA Compliance Deadlines for Coal Combustion Residual Surface Impoundments and Management Units](https://climate.law.columbia.edu/content/epa-extends-rcra-compliance-deadlines-coal-combustion-residual-surface-impoundments-and)** ([EPA](../../by_agency/EPA.md)): EPA - EPA ruled to extend RCRA compliance deadlines for coal-combustion residual surface impoundments and management units.

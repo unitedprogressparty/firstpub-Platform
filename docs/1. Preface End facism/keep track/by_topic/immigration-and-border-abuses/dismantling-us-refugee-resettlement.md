@@ -30,7 +30,7 @@ Slashed refugee admissions to historic lows in Term 1 (15,000 cap) and suspended
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=refugee):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=refugee):
 
 - **[2025-01-30](../../chronological_timeline/2025-01.md#d-2025-01-30) — [Realigning the United States Refugee Admissions Program](https://www.federalregister.gov/documents/2025/01/30/2025-02011/realigning-the-united-states-refugee-admissions-program)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14163 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14163.md)): Presidential Executive Order 14163 ("Realigning the United States Refugee Admissions Program"), signed 2025-01-20 and published in the Federal Register (90 FR 8459) on 2025-01-30.
 - **[2025-02-10](../../chronological_timeline/2025-02.md#d-2025-02-10) — [Federal Challenge: Pacito v. Trump (W.D. Wash.)2:25-cv-00255](https://www.courtlistener.com/docket/69626101/pacito-v-trump/)** ([DHS](../../by_agency/DHS.md)): Litigation challenging 'Suspension of the U.S. Refugee Admissions Program (Executive Order No. 14163) and Refugees Funding Suspension (Dept. of State Notice)' in W.D. Wash.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.

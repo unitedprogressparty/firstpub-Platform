@@ -30,7 +30,7 @@ DOJ and DHS aggressively demanded complete unredacted state voter rolls—includ
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=voter%20roll):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=voter%20roll):
 
 - **[2026-10-09](../../chronological_timeline/2026-10.md#d-2026-10-09) — [Ethics/Rule of Law Investigation: Federal court sides with Common Cause and voters, ruling DOJ data demands violate voter privacy, states’ election author](https://www.citizensforethics.org/news/press-releases/federal-court-sides-with-common-cause-and-voters-ruling-doj-data-demands-violate-voter-privacy-states-election-authority/)** ([DOJ](../../by_agency/DOJ.md))
 - **[2026-10-07](../../chronological_timeline/2026-10.md#d-2026-10-07) — [Federal Challenge: Common Cause v. Department of Homeland Security (S.D.N.Y.)1:26-cv-08882](https://www.courtlistener.com/docket/74934579/common-cause-v-department-of-homeland-security/)** ([DHS](../../by_agency/DHS.md)): Litigation challenging 'Election Law' in S.D.N.Y.. Status: Government Action Temporarily Blocked.

@@ -30,7 +30,7 @@ Fired thousands of National Park Service rangers and U.S. Forest Service land ma
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=national%20park):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=national%20park):
 
 - **[2026-04-03](../../chronological_timeline/2026-04.md#d-2026-04-03) — [TAT #2929: The U.S. Forest Service is closing 57 of its 77 research facilities in 31 states under a reorganization plan announced t...](https://www.nytimes.com/2026/04/03/climate/forest-service-research-stations.html)** ([USDA](../../by_agency/USDA.md)): The U.S. Forest Service is closing 57 of its 77 research facilities in 31 states under a reorganization plan announced this week, threatening science that looked at how wildfires, drought, pests and global warming are putting pressure on forests.
 - **[2026-10-31](../../chronological_timeline/2026-10.md#d-2026-10-31) — [Federal Challenge: District of Columbia v. National Park Service (D.D.C.)1:26-cv-03838](https://www.courtlistener.com/docket/75053865/district-of-columbia-v-national-park-service/)** ([Interior](../../by_agency/DOI.md)): Litigation challenging 'Construction or Modification of Public Lands' in D.D.C.. Status: Government Action Temporarily Blocked.

@@ -30,7 +30,7 @@ Deliberately implemented a 'Zero Tolerance' prosecution policy designed to deter
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=family%20separation):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=family%20separation):
 
 - **[2018-06-20](../../chronological_timeline/2018-06.md#d-2018-06-20) — [Executive Order 13841: Affording Congress an Opportunity To Address Family Separation](https://www.federalregister.gov/documents/2018/06/25/2018-13696/affording-congress-an-opportunity-to-address-family-separation)** ([DHS](../../by_agency/DHS.md) · [EO 13841 Dossier](../../../Executive%20Orders/13800-13849/EO-13841.md)): Presidential Executive Order 13841 ("Affording Congress an Opportunity To Address Family Separation", First Term), signed 2018-06-20 and published in the Federal Register (83 FR 29435) on 2018-06-25.
 - **[2018-02-26](../../chronological_timeline/2018-02.md#d-2018-02-26) — [Federal Constitutional/APA Challenge: Ms. L. v. U.S. Immigration and Customs Enforcement (S.D. Cal. 3:18-cv-00428)](https://www.aclu.org/cases/ms-l-v-ice)** ([DHS](../../by_agency/DHS.md) · [EO 13841 Dossier](../../../Executive%20Orders/13800-13849/EO-13841.md)): ACLU class action halting the Trump/Sessions/Miller 'Zero Tolerance' family separation policy after DHS and HHS forcibly separated more than 5,500 children—including infants—from their parents without tracking records to reunite them.

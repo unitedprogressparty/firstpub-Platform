@@ -30,7 +30,7 @@ Revoked mandatory public reporting of non-battlefield U.S. drone casualties (EO 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=airstrike):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=airstrike):
 
 - **[2019-03-06](../../chronological_timeline/2019-03.md#d-2019-03-06) — [Executive Order 13862: Revocation of Reporting Requirement](https://www.federalregister.gov/documents/2019/03/11/2019-04595/revocation-of-reporting-requirement)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 13862 Dossier](../../../Executive%20Orders/13850-13899/EO-13862.md)): Presidential Executive Order 13862 ("Revocation of Reporting Requirement", First Term), signed 2019-03-06 and published in the Federal Register (84 FR 8789) on 2019-03-11.
 - **[2026-10-01](../../chronological_timeline/2026-10.md#d-2026-10-01) — [Military Strike Casualty Report: 2025 Civilian Casualties Report Reveals U.S. Civilian Protection Gaps](https://www.lawfaremedia.org/article/2025-civilian-casualties-report-reveals-u.s.-civilian-protection-gaps)** ([DoD](../../by_agency/DoD.md)): Airwars and CIVIC write for Lawfare about the US admissions of harm in 2025

@@ -30,7 +30,7 @@ Ordered the gutting of the Institute of Museum and Library Services (IMLS) and c
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=imls):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=imls):
 
 - **[2025-03-20](../../chronological_timeline/2025-03.md#d-2025-03-20) — [TAT #180: Trump named a new acting director for the Institute of Museum and Library Sciences (IMLS), one of the agencies that an e...](https://apnews.com/article/institute-doge-musk-museum-library-services-executive-order-trump-30ebde013ce3e9f97e2f4af72c869c0b)** ([Independent Agencies](../../by_agency/Independent_Commissions_and_IC.md)): Trump named a new acting director for the Institute of Museum and Library Sciences (IMLS), one of the agencies that an executive order (EO) aims to dismantle. The IMLS provides grants, research, and policy development to U.S. museums and libraries.
 - **[2025-04-07](../../chronological_timeline/2025-04.md#d-2025-04-07) — Federal Challenge: American Library Association v. Sonderling et al. (D.D.C.)1:25-cv-01050** ([DOGE](../../by_agency/DOGE_OPM_GSA.md) · [EO 14238 Dossier](../../../Executive%20Orders/14200-14249/EO-14238.md)): Litigation challenging 'Museums and Public Libraries (Executive Order 14238 - Continuing the Reduction of the Federal Bureaucracy)' in D.D.C.. Status: Case Closed in Favor of Plaintiff(s).

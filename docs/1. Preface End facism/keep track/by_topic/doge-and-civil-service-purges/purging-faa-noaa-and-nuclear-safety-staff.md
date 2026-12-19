@@ -30,7 +30,7 @@ Abruptly fired hundreds of NNSA nuclear-weapons safety staff (forcing a frantic 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=nnsa):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=nnsa):
 
 - **[2025-02-21](../../chronological_timeline/2025-02.md#d-2025-02-21) — [TAT #109: Hundreds of National Weather Service (NWS) and National Oceanic and Atmospheric Administration (NOAA) staff who are resp...](https://www.pbs.org/newshour/nation/as-noaa-braces-for-more-cuts-scientists-say-public-safety-is-at-risk#:~:text=NOAA%20is%20now%20tasked%20with,person%20workforce%20would%20be%20cut.)** ([Commerce](../../by_agency/Commerce.md)): Hundreds of National Weather Service (NWS) and National Oceanic and Atmospheric Administration (NOAA) staff who are responsible for weather forecasts, severe weather alerts, and providing data for scientists and meteorologists have been laid off. Airlines, farmers, and fishermen are among those who
 - **[2025-09-02](../../chronological_timeline/2025-09.md#d-2025-09-02) — [Federal Challenge: National Weather Service Employees Organization v. Trump (D.D.C.)1:25-cv-02947](https://www.courtlistener.com/docket/71251722/national-weather-service-employees-organization-v-trump/)** ([Commerce](../../by_agency/Commerce.md)): Litigation challenging 'Rescission of Collective Bargaining (Sec. Noem Memorandum Feb. 27, 2025) (DHS Statement March 7, 2025) (Executive Order of March 27, 2025) and Other Labor Rights' in D.D.C.. Status: Case Pending.

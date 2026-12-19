@@ -30,7 +30,7 @@ Structured both the 2017 TCJA and 2025 tax bills to deny full Child Tax Credits 
 
 ## Verified Tracked Records & Primary Sources (3 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=child%20tax%20credit):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=child%20tax%20credit):
 
 - **[2025-12-31](../../chronological_timeline/2025-12.md#d-2025-12-31) — [TAT #2143: Department of Health and Human Services (HHS) is freezing all childcare payments to all states,according to administrati...](https://www.theguardian.com/us-news/2025/dec/31/trump-administration-childcare-funding-freeze)** ([HHS](../../by_agency/HHS.md)): Department of Health and Human Services (HHS) is freezing all childcare payments to all states,according to administration official. States’ funds will be released “only when states prove they are being spent legitimately”. This follows HHS initially freezing childcare funding in Minnesota
 - **[2026-06-30](../../chronological_timeline/2026-06.md#d-2026-06-30) — [Democracy Forward [PRESS-RELEASES]: Unions Unite to Protect Crucial Childcare Support from Unlawful Assault](https://democracyforward.org/news/press-releases/unions-unite-to-protect-crucial-childcare-support-from-unlawful-assault/)** ([DHS](../../by_agency/DHS.md)): Unions Unite to Protect Crucial Childcare Support from Unlawful Assault

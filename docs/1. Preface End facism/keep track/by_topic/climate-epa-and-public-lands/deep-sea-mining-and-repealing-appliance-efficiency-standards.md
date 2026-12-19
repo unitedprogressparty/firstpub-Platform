@@ -30,7 +30,7 @@ Signed EO 14285 bypassing international ocean treaties to unilaterally greenligh
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=seabed%20mining):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=seabed%20mining):
 
 - **[2025-02-14](../../chronological_timeline/2025-02.md#d-2025-02-14) — [Climate Deregulation: DOE Announces Plans to Pause Efficiency Standards for Appliances](https://climate.law.columbia.edu/content/doe-announces-plans-pause-efficiency-standards-appliances)** ([Energy (DOE)](../../by_agency/DOE.md)): DOE - DOE announced that it is postponing efficiency standards for seven categories of appliances creating a new exemption for gas-burning tankless water heaters.
 - **[2019-05-01](../../chronological_timeline/2019-05.md#d-2019-05-01) — [Sabin Climate Deregulation: DOE Proposal Would Make It Easier for Appliance Manufacturers to Seek Interim Waivers from Efficiency Test Requirements](https://climate.law.columbia.edu/content/doe-proposal-would-make-it-easier-appliance-manufacturers-seek-interim-waivers-efficiency)** ([Energy (DOE)](../../by_agency/DOE.md)): DOE issued a proposal which would make it easier for manufacturers of appliances subject to federal energy efficiency requirements to acquire a temporary exemption from federal test procedure requirements.

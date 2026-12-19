@@ -30,7 +30,7 @@ Despite campaigning on eliminating the national debt in eight years, Trump signe
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=national%20debt):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=national%20debt):
 
 - **[2020-10-13](../../chronological_timeline/2020-10.md#d-2020-10-13) — [Executive Order 13955: Establishing the One Trillion Trees Interagency Council](https://www.federalregister.gov/documents/2020/10/16/2020-23115/establishing-the-one-trillion-trees-interagency-council)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 13955 Dossier](../../../Executive%20Orders/13950-13984/EO-13955.md)): Presidential Executive Order 13955 ("Establishing the One Trillion Trees Interagency Council", First Term), signed 2020-10-13 and published in the Federal Register (85 FR 65643) on 2020-10-16.
 - **[2017-03-31](../../chronological_timeline/2017-03.md#d-2017-03-31) — [Executive Order 13786: Omnibus Report on Significant Trade Deficits](https://www.federalregister.gov/documents/2017/04/05/2017-06968/omnibus-report-on-significant-trade-deficits)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 13786 Dossier](../../../Executive%20Orders/13765-13799/EO-13786.md)): Presidential Executive Order 13786 ("Omnibus Report on Significant Trade Deficits", First Term), signed 2017-03-31 and published in the Federal Register (82 FR 16721) on 2017-04-05.

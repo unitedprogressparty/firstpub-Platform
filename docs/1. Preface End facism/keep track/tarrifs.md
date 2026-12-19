@@ -7,7 +7,7 @@ sidebar_label: "Tariffs & Trade Wars"
 
 Cross-referencing **124 verified tariff and trade-war actions** (**20 Term 1** · **104 Term 2**; **2018**: 7, **2019**: 7, **2020**: 5, **2021**: 1, **2025**: 53, **2026**: 51) from our consolidated catalog—plus **[10 individual tariff topic pages](./by_topic/tariffs-and-trade-wars/index.md)**—projected here by **sub-topic over time**, linked across **Agencies**, **Executive Orders**, **Officials**, and **Timeline Dates**, and paired directly with our **United Progress Party solution**.
 
-> **Same Facts Viewed Elsewhere:** [**10 Individual Tariff Pages**](./by_topic/tariffs-and-trade-wars/index.md) · [**By Agency (Commerce & USTR)**](./by_agency/Commerce.md) · [**By Agency (Treasury)**](./by_agency/Treasury.md) · [**By Agency (White House)**](./by_agency/White_House_EOP.md) · [**Executive Orders Library (17 Linked EOs)**](../Executive%20Orders/index.md) · [**By Solution & Reversal**](./by_solution/index.md) · [**Live Explorer (`tariff`)**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=tariff)
+> **Same Facts Viewed Elsewhere:** [**10 Individual Tariff Pages**](./by_topic/tariffs-and-trade-wars/index.md) · [**By Agency (Commerce & USTR)**](./by_agency/Commerce.md) · [**By Agency (Treasury)**](./by_agency/Treasury.md) · [**By Agency (White House)**](./by_agency/White_House_EOP.md) · [**Executive Orders Library (17 Linked EOs)**](../Executive%20Orders/index.md) · [**By Solution & Reversal**](./by_solution/index.md) · [**Live Explorer (`tariff`)**](https://unitedprogressparty.com/explorer/?q=tariff)
 
 ---
 
@@ -61,16 +61,16 @@ Rather than inflationary blanket tariffs or chaotic trade wars that act as a reg
 
 | Department / Agency Damage Dossier | Tariff-Linked Events | Live Explorer | UPP Solution Mandate |
 | :--- | :---: | :--- | :--- |
-| [**Executive Office of the President (White House & OMB)**](./by_agency/White_House_EOP.md) | **89** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&q=tariff) | [UPP Mandate →](../../Departments/White_House_EOP.md) |
-| [**Department of Homeland Security (DHS)**](./by_agency/DHS.md) | **14** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&q=tariff) | [UPP Mandate →](../../Departments/DHS.md) |
-| [**Department of Justice (DOJ)**](./by_agency/DOJ.md) | **8** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=tariff) | [UPP Mandate →](../../Departments/DOJ.md) |
-| [**Department of Commerce (DOC)**](./by_agency/Commerce.md) | **4** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&q=tariff) | [UPP Mandate →](../../Departments/Commerce.md) |
-| [**Department of State (DOS)**](./by_agency/DOS.md) | **2** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&q=tariff) | [UPP Mandate →](../../Departments/DOS.md) |
-| [**Environmental Protection Agency (EPA)**](./by_agency/EPA.md) | **2** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&q=tariff) | [UPP Mandate →](../../Agencies/EPA.md) |
-| [**Department of the Treasury**](./by_agency/Treasury.md) | **2** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&q=tariff) | [UPP Mandate →](../../Departments/Treasury.md) |
-| [**Department of Labor (DOL)**](./by_agency/DOL.md) | **1** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&q=tariff) | [UPP Mandate →](../../Departments/DOL.md) |
-| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](./by_agency/Financial_and_Market_Regulators.md) | **1** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FED&q=tariff) | [UPP Mandate →](../../Agencies/Financial_and_Market_Regulators.md) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](./by_agency/Independent_Commissions_and_IC.md) | **1** | [Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&q=tariff) | [UPP Mandate →](../../Agencies/Independent_Commissions_and_IC.md) |
+| [**Executive Office of the President (White House & OMB)**](./by_agency/White_House_EOP.md) | **89** | [Filter](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&q=tariff) | [UPP Mandate →](../../Departments/White_House_EOP.md) |
+| [**Department of Homeland Security (DHS)**](./by_agency/DHS.md) | **14** | [Filter](https://unitedprogressparty.com/explorer/?dept=DHS&q=tariff) | [UPP Mandate →](../../Departments/DHS.md) |
+| [**Department of Justice (DOJ)**](./by_agency/DOJ.md) | **8** | [Filter](https://unitedprogressparty.com/explorer/?dept=DOJ&q=tariff) | [UPP Mandate →](../../Departments/DOJ.md) |
+| [**Department of Commerce (DOC)**](./by_agency/Commerce.md) | **4** | [Filter](https://unitedprogressparty.com/explorer/?dept=COMMERCE&q=tariff) | [UPP Mandate →](../../Departments/Commerce.md) |
+| [**Department of State (DOS)**](./by_agency/DOS.md) | **2** | [Filter](https://unitedprogressparty.com/explorer/?dept=STATE&q=tariff) | [UPP Mandate →](../../Departments/DOS.md) |
+| [**Environmental Protection Agency (EPA)**](./by_agency/EPA.md) | **2** | [Filter](https://unitedprogressparty.com/explorer/?dept=EPA&q=tariff) | [UPP Mandate →](../../Agencies/EPA.md) |
+| [**Department of the Treasury**](./by_agency/Treasury.md) | **2** | [Filter](https://unitedprogressparty.com/explorer/?dept=TREASURY&q=tariff) | [UPP Mandate →](../../Departments/Treasury.md) |
+| [**Department of Labor (DOL)**](./by_agency/DOL.md) | **1** | [Filter](https://unitedprogressparty.com/explorer/?dept=DOL&q=tariff) | [UPP Mandate →](../../Departments/DOL.md) |
+| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](./by_agency/Financial_and_Market_Regulators.md) | **1** | [Filter](https://unitedprogressparty.com/explorer/?dept=FED&q=tariff) | [UPP Mandate →](../../Agencies/Financial_and_Market_Regulators.md) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](./by_agency/Independent_Commissions_and_IC.md) | **1** | [Filter](https://unitedprogressparty.com/explorer/?dept=INDEPENDENT_AGENCY&q=tariff) | [UPP Mandate →](../../Agencies/Independent_Commissions_and_IC.md) |
 
 ---
 

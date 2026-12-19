@@ -30,4 +30,4 @@ Delayed enforcement of the life-saving MSHA silica-dust standard protecting coal
 
 ## Additional Research & Live Search
 
-- Filter live across both terms in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=msha) or browse the linked [By Date](../../chronological_timeline/index.md) and [By Agency](../../by_agency/index.md) ledgers above.
+- Filter live across both terms in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.com/explorer/?q=msha) or browse the linked [By Date](../../chronological_timeline/index.md) and [By Agency](../../by_agency/index.md) ledgers above.

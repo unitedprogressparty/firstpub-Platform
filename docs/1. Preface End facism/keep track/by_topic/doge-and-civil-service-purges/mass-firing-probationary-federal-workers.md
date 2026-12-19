@@ -30,7 +30,7 @@ OPM directed agencies across government to summarily fire tens of thousands of n
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=probationary):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=probationary):
 
 - **[2025-02-01](../../chronological_timeline/2025-02.md#d-2025-02-01) — Mass Workforce Reduction and Agency Downsizing: Environmental Protection Agency** ([EPA](../../by_agency/EPA.md)): OpenFeds tracks 31.0% reduction (4,600 positions eliminated) at Environmental Protection Agency.
 - **[2025-02-01](../../chronological_timeline/2025-02.md#d-2025-02-01) — [Mass Workforce Reduction and Agency Downsizing: Department of Health and Human Services (CDC / NIOSH)](https://www.openfeds.org/agencies/HHS)** ([HHS](../../by_agency/HHS.md)): OpenFeds tracks 28.5% reduction (24,000 positions eliminated) at Department of Health and Human Services (CDC / NIOSH).

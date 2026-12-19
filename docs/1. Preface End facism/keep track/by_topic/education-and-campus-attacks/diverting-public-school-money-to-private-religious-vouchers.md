@@ -30,7 +30,7 @@ Signed EO 14191 and backed multi-billion-dollar federal tax-shelter voucher sche
 
 ## Verified Tracked Records & Primary Sources (5 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=voucher):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=voucher):
 
 - **[2025-02-03](../../chronological_timeline/2025-02.md#d-2025-02-03) — [Expanding Educational Freedom and Opportunity for Families](https://www.federalregister.gov/documents/2025/02/03/2025-02233/expanding-educational-freedom-and-opportunity-for-families)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14191 Dossier](../../../Executive%20Orders/14147-14199/EO-14191.md)): Presidential Executive Order 14191 ("Expanding Educational Freedom and Opportunity for Families"), signed 2025-01-29 and published in the Federal Register (90 FR 8859) on 2025-02-03.
 - **[2020-12-28](../../chronological_timeline/2020-12.md#d-2020-12-28) — [Executive Order 13969: Expanding Educational Opportunity Through School Choice](https://www.federalregister.gov/documents/2021/01/04/2020-29235/expanding-educational-opportunity-through-school-choice)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 13969 Dossier](../../../Executive%20Orders/13950-13984/EO-13969.md)): Presidential Executive Order 13969 ("Expanding Educational Opportunity Through School Choice", First Term), signed 2020-12-28 and published in the Federal Register (86 FR 219) on 2021-01-04.

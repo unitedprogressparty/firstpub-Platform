@@ -30,7 +30,7 @@ Purported to fire Federal Election Commission Chair Ellen Weintraub and issued E
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=fec):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=fec):
 
 - **[2025-02-28](../../chronological_timeline/2025-02.md#d-2025-02-28) — [Federal Challenge: Democratic National Committee v. Trump (D.D.C.)1:25-cv-00587](https://www.courtlistener.com/docket/69690767/democratic-national-committee-v-donald-j-trump/)** ([DOJ](../../by_agency/DOJ.md) · [EO 14215 Dossier](../../../Executive%20Orders/14200-14249/EO-14215.md)): Litigation challenging 'Assertion of Executive Control of Independent Agencies (Executive Order 14215)' in D.D.C.. Status: Case Closed/Dismissed in Favor of Government.
 - **[2025-02-24](../../chronological_timeline/2025-02.md#d-2025-02-24) — [Ensuring Accountability for All Agencies](https://www.federalregister.gov/documents/2025/02/24/2025-03063/ensuring-accountability-for-all-agencies)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14215 Dossier](../../../Executive%20Orders/14200-14249/EO-14215.md)): Presidential Executive Order 14215 ("Ensuring Accountability for All Agencies"), signed 2025-02-18 and published in the Federal Register (90 FR 10447) on 2025-02-24.

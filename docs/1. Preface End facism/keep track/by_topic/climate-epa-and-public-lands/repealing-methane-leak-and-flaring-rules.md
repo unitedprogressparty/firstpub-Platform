@@ -30,7 +30,7 @@ Scrapped EPA and BLM methane-leak detection and flaring limits in Term 1 and rep
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=methane):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=methane):
 
 - **[2026-10-29](../../chronological_timeline/2026-10.md#d-2026-10-29) — [Climate Deregulation: EPA Proposes Rollbacks of Biden-Era Oil and Gas Methane Regulations](https://climate.law.columbia.edu/content/epa-proposes-rollbacks-biden-era-oil-and-gas-methane-regulations)** ([EPA](../../by_agency/EPA.md)): EPA - EPA proposed additional revisions to the Biden administration's 2024 oil and natural gas methane regulations. Revisions would further reduce federal requirements for detecting and mitigating methane emissions from new and existing oil and gas sources.
 - **[2018-10-15](../../chronological_timeline/2018-10.md#d-2018-10-15) — [Sabin Climate Deregulation: EPA Proposes Revisions to Methane NSPS for Oil and Gas Sector](https://climate.law.columbia.edu/content/epa-proposes-revisions-methane-nsps-oil-and-gas-sector-0)** ([EPA](../../by_agency/EPA.md)): EPA published proposed revisions to its New Source Performance Standards (NSPS) for controlling methane and other emissions from the oil and natural gas sector, which include significant changes to the leak detection and repair requirements for sources in this sector.

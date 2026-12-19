@@ -30,7 +30,7 @@ Falsely blamed Ukraine for starting Russia's invasion, ambushed President Zelens
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=ukraine):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=ukraine):
 
 - **[2025-03-05](../../chronological_timeline/2025-03.md#d-2025-03-05) — [TAT #139: U.S. has paused intelligence sharing with Ukraine; this pause is following the pause in aid to Ukraine after the breakdo...](https://www.bbc.co.uk/news/live/cly28qvp83pt)** ([White House / OMB](../../by_agency/White_House_EOP.md)): U.S. has paused intelligence sharing with Ukraine; this pause is following the pause in aid to Ukraine after the breakdown in U.S.-Ukraine relations after a meeting with Ukraine's President Zelensky and Trump in the Oval Office.
 - **[2025-12-08](../../chronological_timeline/2025-12.md#d-2025-12-08) — [TAT #2010: Trump criticizes Zelensky, accusing him of not having read the latest peace plan for Ukraine while he claimed Russia was...](https://www.nbcnews.com/world/ukraine/trump-zelenskyy-hasnt-read-russia-ukraine-peace-plan-war-europe-putin-rcna247956)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump criticizes Zelensky, accusing him of not having read the latest peace plan for Ukraine while he claimed Russia was "fine with it".

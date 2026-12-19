@@ -30,7 +30,7 @@ Bragged about 'saving his ass' for Saudi Crown Prince MBS after CIA concluded MB
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=khashoggi):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=khashoggi):
 
 - **[2025-05-14](../../chronological_timeline/2025-05.md#d-2025-05-14) — [TAT #409: While the Trump administration strengthens ties to El Salvador and its dictator Nayib Bukele, U.S. Commerce Secretary Ho...](https://www.theguardian.com/us-news/2025/may/14/lutnick-el-salvador-crypto-immigration)** ([Commerce](../../by_agency/Commerce.md)): While the Trump administration strengthens ties to El Salvador and its dictator Nayib Bukele, U.S. Commerce Secretary Howard Lutnick and his family have extensive business ties to El Salvador cryptocurrency firm Tether.
 - **[2018-05-24](../../chronological_timeline/2018-05.md#d-2018-05-24) — [WTFJHT First-Term Day 490 (2018-05-24): The letter Trump sent to Kim Jong Un canceling the summit, annotated](https://www.cnbc.com/2018/05/24/trump-says-singapore-summit-with-north-korea-leader-kim-is-cancelled-.html)** ([DHS](../../by_agency/DHS.md)): 1/ **Trump canceled the planned nuclear summit with North Korean leader Kim Jong Un and accused North Korea of "tremendous anger and open hostility.**" In a letter to Kim, Trump wrote: "Sadly, based on the tremendous anger and open hostility displayed in your most recent statement, I feel it is i...

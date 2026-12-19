@@ -30,7 +30,7 @@ Fired more than a dozen DOJ prosecutors who worked on Special Counsel Jack Smith
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=fbi%20agents):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=fbi%20agents):
 
 - **[2025-02-07](../../chronological_timeline/2025-02.md#d-2025-02-07) — [TAT #76: Trump pledges to fire FBI agents who worked on the January 6th Insurrection cases, claiming these agents were corrupt wi...](https://www.nbcnews.com/politics/justice-department/trump-pledges-fire-fbi-agents-bureau-faces-heat-jan-6-cases-rcna191126)** ([DOJ](../../by_agency/DOJ.md)): Trump pledges to fire FBI agents who worked on the January 6th Insurrection cases, claiming these agents were corrupt without any evidence to this claim.
 - **[2025-02-04](../../chronological_timeline/2025-02.md#d-2025-02-04) — [Federal Challenge: John and Jane Does 1-9 v. Department of Justice (D.D.C.)1:25-cv-00325](https://www.courtlistener.com/docket/69609079/does-1-9-v-department-of-justice/)** ([DOJ](../../by_agency/DOJ.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Litigation challenging 'Department of Justice Review of FBI Personnel Involved in January 6th and Classified Documents Investigations (Executive Order 14147)' in D.D.C.. Status: Case Closed/Dismissed in Favor of Government.

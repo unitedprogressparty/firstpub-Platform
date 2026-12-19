@@ -5,7 +5,7 @@ sidebar_label: "Tim Mellon"
 
 # Tim Mellon
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: White House / OMB](../../1.%20Preface%20End%20facism/keep%20track/by_agency/White_House_EOP.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Tim%20Mellon%20%28Mega-Donor%20/%20Unofficial%20Orbit%29)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: White House / OMB](../../1.%20Preface%20End%20facism/keep%20track/by_agency/White_House_EOP.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=Tim%20Mellon%20%28Mega-Donor%20/%20Unofficial%20Orbit%29)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -51,7 +51,7 @@ The Trump administration will stop providing food assistance on Nov. 1 for about
 1/ The Trump administration will stop providing food assistance on Nov. 1 for about 42 million Americans after deciding not to use emergency funds to continue the Supplemental Nutrition Assistance Program during the government shutdown. [SNAP](../../1.%20Preface%20End%20facism/keep%20track/by_agency/USDA.md) has never before lapsed during a shutdown. The Agriculture Department said “the well has run dry,” blaming Senate Democrats for the lapse, and confirmed that states won’t be reimbursed if they cover the costs. Officials said the \$5–\$6 billion in contingency funds are reserved for disasters and “not legally available” for regular benefits. Several governors have declared emergencies to keep aid flowing, while House Minority Leader Hakeem Jeffries called the move “a disgusting dereliction of duty.” (Axios / Reuters / New York Times / Associated Press / NBC News / Bloomberg / Politico)
 
 2/ EARLIER: The Pentagon is using a \$130 million private donation to help pay troops during the government shutdown. Trump declined to name the donor, calling him “a patriot,” “a friend of mine,” and “a great gentleman.” The money, however, came from Timothy Mellon, a billionaire heir and major Trump donor. The Pentagon said it accepted the money under its “general gift acceptance authority” and that it would be used “to offset the cost of Service members’ salaries and benefits.” (CNN / Washington Post / New York Times / NBC News / Associated Press)
-  - *Sources:* [What The Fuck Just Happened Today?](https://github.com/mkiser/WTFJHT/blob/master/_posts/2025-10-27-day-1742.markdown) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=WTFJHT%20Day%201742%20%282025-10-27%29)
+  - *Sources:* [What The Fuck Just Happened Today?](https://github.com/mkiser/WTFJHT/blob/master/_posts/2025-10-27-day-1742.markdown) · [Explorer Record](https://unitedprogressparty.com/explorer/?q=WTFJHT%20Day%201742%20%282025-10-27%29)
 
 ### B. External Watchdog Investigations (POGO, American Oversight & CREW)
 

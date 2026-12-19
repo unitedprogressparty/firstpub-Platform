@@ -30,7 +30,7 @@ HHS Secretary Tom Price resigned after spending over \$400,000 on private charte
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=tom%20price):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=tom%20price):
 
 - **[2018-12-15](../../chronological_timeline/2018-12.md#d-2018-12-15) — [American Oversight (Press-Release): Statement on Ryan Zinke’s Departure from Interior Department](https://americanoversight.org/press-release/statement-on-ryan-zinkes-departure-from-interior-department/)** ([Interior](../../by_agency/DOI.md)): Statement on Ryan Zinke’s Departure from Interior Department
 - **[2018-06-25](../../chronological_timeline/2018-06.md#d-2018-06-25) — [POGO [Investigation]: Ryan Zinke’s Interior Department Gives Law-Breaking Coal Company a Pass](https://www.pogo.org/investigates/ryan-zinkes-interior-department-gives-law-breaking-coal-company-pass)** ([Interior](../../by_agency/DOI.md)): [Investigation] Ryan Zinke’s Interior Department Gives Law-Breaking Coal Company a Pass. Under Trump, violations against three of the Farrell-Cooper Mining Company’s mines have been quietly dismissed—leaving landowners whose land was ruined furious.

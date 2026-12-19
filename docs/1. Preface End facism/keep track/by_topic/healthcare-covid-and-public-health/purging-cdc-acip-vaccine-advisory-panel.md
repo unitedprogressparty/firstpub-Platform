@@ -30,7 +30,7 @@ RFK Jr. abruptly fired all 17 independent medical experts serving on CDC's Advis
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=acip):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=acip):
 
 - **[2025-07-09](../../chronological_timeline/2025-07.md#d-2025-07-09) — [TAT #696: HHS (Health and Human Services) backtracks on pledge to disclose conflicts of interest for new ACIP (Vaccine advisory pa...](https://www.statnews.com/2025/07/09/kennedy-conflict-of-interest-radical-transparency-acip-vaccine-experts/)** ([HHS](../../by_agency/HHS.md)): HHS (Health and Human Services) backtracks on pledge to disclose conflicts of interest for new ACIP (Vaccine advisory panel) members appointed my RFK
 - **[2026-04-06](../../chronological_timeline/2026-04.md#d-2026-04-06) — [TAT #2944: U.S. Health Secretary Robert F. Kennedy Jr. is rewriting the rules ‌of membership for key vaccine advisory panel Adviso...](https://www.reuters.com/legal/litigation/kennedy-rewrites-rules-membership-us-vaccine-advisory-panel-2026-04-06/)** ([HHS](../../by_agency/HHS.md)): U.S. Health Secretary Robert F. Kennedy Jr. is rewriting the rules ‌of membership for key vaccine advisory panel Advisory Committee on Immunization Practices( ACIP). The Department of Health and Human Services (HHS) led by Kennedy published ​a renewal of the charter that broadens the list of expert

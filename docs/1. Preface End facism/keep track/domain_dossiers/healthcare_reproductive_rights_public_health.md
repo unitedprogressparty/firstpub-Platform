@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights, Public Health"
 
 # Policy Domain Dossier: Healthcare, Reproductive Rights, Public Health
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,165 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) (*[Term 1: 274](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health&term=1) · [Term 2: 891](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,165 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) (*[Term 1: 274](https://unitedprogressparty.com/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health&term=1) · [Term 2: 891](https://unitedprogressparty.com/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health&term=2)*)  
 **Platform Policy Reform Counterpart:** [Universal Healthcare & Public Health Agenda](../../../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights, Public Health"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **796** | [Filter 796 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **222** | [Filter 222 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **21** | [Filter 21 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **18** | [Filter 18 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **15** | [Filter 15 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**U.S. Agency for International Development (USAID)**](../by_agency/USAID.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Department of the Interior (DOI)**](../by_agency/DOI.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Department of Labor (DOL)**](../by_agency/DOL.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
-| [**Department of the Treasury**](../by_agency/Treasury.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **796** | [Filter 796 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **222** | [Filter 222 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **21** | [Filter 21 events](https://unitedprogressparty.com/explorer/?dept=INDEPENDENT_AGENCY&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **18** | [Filter 18 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **15** | [Filter 15 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **9** | [Filter 9 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **9** | [Filter 9 events](https://unitedprogressparty.com/explorer/?dept=USDA&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**U.S. Agency for International Development (USAID)**](../by_agency/USAID.md) | **9** | [Filter 9 events](https://unitedprogressparty.com/explorer/?dept=USAID&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of the Interior (DOI)**](../by_agency/DOI.md) | **9** | [Filter 9 events](https://unitedprogressparty.com/explorer/?dept=INTERIOR&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **8** | [Filter 8 events](https://unitedprogressparty.com/explorer/?dept=DOD&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of Labor (DOL)**](../by_agency/DOL.md) | **7** | [Filter 7 events](https://unitedprogressparty.com/explorer/?dept=DOL&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
+| [**Department of the Treasury**](../by_agency/Treasury.md) | **7** | [Filter 7 events](https://unitedprogressparty.com/explorer/?dept=TREASURY&domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) |
 
 ---
 

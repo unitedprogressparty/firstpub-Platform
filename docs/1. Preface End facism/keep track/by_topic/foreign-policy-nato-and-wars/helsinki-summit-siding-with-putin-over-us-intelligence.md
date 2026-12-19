@@ -30,7 +30,7 @@ Standing beside Russian dictator Vladimir Putin in Helsinki after a secret one-o
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=helsinki):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=helsinki):
 
 - **[2019-12-11](../../chronological_timeline/2019-12.md#d-2019-12-11) — [American Oversight (Press-Release): Lawsuit over Administration’s Unlawful Seizure of Trump-Putin Meeting Notes Moves Forward](https://americanoversight.org/press-release/lawsuit-over-administrations-unlawful-seizure-of-trump-putin-meeting-notes-moves-forward/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Lawsuit over Administration’s Unlawful Seizure of Trump-Putin Meeting Notes Moves Forward
 - **[2019-06-18](../../chronological_timeline/2019-06.md#d-2019-06-18) — [American Oversight (Press-Release): Groups Sue Pompeo for Refusing to Address Trump’s Unlawful Efforts to Hide Putin Meeting Notes](https://americanoversight.org/press-release/groups-sue-pompeo-for-refusing-to-address-trumps-unlawful-efforts-to-hide-putin-meeting-notes/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Groups Sue Pompeo for Refusing to Address Trump’s Unlawful Efforts to Hide Putin Meeting Notes

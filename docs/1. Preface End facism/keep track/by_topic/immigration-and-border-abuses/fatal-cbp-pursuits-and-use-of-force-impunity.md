@@ -30,7 +30,7 @@ Civil-rights trackers documented hundreds of fatal CBP/Border Patrol shootings, 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=fatal%20cbp):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=fatal%20cbp):
 
 - **[2026-01-24](../../chronological_timeline/2026-01.md#d-2026-01-24) — [Fatal CBP Incident: Alex Pretti (Minneapolis, MN)](https://www.southernborder.org/deaths_by_border_patrol)** ([DHS](../../by_agency/DHS.md)): Loss of life in CBP encounter: Fatal Shooting. Victim: Alex Pretti (37, United States). Location: Minneapolis, MN.
 - **[2020-12-27](../../chronological_timeline/2020-12.md#d-2020-12-27) — [Fatal CBP/Border Patrol Encounter #148: Unknown (Laredo, TX)](https://www.southernborder.org/deaths_by_border_patrol)** ([DHS](../../by_agency/DHS.md)): Victim: Unknown. Cause of Death: Fatal Car Accident. Location: Laredo, TX (2020-12-27). Documented by Southern Border Communities Coalition.

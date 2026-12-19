@@ -4,7 +4,7 @@ title: "Department of Labor (DOL)"
 
 # Department of Labor (DOL)
 
-> **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**72 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Labor (DOL) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOL.md) · [Interactive Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL)
+> **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**72 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Labor (DOL) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOL.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOL)
 
 > **Navigation:** [Platform Implementation Matrix](../Branches/index.md) · [Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Congress](../Branches/Congress_Legislative_Mandate.md) · [Judiciary](../Branches/Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 

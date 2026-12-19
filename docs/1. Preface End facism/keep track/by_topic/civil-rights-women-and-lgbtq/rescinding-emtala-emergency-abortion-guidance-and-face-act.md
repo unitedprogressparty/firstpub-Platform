@@ -30,7 +30,7 @@ Pardoned 23 anti-abortion activists convicted of violently blockading health cli
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=emtala):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=emtala):
 
 - **[2025-06-26](../../chronological_timeline/2025-06.md#d-2025-06-26) — [TAT #631: Supreme Court paves way to defund Planned Parenthood (could block clinics providing abortion from receiving Medicaid - l...](https://www.theguardian.com/us-news/2025/jun/26/supreme-court-planned-parenthood-decision)** ([HHS](../../by_agency/HHS.md)): Supreme Court paves way to defund Planned Parenthood (could block clinics providing abortion from receiving Medicaid - liberal justices dissent)
 - **[2026-06-05](../../chronological_timeline/2026-06.md#d-2026-06-05) — [TAT #3367: The FDA has launched a safety study of the abortion pill, also called mifepristone, a step that could pave the way for t...](https://www.reuters.com/world/fda-launches-study-abortion-pill-safety-wsj-reports-2026-06-05/)** ([HHS](../../by_agency/HHS.md)): The FDA has launched a safety study of the abortion pill, also called mifepristone, a step that could pave the way for the Trump administration to restrict ​how it is distributed and used. Medical abortion, typically a two-drug ​regimen consisting of mifepristone followed by misoprostol, accounts fo

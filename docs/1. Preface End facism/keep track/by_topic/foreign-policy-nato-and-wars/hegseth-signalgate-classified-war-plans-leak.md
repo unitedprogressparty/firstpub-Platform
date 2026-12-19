@@ -30,7 +30,7 @@ Top national-security leaders—including Pete Hegseth, JD Vance, Mike Waltz, Tu
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=signal):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=signal):
 
 - **[2025-04-21](../../chronological_timeline/2025-04.md#d-2025-04-21) — [American Oversight [Press Release]: Following Weekend Hegseth Revelations, American Oversight Files Amended Complaint in Signalgate Lawsuit](https://americanoversight.org/press-release/following-weekend-hegseth-revelations-american-oversight-files-amended-complaint-in-signalgate-lawsuit/)** ([DoD](../../by_agency/DoD.md)): American Oversight asks the court to ensure Trump administration officials comply with the Federal Records Act.
 - **[2025-04-16](../../chronological_timeline/2025-04.md#d-2025-04-16) — [American Oversight [Press Release]: American Oversight Files Response to Trump Admin’s Failure to Comply with Court Order to Preserve Signalgate Messages](https://americanoversight.org/press-release/american-oversight-files-response-to-trump-admins-failure-to-comply-with-court-order-to-preserve-signalgate-messages/)** ([Intelligence (ODNI/CIA/USAGM)](../../by_agency/Independent_Commissions_and_IC.md)): The evidence submitted by the agencies strongly suggests someone took affirmative steps to delete Signal messages — even after a court order.

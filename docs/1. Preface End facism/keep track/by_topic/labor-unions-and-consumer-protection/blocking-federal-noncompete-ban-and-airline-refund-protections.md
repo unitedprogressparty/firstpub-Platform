@@ -30,7 +30,7 @@ Stalled defense of the FTC's nationwide ban on exploitative worker noncompete ag
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=noncompete):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=noncompete):
 
 - **[2026-09-28](../../chronological_timeline/2026-09.md#d-2026-09-28) — [Climate Deregulation: DOT Announces Final Rule Weakening Passenger Car and Light Truck Fuel Economy Standards](https://climate.law.columbia.edu/content/dot-announces-final-rule-weakening-passenger-car-and-light-truck-fuel-economy-standards)** ([DOT](../../by_agency/DOT.md)): DOT - The DOT’s NHTSA announced a final rule weakening Corporate Average Fuel Economy (CAFE) standards for passenger cars and light trucks for model years 2022–2031.
 - **[2025-05-16](../../chronological_timeline/2025-05.md#d-2025-05-16) — Corporate Leniency / Enforcement Halted: Southwest Airlines (DOT, DOJ)** ([DOJ](../../by_agency/DOJ.md)): DOT, DOJ enforcement against Southwest Airlines (Transportation / Logistics / Freight) halted: Dismissed. Category: Civil case dismissed.

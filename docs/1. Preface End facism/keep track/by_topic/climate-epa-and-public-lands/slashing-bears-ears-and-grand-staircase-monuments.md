@@ -30,7 +30,7 @@ Executed the largest rollback of protected public lands in U.S. history by cutti
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=bears%20ears):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=bears%20ears):
 
 - **[2017-12-04](../../chronological_timeline/2017-12.md#d-2017-12-04) — [Federal Constitutional/APA Challenge: Hopi Tribe v. Trump / Wilderness Society v. Trump (D.D.C. 1:17-cv-02590)](https://www.narf.org/cases/bears-ears/)** ([Interior](../../by_agency/DOI.md) · [EO 13792 Dossier](../../../Executive%20Orders/13765-13799/EO-13792.md)): Tribal nations and conservation groups challenged Trump's unprecedented removal of 2 million acres from Bears Ears and Grand Staircase-Escalante National Monuments under the Antiquities Act.
 - **[2017-05-11](../../chronological_timeline/2017-05.md#d-2017-05-11) — [Sabin Climate Deregulation: DOI Initiates Review of National Monuments Under Trump Directive](https://climate.law.columbia.edu/content/doi-initiates-review-national-monuments-under-trump-directive-0)** ([Interior](../../by_agency/DOI.md) · [EO 13792 Dossier](../../../Executive%20Orders/13765-13799/EO-13792.md)): DOI announced that it is is conducting a review of certain National Monuments designated or expanded since 1996 under the Antiquities Act of 1906 in order to implement Executive Order 13792 on the Review of Designations Under the Antiquities Act (April 26, 2017).

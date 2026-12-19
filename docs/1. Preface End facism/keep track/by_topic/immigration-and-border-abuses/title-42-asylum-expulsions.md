@@ -30,4 +30,4 @@ Overruled CDC career scientists—who found no public-health justification—to 
 
 ## Additional Research & Live Search
 
-- Filter live across both terms in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=title%2042) or browse the linked [By Date](../../chronological_timeline/index.md) and [By Agency](../../by_agency/index.md) ledgers above.
+- Filter live across both terms in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.com/explorer/?q=title%2042) or browse the linked [By Date](../../chronological_timeline/index.md) and [By Agency](../../by_agency/index.md) ledgers above.

@@ -30,7 +30,7 @@ Proposed tripling minimum rents for the poorest families in Term 1 and moved in 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=hud):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=hud):
 
 - **[2026-01-27](../../chronological_timeline/2026-01.md#d-2026-01-27) — [Democracy Forward [LEGAL]: Challenging HUD’s unlawful restrictions on homelessness funding](https://democracyforward.org/news/press-releases/democracy-forward-president-and-ceo-skye-perryman-named-2026-woman-lawyer-of-the-year-by-womens-bar-association-of-the-district-of-columbia/)** ([HUD](../../by_agency/HUD.md)): Challenging HUD’s unlawful restrictions on homelessness funding
 - **[2026-09-17](../../chronological_timeline/2026-09.md#d-2026-09-17) — [TAT #3944: A US appeals court cleared the way for the Dept of Housing and Urban Development (HUD) to reshape a \$4 billion homeles...](https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/)** ([HUD](../../by_agency/HUD.md)): A US appeals court cleared the way for the Dept of Housing and Urban Development (HUD) to reshape a \$4 billion homelessness program by shifting funding away from permanent housing assistance toward temporary housing and supportive services. HUD Secretary Scott Turner described Housing First as a “

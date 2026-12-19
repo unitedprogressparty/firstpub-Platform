@@ -4,7 +4,7 @@ title: "Executive Departments — Platform Governing Mandates"
 
 # Executive Departments — Platform Governing Mandates
 
-Every Cabinet Department mandate below details the **forward-looking United Progress Party governing agenda** mapped across [166 core policy planks & 19 diplomatic regions](../Branches/index.md), with non-agency structural reforms covered in the [U.S. Congress Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) and [Federal Judiciary & Interstate Compacts](../Branches/Judiciary_and_State_Compacts.md). For Trump-era harms, DOGE cuts, and named officials by department, see our separate [**Accountability by Department & Agency**](../1.%20Preface%20End%20facism/keep%20track/by_agency/index.md) ledgers and the [Interactive Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/).
+Every Cabinet Department mandate below details the **forward-looking United Progress Party governing agenda** mapped across [166 core policy planks & 19 diplomatic regions](../Branches/index.md), with non-agency structural reforms covered in the [U.S. Congress Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) and [Federal Judiciary & Interstate Compacts](../Branches/Judiciary_and_State_Compacts.md). For Trump-era harms, DOGE cuts, and named officials by department, see our separate [**Accountability by Department & Agency**](../1.%20Preface%20End%20facism/keep%20track/by_agency/index.md) ledgers and the [Interactive Public Explorer](https://unitedprogressparty.com/explorer/).
 
 | Department Governing Mandate | Assigned Planks | Core Governing Mission | Trump Damage Ledger |
 | :--- | :---: | :--- | :--- |

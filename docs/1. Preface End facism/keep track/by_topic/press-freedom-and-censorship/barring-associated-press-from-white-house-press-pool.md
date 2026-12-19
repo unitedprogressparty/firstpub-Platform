@@ -30,7 +30,7 @@ Banned Associated Press reporters from the Oval Office and Air Force One for ref
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=associated%20press):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=associated%20press):
 
 - **[2025-04-16](../../chronological_timeline/2025-04.md#d-2025-04-16) — [TAT #269: All three U.S. wire services, the Associated Press (AP), Reuters, and Bloomberg, have lost permanent access to the White...](https://www.reuters.com/business/media-telecom/latest-media-crackdown-white-house-limits-newswire-access-trump-2025-04-16/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): All three U.S. wire services, the Associated Press (AP), Reuters, and Bloomberg, have lost permanent access to the White House press pool. This ends the practice of allowing the independent White House Correspondents Association (WHCA) to run the press pool for limited space events and is another as
 - **[2025-02-11](../../chronological_timeline/2025-02.md#d-2025-02-11) — [TAT #88: Associated Press (AP) is barred from access to an event at the White House because the AP continued to refer to the Gulf...](https://www.ap.org/the-definitive-source/announcements/ap-statement-on-oval-office-access/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Associated Press (AP) is barred from access to an event at the White House because the AP continued to refer to the Gulf of Mexico as such instead of using Trump's new name, Gulf of America.

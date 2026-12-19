@@ -30,7 +30,7 @@ Collected millions in personal licensing royalties from \$60 Trump-endorsed Bibl
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=nft):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=nft):
 
 - **[2026-11-02](../../chronological_timeline/2026-11.md#d-2026-11-02) — [Tyranny & Foreign Influence Analysis: Ahead of the Midterms: Russia’s Election Attack Playbook and What Americans Should Watch For](https://olgalautman.substack.com/p/ahead-of-the-midterms-russias-election)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Hi Friends,
 - **[2017-11-03](../../chronological_timeline/2017-11.md#d-2017-11-03) — [American Oversight (Press-Release): American Oversight Launches ‘NAFTA Watch’](https://americanoversight.org/press-release/american-oversight-launches-nafta-watch/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): American Oversight Launches ‘NAFTA Watch’

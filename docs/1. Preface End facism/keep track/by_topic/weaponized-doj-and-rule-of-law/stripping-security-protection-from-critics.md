@@ -30,7 +30,7 @@ Abruptly revoked federal protective security details for Dr. Anthony Fauci, Gen.
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=security%20detail):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=security%20detail):
 
 - **[2025-01-29](../../chronological_timeline/2025-01.md#d-2025-01-29) — [TAT #51: Defense Secretary Pete Hegseth revoked the personal security detail and security clearance for Mark Milley, the retired ...](https://www.reuters.com/world/us/pentagon-pull-milleys-security-clearance-fox-reports-2025-01-28/)** ([DoD](../../by_agency/DoD.md)): Defense Secretary Pete Hegseth revoked the personal security detail and security clearance for Mark Milley, the retired Army general and former chairman of the Joint Chiefs of Staff.
 - **[2025-01-24](../../chronological_timeline/2025-01.md#d-2025-01-24) — [TAT #37: Revocation of security details for former members of the last two presidential administrations (including Mike Pompeo, A...](https://www.independent.co.uk/news/world/americas/us-politics/trump-security-details-fauci-pompeo-bolton-b2686038.html  https://www.bbc.co.uk/news/articles/c74kg3e2m08o)** ([State Dept.](../../by_agency/DOS.md)): Revocation of security details for former members of the last two presidential administrations (including Mike Pompeo, Anthony Fauci, John Bolton, and Brian Hook). Given that these former officials currently or previously had active threats, this move is very dangerous.

@@ -30,7 +30,7 @@ Exited the Intermediate-Range Nuclear Forces (INF) Treaty and the 34-nation Open
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=inf%20treaty):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=inf%20treaty):
 
 - **[2018-06-18](../../chronological_timeline/2018-06.md#d-2018-06-18) — [POGO [Analysis]: Gambling On History: President Trump’s Pentagon Says Nuclear Weapons Save Lives](https://www.pogo.org/analyses/gambling-on-history-president-trumps-pentagon-says-nuclear-weapons-save-lives)** ([DoD](../../by_agency/DoD.md)): [Analysis] Gambling On History: President Trump’s Pentagon Says Nuclear Weapons Save Lives. It’s a dubious public relations pitch
 - **[2020-12-16](../../chronological_timeline/2020-12.md#d-2020-12-16) — [Other: National Strategy for Space Nuclear Power and Propulsion](https://www.federalregister.gov/documents/2020/12/21/2020-28272/national-strategy-for-space-nuclear-power-and-propulsion)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Other: National Strategy for Space Nuclear Power and Propulsion (85 FR 82873, signed 2020-12-16).

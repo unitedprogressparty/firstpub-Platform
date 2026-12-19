@@ -30,7 +30,7 @@ Signed EO 14279 threatening to strip recognition from independent university acc
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=accreditation):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=accreditation):
 
 - **[2025-04-28](../../chronological_timeline/2025-04.md#d-2025-04-28) — [Reforming Accreditation To Strengthen Higher Education](https://www.federalregister.gov/documents/2025/04/28/2025-07376/reforming-accreditation-to-strengthen-higher-education)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14279 Dossier](../../../Executive%20Orders/14250-14299/EO-14279.md)): Presidential Executive Order 14279 ("Reforming Accreditation To Strengthen Higher Education"), signed 2025-04-23 and published in the Federal Register (90 FR 17529) on 2025-04-28.
 - **[2025-07-12](../../chronological_timeline/2025-07.md#d-2025-07-12) — [TAT #728: President Donald Trump and his allies are using a little-known but powerful corner of higher education — college accredi...](https://www.washingtonpost.com/education/2025/07/12/trump-college-accreditation-political-influence/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): President Donald Trump and his allies are using a little-known but powerful corner of higher education — college accreditation — to exert pressure on colleges and universities, an effort that threatens the independence of accreditors and the stability of the institutions they approve.

@@ -30,7 +30,7 @@ Restricted SNAP eligibility for hundreds of thousands of jobless adults in Term 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=snap):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=snap):
 
 - **[2025-09-30](../../chronological_timeline/2025-09.md#d-2025-09-30) — [TAT #1426: Schools, food banks and other organizations are rushing to wind down nutrition and health programming once funded by the...](https://www.reuters.com/world/us/states-end-nutrition-education-programs-after-trump-cuts-2025-09-30/)** ([USDA](../../by_agency/USDA.md)): Schools, food banks and other organizations are rushing to wind down nutrition and health programming once funded by the U.S. Department of Agriculture's Supplemental Nutrition Assistance Program Education, known as SNAP-Ed. The program was eliminated by Trump's spending bill, effective September 30
 - **[2025-11-04](../../chronological_timeline/2025-11.md#d-2025-11-04) — [TAT #1733: Trump signaled Tuesday he would be withholding Supplemental Nutrition Assistance Program (SNAP) benefits until “Radical ...](https://thehill.com/homenews/administration/5588300-trump-withholding-snap-funding-shutdown/)** ([USDA](../../by_agency/USDA.md)): Trump signaled Tuesday he would be withholding Supplemental Nutrition Assistance Program (SNAP) benefits until “Radical Left Democrats open up government,” However his Press Secretary later clarified that partial benefits are still slated to be sent out, albeit with some delay.

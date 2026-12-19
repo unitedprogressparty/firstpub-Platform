@@ -30,7 +30,7 @@ Deported Maryland father Kilmar Abrego Garcia to El Salvador's CECOT prison in e
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=abrego%20garcia):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=abrego%20garcia):
 
 - **[2025-08-25](../../chronological_timeline/2025-08.md#d-2025-08-25) — [TAT #1080: Kilmar Abrego Garcia has been detained by ICE in Baltimore with Homeland Security secretary Kristi Noem stating that dep...](https://www.bbc.co.uk/news/articles/c04ryk6ed5lo)** ([DHS](../../by_agency/DHS.md)): Kilmar Abrego Garcia has been detained by ICE in Baltimore with Homeland Security secretary Kristi Noem stating that deportation to third country is being processed, escalating the rhetoric from DHS following Garcia's recent release from jail. Garcia has not been convicted of any crime.
 - **[2025-03-24](../../chronological_timeline/2025-03.md#d-2025-03-24) — [Federal Challenge: Abrego Garcia v. Noem (D. Md.)8:25-cv-00951](https://www.courtlistener.com/docket/69777799/abrego-garcia-v-noem/)** ([DHS](../../by_agency/DHS.md)): Litigation challenging 'Removal to El Salvador/Fear of Persecution' in D. Md.. Status: Case Closed in Favor of Plaintiff(s).

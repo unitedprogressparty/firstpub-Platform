@@ -30,7 +30,7 @@ Directed DOT to tie transportation grants to local birthrates and ICE cooperatio
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=transit):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=transit):
 
 - **[2026-03-20](../../chronological_timeline/2026-03.md#d-2026-03-20) — [Federal Challenge: Chicago Transit Authority v. United States Department of Transportation (N.D. Ill)1:26-cv-03140](https://www.courtlistener.com/docket/72521744/chicago-transit-authority-v-united-states-department-of-transportation/)** ([DOT](../../by_agency/DOT.md)): Litigation challenging '“Temporary Pause” of Grants, Loans, and Assistance Programs' in N.D. Ill. Status: Government Action Temporarily Blocked.
 - **[2025-10-03](../../chronological_timeline/2025-10.md#d-2025-10-03) — [TAT #1464: Trump administration freezes \$2.1bn in funds for Chicago transit projects, in another jab at a Democratic-led city durin...](https://www.theguardian.com/us-news/2025/oct/03/trump-administration-shutdown-chicago)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump administration freezes \$2.1bn in funds for Chicago transit projects, in another jab at a Democratic-led city during the federal government shutdown, presented as a move against diversity efforts

@@ -30,7 +30,7 @@ Treasury announced it would stop enforcing the bipartisan Corporate Transparency
 
 ## Verified Tracked Records & Primary Sources (4 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=corporate%20transparency%20act):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=corporate%20transparency%20act):
 
 - **[2025-03-03](../../chronological_timeline/2025-03.md#d-2025-03-03) — [TAT #128: The Treasury Department ends enforcement of the beneficial ownership information database meant to stop shell company fo...](https://apnews.com/article/treasury-beneficial-ownership-database-finance-bessent-trump-a903100907851cca1930511f96e9686d)** ([Treasury](../../by_agency/Treasury.md)): The Treasury Department ends enforcement of the beneficial ownership information database meant to stop shell company formation and money laundering
 - **[2025-03-05](../../chronological_timeline/2025-03.md#d-2025-03-05) — [TAT #138: U.S. Treasury Department announced that it will not enforce the Corporate Transparency Act rule requiring small business...](https://apnews.com/article/treasury-beneficial-ownership-database-finance-bessent-trump-a903100907851cca1930511f96e9686d)** ([Treasury](../../by_agency/Treasury.md)): U.S. Treasury Department announced that it will not enforce the Corporate Transparency Act rule requiring small businesses to with the Treasury's Financial Crimes and Enforcement Network. This rule was meant to curb money laundering and shell company formation

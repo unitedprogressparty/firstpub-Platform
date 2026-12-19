@@ -30,7 +30,7 @@ Pulled the world's largest historic carbon emitter out of the Paris Climate Acco
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=paris%20agreement):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=paris%20agreement):
 
 - **[2025-01-30](../../chronological_timeline/2025-01.md#d-2025-01-30) — [Putting America First in International Environmental Agreements](https://www.federalregister.gov/documents/2025/01/30/2025-02010/putting-america-first-in-international-environmental-agreements)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14162 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14162.md)): Presidential Executive Order 14162 ("Putting America First in International Environmental Agreements"), signed 2025-01-20 and published in the Federal Register (90 FR 8455) on 2025-01-30.
 - **[2019-11-04](../../chronological_timeline/2019-11.md#d-2019-11-04) — [Sabin Climate Deregulation: U.S. Submits Formal Notification of Withdrawal from the Paris Agreement](https://climate.law.columbia.edu/content/us-submits-formal-notification-withdrawal-paris-agreement)** ([State Dept.](../../by_agency/DOS.md)): The United States began the formal process of withdrawing from the Paris Agreement.

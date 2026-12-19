@@ -30,7 +30,7 @@ After Elon Musk smeared Social Security as a 'Ponzi scheme,' DOGE forced out Act
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=social%20security):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=social%20security):
 
 - **[2025-06-24](../../chronological_timeline/2025-06.md#d-2025-06-24) — [American Oversight [Litigation]: American Oversight v. Treasury and SSA — DOGE Interference and Access to Americans’ Personal Data](https://americanoversight.org/litigation/american-oversight-v-treasury-and-ssa-doge-interference-and-access-to-americans-personal-data/)** ([SSA](../../by_agency/Independent_Commissions_and_IC.md)): Lawsuit filed by American Oversight against the Department of the Treasury and the Social Security Administration seeking to compel the release of records related to the DOGE’s involvement at both agencies.
 - **[2025-04-02](../../chronological_timeline/2025-04.md#d-2025-04-02) — Federal Challenge: American Association of People With Disabilities v. Dudek (D.D.C.)1:25-cv-00977** ([SSA](../../by_agency/Independent_Commissions_and_IC.md)): Litigation challenging 'Changes to Social Security Administration' in D.D.C.. Status: Temporary Block of Government Action Denied.

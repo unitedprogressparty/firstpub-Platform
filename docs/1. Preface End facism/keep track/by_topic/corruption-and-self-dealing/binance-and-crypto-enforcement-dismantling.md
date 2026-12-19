@@ -30,7 +30,7 @@ Deputy AG Todd Blanche disbanded DOJ's National Cryptocurrency Enforcement Team 
 
 ## Verified Tracked Records & Primary Sources (7 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=binance):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=binance):
 
 - **[2025-10-23](../../chronological_timeline/2025-10.md#d-2025-10-23) — [TAT #1631: Trump pardons founder of Binance, world’s largest crypto exchange. Changpeng Zhao pleaded guilty to failing to stop mone...](https://www.bbc.co.uk/news/articles/cly1qrl9l1qo)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump pardons founder of Binance, world’s largest crypto exchange. Changpeng Zhao pleaded guilty to failing to stop money laundering in 2023 (including by terrorist organisations) and was sentenced to four months. Trump’s pardon is another sign of the administration’s shift toward easing scrutiny on
 - **[2026-02-07](../../chronological_timeline/2026-02.md#d-2026-02-07) — [TAT #2483: Ties between the crypto exchange Binance and Trump’s bitcoin company World Liberty Financial have strengthened since the...](https://www.nytimes.com/2026/02/07/business/binance-trump-crypto.html)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Ties between the crypto exchange Binance and Trump’s bitcoin company World Liberty Financial have strengthened since the president pardoned Binance’s founder, Changpeng Zhao.

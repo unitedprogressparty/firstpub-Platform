@@ -30,7 +30,7 @@ Carried out an unprecedented 13 federal executions in his final six months of Te
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=death%20penalty):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=death%20penalty):
 
 - **[2025-01-30](../../chronological_timeline/2025-01.md#d-2025-01-30) — [Restoring the Death Penalty and Protecting Public Safety](https://www.federalregister.gov/documents/2025/01/30/2025-02012/restoring-the-death-penalty-and-protecting-public-safety)** ([DOJ](../../by_agency/DOJ.md) · [EO 14164 Dossier](../../../Executive%20Orders/14147-14199/EO-14164.md)): Presidential Executive Order 14164 ("Restoring the Death Penalty and Protecting Public Safety"), signed 2025-01-20 and published in the Federal Register (90 FR 8463) on 2025-01-30.
 - **[2025-04-16](../../chronological_timeline/2025-04.md#d-2025-04-16) — [Federal Challenge: Taylor v. Trump (D.D.C.)1:25-cv-01161 1:25-cv-03742](https://www.courtlistener.com/docket/69903355/taylor-v-trump/)** ([DOJ](../../by_agency/DOJ.md) · [EO 14164 Dossier](../../../Executive%20Orders/14147-14199/EO-14164.md)): Litigation challenging 'Conditions of Imprisonment (Restoring the Death Penalty and Protecting Public Safety - Executive Order 14164) (Attorney General Memorandum, Feb. 5, 2025)' in D.D.C.. Status: Government Action Temporarily Blocked.

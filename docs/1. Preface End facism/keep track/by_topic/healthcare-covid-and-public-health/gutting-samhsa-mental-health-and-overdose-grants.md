@@ -30,7 +30,7 @@ Clawed back \$11 billion+ in state public-health and SAMHSA behavioral-health gr
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=samhsa):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=samhsa):
 
 - **[2026-06-17](../../chronological_timeline/2026-06.md#d-2026-06-17) — [STAT News [POLITICS]: RFK Jr. presents \$700 million in mental health funding, but experts say grants aren’t new](https://www.statnews.com/2026/06/17/rfk-new-mental-health-funding-or-new-use-existing-grants/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): RFK Jr. presents funding intended to address mental illness and addiction, particularly among homeless people.
 - **[2026-03-12](../../chronological_timeline/2026-03.md#d-2026-03-12) — [STAT News [HEALTH-TECH]: Analysis of Medicare data shows who mental health providers treat over telehealth](https://www.statnews.com/2026/03/12/medicare-telehealth-rural-mental-health-providers-data/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): A new analysis of Medicare data shows mental health specialists who embraced telehealth did not see substantially more rural patients

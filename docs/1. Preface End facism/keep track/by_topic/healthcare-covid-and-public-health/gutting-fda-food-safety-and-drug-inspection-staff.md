@@ -30,7 +30,7 @@ Fired over 3,500 FDA employees across drug review, medical-device safety, and fo
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=fda):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=fda):
 
 - **[2026-09-08](../../chronological_timeline/2026-09.md#d-2026-09-08) — [STAT News [POLITICS]: STAT+: FDA names acting heads of drug and vaccine centers to permanent roles](https://www.statnews.com/2026/09/08/fda-names-leaders-cder-cber-michael-davis-karim-mikhail/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): The moves bring stability to an agency that's been rocked by the exits of top leadership.
 - **[2026-09-24](../../chronological_timeline/2026-09.md#d-2026-09-24) — [STAT News [POLITICS]: STAT+: FDA commissioner nominee Heidi Overton keeps opinions to herself in Senate hearing](https://www.statnews.com/2026/09/24/fda-commissioner-nominee-heidi-overton-senate-hearing-dodges-questions/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): Senators focused on asking Overton about vaccines, abortion, and vapes.

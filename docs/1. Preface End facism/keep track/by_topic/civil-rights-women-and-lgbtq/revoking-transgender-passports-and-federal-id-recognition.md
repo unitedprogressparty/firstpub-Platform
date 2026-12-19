@@ -30,7 +30,7 @@ Signed EO 14168 forcing the State Department to freeze and revert X and self-sel
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14168):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=14168):
 
 - **[2025-11-19](../../chronological_timeline/2025-11.md#d-2025-11-19) — [Federal Challenge: Coalition for Spiritual and Public Leadership v. Noem (N.D. Ill.)1:25-cv-14168](https://www.courtlistener.com/docket/71934446/coalition-for-spiritual-and-public-leadership-v-noem/)** ([DHS](../../by_agency/DHS.md)): Litigation challenging 'Immigration Detention Policy' in N.D. Ill.. Status: Government Action Temporarily Blocked.
 - **[2025-02-07](../../chronological_timeline/2025-02.md#d-2025-02-07) — [Federal Challenge: Orr v. Trump (D. Mass.)1:25-cv-10313](https://www.courtlistener.com/docket/69623342/orr-v-trump-president-of-the-united-states/)** ([State Dept.](../../by_agency/DOS.md) · [EO 14168 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14168.md)): Litigation challenging 'Passport Policy Targeting Transgender Individuals (Executive Order 14168)' in D. Mass.. Status: Government Action Temporarily Unblocked by Appellate Court.

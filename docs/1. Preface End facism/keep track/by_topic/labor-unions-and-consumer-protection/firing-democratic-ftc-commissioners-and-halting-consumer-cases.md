@@ -30,7 +30,7 @@ Illegally fired sitting Democratic FTC Commissioners Alvaro Bedoya and Rebecca K
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=ftc):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=ftc):
 
 - **[2025-09-22](../../chronological_timeline/2025-09.md#d-2025-09-22) — [TAT #1346: Supreme Court (SCOTUS) allows Trump to fire Federal Trade Commission (FTC) commissioner Rebecca Slaughter, a Democrat. T...](https://www.nytimes.com/2025/09/22/us/politics/supreme-court-ftc-commissioner-firing.html)** ([FTC / CFTC](../../by_agency/Financial_and_Market_Regulators.md)): Supreme Court (SCOTUS) allows Trump to fire Federal Trade Commission (FTC) commissioner Rebecca Slaughter, a Democrat. The three liberal judges dissented.
 - **[2025-08-13](../../chronological_timeline/2025-08.md#d-2025-08-13) — [TAT #984: Federal Trade Commission (FTC) invalidates California emissions reduction agreement with truck manufacturers...](https://thehill.com/policy/energy-environment/5450798-california-truck-emissions-ftc/)** ([FTC / CFTC](../../by_agency/Financial_and_Market_Regulators.md)): Federal Trade Commission (FTC) invalidates California emissions reduction agreement with truck manufacturers

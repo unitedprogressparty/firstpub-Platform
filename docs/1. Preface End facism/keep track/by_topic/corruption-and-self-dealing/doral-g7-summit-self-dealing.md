@@ -30,6 +30,6 @@ Announced plans to host the 2020 G7 summit of world leaders at Trump's financial
 
 ## Verified Tracked Records & Primary Sources (1 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=doral):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=doral):
 
 - **[2018-06-11](../../chronological_timeline/2018-06.md#d-2018-06-11) — [WTFJHT First-Term Day 508 (2018-06-11): Sobering and a bit depressing.](https://www.washingtonpost.com/politics/trump-attacks-canada-to-show-north-korea-hes-strong-aide-says/2018/06/10/afc16c0c-6cba-11e8-bd50-b80389a4e569_story.html?utm_term=.ce195ce33dd7)** ([State Dept.](../../by_agency/DOS.md)): 1/ **Trump refused to endorse the G7 statement, threatened to impose tariffs on foreign auto imports, and accused Justin Trudeau of being "meek," "very dishonest and weak"** after Canada's prime minister pledged to retaliate against U.S. tariffs on steel and aluminum products. In a pair of tweets...

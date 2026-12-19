@@ -30,7 +30,7 @@ Maintained private ownership of the Trump International Hotel in Washington, D.C
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=emolument):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=emolument):
 
 - **[2018-06-12](../../chronological_timeline/2018-06.md#d-2018-06-12) — [WTFJHT First-Term Day 509 (2018-06-12): A very special bond.](https://www.nytimes.com/2018/06/11/us/politics/emoluments-lawsuit-trump-hotel.html)** ([DOJ](../../by_agency/DOJ.md)): 1/ **The Justice Department argued that Trump could continue to profit from foreign governments visiting his hotel in Washington, D.C.,** if he didn't explicitly provide something in return. A federal judge criticized the argument that Trump's financial interest in the Trump International Hotel i...
 - **[2019-05-03](../../chronological_timeline/2019-05.md#d-2019-05-03) — [American Oversight (Press-Release): New Evidence of Emoluments Violations Prompts American Oversight Lawsuit](https://americanoversight.org/press-release/new-evidence-of-emoluments-violations-prompts-american-oversight-lawsuit/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): New Evidence of Emoluments Violations Prompts American Oversight Lawsuit

@@ -30,7 +30,7 @@ Reimposed the expanded Global Gag Rule cutting off international clinics that ev
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=global%20gag%20rule):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=global%20gag%20rule):
 
 - **[2025-07-18](../../chronological_timeline/2025-07.md#d-2025-07-18) — [[COMPLETED] Centers for Disease Control and Prevention: Promote fertility awareness–based methods (as opposed to contraception) for "family planning".](https://www.nytimes.com/2025/07/18/us/politics/under-trump-a-new-focus-for-a-birth-control-program-helping-women-get-pregnant.html)** ([HHS](../../by_agency/HHS.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Centers for Disease Control and Prevention. Page: 455. Notes: The administration is rerouting birth control funds to "menstraul cycle education classes...to try to prevent pregnancy without using birth control"; Title X funds for 2027 to be...
 - **[2025-06-26](../../chronological_timeline/2025-06.md#d-2025-06-26) — [TAT #631: Supreme Court paves way to defund Planned Parenthood (could block clinics providing abortion from receiving Medicaid - l...](https://www.theguardian.com/us-news/2025/jun/26/supreme-court-planned-parenthood-decision)** ([HHS](../../by_agency/HHS.md)): Supreme Court paves way to defund Planned Parenthood (could block clinics providing abortion from receiving Medicaid - liberal justices dissent)

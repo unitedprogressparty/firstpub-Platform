@@ -30,7 +30,7 @@ Transferred massive strips of public borderlands from Interior to the Pentagon a
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=military%20zone):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=military%20zone):
 
 - **[2025-06-25](../../chronological_timeline/2025-06.md#d-2025-06-25) — [TAT #626: US is creating two more expanded military zones on the Southern border...](https://www.nytimes.com/2025/06/25/us/politics/us-is-creating-2-new-expanded-military-zones-along-border-with-mexico.html?smid=url-share)** ([DHS](../../by_agency/DHS.md)): US is creating two more expanded military zones on the Southern border
 - **[2025-01-30](../../chronological_timeline/2025-01.md#d-2025-01-30) — [Clarifying the Military's Role in Protecting the Territorial Integrity of the United States](https://www.federalregister.gov/documents/2025/01/30/2025-02089/clarifying-the-militarys-role-in-protecting-the-territorial-integrity-of-the-united-states)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14167 Dossier](../../../Executive%20Orders/14147-14199/EO-14167.md)): Presidential Executive Order 14167 ("Clarifying the Military's Role in Protecting the Territorial Integrity of the United States"), signed 2025-01-20 and published in the Federal Register (90 FR 8613) on 2025-01-30.

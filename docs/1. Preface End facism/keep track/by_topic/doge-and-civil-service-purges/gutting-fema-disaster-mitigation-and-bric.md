@@ -30,7 +30,7 @@ Canceled FEMA's flagship Building Resilient Infrastructure and Communities (BRIC
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=fema):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=fema):
 
 - **[2025-08-22](../../chronological_timeline/2025-08.md#d-2025-08-22) — [TAT #1051: According to new FEMA rule, disaster victims require an email address to apply for federal aid, effectively reducing acc...](https://www.theguardian.com/us-news/2025/aug/22/fema-rule-aid-disaster-victims)** ([DHS](../../by_agency/DHS.md)): According to new FEMA rule, disaster victims require an email address to apply for federal aid, effectively reducing access for most vulnerable
 - **[2026-08-04](../../chronological_timeline/2026-08.md#d-2026-08-04) — [TAT #3679: The Federal Emergency Management Agency (FEMA) is at risk of having “critically low” staffing levels if there’s a major ...](https://thehill.com/policy/energy-environment/6009019-gao-fema-staffing-disaster-response/)** ([DHS](../../by_agency/DHS.md)): The Federal Emergency Management Agency (FEMA) is at risk of having “critically low” staffing levels if there’s a major disaster, according to a nonpartisan congressional watchdog. The Government Accountability Office (GAO) found in a report issued Tuesday that in Fiscal Year 2025, more than 4,300 s

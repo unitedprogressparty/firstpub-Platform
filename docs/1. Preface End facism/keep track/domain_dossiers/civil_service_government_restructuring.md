@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: Civil Service Restructuring"
 
 # Policy Domain Dossier: Civil Service Restructuring
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [527 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring) (*[Term 1: 47](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=1) · [Term 2: 480](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [527 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring) (*[Term 1: 47](https://unitedprogressparty.com/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=1) · [Term 2: 480](https://unitedprogressparty.com/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=2)*)  
 **Platform Policy Reform Counterpart:** [Executive Branch & Civil Service Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Civil Service Restructuring"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **172** | [Filter 172 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **87** | [Filter 87 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **61** | [Filter 61 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **42** | [Filter 42 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **24** | [Filter 24 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../by_agency/Financial_and_Market_Regulators.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FTC&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Department of Education (ED)**](../by_agency/ED.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**U.S. Agency for International Development (USAID)**](../by_agency/USAID.md) | **11** | [Filter 11 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&domain=Civil%20Service%20%26%20Government%20Restructuring) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **10** | [Filter 10 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **172** | [Filter 172 events](https://unitedprogressparty.com/explorer/?dept=OPM&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **87** | [Filter 87 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **61** | [Filter 61 events](https://unitedprogressparty.com/explorer/?dept=INTELLIGENCE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **42** | [Filter 42 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **24** | [Filter 24 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../by_agency/Financial_and_Market_Regulators.md) | **16** | [Filter 16 events](https://unitedprogressparty.com/explorer/?dept=FTC&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Education (ED)**](../by_agency/ED.md) | **16** | [Filter 16 events](https://unitedprogressparty.com/explorer/?dept=ED&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **14** | [Filter 14 events](https://unitedprogressparty.com/explorer/?dept=DOD&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **14** | [Filter 14 events](https://unitedprogressparty.com/explorer/?dept=EPA&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **11** | [Filter 11 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**U.S. Agency for International Development (USAID)**](../by_agency/USAID.md) | **11** | [Filter 11 events](https://unitedprogressparty.com/explorer/?dept=USAID&domain=Civil%20Service%20%26%20Government%20Restructuring) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **10** | [Filter 10 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=Civil%20Service%20%26%20Government%20Restructuring) |
 
 ---
 
@@ -109,7 +109,7 @@ title: "Policy Domain Dossier: Civil Service Restructuring"
 
 ### [[2025-08-28]](../chronological_timeline/2025-08.md#d-2025-08-28) [Federal Challenge: Cook v. Trump (D.D.C.)1:25-cv-02903](https://www.courtlistener.com/docket/71218248/cook-v-trump/)
 - **Responsible Department:** [Federal Reserve / FDIC](../by_agency/Financial_and_Market_Regulators.md) (*Federal Reserve / Banking Regulators*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Federal Reserve / Banking Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Federal%20Reserve%20/%20Banking%20Leadership)
+- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Federal Reserve / Banking Leadership](https://unitedprogressparty.com/explorer/?official=Federal%20Reserve%20/%20Banking%20Leadership)
 - **Attributed Sources (3):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/71218248/cook-v-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Removal of Independent Agency Leaders' in D.D.C.. Status: Government Action Temporarily Blocked; Appeal Pending.
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in Cook v. Trump (D.D.C.)1:25-cv-02903: Direct the [Solicitor General](../by_agency/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Removal of Independent Agency Leaders', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.

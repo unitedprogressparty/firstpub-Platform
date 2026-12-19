@@ -30,7 +30,7 @@ Joined industry groups in court to vacate the CFPB rule removing \$49 billion in
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=medical%20debt):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=medical%20debt):
 
 - **[2025-10-28](../../chronological_timeline/2025-10.md#d-2025-10-28) — [TAT #1684: The Trump administration took another step Tuesday to weaken protections for Americans with medical debt, issuing new gu...](https://kffhealthnews.org/news/article/medical-debt-trump-consumer-financial-protection-bureau-reverses-credit-protections/)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): The Trump administration took another step Tuesday to weaken protections for Americans with medical debt, issuing new guidance that threatens ongoing state efforts to keep that debt off consumers’ credit reports. Many States have passed laws to protect consumer credit but The Consumer Financial Prot
 - **[2025-06-30](../../chronological_timeline/2025-06.md#d-2025-06-30) — [Corporate Leniency / Enforcement Halted: Navy Federal Credit Union (CFPB)](https://apnews.com/article/navy-federal-credit-union-cfpb-trump-overdrafts-5e010e613b4d867c775573d2e9433870)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): CFPB enforcement against Navy Federal Credit Union (Banking / Consumer Finance) halted: Consent order terminated. Category: Prior penalty or consequences canceled. Unpaid penalty/restitution: \$95,000,000.

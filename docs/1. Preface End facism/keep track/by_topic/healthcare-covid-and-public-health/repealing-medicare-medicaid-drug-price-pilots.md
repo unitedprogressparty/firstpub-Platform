@@ -30,7 +30,7 @@ Revoked executive orders directing CMS to test \$2 generic drug caps and lower M
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=prescription%20drug):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=prescription%20drug):
 
 - **[2025-05-22](../../chronological_timeline/2025-05.md#d-2025-05-22) — [Federal Challenge: Kāpa‘a, Conservation Council for Hawaii v. Trump (D. Haw.)1:25-cv-00209](https://www.courtlistener.com/docket/70341271/kapaa-conservation-council-for-hawaii-v-trump/)** ([Interior](../../by_agency/DOI.md) · [EO 14148 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14148.md)): Litigation challenging 'Rescission of Previous Executive Orders and Actions, Including on Climate and Environment (Executive Order 14148)' in D. Haw.. Status: Government Action Blocked.
 - **[2025-02-03](../../chronological_timeline/2025-02.md#d-2025-02-03) — Climate Deregulation: DOI Issues Secretarial Order on President's Revocation of Outer Continental Shelf Withdrawals** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14148 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14148.md)): DOI - The Secretary of the Interior issued a Secretarial Order to implement Executive Order 14148 as it pertains to President Trump's revocation of former Outer Continental Shelf withdrawals.

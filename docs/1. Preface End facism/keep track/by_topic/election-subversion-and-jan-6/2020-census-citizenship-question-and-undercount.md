@@ -30,7 +30,7 @@ Commerce Secretary Wilbur Ross fabricated a pretext to insert a citizenship ques
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=census):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=census):
 
 - **[2018-08-07](../../chronological_timeline/2018-08.md#d-2018-08-07) — [POGO [Policy Letter]: Census Should Remove Citizenship Question from 2020 Survey](https://www.pogo.org/policy-letters/census-should-remove-citizenship-question-from-2020-survey)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Policy Letter] Census Should Remove Citizenship Question from 2020 Survey. The proposed inclusion of the citizenship question in the 2020 Census will unnecessarily jeopardize the accuracy of the survey, which we rely on to assign congressional seats and direct hundreds of billions in spending ea...
 - **[2020-07-21](../../chronological_timeline/2020-07.md#d-2020-07-21) — [Memorandum: Excluding Illegal Aliens From the Apportionment Base Following the 2020 Census](https://www.federalregister.gov/documents/2020/07/23/2020-16216/excluding-illegal-aliens-from-the-apportionment-base-following-the-2020-census)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Memorandum: Excluding Illegal Aliens From the Apportionment Base Following the 2020 Census (85 FR 44679, signed 2020-07-21).

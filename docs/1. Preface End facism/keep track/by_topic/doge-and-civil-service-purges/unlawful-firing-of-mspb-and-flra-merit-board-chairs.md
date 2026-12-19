@@ -30,7 +30,7 @@ Fired Merit Systems Protection Board Chair Cathy Harris and FLRA Chair Susan Tsu
 
 ## Verified Tracked Records & Primary Sources (3 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=mspb):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=mspb):
 
 - **[2025-02-25](../../chronological_timeline/2025-02.md#d-2025-02-25) — [Democracy Forward [PRESS-RELEASES]: BREAKING: Merit Systems Protection Board Stays Termination of Six Probationary Federal Workers](https://democracyforward.org/news/press-releases/breaking-merit-systems-protection-board-stays-termination-of-six-probationary-federal-workers/)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): BREAKING: Merit Systems Protection Board Stays Termination of Six Probationary Federal Workers
 - **[2026-06-28](../../chronological_timeline/2026-06.md#d-2026-06-28) — [TAT #3484: The White House sought to influence an independent body, the Merit Systems Protection Board, whose purpose is to protect...](https://www.nytimes.com/2026/06/28/us/politics/trump-firings-workers-merit-systems-protection-board.html)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): The White House sought to influence an independent body, the Merit Systems Protection Board, whose purpose is to protect civil servants from politically motivated dismissal. This raises concerns about executive interference in an institution intended to act as an impartial check on presidential powe

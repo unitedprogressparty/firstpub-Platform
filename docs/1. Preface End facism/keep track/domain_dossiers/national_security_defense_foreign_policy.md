@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: National Security, Defense, Foreign Policy"
 
 # Policy Domain Dossier: National Security, Defense, Foreign Policy
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,543 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) (*[Term 1: 615](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=1) · [Term 2: 928](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,543 events in Explorer](https://unitedprogressparty.com/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) (*[Term 1: 615](https://unitedprogressparty.com/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=1) · [Term 2: 928](https://unitedprogressparty.com/explorer/?domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy&term=2)*)  
 **Platform Policy Reform Counterpart:** [Foreign Policy & International Law Platform](../../../5.%20Foreign%20Policy/index.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: National Security, Defense, Foreign Policy"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **936** | [Filter 936 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **286** | [Filter 286 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **78** | [Filter 78 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **58** | [Filter 58 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **46** | [Filter 46 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **33** | [Filter 33 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **24** | [Filter 24 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**U.S. Agency for International Development (USAID)**](../by_agency/USAID.md) | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USAID&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of the Treasury**](../by_agency/Treasury.md) | **12** | [Filter 12 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Education (ED)**](../by_agency/ED.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
-| [**Department of Commerce (DOC)**](../by_agency/Commerce.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **936** | [Filter 936 events](https://unitedprogressparty.com/explorer/?dept=DOD&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **286** | [Filter 286 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **78** | [Filter 78 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **58** | [Filter 58 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **46** | [Filter 46 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **33** | [Filter 33 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **24** | [Filter 24 events](https://unitedprogressparty.com/explorer/?dept=INTELLIGENCE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**U.S. Agency for International Development (USAID)**](../by_agency/USAID.md) | **19** | [Filter 19 events](https://unitedprogressparty.com/explorer/?dept=USAID&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **12** | [Filter 12 events](https://unitedprogressparty.com/explorer/?dept=EPA&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of the Treasury**](../by_agency/Treasury.md) | **12** | [Filter 12 events](https://unitedprogressparty.com/explorer/?dept=TREASURY&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Education (ED)**](../by_agency/ED.md) | **9** | [Filter 9 events](https://unitedprogressparty.com/explorer/?dept=ED&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
+| [**Department of Commerce (DOC)**](../by_agency/Commerce.md) | **9** | [Filter 9 events](https://unitedprogressparty.com/explorer/?dept=COMMERCE&domain=National%20Security%2C%20Defense%20%26%20Foreign%20Policy) |
 
 ---
 

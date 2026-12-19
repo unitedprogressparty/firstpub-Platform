@@ -30,7 +30,7 @@ Let OSHA inspector staffing sink to 45-year lows in Term 1, forced meatpacking w
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=osha):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=osha):
 
 - **[2020-05-15](../../chronological_timeline/2020-05.md#d-2020-05-15) — [45-Year Low in Workplace Safety Inspectors & Refusal to Issue COVID-19 Standard (Occupational Safety and Health Administration (OSHA))](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)** ([DOL](../../by_agency/DOL.md)): Under Labor Secretary Eugene Scalia, OSHA inspector ranks fell to their lowest level since 1975 while DOL refused to issue an emergency infectious-disease workplace standard as tens of thousands of meatpacking and essential workers contracted COVID-19.
 - **[2026-08-26](../../chronological_timeline/2026-08.md#d-2026-08-26) — [Federal Challenge: State of California v. United States Postal Service (D. Mass.)1:26-cv-13917](https://www.courtlistener.com/docket/74701505/state-of-california-v-united-states-postal-service/)** ([Independent Agencies](../../by_agency/Independent_Commissions_and_IC.md)): Litigation challenging 'Election Law' in D. Mass.. Status: Government Action Temporarily Blocked; Appeal Pending.

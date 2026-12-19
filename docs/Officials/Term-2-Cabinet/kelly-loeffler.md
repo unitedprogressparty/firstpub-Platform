@@ -5,7 +5,7 @@ sidebar_label: "Kelly Loeffler"
 
 # Kelly Loeffler
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: Independent Agencies](../../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Kelly%20Loeffler)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: Independent Agencies](../../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?q=Kelly%20Loeffler)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -30,7 +30,7 @@ Kelly Lynn Loeffler is an American businesswoman and politician who has served s
 
 ## 2. Programmatic Wrongdoing & Accountability Summary
 
-- **Ledger Footprint:** Currently **0 canonical events** are tagged under explicit portfolio actor strings in `consolidated_damage_catalog.db`; oversight coverage below reflects external watchdog imports and [Tracker Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Kelly%20Loeffler).
+- **Ledger Footprint:** Currently **0 canonical events** are tagged under explicit portfolio actor strings in `consolidated_damage_catalog.db`; oversight coverage below reflects external watchdog imports and [Tracker Search](https://unitedprogressparty.com/explorer/?q=Kelly%20Loeffler).
 
 ---
 

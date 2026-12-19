@@ -30,7 +30,7 @@ Signed Executive Order 13769 seven days into his first term, abruptly barring tr
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=travel%20ban):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=travel%20ban):
 
 - **[2017-03-10](../../chronological_timeline/2017-03.md#d-2017-03-10) — [Federal Constitutional/APA Challenge: State of Hawaii v. Trump / Trump v. Hawaii (U.S. 17-965)](https://www.supremecourt.gov/opinions/17pdf/17-965_h315.pdf)** ([DHS](../../by_agency/DHS.md) · [EO 13780 Dossier](../../../Executive%20Orders/13765-13799/EO-13780.md)): Constitutional and INA challenge to EO 13780 and Proclamation 9645 travel ban targeting Muslim-majority nations.
 - **[2017-03-06](../../chronological_timeline/2017-03.md#d-2017-03-06) — [Executive Order 13780: Protecting the Nation From Foreign Terrorist Entry Into the United States](https://www.federalregister.gov/documents/2017/03/09/2017-04837/protecting-the-nation-from-foreign-terrorist-entry-into-the-united-states)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 13780 Dossier](../../../Executive%20Orders/13765-13799/EO-13780.md)): Presidential Executive Order 13780 ("Protecting the Nation From Foreign Terrorist Entry Into the United States", First Term), signed 2017-03-06 and published in the Federal Register (82 FR 13209) on 2017-03-09.

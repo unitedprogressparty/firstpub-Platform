@@ -30,7 +30,7 @@ Dismissed or paused over 100 federal enforcement cases, probes, and penalties ag
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=coinbase):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=coinbase):
 
 - **[2025-02-27](../../chronological_timeline/2025-02.md#d-2025-02-27) — [Corporate Leniency / Enforcement Halted: Coinbase (SEC)](https://www.sec.gov/newsroom/press-releases/2023-102)** ([SEC](../../by_agency/Financial_and_Market_Regulators.md)): SEC enforcement against Coinbase (Crypto / FinTech) halted: Dismissal sought by Trump administration.. Category: Civil case dismissed. Documented Trump ties: Coinbase is among the corporate donors backing Trump's \$300 million "Golden Ballroom" in the East Wing of the White House. Coinbase is amon...
 - **[2025-04-03](../../chronological_timeline/2025-04.md#d-2025-04-03) — [Corporate Leniency / Enforcement Halted: Capital One (DOJ Antitrust)](https://www.nytimes.com/2025/04/03/business/dealbook/capital-one-discover-merger.html)** ([DOJ](../../by_agency/DOJ.md)): DOJ Antitrust enforcement against Capital One (Banking / Consumer Finance) halted: Capital One-Discover merger reportedly proceeding. Category: Civil investigation closed. Documented Trump ties: The Trump Organization previously had hundreds of accounts with Capital One, which the bank closed ove...

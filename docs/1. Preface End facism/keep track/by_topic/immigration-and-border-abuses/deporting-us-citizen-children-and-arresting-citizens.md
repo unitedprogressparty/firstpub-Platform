@@ -30,7 +30,7 @@ ICE rapid-removal sweeps deported multiple U.S. citizen children—including a 4
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=citizen%20child):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=citizen%20child):
 
 - **[2026-04-10](../../chronological_timeline/2026-04.md#d-2026-04-10) — [TAT #2984: A U.S. citizen has been deported to Mexico despite telling arresting officers that he had proof of citizenship at home. ...](https://www.the-independent.com/news/world/americas/us-politics/bryan-morales-us-citizen-deport-mexico-b2955205.html)** ([DHS](../../by_agency/DHS.md)): A U.S. citizen has been deported to Mexico despite telling arresting officers that he had proof of citizenship at home. According to Univision’s Lidia Terrazas, 25-year-old Denver-born Brian Morales was threatened with either deportation or prison time following a traffic stop in Texas by Customs an
 - **[2025-04-25](../../chronological_timeline/2025-04.md#d-2025-04-25) — [ACLU: ICE Deports 3 U.S. Citizen Children Held Incommunicado Prior to the Deportation](https://www.aclu.org/press-releases/ice-deports-3-u-s-citizen-children-held-incommunicado-prior-to-the-deportation)** ([DHS](../../by_agency/DHS.md)): ICE Deports 3 U.S. Citizen Children Held Incommunicado Prior to the Deportation

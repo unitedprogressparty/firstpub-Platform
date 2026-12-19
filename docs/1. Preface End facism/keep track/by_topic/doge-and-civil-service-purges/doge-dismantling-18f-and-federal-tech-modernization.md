@@ -23,14 +23,14 @@ Abruptly eliminated GSA's renowned 18F software engineering team—the exact in-
 | **By Solution (UPP Policy)** | [**Build Open-Source In-House Public Digital Infrastructure**](../../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/2 — Reinstatement & Statutory Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) |
-| **Key Officials Involved** | [Elon Musk](../../../../Officials/Term-2-Cabinet/elon-musk.md) · [Stephen Ehikian](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Stephen%20Ehikian) |
+| **Key Officials Involved** | [Elon Musk](../../../../Officials/Term-2-Cabinet/elon-musk.md) · [Stephen Ehikian](https://unitedprogressparty.com/explorer/?official=Stephen%20Ehikian) |
 | **Executive Orders (Standalone)** | Non-EO executive action, agency directive, or statutory abuse · [Browse All 513 Executive Orders](../../../Executive%20Orders/index.md) |
 
 ---
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=18f):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=18f):
 
 - **[2025-04-16](../../chronological_timeline/2025-04.md#d-2025-04-16) — [Climate Deregulation: GSA to Rescind Rule Facilitating Shipment of Relocating Employees' EVs](https://climate.law.columbia.edu/content/gsa-rescind-rule-facilitating-shipment-relocating-employees-evs)** ([GSA](../../by_agency/DOGE_OPM_GSA.md)): GSA - GSA issued a notice that it will rescind a Biden-era amendment to the Federal Travel Regulation which made the agency's relocation policies accommodating of alternative fuel vehicles.
 - **[2025-02-10](../../chronological_timeline/2025-02.md#d-2025-02-10) — [TAT #83: General Services Administration (GSA) is terminating about 1,000 of its more than 7,500 leases, a reduction of 13% of al...](https://edition.cnn.com/2025/02/10/business/return-to-work-commercial-real-estate)** ([GSA](../../by_agency/DOGE_OPM_GSA.md)): General Services Administration (GSA) is terminating about 1,000 of its more than 7,500 leases, a reduction of 13% of all leases, with a goal for a 50% reduction of federal building spaces (leased and owned). Issues arising from this reduction include the impact on real estate and whether or not the

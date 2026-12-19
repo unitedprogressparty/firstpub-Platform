@@ -23,14 +23,14 @@ Without an act of Congress, froze global humanitarian aid, locked career USAID s
 | **By Solution (UPP Policy)** | [**Restore Statutory USAID & Rebuild Global Humanitarian Relief**](../../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/2 — Reinstatement & Statutory Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [U.S. Agency for International Development (USAID) Mandate](../../../../Agencies/USAID.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) |
-| **Key Officials Involved** | [Elon Musk](../../../../Officials/Term-2-Cabinet/elon-musk.md) · [Marco Rubio](../../../../Officials/Term-2-Cabinet/marco-rubio.md) · [Pete Marocco](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Pete%20Marocco) |
+| **Key Officials Involved** | [Elon Musk](../../../../Officials/Term-2-Cabinet/elon-musk.md) · [Marco Rubio](../../../../Officials/Term-2-Cabinet/marco-rubio.md) · [Pete Marocco](https://unitedprogressparty.com/explorer/?official=Pete%20Marocco) |
 | **Executive Orders (Standalone)** | [**EO 14169**](../../../Executive%20Orders/14147-14199/EO-14169.md) — Reevaluating and Realigning United States Foreign Aid |
 
 ---
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=usaid):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=usaid):
 
 - **[2025-01-24](../../chronological_timeline/2025-01.md#d-2025-01-24) — [Excess Mortality Tracker: PEPFAR Impact Tracker](https://pepfar.impactcounter.com)** ([USAID](../../by_agency/USAID.md)): 1-Year Impact of Partial PEPFAR Funding Freeze: Estimated 159,272 adult deaths and 16,954 child deaths resulting from discontinued antiretroviral and clinical services.
 - **[2025-05-09](../../chronological_timeline/2025-05.md#d-2025-05-09) — [American Oversight [Press Release]: American Oversight Expands Lawsuit Against USAID for Unlawful Document Destruction](https://americanoversight.org/press-release/american-oversight-expands-lawsuit-against-usaid-for-unlawful-document-destruction/)** ([USAID](../../by_agency/USAID.md)): USAID’s troubling directive to wipe the devices of departing staff is a clear attempt to erase history and obstruct accountability.

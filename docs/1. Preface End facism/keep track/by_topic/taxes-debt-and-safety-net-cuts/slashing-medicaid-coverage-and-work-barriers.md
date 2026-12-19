@@ -30,7 +30,7 @@ Approved state Medicaid work-reporting traps in Term 1 that stripped tens of tho
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=medicaid):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=medicaid):
 
 - **[2026-10-29](../../chronological_timeline/2026-10.md#d-2026-10-29) — [STAT News [POLITICS]: STAT+: Federal judge rejects new Medicaid ‘frailty’ definition for work requirements](https://www.statnews.com/2026/10/29/medicaid-work-requirements-judge-blocks-new-limits-medical-frailty/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): A judge ruled that federal regulators exceeded their authority in narrowing the exceptions to Medicaid work requirements for people with medical issues.
 - **[2025-07-04](../../chronological_timeline/2025-07.md#d-2025-07-04) — [[COMPLETED] Centers for Medicare & Medicaid Services: Impose Medicaid work requirements.](https://www.kff.org/medicaid/issue-brief/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-senate-reconciliation-bill/)** ([HHS](../../by_agency/HHS.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Centers for Medicare & Medicaid Services. Page: 468. Notes: Enacted as part of reconciliation bill..

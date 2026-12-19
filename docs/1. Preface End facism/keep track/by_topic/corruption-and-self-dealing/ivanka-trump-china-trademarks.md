@@ -30,7 +30,7 @@ While serving as an official White House adviser, Ivanka Trump's brand won dozen
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=ivanka):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=ivanka):
 
 - **[2017-05-17](../../chronological_timeline/2017-05.md#d-2017-05-17) — [American Oversight (Press-Release): Watchdog Files Lawsuit to Obtain Ivanka Trump’s Emails](https://americanoversight.org/press-release/watchdog-files-lawsuit-to-obtain-ivanka-trumps-emails/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Watchdog Files Lawsuit to Obtain Ivanka Trump’s Emails
 - **[2019-08-01](../../chronological_timeline/2019-08.md#d-2019-08-01) — [American Oversight (Press-Release): New Lawsuit in Investigation of Ivanka Trump and Jared Kushner’s Use of Military Transport](https://americanoversight.org/press-release/new-lawsuit-in-investigation-of-ivanka-trump-and-jared-kushners-use-of-military-transport/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): New Lawsuit in Investigation of Ivanka Trump and Jared Kushner’s Use of Military Transport

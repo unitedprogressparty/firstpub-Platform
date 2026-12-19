@@ -30,7 +30,7 @@ Trump campaign lawyers organized slates of unauthorized 'alternate' electors in 
 
 ## Verified Tracked Records & Primary Sources (3 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=fake%20electors):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=fake%20electors):
 
 - **[2020-12-14](../../chronological_timeline/2020-12.md#d-2020-12-14) — [WTFJHT First-Term Day 1425 (2020-12-14): The Electoral College affirmed Joe Biden as the 46th president of the United States after the Supreme Court re](https://www.politico.com/news/2020/12/14/electoral-college-biden-victory-444952)** ([HHS](../../by_agency/HHS.md)): 1/ **The Electoral College affirmed Joe Biden as the 46th president of the United States after the Supreme Court rejected a lawsuit by Texas** seeking to throw out the election results in Georgia, Michigan, Pennsylvania, and Wisconsin that Trump lost in November. All 538 electors cast their votes...
 - **[2021-01-07](../../chronological_timeline/2021-01.md#d-2021-01-07) — [WTFJHT First-Term Day 1449 (2021-01-07): Trump-Biden Transition Live Blogs](https://apnews.com/article/election-2020-joe-biden-donald-trump-elections-electoral-college-0409d7d753461377ff2c5bb91ac4050c)** ([DOJ](../../by_agency/DOJ.md)): 1/ **Congress confirmed Biden's presidential victory after a violent mob loyal to Trump stormed the Capitol in an attempt to overturn the election**. Following the violent assault on the Capitol, members of Congress and Pence made Biden’s victory official just after 3:40 a.m. in Washington. Biden...

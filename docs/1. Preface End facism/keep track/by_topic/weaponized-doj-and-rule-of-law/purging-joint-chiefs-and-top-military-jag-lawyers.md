@@ -30,7 +30,7 @@ Abruptly fired Joint Chiefs Chair Gen. CQ Brown, Chief of Naval Operations Adm. 
 
 ## Verified Tracked Records & Primary Sources (6 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=cq%20brown):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=cq%20brown):
 
 - **[2025-02-22](../../chronological_timeline/2025-02.md#d-2025-02-22) — [TAT #117: Defense Secretary Pete Hegseth fired the top lawyers, judge advocates general (JAG) for the Army, Navy and Air Force...](https://www.nytimes.com/2025/02/22/us/politics/hegseth-firings-military-lawyers-jag.html)** ([DoD](../../by_agency/DoD.md)): Defense Secretary Pete Hegseth fired the top lawyers, judge advocates general (JAG) for the Army, Navy and Air Force
 - **[2025-02-21](../../chronological_timeline/2025-02.md#d-2025-02-21) — [TAT #111: Trump removed the military's top general, Joint Chiefs Chairman Charles Q. Brown and Admiral Lisa Franchetti, chief of t...](https://www.cnn.com/2025/02/21/politics/trump-fires-top-us-general-cq-brown/index.html)** ([DoD](../../by_agency/DoD.md)): Trump removed the military's top general, Joint Chiefs Chairman Charles Q. Brown and Admiral Lisa Franchetti, chief of the Navy. Brown was replaced with retired Lt. General John Dan "Razin" Cain. These firings mark a signal that the administration is targeting those they see as "DEI hires" (Brown is

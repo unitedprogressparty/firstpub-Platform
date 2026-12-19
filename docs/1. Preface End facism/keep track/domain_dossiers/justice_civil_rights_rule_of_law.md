@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: Justice, Civil Rights, Rule of Law"
 
 # Policy Domain Dossier: Justice, Civil Rights, Rule of Law
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,075 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) (*[Term 1: 309](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law&term=1) · [Term 2: 766](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,075 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) (*[Term 1: 309](https://unitedprogressparty.com/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law&term=1) · [Term 2: 766](https://unitedprogressparty.com/explorer/?domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law&term=2)*)  
 **Platform Policy Reform Counterpart:** [Supreme Court & Judicial Accountability Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Justice, Civil Rights, Rule of Law"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **680** | [Filter 680 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **187** | [Filter 187 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **54** | [Filter 54 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **39** | [Filter 39 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **23** | [Filter 23 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **20** | [Filter 20 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Education (ED)**](../by_agency/ED.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../by_agency/Financial_and_Market_Regulators.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FTC&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Housing and Urban Development (HUD)**](../by_agency/HUD.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
-| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **680** | [Filter 680 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **187** | [Filter 187 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **54** | [Filter 54 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **39** | [Filter 39 events](https://unitedprogressparty.com/explorer/?dept=INTELLIGENCE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **23** | [Filter 23 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **20** | [Filter 20 events](https://unitedprogressparty.com/explorer/?dept=DOD&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Education (ED)**](../by_agency/ED.md) | **16** | [Filter 16 events](https://unitedprogressparty.com/explorer/?dept=ED&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **9** | [Filter 9 events](https://unitedprogressparty.com/explorer/?dept=EPA&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../by_agency/Financial_and_Market_Regulators.md) | **8** | [Filter 8 events](https://unitedprogressparty.com/explorer/?dept=FTC&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **7** | [Filter 7 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Housing and Urban Development (HUD)**](../by_agency/HUD.md) | **6** | [Filter 6 events](https://unitedprogressparty.com/explorer/?dept=HUD&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
+| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **5** | [Filter 5 events](https://unitedprogressparty.com/explorer/?dept=USDA&domain=Justice%2C%20Civil%20Rights%20%26%20Rule%20of%20Law) |
 
 ---
 
@@ -33,14 +33,14 @@ title: "Policy Domain Dossier: Justice, Civil Rights, Rule of Law"
 
 ### [[2026-04-03]](../chronological_timeline/2026-04.md#d-2026-04-03) [Federal Challenge: NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151](https://www.courtlistener.com/docket/73143746/naacp-v-donald-j-trump/)
 - **Responsible Department:** [SSA](../by_agency/Independent_Commissions_and_IC.md) (*Social Security Administration*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Frank Bisignano / Leland Dudek (SSA Leadership)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29)
+- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Frank Bisignano / Leland Dudek (SSA Leadership)](https://unitedprogressparty.com/explorer/?official=Frank%20Bisignano%20/%20Leland%20Dudek%20%28SSA%20Leadership%29)
 - **Attributed Sources (8):** [Just Security Litigation Tracker](https://www.courtlistener.com/docket/73143746/naacp-v-donald-j-trump/), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Temporarily Blocked.
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in NAACP v. Donald J. Trump (D.D.C.)1:26-cv-01151: Direct the [Solicitor General](../by_agency/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.
 
 ### [[2026-04-02]](../chronological_timeline/2026-04.md#d-2026-04-02) [Federal Challenge: League of United Latin American Citizens v. Executive Office of the President (D.D.C.)1:26-cv-01132](https://www.courtlistener.com/docket/73134260/league-of-united-latin-american-citizens-v-executive-office-of-the/)
 - **Responsible Department:** [Independent Agencies](../by_agency/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.com/explorer/?official=Appointed%20Agency%20Leadership)
 - **Attributed Sources (6):** [ACLU Detention & Enforcement Raid Investigations](https://www.courtlistener.com/docket/73134260/league-of-united-latin-american-citizens-v-executive-office-of-the/), [Just Security Litigation Tracker](https://www.justsecurity.org), [Trump Action Tracker (Christina Pagel)](https://www.trumpactiontracker.info)
 - **Summary:** Litigation challenging 'Election Law' in D.D.C.. Status: Government Action Temporarily Blocked.
 - **Reversal ([Tier 3 — Judicial Confessions & Remands](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits)):** Settle / Withdraw Appeals in League of United Latin American Citizens v. Executive Office of the President (D.D.C.)1:26-cv-01132: Direct the [Solicitor General](../by_agency/DOJ.md) and DOJ Civil Division to withdraw all appeals defending 'Election Law', confess error regarding the unlawful executive actions, and negotiate binding consent decrees with the plaintiffs to ensure permanent compliance with federal law.

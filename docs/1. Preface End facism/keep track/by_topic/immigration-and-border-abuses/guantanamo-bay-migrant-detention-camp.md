@@ -30,7 +30,7 @@ Ordered Pentagon and DHS crews to build an offshore migrant detention camp at Gu
 
 ## Verified Tracked Records & Primary Sources (2 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=guantanamo):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=guantanamo):
 
 - **[2025-06-10](../../chronological_timeline/2025-06.md#d-2025-06-10) — [TAT #522: The Trump administration plans to ramp up sending undocumented migrants to Guantanamo Bay, Cuba, with at least 9,000 alr...](https://www.politico.com/news/2025/06/10/trump-plans-migrants-guantanamo-bay-00396673)** ([DHS](../../by_agency/DHS.md)): The Trump administration plans to ramp up sending undocumented migrants to Guantanamo Bay, Cuba, with at least 9,000 already vetted for transfer, including 800 Europeans. This a major step towards Trump's January 2025 announcement to hold as many as 30,000 migrants in Guantanamo Bay.
 - **[2025-01-29](../../chronological_timeline/2025-01.md#d-2025-01-29) — [TAT #50: Presidential Memo expanding the Migrant Operations Center at Naval Station Guantanamo Bay to full capacity (30,000) to p...](https://www.theguardian.com/us-news/2025/jan/29/trump-guantanamo-detention-center)** ([DHS](../../by_agency/DHS.md)): Presidential Memo expanding the Migrant Operations Center at Naval Station Guantanamo Bay to full capacity (30,000) to provide space for high-priority criminal undocumented immigrants. Logistics, including costs and bed space, make this proposal concerning.

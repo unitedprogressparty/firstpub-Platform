@@ -30,7 +30,7 @@ Eliminated duty-free de minimis treatment on low-value packages with minimal cus
 
 ## Verified Tracked Records & Primary Sources (4 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=de%20minimis):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=de%20minimis):
 
 - **[2025-04-07](../../chronological_timeline/2025-04.md#d-2025-04-07) — [Further Amendment to Duties Addressing the Synthetic Opioid Supply Chain in the People's Republic of China as Applied to Low-Value Imports](https://www.federalregister.gov/documents/2025/04/07/2025-06027/further-amendment-to-duties-addressing-the-synthetic-opioid-supply-chain-in-the-peoples-republic-of)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14256 Dossier](../../../Executive%20Orders/14250-14299/EO-14256.md)): Presidential Executive Order 14256 ("Further Amendment to Duties Addressing the Synthetic Opioid Supply Chain in the People's Republic of China as Applied to Low-Value Imports"), signed 2025-04-02 and published in the Federal Register (90 FR 14899) on 2025-04-07.
 - **[2026-02-25](../../chronological_timeline/2026-02.md#d-2026-02-25) — [Continuing the Suspension of Duty-Free De Minimis Treatment for All Countries](https://www.federalregister.gov/documents/2026/02/25/2026-03829/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14388 Dossier](../../../Executive%20Orders/14350-14399/EO-14388.md))

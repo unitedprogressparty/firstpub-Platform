@@ -23,14 +23,14 @@ Fired Ukraine whistleblower witness Lt. Col. Alexander Vindman and Ambassador Go
 | **By Solution (UPP Policy)** | [**Ironclad Whistleblower Protections & Independent Special Counsel**](../../../10.%20Peaceful%20Resistance%20Guide.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Rescind Retaliatory Orders & Pass Federal Press Shield Law** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) · [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) |
-| **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Hampton Dellinger](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Hampton%20Dellinger) |
+| **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Hampton Dellinger](https://unitedprogressparty.com/explorer/?official=Hampton%20Dellinger) |
 | **Executive Orders (Standalone)** | Non-EO executive action, agency directive, or statutory abuse · [Browse All 513 Executive Orders](../../../Executive%20Orders/index.md) |
 
 ---
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=whistleblower):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=whistleblower):
 
 - **[2025-03-01](../../chronological_timeline/2025-03.md#d-2025-03-01) — [POGO [Press Release]: District Court Ruling Affirms Independence of Key Whistleblower Office](https://www.pogo.org/press-center/release/district-court-ruling-affirms-independence-of-key-whistleblower-office)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Press Release] District Court Ruling Affirms Independence of Key Whistleblower Office. We are glad that Special Counsel Hampton Dellinger can continue his crucial work protecting whistleblowers.
 - **[2025-05-29](../../chronological_timeline/2025-05.md#d-2025-05-29) — [TAT #471: Trump nominates Paul Ingrassia, a far-right podcaster to head the Office of Special Counsel, an independent corruption-f...](https://www.nytimes.com/2025/05/29/us/politics/ingrassia-office-special-counsel.html?smid=url-share)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump nominates Paul Ingrassia, a far-right podcaster to head the Office of Special Counsel, an independent corruption-fighting agency that safeguards federal whistleblowers and enforces ethics laws.

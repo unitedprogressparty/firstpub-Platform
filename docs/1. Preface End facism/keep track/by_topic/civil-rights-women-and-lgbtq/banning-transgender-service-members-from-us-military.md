@@ -30,7 +30,7 @@ Banned transgender Americans from open military service in Term 1 and signed EO 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=transgender):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=transgender):
 
 - **[2025-03-17](../../chronological_timeline/2025-03.md#d-2025-03-17) — [Federal Challenge: Ireland v. Hegseth (D.N.J.)1:25-cv-01918](https://www.courtlistener.com/docket/69747346/ireland-v-hegseth/)** ([DoD](../../by_agency/DoD.md) · [EO 14183 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14183.md)): Litigation challenging 'Ban on Transgender Individuals Serving in the Military (Executive Order 14183)' in D.N.J.. Status: Case Closed.
 - **[2025-02-03](../../chronological_timeline/2025-02.md#d-2025-02-03) — [Prioritizing Military Excellence and Readiness](https://www.federalregister.gov/documents/2025/02/03/2025-02178/prioritizing-military-excellence-and-readiness)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14183 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14183.md)): Presidential Executive Order 14183 ("Prioritizing Military Excellence and Readiness"), signed 2025-01-27 and published in the Federal Register (90 FR 8757) on 2025-02-03.

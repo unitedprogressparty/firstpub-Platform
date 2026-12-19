@@ -30,7 +30,7 @@ Issued Executive Order 14248 attempting by unilateral decree to force documentar
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14248):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=14248):
 
 - **[2025-03-28](../../chronological_timeline/2025-03.md#d-2025-03-28) — [Preserving and Protecting the Integrity of American Elections](https://www.federalregister.gov/documents/2025/03/28/2025-05523/preserving-and-protecting-the-integrity-of-american-elections)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14248 Dossier](../../../Executive%20Orders/14200-14249/EO-14248.md)): Presidential Executive Order 14248 ("Preserving and Protecting the Integrity of American Elections"), signed 2025-03-25 and published in the Federal Register (90 FR 14005) on 2025-03-28.
 - **[2026-03-27](../../chronological_timeline/2026-03.md#d-2026-03-27) — [TAT #2877: The Department of Justice acknowledged in court Thursday that it plans to share voter registration data it gets from sta...](https://www.npr.org/2026/03/27/nx-s1-5764266/voter-data-trump-doj-dhs)** ([DOJ](../../by_agency/DOJ.md)): The Department of Justice acknowledged in court Thursday that it plans to share voter registration data it gets from states with the Department of Homeland Security, so that the data can be run through a U.S. citizenship check housed at DHS.

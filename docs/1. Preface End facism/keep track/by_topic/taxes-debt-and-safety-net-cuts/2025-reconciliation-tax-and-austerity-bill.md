@@ -30,7 +30,7 @@ Pushed through a massive reconciliation package locking in over \$4 trillion in 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=big%20beautiful%20bill):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=big%20beautiful%20bill):
 
 - **[2026-08-04](../../chronological_timeline/2026-08.md#d-2026-08-04) — [STAT News [POLITICS]: STAT+: Kennedy and Oz call Medicaid cuts ‘myths.’ It’s more complicated than that](https://www.statnews.com/2026/08/04/rfk-medicaid-cuts-myth-analysis/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): Kennedy and Oz say Medicaid isn't being cut. But state Medicaid directors say new policies are likely to cause many people to lose coverage.
 - **[2025-05-22](../../chronological_timeline/2025-05.md#d-2025-05-22) — [TAT #437: Proposed provisions in the "Big Beautiful Bill Act" ban transition-related care for all Medicaid recipient, confirming t...](https://www.erininthemorning.com/p/house-spending-bill-now-bans-medicaid)** ([HHS](../../by_agency/HHS.md)): Proposed provisions in the "Big Beautiful Bill Act" ban transition-related care for all Medicaid recipient, confirming that the endgame for some Republicans is to ban all transition-related medical care.

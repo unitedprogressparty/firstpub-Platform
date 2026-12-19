@@ -30,7 +30,7 @@ Fired nearly half of the Department of Education's entire workforce overnight an
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=department%20of%20education):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=department%20of%20education):
 
 - **[2025-12-23](../../chronological_timeline/2025-12.md#d-2025-12-23) — [Democracy Forward [LEGAL]: Educators, School Districts, and Workers Sue to Stop Trump’s Plan to Dismantle the Department of Education](https://democracyforward.org/work/legal/educators-school-districts-and-workers-sue-to-stop-trumps-plan-to-dismantle-the-department-of-education/)** ([Education](../../by_agency/ED.md)): Educators, School Districts, and Workers Sue to Stop Trump’s Plan to Dismantle the Department of Education
 - **[2025-05-06](../../chronological_timeline/2025-05.md#d-2025-05-06) — [TAT #372: The Department of Education Secretary Linda McMahon says Harvard will no longer receive research grants or other aid bec...](https://www.theguardian.com/us-news/2025/may/05/trump-harvard-grants)** ([Education](../../by_agency/ED.md)): The Department of Education Secretary Linda McMahon says Harvard will no longer receive research grants or other aid because Harvard continues to refuse to comply with Trump's demands to "in effect cede control of the nation's oldest and wealthiest university to the government."

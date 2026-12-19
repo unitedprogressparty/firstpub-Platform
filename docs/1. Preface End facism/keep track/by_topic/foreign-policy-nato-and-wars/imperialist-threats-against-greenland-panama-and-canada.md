@@ -30,7 +30,7 @@ Refused to rule out military force to seize Greenland from NATO ally Denmark and
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=greenland):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=greenland):
 
 - **[2025-02-09](../../chronological_timeline/2025-02.md#d-2025-02-09) — [TAT #81: Trump repeated his call to make Canada the 51st state, falsely claiming that the U.S. pays Canada \$200 billion per year....](https://www.itv.com/news/2025-02-09/donald-trump-praises-elon-musk-as-he-repeats-calls-to-make-canada-51st-state)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump repeated his call to make Canada the 51st state, falsely claiming that the U.S. pays Canada \$200 billion per year. The call to annex Canada has angered both Canadian leaders and citizens.
 - **[2026-01-12](../../chronological_timeline/2026-01.md#d-2026-01-12) — [TAT #2242: Republican congressman Randy Fine has introduced a bill to make Greenland the 51st state in the U.S., following Presiden...](https://thehill.com/homenews/house/5685118-fine-introduces-greenland-bill/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Republican congressman Randy Fine has introduced a bill to make Greenland the 51st state in the U.S., following President Trump’s recent push to acquire the Danish territory. The “Greenland Annexation and Statehood Act” was introduced by the Florida Republican on Monday, his office said in a press r

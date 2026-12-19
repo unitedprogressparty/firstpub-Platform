@@ -30,7 +30,7 @@ EPA chief Scott Pruitt rented a Capitol Hill condo for \$50/night from the wife 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=scott%20pruitt):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=scott%20pruitt):
 
 - **[2018-04-17](../../chronological_timeline/2018-04.md#d-2018-04-17) — [American Oversight (Press-Release): Lawsuit Seeks Scott Pruitt and Nino Perrotta Travel and Security Spending Records](https://americanoversight.org/press-release/lawsuit-seeks-scott-pruitt-and-nino-perrotta-travel-and-security-spending-records/)** ([EPA](../../by_agency/EPA.md)): Lawsuit Seeks Scott Pruitt and Nino Perrotta Travel and Security Spending Records
 - **[2017-10-03](../../chronological_timeline/2017-10.md#d-2017-10-03) — [American Oversight (Press-Release): EPA Administrator Scott Pruitt’s Calendars Show Deep Industry Connections](https://americanoversight.org/press-release/epa-administrator-scott-pruitts-calendars-show-deep-industry-connections/)** ([EPA](../../by_agency/EPA.md)): EPA Administrator Scott Pruitt’s Calendars Show Deep Industry Connections

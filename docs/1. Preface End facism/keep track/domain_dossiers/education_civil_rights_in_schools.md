@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: Education, School Civil Rights"
 
 # Policy Domain Dossier: Education, School Civil Rights
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [256 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools) (*[Term 1: 47](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools&term=1) · [Term 2: 209](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [256 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools) (*[Term 1: 47](https://unitedprogressparty.com/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools&term=1) · [Term 2: 209](https://unitedprogressparty.com/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools&term=2)*)  
 **Platform Policy Reform Counterpart:** [Department of Education Protection & Reform](../../../Departments/ED.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Education, School Civil Rights"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **87** | [Filter 87 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of Education (ED)**](../by_agency/ED.md) | **69** | [Filter 69 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **27** | [Filter 27 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **16** | [Filter 16 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **13** | [Filter 13 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of the Interior (DOI)**](../by_agency/DOI.md) | **4** | [Filter 4 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of Transportation (DOT)**](../by_agency/DOT.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
-| [**Department of Housing and Urban Development (HUD)**](../by_agency/HUD.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **87** | [Filter 87 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Education (ED)**](../by_agency/ED.md) | **69** | [Filter 69 events](https://unitedprogressparty.com/explorer/?dept=ED&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **27** | [Filter 27 events](https://unitedprogressparty.com/explorer/?dept=INDEPENDENT_AGENCY&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **16** | [Filter 16 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **14** | [Filter 14 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **13** | [Filter 13 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **8** | [Filter 8 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **5** | [Filter 5 events](https://unitedprogressparty.com/explorer/?dept=USDA&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of the Interior (DOI)**](../by_agency/DOI.md) | **4** | [Filter 4 events](https://unitedprogressparty.com/explorer/?dept=INTERIOR&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **3** | [Filter 3 events](https://unitedprogressparty.com/explorer/?dept=DOD&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Transportation (DOT)**](../by_agency/DOT.md) | **2** | [Filter 2 events](https://unitedprogressparty.com/explorer/?dept=DOT&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
+| [**Department of Housing and Urban Development (HUD)**](../by_agency/HUD.md) | **2** | [Filter 2 events](https://unitedprogressparty.com/explorer/?dept=HUD&domain=Education%20%26%20Civil%20Rights%20in%20Schools) |
 
 ---
 
@@ -174,7 +174,7 @@ title: "Policy Domain Dossier: Education, School Civil Rights"
 
 ### [[2020-07-10]](../chronological_timeline/2020-07.md#d-2020-07-10) [WTFJHT First-Term Day 1268 (2020-07-10): Trump the victim: President complains in private about the pandemic hurting him](https://coronavirus.jhu.edu/map.html)
 - **Responsible Department:** [HHS](../by_agency/HHS.md) (*Food and Drug Administration (FDA)*) | **Severity:** 3/5
-- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Peter Navarro (Trade Advisor, Term 1)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Peter%20Navarro%20%28Trade%20Advisor%2C%20Term%201%29); [Sean Hannity (Unofficial Media Advisor / Shadow Cabinet)](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Sean%20Hannity%20%28Unofficial%20Media%20Advisor%20/%20Shadow%20Cabinet%29); [Alex Azar (HHS Secretary, Term 1)](../by_agency/HHS.md); [Tom Price (HHS Secretary, Term 1)](../by_agency/HHS.md)
+- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Peter Navarro (Trade Advisor, Term 1)](https://unitedprogressparty.com/explorer/?official=Peter%20Navarro%20%28Trade%20Advisor%2C%20Term%201%29); [Sean Hannity (Unofficial Media Advisor / Shadow Cabinet)](https://unitedprogressparty.com/explorer/?official=Sean%20Hannity%20%28Unofficial%20Media%20Advisor%20/%20Shadow%20Cabinet%29); [Alex Azar (HHS Secretary, Term 1)](../by_agency/HHS.md); [Tom Price (HHS Secretary, Term 1)](../by_agency/HHS.md)
 - **Attributed Sources (2):** [American Oversight Ethics Investigations](https://coronavirus.jhu.edu/map.html), [What The Fuck Just Happened Today?](https://whatthefuckjusthappenedtoday.com)
 - **Summary:** * ### 😷 Dept. of "We Have It Totally Under Control." * **Global**: Total confirmed cases: \~12,383,000; deaths: \~558,000 * **U.S.**: Total confirmed cases: \~3,164,000; deaths: \~134,000
 - **Reversal ([Tier 2 — APA Rulemaking Manual](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#3-agency-by-agency-regulatory-reversal-playbook)):** Rescind and Reverse: WTFJHT First-Term Day 1268 ([2020-07-10](../chronological_timeline/2020-07.md#d-2020-07-10)): Trump the victim: President complains i: Issue immediate revocation directive targeting WTFJHT First-Term Day 1268 (2020-07-10): Trump the victim: President complains in private about the pandemic hurting him. Restore regulatory baselines and civil service protections in effect prior to action.

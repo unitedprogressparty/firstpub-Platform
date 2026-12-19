@@ -30,7 +30,7 @@ Relentlessly pressured Vice President Mike Pence in private meetings and public 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=pence):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=pence):
 
 - **[2020-02-06](../../chronological_timeline/2020-02.md#d-2020-02-06) — [American Oversight (Press-Release): The Investigation Continues: New Lawsuit Seeks Pence Ukraine Records](https://americanoversight.org/press-release/the-investigation-continues-new-lawsuit-seeks-pence-ukraine-records/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): The Investigation Continues: New Lawsuit Seeks Pence Ukraine Records
 - **[2021-01-06](../../chronological_timeline/2021-01.md#d-2021-01-06) — [WTFJHT First-Term Day 1448 (2021-01-06): Pence rejected Trump's demand to block certification of Biden's win](https://www.politico.com/news/2021/01/06/congress-confirms-bidens-win-trump-455253)** ([White House / OMB](../../by_agency/White_House_EOP.md)): 1/ **Pence rejected Trump's demand to block certification of Biden's win**, saying only lawmakers can decide whether to accept or reject the Electoral College votes. On Tuesday, Pence told Trump that he does not have the authority to reject the electoral votes from states he lost. The meeting cam...

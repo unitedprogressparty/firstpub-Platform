@@ -30,7 +30,7 @@ Turned the White House South Lawn into an explicit Tesla showroom reading Musk-p
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=tesla):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=tesla):
 
 - **[2026-10-20](../../chronological_timeline/2026-10.md#d-2026-10-20) — [TAT #4156: SpaceX, owned by Elon Musk, restricted Starlink and Starshield speeds for Ukraine’s military during one of the heaviest ...](https://edition.cnn.com/2026/10/20/politics/starshield-ukraine-elon-musk)** ([DOGE](../../by_agency/DOGE_OPM_GSA.md)): SpaceX, owned by Elon Musk, restricted Starlink and Starshield speeds for Ukraine’s military during one of the heaviest Russian barrages of the war, with no US intelligence warning passed to Kyiv on two consecutive nights. Starshield is controlled by the US government.
 - **[2025-03-11](../../chronological_timeline/2025-03.md#d-2025-03-11) — [TAT #154: As Tesla's stock shares have been plummeting due to the American public's strong distaste for Elon Musk, leader of the D...](https://edition.cnn.com/2025/03/11/business/tesla-stock-trump-white-house/index.html)** ([DOGE](../../by_agency/DOGE_OPM_GSA.md)): As Tesla's stock shares have been plummeting due to the American public's strong distaste for Elon Musk, leader of the Department of Government Efficiency (DOGE), Trump staged a press conference and live Tesla ad on the White House south lawn leading to a rise in Tesla stock shares.

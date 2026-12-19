@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: Labor, Worker Rights"
 
 # Policy Domain Dossier: Labor, Worker Rights
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [137 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights) (*[Term 1: 41](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights&term=1) · [Term 2: 96](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Labor%20%26%20Worker%20Rights&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [137 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Labor%20%26%20Worker%20Rights) (*[Term 1: 41](https://unitedprogressparty.com/explorer/?domain=Labor%20%26%20Worker%20Rights&term=1) · [Term 2: 96](https://unitedprogressparty.com/explorer/?domain=Labor%20%26%20Worker%20Rights&term=2)*)  
 **Platform Policy Reform Counterpart:** [Worker Rights, Unions & Employment Agenda](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Labor, Worker Rights"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Department of Labor (DOL)**](../by_agency/DOL.md) | **31** | [Filter 31 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&domain=Labor%20%26%20Worker%20Rights) |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **25** | [Filter 25 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Labor%20%26%20Worker%20Rights) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **21** | [Filter 21 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Labor%20%26%20Worker%20Rights) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **19** | [Filter 19 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=NLRB&domain=Labor%20%26%20Worker%20Rights) |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **7** | [Filter 7 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&domain=Labor%20%26%20Worker%20Rights) |
-| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **6** | [Filter 6 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&domain=Labor%20%26%20Worker%20Rights) |
-| [**Department of Education (ED)**](../by_agency/ED.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&domain=Labor%20%26%20Worker%20Rights) |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **5** | [Filter 5 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Labor%20%26%20Worker%20Rights) |
-| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&domain=Labor%20%26%20Worker%20Rights) |
-| [**Department of the Treasury**](../by_agency/Treasury.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Labor%20%26%20Worker%20Rights) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **3** | [Filter 3 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Labor%20%26%20Worker%20Rights) |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **2** | [Filter 2 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of Labor (DOL)**](../by_agency/DOL.md) | **31** | [Filter 31 events](https://unitedprogressparty.com/explorer/?dept=DOL&domain=Labor%20%26%20Worker%20Rights) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **25** | [Filter 25 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **21** | [Filter 21 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=Labor%20%26%20Worker%20Rights) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **19** | [Filter 19 events](https://unitedprogressparty.com/explorer/?dept=NLRB&domain=Labor%20%26%20Worker%20Rights) |
+| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **7** | [Filter 7 events](https://unitedprogressparty.com/explorer/?dept=DOGE&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of Agriculture (USDA)**](../by_agency/USDA.md) | **6** | [Filter 6 events](https://unitedprogressparty.com/explorer/?dept=USDA&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of Education (ED)**](../by_agency/ED.md) | **5** | [Filter 5 events](https://unitedprogressparty.com/explorer/?dept=ED&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **5** | [Filter 5 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=Labor%20%26%20Worker%20Rights) |
+| [**Environmental Protection Agency (EPA)**](../by_agency/EPA.md) | **3** | [Filter 3 events](https://unitedprogressparty.com/explorer/?dept=EPA&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of the Treasury**](../by_agency/Treasury.md) | **3** | [Filter 3 events](https://unitedprogressparty.com/explorer/?dept=TREASURY&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **3** | [Filter 3 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=Labor%20%26%20Worker%20Rights) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **2** | [Filter 2 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=Labor%20%26%20Worker%20Rights) |
 
 ---
 
@@ -145,7 +145,7 @@ title: "Policy Domain Dossier: Labor, Worker Rights"
 
 ### [[2020-08-18]](../chronological_timeline/2020-08.md#d-2020-08-18) [Federal Constitutional/APA Challenge: State of Washington v. Donald J. Trump [USPS Operational Changes] (E.D. Wash. 1:20-cv-03127)](https://www.atg.wa.gov/news/news-releases/ag-ferguson-wins-nationwide-injunction-blocking-postal-service-changes)
 - **Responsible Department:** [Independent Agencies](../by_agency/Independent_Commissions_and_IC.md) (*Independent Cultural, Scientific & Civic Agencies*) | **Severity:** 4/5
-- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Louis DeJoy (Postmaster General)](../by_agency/Independent_Commissions_and_IC.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Louis DeJoy (Postmaster General)](../by_agency/Independent_Commissions_and_IC.md); [Appointed Agency Leadership](https://unitedprogressparty.com/explorer/?official=Appointed%20Agency%20Leadership)
 - **Attributed Sources (1):** [Just Security Litigation Tracker](https://www.atg.wa.gov/news/news-releases/ag-ferguson-wins-nationwide-injunction-blocking-postal-service-changes)
 - **Summary:** Fourteen states obtained a nationwide preliminary injunction halting Postmaster General [Louis DeJoy](../by_agency/Independent_Commissions_and_IC.md)'s removal of 711 high-speed mail-sorting machines and overtime cuts ahead of the 2020 presidential election, which the court termed a 'politically motivated attack' on mail-in voting.
 
@@ -174,14 +174,14 @@ title: "Policy Domain Dossier: Labor, Worker Rights"
 ### [[2018-06-13]](../chronological_timeline/2018-06.md#d-2018-06-13) [Federal Constitutional/APA Challenge: American Federation of Government Employees / NTEU v. Trump (D.D.C. 1:18-cv-01261)](https://www.nteu.org)
 - **Responsible Department:** [NLRB / FLRA](../by_agency/Independent_Commissions_and_IC.md) (*National Labor Relations Board / FLRA*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13836 Dossier](../../Executive%20Orders/13800-13849/EO-13836.md)
-- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Named Leadership:** [Donald Trump (President)](../by_agency/White_House_EOP.md); [Appointed Agency Leadership](https://unitedprogressparty.com/explorer/?official=Appointed%20Agency%20Leadership)
 - **Attributed Sources (1):** [Just Security Litigation Tracker](https://www.nteu.org)
 - **Summary:** Federal employee unions challenged Executive Orders 13836, 13837, and 13839 gutting federal collective bargaining rights, official time, and civil service removal protections.
 
 ### [[2018-05-25]](../chronological_timeline/2018-05.md#d-2018-05-25) [Executive Order 13836: Developing Efficient, Effective, and Cost- Reducing Approaches To Federal Sector Collective Bargaining](https://www.federalregister.gov/documents/2018/06/01/2018-11913/developing-efficient-effective-and-cost--reducing-approaches-to-federal-sector-collective-bargaining)
 - **Responsible Department:** [NLRB / FLRA](../by_agency/Independent_Commissions_and_IC.md) (*National Labor Relations Board / FLRA*) | **Severity:** 4/5
 - **Executive Order Dossiers:** [EO 13836 Dossier](../../Executive%20Orders/13800-13849/EO-13836.md)
-- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Appointed%20Agency%20Leadership)
+- **Named Leadership:** [Appointed Agency Leadership](https://unitedprogressparty.com/explorer/?official=Appointed%20Agency%20Leadership)
 - **Attributed Sources (1):** [Federal Register Official Presidential Documents](https://www.federalregister.gov/documents/2018/06/01/2018-11913/developing-efficient-effective-and-cost--reducing-approaches-to-federal-sector-collective-bargaining)
 - **Summary:** Presidential [Executive Order 13836](../../Executive%20Orders/13800-13849/EO-13836.md) ("Developing Efficient, Effective, and Cost- Reducing Approaches To Federal Sector Collective Bargaining", First Term), signed [2018-05-25](../chronological_timeline/2018-05.md#d-2018-05-25) and published in the Federal Register (83 FR 25329) on [2018-06-01](../chronological_timeline/2018-06.md#d-2018-06-01).
 - **Reversal ([Tier 1 — Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)):** Rescind / Audit [EO 13836](../../Executive%20Orders/13800-13849/EO-13836.md): Developing Efficient, Effective, and Cost- Reducing Approaches To Fede: Audit any surviving or re-enacted provisions of First-Term EO 13836 (Developing Efficient, Effective, and Cost- Reducing Approaches To Federal Sector Collective Bargaining)

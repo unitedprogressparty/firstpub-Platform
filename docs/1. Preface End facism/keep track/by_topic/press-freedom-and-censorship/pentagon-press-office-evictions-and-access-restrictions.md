@@ -30,7 +30,7 @@ Defense Secretary Pete Hegseth evicted the *New York Times*, NBC, NPR, *Washingt
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=pentagon%20press):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=pentagon%20press):
 
 - **[2026-04-24](../../chronological_timeline/2026-04.md#d-2026-04-24) — [TAT #3070: Defense Secretary Hegseth gave two questions to TMZ reporters during a Pentagon press briefing - TMZ is a Fox Corp. owne...](https://thehill.com/policy/defense/5846719-hegseth-gives-2-questions-to-tmz-at-operation-epic-fury-briefing/)** ([DoD](../../by_agency/DoD.md)): Defense Secretary Hegseth gave two questions to TMZ reporters during a Pentagon press briefing - TMZ is a Fox Corp. owned entertainment channel and has not traditionally reported on the Pentagon.
 - **[2026-10-03](../../chronological_timeline/2026-10.md#d-2026-10-03) — [TAT #4064: Defense Secretary Hegseth told reporters that some U.S. troops could be redeployed from Europe to the Western Hemisphere...](https://thehill.com/policy/defense/6127801-hegseth-redeploys-troops-western-hemisphere/)** ([DoD](../../by_agency/DoD.md)): Defense Secretary Hegseth told reporters that some U.S. troops could be redeployed from Europe to the Western Hemisphere as the Trump administration ramps up its deadly campaign against drug cartels in South America. He said “Well, we’re definitely expanding our presence and our footprint in Central

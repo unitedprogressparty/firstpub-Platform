@@ -30,7 +30,7 @@ Purged the Kennedy Center board to install himself as Chair, then signed EO 1425
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=kennedy%20center):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=kennedy%20center):
 
 - **[2025-04-03](../../chronological_timeline/2025-04.md#d-2025-04-03) — [Restoring Truth and Sanity to American History](https://www.federalregister.gov/documents/2025/04/03/2025-05838/restoring-truth-and-sanity-to-american-history)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14253 Dossier](../../../Executive%20Orders/14250-14299/EO-14253.md)): Presidential Executive Order 14253 ("Restoring Truth and Sanity to American History"), signed 2025-03-27 and published in the Federal Register (90 FR 14563) on 2025-04-03.
 - **[2026-02-17](../../chronological_timeline/2026-02.md#d-2026-02-17) — Federal Challenge: National Parks Conservation Association v. Department of the Interior (D. Mass)1:26-cv-10877** ([Interior](../../by_agency/DOI.md) · [EO 14253 Dossier](../../../Executive%20Orders/14250-14299/EO-14253.md)): Litigation challenging 'Implementation of “Restoring Truth and Sanity to American History” (Executive Order 14253)' in D. Mass. Status: Government Action Temporarily Unblocked by Appellate Court.

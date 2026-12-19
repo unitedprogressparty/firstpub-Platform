@@ -30,7 +30,7 @@ On a recorded one-hour phone call on January 2, 2021, President Trump pressured 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=raffensperger):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=raffensperger):
 
 - **[2021-01-04](../../chronological_timeline/2021-01.md#d-2021-01-04) — [WTFJHT First-Term Day 1446 (2021-01-04): Trump pressured Georgia's secretary of state to “find” him enough votes to overturn the state's presidential e](https://www.cnn.com/2021/01/04/politics/trump-brad-raffensperger-calls-georgia/index.html)** ([HHS](../../by_agency/HHS.md)): 1/ **Trump pressured Georgia's secretary of state to “find” him enough votes to overturn the state's presidential election results**. Trump told Brad Raffensperger in an hourlong phone call, which also included Chief of Staff Mark Meadows and legal advisers, “We have won the election in Georgia b...
 - **[2020-12-22](../../chronological_timeline/2020-12.md#d-2020-12-22) — [American Oversight (Press-Release): American Oversight Seeks Records of Communications Between Georgia Election Officials and Voter-Purge Group](https://americanoversight.org/press-release/american-oversight-seeks-records-of-communications-between-georgia-election-officials-and-voter-purge-group/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): American Oversight Seeks Records of Communications Between Georgia Election Officials and Voter-Purge Group

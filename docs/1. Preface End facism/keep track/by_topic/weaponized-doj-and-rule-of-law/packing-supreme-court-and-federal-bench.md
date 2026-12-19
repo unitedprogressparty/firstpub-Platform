@@ -30,7 +30,7 @@ Installed three Federalist Society Supreme Court justices (including rushing Amy
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=supreme%20court):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=supreme%20court):
 
 - **[2020-07-09](../../chronological_timeline/2020-07.md#d-2020-07-09) — [American Oversight (Press-Release): Supreme Court Rejects Trump’s ‘Absolute Immunity’ Claims](https://americanoversight.org/press-release/supreme-court-rejects-trumps-absolute-immunity-claims/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Supreme Court Rejects Trump’s ‘Absolute Immunity’ Claims
 - **[2018-10-08](../../chronological_timeline/2018-10.md#d-2018-10-08) — [WTFJHT First-Term Day 627 (2018-10-08): The Senate confirmed Brett Kavanaugh to the U.S. Supreme Court in a 50-48 vote](https://www.nytimes.com/2018/10/06/us/politics/brett-kavanaugh-supreme-court.html)** ([DOJ](../../by_agency/DOJ.md)): 1/ **The Senate confirmed Brett Kavanaugh to the U.S. Supreme Court in a 50-48 vote**. Republican Sen. Lisa Murkowski voted "present," although she said she opposed the nomination. Joe Manchin was the lone "yes" vote from the Democrats. Kavanaugh is the first justice nominated by a president who...

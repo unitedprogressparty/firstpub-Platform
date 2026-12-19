@@ -30,7 +30,7 @@ Repealed open-internet Net Neutrality rules under Ajit Pai in Term 1, then in Te
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=net%20neutrality):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=net%20neutrality):
 
 - **[2017-12-14](../../chronological_timeline/2017-12.md#d-2017-12-14) — [Net Neutrality Repeal (Restoring Internet Freedom Order) (Federal Communications Commission (Ajit Pai))](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)** ([FCC](../../by_agency/Independent_Commissions_and_IC.md)): FCC Chairman Ajit Pai repealed the 2015 Open Internet Order (Title II Net Neutrality protections), abdicating federal broadband consumer oversight.
 - **[2017-07-26](../../chronological_timeline/2017-07.md#d-2017-07-26) — [American Oversight (Press-Release): American Oversight Sues FCC to Obtain Net Neutrality Communications with Industry Groups](https://americanoversight.org/press-release/american-oversight-sues-fcc-to-obtain-net-neutrality-communications-with-industry-groups/)** ([FCC](../../by_agency/Independent_Commissions_and_IC.md)): American Oversight Sues FCC to Obtain Net Neutrality Communications with Industry Groups

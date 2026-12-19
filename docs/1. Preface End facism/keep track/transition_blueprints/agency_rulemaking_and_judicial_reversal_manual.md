@@ -6,7 +6,7 @@ title: "Presidential Transition Blueprint: Agency Rulemaking, Judicial Reversal 
 
 <!-- CROSSLINK_BANNER_START -->
 > **Linked Department & Agency Dossiers:** [DHS](../by_agency/DHS.md) · [HHS](../by_agency/HHS.md) · [DOJ](../by_agency/DOJ.md) · [DoD](../by_agency/DoD.md) · [EPA](../by_agency/EPA.md) · [Interior](../by_agency/DOI.md) · [Treasury](../by_agency/Treasury.md) · [Education](../by_agency/ED.md) · [DOL](../by_agency/DOL.md) · [USDA](../by_agency/USDA.md) · [CFPB](../by_agency/Financial_and_Market_Regulators.md) · [DOGE](../by_agency/DOGE_OPM_GSA.md)  
-> **Full Catalogs:** [Master Cabinet & Officials Roster](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [13 Policy Domain Dossiers](../domain_dossiers/executive_action_general_governance.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/)
+> **Full Catalogs:** [Master Cabinet & Officials Roster](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [13 Policy Domain Dossiers](../domain_dossiers/executive_action_general_governance.md) · [Interactive Public Damage Explorer](https://unitedprogressparty.com/explorer/)
 <!-- CROSSLINK_BANNER_END -->
 
 **Operational Document:** Administrative Procedure Act (APA) Rulemaking Timelines, Solicitor General Litigation Strategy, and Corporate Restitution Protocols  

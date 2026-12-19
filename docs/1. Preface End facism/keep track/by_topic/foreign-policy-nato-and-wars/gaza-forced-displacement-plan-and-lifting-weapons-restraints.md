@@ -30,7 +30,7 @@ Publicly called for the United States to 'take over' Gaza and permanently expel 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=gaza):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=gaza):
 
 - **[2025-08-31](../../chronological_timeline/2025-08.md#d-2025-08-31) — [TAT #1152: Trump administration discussing "Riviera of the Middle East" plans for Gaza, including the possibility of the U.S. takin...](https://www.washingtonpost.com/national-security/2025/08/31/trump-gaza-plan-riviera-relocation/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump administration discussing "Riviera of the Middle East" plans for Gaza, including the possibility of the U.S. taking control and paying Gazans to relocate
 - **[2026-06-27](../../chronological_timeline/2026-06.md#d-2026-06-27) — [TAT #3479: The UN-sanctioned Board of Peace announced by Donald Trump earlier this year to rule Gaza is planning a sweeping grant o...](https://www.theguardian.com/law/2026/jun/27/board-of-peace-legal-immunity-un)** ([White House / OMB](../../by_agency/White_House_EOP.md)): The UN-sanctioned Board of Peace announced by Donald Trump earlier this year to rule Gaza is planning a sweeping grant of legal immunity for itself, according to a draft of the resolution obtained by the Guardian. The draft language would also let the organization obtain public property in Gaza “fre

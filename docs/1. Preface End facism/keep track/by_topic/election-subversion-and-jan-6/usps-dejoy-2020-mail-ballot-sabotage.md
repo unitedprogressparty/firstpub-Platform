@@ -30,7 +30,7 @@ Trump openly admitted blocking emergency USPS funding to hinder universal mail-i
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=usps):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=usps):
 
 - **[2020-08-18](../../chronological_timeline/2020-08.md#d-2020-08-18) — [Federal Constitutional/APA Challenge: State of Washington v. Donald J. Trump [USPS Operational Changes] (E.D. Wash. 1:20-cv-03127)](https://www.atg.wa.gov/news/news-releases/ag-ferguson-wins-nationwide-injunction-blocking-postal-service-changes)** ([Independent Agencies](../../by_agency/Independent_Commissions_and_IC.md)): Fourteen states obtained a nationwide preliminary injunction halting Postmaster General Louis DeJoy's removal of 711 high-speed mail-sorting machines and overtime cuts ahead of the 2020 presidential election, which the court termed a 'politically motivated attack' on mail-in voting.
 - **[2020-09-21](../../chronological_timeline/2020-09.md#d-2020-09-21) — [American Oversight (Press-Release): American Oversight Sues USPS for Postmaster General DeJoy’s Emails and Directives](https://americanoversight.org/press-release/american-oversight-sues-usps-for-postmaster-general-dejoys-emails-and-directives/)** ([Independent Agencies](../../by_agency/Independent_Commissions_and_IC.md)): American Oversight Sues USPS for Postmaster General DeJoy’s Emails and Directives

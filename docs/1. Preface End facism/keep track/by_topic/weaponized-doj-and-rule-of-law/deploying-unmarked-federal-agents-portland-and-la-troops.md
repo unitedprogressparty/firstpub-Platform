@@ -30,7 +30,7 @@ Sent unmarked DHS paramilitary BORTAC teams to pull protesters off Portland stre
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=portland):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=portland):
 
 - **[2025-10-20](../../chronological_timeline/2025-10.md#d-2025-10-20) — [ACLU: ACLU Statement on Divided Ninth Circuit Opinion Permitting Trump’s National Guard Deployment in Portland](https://www.aclu.org/press-releases/aclu-statement-on-divided-ninth-circuit-opinion-permitting-trumps-national-guard-deployment-in-portland)** ([DoD](../../by_agency/DoD.md)): ACLU Statement on Divided Ninth Circuit Opinion Permitting Trump’s National Guard Deployment in Portland
 - **[2025-06-09](../../chronological_timeline/2025-06.md#d-2025-06-09) — [TAT #518: Further escalating tensions in Los Angeles (LA), Trump sends an additional 2,000 troops to LA (for a total of 4,100 Nati...](https://www.theguardian.com/us-news/2025/jun/09/los-angeles-protests)** ([DHS](../../by_agency/DHS.md)): Further escalating tensions in Los Angeles (LA), Trump sends an additional 2,000 troops to LA (for a total of 4,100 National Guard and 700 Marines in LA).

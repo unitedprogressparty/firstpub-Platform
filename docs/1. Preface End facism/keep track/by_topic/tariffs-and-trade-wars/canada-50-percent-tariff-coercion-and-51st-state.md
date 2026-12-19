@@ -30,7 +30,7 @@ Terminated trade talks with Canada and imposed punitive 50% tariffs on Canadian 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=canada):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=canada):
 
 - **[2025-06-27](../../chronological_timeline/2025-06.md#d-2025-06-27) — [TAT #643: Trump announces immediate end of trade talks with Canada over their plan to begin collecting Digital Services Taxes from...](https://www.nytimes.com/2025/06/27/business/trump-ends-canada-trade-talks.html?smid=url-share)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump announces immediate end of trade talks with Canada over their plan to begin collecting Digital Services Taxes from US tech giants
 - **[2026-08-24](../../chronological_timeline/2026-08.md#d-2026-08-24) — [TAT #3788: Donald Trump announced a new 50% tariff on automobiles and crucial raw materials from Canada, the latest deterioration i...](https://www.theguardian.com/us-news/2026/aug/24/canada-tariff-increase-trump-auto)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Donald Trump announced a new 50% tariff on automobiles and crucial raw materials from Canada, the latest deterioration in trade relations between the two neighbors with historically strong economic ties.

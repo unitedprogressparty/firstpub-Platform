@@ -30,7 +30,7 @@ Revoked California's half-century statutory authority under the Clean Air Act to
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=california):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=california):
 
 - **[2019-09-19](../../chronological_timeline/2019-09.md#d-2019-09-19) — [Sabin Climate Deregulation: EPA Revokes California’s Authority to Set Climate-Protective Vehicle Emissions Standards](https://climate.law.columbia.edu/content/epa-revokes-californias-authority-set-climate-protective-vehicle-emissions-standards)** ([EPA](../../by_agency/EPA.md)): The Environmental Protection Agency (EPA) has taken final action to revoke California’s authority to set its own vehicle emissions standards that are more climate-protective than federal requirements. In 2013 EPA granted California a preemption waiver under the Clean Air Act for for its Advanced...
 - **[2026-03-12](../../chronological_timeline/2026-03.md#d-2026-03-12) — [TAT #2759: The Trump's administration sued California, claiming the state's zero-emission vehicle and tailpipe greenhouse gas emiss...](https://www.reuters.com/world/us-sues-california-over-zero-emission-vehicle-greenhouse-gas-rules-2026-03-12/)** ([EPA](../../by_agency/EPA.md)): The Trump's administration sued California, claiming the state's zero-emission vehicle and tailpipe greenhouse gas emissions rules are illegal ​and preempted by federal law.

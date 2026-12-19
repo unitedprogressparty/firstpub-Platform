@@ -30,7 +30,7 @@ Abruptly dismissed major CFPB consumer-fraud enforcement lawsuits—including ca
 
 ## Verified Tracked Records & Primary Sources (5 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=capital%20one):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=capital%20one):
 
 - **[2025-01-14](../../chronological_timeline/2025-01.md#d-2025-01-14) — [Corporate Leniency / Enforcement Halted: Capital One (CFPB)](https://www.pymnts.com/bank-regulation/2024/capital-one-discloses-cfpb-investigation-of-savings-account-products/)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): CFPB enforcement against Capital One (Banking / Consumer Finance) halted: Dismissed. Category: Civil case dismissed. Documented Trump ties: The Trump Organization previously had hundreds of accounts with Capital One, which the bank closed over alleged anti-money laundering concerns. The Trump Org...
 - **[2025-04-03](../../chronological_timeline/2025-04.md#d-2025-04-03) — [Corporate Leniency / Enforcement Halted: Capital One (DOJ Antitrust)](https://www.nytimes.com/2025/04/03/business/dealbook/capital-one-discover-merger.html)** ([DOJ](../../by_agency/DOJ.md)): DOJ Antitrust enforcement against Capital One (Banking / Consumer Finance) halted: Capital One-Discover merger reportedly proceeding. Category: Civil investigation closed. Documented Trump ties: The Trump Organization previously had hundreds of accounts with Capital One, which the bank closed ove...

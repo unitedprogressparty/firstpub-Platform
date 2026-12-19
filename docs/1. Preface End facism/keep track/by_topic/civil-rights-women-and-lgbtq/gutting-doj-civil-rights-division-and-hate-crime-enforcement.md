@@ -23,14 +23,14 @@ Installed Harmeet Dhillon to repurpose DOJ's historic Civil Rights Division away
 | **By Solution (UPP Policy)** | [**Rebuild DOJ Civil Rights Division & Aggressively Prosecute Hate Crimes**](../../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1, 2 & 4 — Day-One Rescission, Codified Rights & DOJ Civil-Rights Rebuilding** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Justice (DOJ) Mandate](../../../../Departments/DOJ.md) |
-| **Key Officials Involved** | [Pam Bondi](../../../../Officials/Term-2-Cabinet/pam-bondi.md) · [Harmeet Dhillon](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Harmeet%20Dhillon) |
+| **Key Officials Involved** | [Pam Bondi](../../../../Officials/Term-2-Cabinet/pam-bondi.md) · [Harmeet Dhillon](https://unitedprogressparty.com/explorer/?official=Harmeet%20Dhillon) |
 | **Executive Orders (Standalone)** | Non-EO executive action, agency directive, or statutory abuse · [Browse All 513 Executive Orders](../../../Executive%20Orders/index.md) |
 
 ---
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=civil%20rights%20division):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=civil%20rights%20division):
 
 - **[2025-04-18](../../chronological_timeline/2025-04.md#d-2025-04-18) — [TAT #285: Trump ally Harmeet Dhillon, new lead of Dept of Justice (DOJ) Civil Rights Division, pushes division to shift focus to T...](https://www.theguardian.com/us-news/2025/apr/18/justice-department-civil-rights-division-trump)** ([DOJ](../../by_agency/DOJ.md)): Trump ally Harmeet Dhillon, new lead of Dept of Justice (DOJ) Civil Rights Division, pushes division to shift focus to Trump priorities including hunting for noncitizen voters and protecting white people from discrimination
 - **[2026-01-09](../../chronological_timeline/2026-01.md#d-2026-01-09) — [TAT #2221: Prosecutors in Dept of Justice (DOJ)'s Civil Rights Division will not investigate Minneapolis ICE shooting of Renee Good...](https://www.cbsnews.com/news/doj-civil-rights-division-will-not-investigate-minneapolis-ice-shooting-sources-say/)** ([DOJ](../../by_agency/DOJ.md)): Prosecutors in Dept of Justice (DOJ)'s Civil Rights Division will not investigate Minneapolis ICE shooting of Renee Good, according to sources. It is customary for the division's federal prosecutors to take the lead on high-profile investigations like.

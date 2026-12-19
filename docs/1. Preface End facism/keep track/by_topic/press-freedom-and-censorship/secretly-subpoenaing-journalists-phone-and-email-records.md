@@ -30,7 +30,7 @@ Term 1 DOJ secretly seized phone and email records of *Washington Post*, *New Yo
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=journalist):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=journalist):
 
 - **[2025-04-25](../../chronological_timeline/2025-04.md#d-2025-04-25) — [TAT #316: U.S. Attorney General Pam Bondi rescinded a Biden administration policy protecting journalists from having their phone r...](https://www.theguardian.com/us-news/2025/apr/25/pam-bondi-journalists-subpoenas)** ([DOJ](../../by_agency/DOJ.md)): U.S. Attorney General Pam Bondi rescinded a Biden administration policy protecting journalists from having their phone records seized or having to testify in leak investigations. Furthermore, Bondi's proclaims that federal employees who leak sensitive information are engaging in treason.
 - **[2026-09-04](../../chronological_timeline/2026-09.md#d-2026-09-04) — [POGO [Policy Letter]: POGO Requests Investigation of DHS Subpoenas on Journalists, Nonprofits](https://www.pogo.org/policy-letters/urgent-request-for-investigation-into-dhs-and-ice-misuse-of-19-u-s-c-1509)** ([DHS](../../by_agency/DHS.md)): [Policy Letter] POGO Requests Investigation of DHS Subpoenas on Journalists, Nonprofits. The DHS IG Must Investigate Reports of DHS Using Administrative Subpoenas Instead of Warrants to Get Information on Nonprofits, Journalists, and More

@@ -30,7 +30,7 @@ Fired the entire federal staff administering the Low Income Home Energy Assistan
 
 ## Verified Tracked Records & Primary Sources (3 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=liheap):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=liheap):
 
 - **[2025-07-04](../../chronological_timeline/2025-07.md#d-2025-07-04) — [[COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assistance Program (LIHEAP).](https://www.cnn.com/2025/04/01/health/staff-cuts-at-federal-health-agencies-have-begun/index.html)** ([USDA](../../by_agency/USDA.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Agriculture. Page: 301. Notes: All staff at LIHEAP fired (one later rehired), reconciliation bill severely limits program..
 - **[2025-10-14](../../chronological_timeline/2025-10.md#d-2025-10-14) — [CPR: New Report Recommends Equitable Approach to Heating Equipment Standards for a Cleaner, More Affordable Future for Marylanders](https://progressivereform.org/cpr-blog/new-report-recommends-equitable-approach-to-heating-equipment-standards-maryland/)** ([EPA](../../by_agency/EPA.md)): In the past year, Maryland residents have seen their heating bills skyrocket, which has largely been tied to increased costs of methane gas distribution. These costs are expected to worsen as increased spending on the distribution system must be repaid over the next several decades. At the same t...

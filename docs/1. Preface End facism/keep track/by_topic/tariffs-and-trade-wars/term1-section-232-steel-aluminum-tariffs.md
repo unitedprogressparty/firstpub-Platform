@@ -23,14 +23,14 @@ Abused Section 232 'national security' authority to slap 25% steel and 10% alumi
 | **By Solution (UPP Policy)** | [**End Abusive Section 232 Tariffs on Allies & Negotiate Green-Steel Standards**](../../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus Tariff Rescission** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Commerce Mandate](../../../../Departments/Commerce.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
-| **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Wilbur Ross](../../../../Officials/Term-1-Cabinet/wilbur-ross.md) · [Robert Lighthizer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Robert%20Lighthizer) |
+| **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Wilbur Ross](../../../../Officials/Term-1-Cabinet/wilbur-ross.md) · [Robert Lighthizer](https://unitedprogressparty.com/explorer/?official=Robert%20Lighthizer) |
 | **Executive Orders (Standalone)** | Non-EO executive action, agency directive, or statutory abuse · [Browse All 513 Executive Orders](../../../Executive%20Orders/index.md) |
 
 ---
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=section%20232):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=section%20232):
 
 - **[2020-12-14](../../chronological_timeline/2020-12.md#d-2020-12-14) — [Significant Final Rule (Commerce Department): Section 232 Steel and Aluminum Tariff Exclusions Process](https://www.federalregister.gov/documents/2020/12/14/2020-27110/section-232-steel-and-aluminum-tariff-exclusions-process)** ([Commerce](../../by_agency/Commerce.md)): This interim final rule revises aspects of the process for requesting exclusions from the duties and quantitative limitations on imports of aluminum and steel discussed in three previous Department of Commerce ("Commerce") interim final rules implementing the exclusion process authorized by the P...
 - **[2018-06-01](../../chronological_timeline/2018-06.md#d-2018-06-01) — [WTFJHT First-Term Day 498 (2018-06-01): The European Union opened a case at the World Trade Organization in response to Trump's steel and aluminum tar](https://www.theguardian.com/business/2018/jun/01/eu-starts-retaliation-against-donald-trumps-steel-and-aluminium-tariffs)** ([DOL](../../by_agency/DOL.md)): 1/ **The European Union opened a case at the World Trade Organization in response to Trump's steel and aluminum tariffs.** The EU is also expected to announce retaliatory tariffs against the U.S. on products such as Levi's jeans, bourbon whiskey, cranberries, and peanut butter. "The European Unio...

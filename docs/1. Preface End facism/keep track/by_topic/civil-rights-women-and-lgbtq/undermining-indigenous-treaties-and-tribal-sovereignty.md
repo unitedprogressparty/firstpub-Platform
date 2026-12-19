@@ -30,7 +30,7 @@ Fast-tracked the Dakota Access and Keystone XL pipelines over tribal objections 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=tribal):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=tribal):
 
 - **[2025-11-27](../../chronological_timeline/2025-11.md#d-2025-11-27) — [TAT #1918: Indigenous actor Elaine Miles says ICE called her tribal ID ‘fake’, when four men wearing masks and ICE vests stopped he...](https://www.seattletimes.com/seattle-news/indigenous-actress-elaine-miles-says-ice-called-her-tribal-id-fake/)** ([DHS](../../by_agency/DHS.md)): Indigenous actor Elaine Miles says ICE called her tribal ID ‘fake’, when four men wearing masks and ICE vests stopped her on the street and demanded ID. Miles said her son and uncle were both detained by ICE agents who initially did not accept their tribal IDs before they were eventually let go. The
 - **[2017-01-24](../../chronological_timeline/2017-01.md#d-2017-01-24) — [Memorandum: Construction of the Dakota Access Pipeline](https://www.federalregister.gov/documents/2017/02/17/R1-2017-02032/construction-of-the-dakota-access-pipeline)** ([Interior](../../by_agency/DOI.md)): First-Term Memorandum: Construction of the Dakota Access Pipeline (82 FR 8661, signed 2017-01-24).

@@ -30,7 +30,7 @@ Bypassed the DOJ Office of the Pardon Attorney to pardon or commute sentences fo
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=pardon):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=pardon):
 
 - **[2018-08-23](../../chronological_timeline/2018-08.md#d-2018-08-23) — [WTFJHT First-Term Day 581 (2018-08-23): Trump "would consider" pardoning Paul Manafort](https://www.reuters.com/article/us-usa-trump-russia-manafort/trump-says-hes-considering-pardon-for-manafort-fox-news-reporter-idUSKCN1L806F)** ([DOJ](../../by_agency/DOJ.md)): 1/ **Trump "would consider" pardoning Paul Manafort**, according to Fox News host Ainsley Earhardt, who interviewed Trump. "I think he feels bad for Manafort," Earhardt said. "They were friends." Manafort was convicted on eight counts bank and tax fraud. While the White House maintains that Trump...
 - **[2020-11-25](../../chronological_timeline/2020-11.md#d-2020-11-25) — [WTFJHT First-Term Day 1406 (2020-11-25): Trump pardoned Michael Flynn](https://www.nytimes.com/2020/11/25/us/politics/trump-pardons.html)** ([HHS](../../by_agency/HHS.md)): 1/ **Trump pardoned Michael Flynn**, his first national security advisor, who pleaded guilty – twice – to lying to the FBI about his Russian contacts during the presidential transition in late 2016 and early 2017. Trump announced the news on Twitter and wished Flynn "a truly fantastic Thanksgivin...

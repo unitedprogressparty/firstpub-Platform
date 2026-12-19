@@ -23,14 +23,14 @@ Restricted police-reform consent decrees in Term 1, then in Term 2 moved to dism
 | **By Solution (UPP Policy)** | [**Enact FPAUDJA: End Qualified Immunity, Abolish Police Unions & Disarm Police**](../../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/3/4 — DOJ Restoration & Court Reform** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Justice (DOJ) Mandate](../../../../Departments/DOJ.md) |
-| **Key Officials Involved** | [Jeff Sessions](../../../../Officials/Term-1-Cabinet/jeff-sessions.md) · [Pam Bondi](../../../../Officials/Term-2-Cabinet/pam-bondi.md) · [Harmeet Dhillon](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Harmeet%20Dhillon) |
+| **Key Officials Involved** | [Jeff Sessions](../../../../Officials/Term-1-Cabinet/jeff-sessions.md) · [Pam Bondi](../../../../Officials/Term-2-Cabinet/pam-bondi.md) · [Harmeet Dhillon](https://unitedprogressparty.com/explorer/?official=Harmeet%20Dhillon) |
 | **Executive Orders (Standalone)** | Non-EO executive action, agency directive, or statutory abuse · [Browse All 513 Executive Orders](../../../Executive%20Orders/index.md) |
 
 ---
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=consent%20decree):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=consent%20decree):
 
 - **[2025-07-25](../../chronological_timeline/2025-07.md#d-2025-07-25) — [TAT #823: Consent decrees meant to curb police abuse are ending in more than 20 cities, including Breonna Taylor’s Louisville, aft...](https://www.theguardian.com/us-news/2025/jul/25/trump-ends-police-reform-consent-decrees)** ([DOJ](../../by_agency/DOJ.md)): Consent decrees meant to curb police abuse are ending in more than 20 cities, including Breonna Taylor’s Louisville, after Department of Justice (DoJ) announced a reversal in investigations and consent decrees in May
 - **[2025-04-10](../../chronological_timeline/2025-04.md#d-2025-04-10) — [TAT #238: The Trump administration considers placing Columbia University under a consent decree for "not behaving" (quote from Tru...](https://www.theguardian.com/us-news/2025/apr/10/trump-columbia-consent-decree)** ([DOJ](../../by_agency/DOJ.md)): The Trump administration considers placing Columbia University under a consent decree for "not behaving" (quote from Trump). It appears the Trump administration is using Columbia as an example or other universities, forcing them to fall in line with their demands or face dire consequences.

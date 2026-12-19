@@ -30,7 +30,7 @@ Terminated legal work permits and deportation protections for over 800,000 vette
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=tps):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=tps):
 
 - **[2026-08-27](../../chronological_timeline/2026-08.md#d-2026-08-27) — [TAT #3805: Haitians who were in the US legally under the Temporary Protected Status (TPS) program are now being rounded up and depo...](https://x.com/DHSgov/status/2093111596348293308?s=20)** ([DHS](../../by_agency/DHS.md)): Haitians who were in the US legally under the Temporary Protected Status (TPS) program are now being rounded up and deported after the administration ended TPS status. The Department for Homeland Security (DHS) has posted video celebrating this with video of Haitians in chains.
 - **[2026-06-28](../../chronological_timeline/2026-06.md#d-2026-06-28) — [TAT #3483: U.S. Homeland Security Secretary Markwayne Mullin said about migirants in the US under Temporary Protected Status (TPS),...](https://www.reuters.com/world/us/migrants-us-temporary-status-should-seek-permanent-status-or-leave-homeland-2026-06-28/)** ([DHS](../../by_agency/DHS.md)): U.S. Homeland Security Secretary Markwayne Mullin said about migirants in the US under Temporary Protected Status (TPS), that they should seek permanent residence or leave for their home ​countries.

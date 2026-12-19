@@ -30,7 +30,7 @@ Donald Trump Jr. and close White House allies launched an invitation-only George
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=executive%20branch):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=executive%20branch):
 
 - **[2025-04-27](../../chronological_timeline/2025-04.md#d-2025-04-27) — [TAT #320: Donald Trump, Jr., Trump megadonor Omeed Malik, Chris Buskirk, and Zach and Alex Witcoff launch "Executive Branch", an i...](https://www.politico.com/news/2025/04/26/donald-trump-washington-club-00311720)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Donald Trump, Jr., Trump megadonor Omeed Malik, Chris Buskirk, and Zach and Alex Witcoff launch "Executive Branch", an invitation only club that costs \$500K to join. The club will cater to business and tech moguls who want to mingle with Trump advisors and cabinet members.
 - **[2026-03-17](../../chronological_timeline/2026-03.md#d-2026-03-17) — [ACLU: Georgetown Peace Scholar Detained for Speech Last Year Asks Appeals Court to Reaffirm His Freedom](https://www.aclu.org/press-releases/georgetown-peace-scholar-detained-for-speech-last-year-asks-appeals-court-to-reaffirm-his-freedom)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Georgetown Peace Scholar Detained for Speech Last Year Asks Appeals Court to Reaffirm His Freedom

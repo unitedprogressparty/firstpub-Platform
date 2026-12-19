@@ -30,7 +30,7 @@ House Oversight investigations revealed U.S. military transport flights increasi
 
 ## Verified Tracked Records & Primary Sources (6 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=turnberry):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=turnberry):
 
 - **[2019-09-09](../../chronological_timeline/2019-09.md#d-2019-09-09) — [WTFJHT First-Term Day 963 (2019-09-09): An Air National Guard crew stayed at Trump's Turnberry golf resort in Scotland in March](https://www.politico.com/story/2019/09/06/air-force-trump-scottish-retreat-1484337)** ([Commerce](../../by_agency/Commerce.md)): 1/ **An Air National Guard crew stayed at Trump's Turnberry golf resort in Scotland in March**. The Air Force plane stopped at a nearby airport to refuel both en route to the Middle East and back, with the crew staying at the resort, which lost \$4.5 million in 2017, but revenue went up \$3 million...
 - **[2020-06-11](../../chronological_timeline/2020-06.md#d-2020-06-11) — [POGO [Analysis]: Air Force’s Tanker Aircraft Continues to Struggle](https://www.pogo.org/analyses/air-forces-tanker-aircraft-continues-to-struggle)** ([DoD](../../by_agency/DoD.md)): [Analysis] Air Force’s Tanker Aircraft Continues to Struggle. The Air Force is proving that even utilitarian programs like the KC-46 refueler aren’t immune to the systemic acquisition problems that drive up costs.

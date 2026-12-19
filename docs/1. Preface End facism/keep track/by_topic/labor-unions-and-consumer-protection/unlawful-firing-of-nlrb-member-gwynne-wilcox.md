@@ -30,7 +30,7 @@ Violated 90 years of federal statutory protection by firing National Labor Relat
 
 ## Verified Tracked Records & Primary Sources (7 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=nlrb):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=nlrb):
 
 - **[2026-02-11](../../chronological_timeline/2026-02.md#d-2026-02-11) — [Corporate Leniency / Enforcement Halted: SpaceX (NLRB)](https://www.nlrb.gov/case/19-CA-309274)** ([NLRB / FLRA](../../by_agency/Independent_Commissions_and_IC.md)): NLRB enforcement against SpaceX (Aerospace / Military) halted: NLRB dismissed following opinion SpaceX falls outside its jurisdiction. Category: Civil case dismissed. Documented Trump ties: CEO is Elon Musk, who spent more than \$290 million in 2024 to help elect Trump and pledged \$100 million tow...
 - **[2025-03-19](../../chronological_timeline/2025-03.md#d-2025-03-19) — Corporate Leniency / Enforcement Halted: GEO Group (NLRB)** ([NLRB / FLRA](../../by_agency/Independent_Commissions_and_IC.md)): NLRB enforcement against GEO Group (Government Contractor) halted: Case reportedly withdrawn. Category: Civil case dismissed. Documented Trump ties: GEO Group donated \$1 million to a super PAC backing Trump for president and \$500,000 to Trump's inaugural committee..

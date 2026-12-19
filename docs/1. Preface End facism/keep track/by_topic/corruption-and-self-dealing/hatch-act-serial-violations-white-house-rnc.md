@@ -30,7 +30,7 @@ Office of Special Counsel investigations documented systemic, willful Hatch Act 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=hatch%20act):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=hatch%20act):
 
 - **[2025-05-30](../../chronological_timeline/2025-05.md#d-2025-05-30) — [Ethics/Rule of Law Investigation: Under temporary leadership, OSC reverses progress on Hatch Act](https://www.citizensforethics.org/news/analysis/under-temporary-leadership-osc-reverses-progress-on-hatch-act/)** ([White House / OMB](../../by_agency/White_House_EOP.md))
 - **[2020-10-16](../../chronological_timeline/2020-10.md#d-2020-10-16) — [American Oversight (Press-Release): OSC Opens Case File in Response to American Oversight’s Pompeo Hatch Act Complaint](https://americanoversight.org/press-release/american-oversight-calls-for-urgent-investigation-into-whether-pompeo-is-ordering-state-department-employees-to-violate-the-law/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): OSC Opens Case File in Response to American Oversight’s Pompeo Hatch Act Complaint

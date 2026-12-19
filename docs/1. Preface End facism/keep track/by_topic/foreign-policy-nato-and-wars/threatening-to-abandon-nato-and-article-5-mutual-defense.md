@@ -30,7 +30,7 @@ Repeatedly threatened to pull the U.S. out of NATO, publicly invited Russia to '
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=nato):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=nato):
 
 - **[2026-09-30](../../chronological_timeline/2026-09.md#d-2026-09-30) — [TAT #4036: The Trump administration has not invited key European allies, including the UK, France and the Baltic countries to a NAT...](https://www.politico.com/news/2026/09/30/trump-nato-allies-left-out-01100310)** ([DoD](../../by_agency/DoD.md)): The Trump administration has not invited key European allies, including the UK, France and the Baltic countries to a NATO meeting in Poland that is spearheaded by Pentagon policy chief Elbridge Colby and plans to explore the future of NATO. Excluding traditional allies raises concerns the U.S. is sp
 - **[2026-10-22](../../chronological_timeline/2026-10.md#d-2026-10-22) — [Tyranny & Foreign Influence Analysis: As Putin Personally Orders Attacks Against NATO, Trump Rewards Him](https://olgalautman.substack.com/p/as-putin-personally-orders-attacks)** ([State Dept.](../../by_agency/DOS.md)): Earlier this week in Denmark, two young men were charged with allegedly spying on a defense company, with prosecutors accusing them of gathering information for Russian intelligence.

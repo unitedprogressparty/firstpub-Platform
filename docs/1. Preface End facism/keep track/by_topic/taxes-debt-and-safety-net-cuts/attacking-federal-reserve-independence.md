@@ -30,7 +30,7 @@ Publicly berated Federal Reserve Chair Jerome Powell as an 'enemy' and 'major lo
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=federal%20reserve):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=federal%20reserve):
 
 - **[2025-06-24](../../chronological_timeline/2025-06.md#d-2025-06-24) — [TAT #613: Trump personally attacks head of the independent Federal Reserve, Jerome Powell, over interest rate decisions....](https://www.theguardian.com/business/2025/jun/24/fed-jerome-powell-trump-interest-rates)** ([Federal Reserve / FDIC](../../by_agency/Financial_and_Market_Regulators.md)): Trump personally attacks head of the independent Federal Reserve, Jerome Powell, over interest rate decisions.
 - **[2026-01-22](../../chronological_timeline/2026-01.md#d-2026-01-22) — [TAT #2360: Trump, again, rails against Jerome Powell, chair of the Federal Reserve, for not lowering interest rates....](https://thehill.com/homenews/administration/5702620-trump-attacks-powell-fed/)** ([Federal Reserve / FDIC](../../by_agency/Financial_and_Market_Regulators.md)): Trump, again, rails against Jerome Powell, chair of the Federal Reserve, for not lowering interest rates.

@@ -30,7 +30,7 @@ Rebranded the U.S. Digital Service via EO 14158 into an unaccountable wrecking c
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14158):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=14158):
 
 - **[2025-01-20](../../chronological_timeline/2025-01.md#d-2025-01-20) — [Federal Challenge: Lentini v. Department of Government Efficiency (D.D.C.)1:25-cv-00164](https://www.courtlistener.com/docket/69559444/public-citizen-inc-v-trump/)** ([DOGE](../../by_agency/DOGE_OPM_GSA.md) · [EO 14158 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14158.md) · [EO 14219 Dossier](../../../Executive%20Orders/14200-14249/EO-14219.md)): Litigation challenging 'Establishment of "Department of Government Efficiency" (DOGE) (Executive Order 14158 and Executive Order 14219)' in D.D.C.. Status: Case Pending.
 - **[2025-01-29](../../chronological_timeline/2025-01.md#d-2025-01-29) — [Establishing and Implementing the President's "Department of Government Efficiency"](https://www.federalregister.gov/documents/2025/01/29/2025-02005/establishing-and-implementing-the-presidents-department-of-government-efficiency)** ([DOGE](../../by_agency/DOGE_OPM_GSA.md) · [EO 14158 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14158.md)): Presidential Executive Order 14158 ("Establishing and Implementing the President's "Department of Government Efficiency""), signed 2025-01-20 and published in the Federal Register (90 FR 8441) on 2025-01-29.

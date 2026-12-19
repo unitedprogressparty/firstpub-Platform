@@ -30,7 +30,7 @@ Blocked a ban on brain-damaging pesticide chlorpyrifos, undermined Mercury and A
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=pfas):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=pfas):
 
 - **[2025-11-10](../../chronological_timeline/2025-11.md#d-2025-11-10) — [TAT #1771: Environmental Protection Agency (EPA) proposes exemptions for PFAS (aka "forever chemicals") reporting requirements for...](https://thehill.com/policy/energy-environment/5599330-epa-pfas-forever-chemicals/)** ([EPA](../../by_agency/EPA.md)): Environmental Protection Agency (EPA) proposes exemptions for PFAS (aka "forever chemicals") reporting requirements for companies. The Biden administration had imposed strict reporting rules in 2023, arguing that the public deserves to know if they might be exposed to these toxic substances.
 - **[2026-01-07](../../chronological_timeline/2026-01.md#d-2026-01-07) — [Federal Challenge: Asbestos Disease Awareness Organization v. National Park Service (D.D.C.) 1:26-cv-00029](https://www.courtlistener.com/docket/72112184/asbestos-disease-awareness-association-v-national-park-service/)** ([EPA](../../by_agency/EPA.md)): Litigation challenging 'Response to FOIA and Records Retention' in D.D.C.. Status: Government Action Blocked in Part; Block Denied in Part.

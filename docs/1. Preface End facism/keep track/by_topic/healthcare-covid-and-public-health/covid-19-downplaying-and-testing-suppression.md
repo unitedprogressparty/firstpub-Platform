@@ -30,7 +30,7 @@ Admitted privately to Bob Woodward in February 2020 that COVID-19 was airborne a
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=covid):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=covid):
 
 - **[2020-06-03](../../chronological_timeline/2020-06.md#d-2020-06-03) — [WTFJHT First-Term Day 1231 (2020-06-03): Hydroxychloroquine failed to prevent healthy people exposed to COVID-19 from getting the disease caused by the](https://coronavirus.jhu.edu/map.html)** ([DoD](../../by_agency/DoD.md)): * ### 😷 Dept. of We Have It Totally Under Control. * **Global**: Total confirmed cases: \~6,446,000; deaths: \~383,000; recoveries: \~2,771,000. (Johns Hopkins University) * **U.S.**: Total confirmed cases: \~1,848,000; deaths: \~107,000; recoveries: \~464,000
 - **[2020-12-08](../../chronological_timeline/2020-12.md#d-2020-12-08) — [Executive Order 13962: Ensuring Access to United States Government COVID-19 Vaccines](https://www.federalregister.gov/documents/2020/12/11/2020-27455/ensuring-access-to-united-states-government-covid-19-vaccines)** ([HHS](../../by_agency/HHS.md) · [EO 13962 Dossier](../../../Executive%20Orders/13950-13984/EO-13962.md)): Presidential Executive Order 13962 ("Ensuring Access to United States Government COVID-19 Vaccines", First Term), signed 2020-12-08 and published in the Federal Register (85 FR 79777) on 2020-12-11.

@@ -30,7 +30,7 @@ Repealed the Clean Water Rule in Term 1 and further narrowed Waters of the Unite
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=clean%20water):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=clean%20water):
 
 - **[2025-11-17](../../chronological_timeline/2025-11.md#d-2025-11-17) — [TAT #1826: EPA proposing to scale back Clean Water Act - These changes could strip federal protections from up to 55 million acres ...](https://www.nytimes.com/2025/11/17/climate/epa-curbs-protections-for-wetlands.html)** ([EPA](../../by_agency/EPA.md)): EPA proposing to scale back Clean Water Act - These changes could strip federal protections from up to 55 million acres of wetlands, or about 85 percent of all wetlands nationwide, according to the Natural Resources Defense Council, an environmental group.
 - **[2019-09-30](../../chronological_timeline/2019-09.md#d-2019-09-30) — [30-Year Low in Clean Air & Clean Water Pollution Enforcement (Office of Enforcement and Compliance Assurance)](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)** ([EPA](../../by_agency/EPA.md)): EPA Inspector General and Environmental Data & Governance Initiative (EDGI) documented that Trump's first-term EPA lost 700+ scientists and staff while civil inspections fell to a 30-year low and corporate pollution penalties dropped by hundreds of millions of dollars.

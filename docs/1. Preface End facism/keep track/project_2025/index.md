@@ -15,7 +15,7 @@ Tracking **321 discrete *Mandate for Leadership* policy objectives** sourced fro
 | :--- | :---: | :---: | :--- |
 | **Completed** | **141** | 43.9% | [**View All 141 Completed Objectives**](./completed_actions.md) |
 | **In Progress** | **70** | 21.8% | [**View All 70 In-Progress Actions**](./in_progress_actions.md) |
-| **Combined Enacted or Active** | **211** | 65.7% | [Live Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Project%202025) |
+| **Combined Enacted or Active** | **211** | 65.7% | [Live Explorer](https://unitedprogressparty.com/explorer/?q=Project%202025) |
 | **Not Started (Queued Pipeline)** | **110** | 34.3% | [**Inspect All 110 Queued Proposals**](./not_started_pipeline.md) |
 
 ## 2. Primary Architects & Executive Enforcers

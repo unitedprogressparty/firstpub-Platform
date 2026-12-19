@@ -8,7 +8,7 @@ sidebar_position: 1
 
 Canonical accountability dossiers for all **513 official Trump Executive Orders** across both terms—**220 First-Term Orders (`EO 13765–EO 13984`, 2017–2021)** and **293 Second-Term Orders (`EO 14147–EO 14439`, 2025–Present)**—cross-referenced with [42 Comprehensive Legal & Fiscal Deep-Dive Audits](#2-comprehensive-in-depth-legal-institutional--fiscal-audits-42-orders), [Accountability by Agency](../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md).
 
-> **Complete Single-Page Master Table & Live Search:** Browse all 513 orders on one page in the [**Master Executive Order Index (`every eo.md`)**](../keep%20track/every%20eo.md), read the [**Undo Authoritarian Policies Critique**](../index.md), or filter live in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.github.io/firstpub-Platform/explorer/).
+> **Complete Single-Page Master Table & Live Search:** Browse all 513 orders on one page in the [**Master Executive Order Index (`every eo.md`)**](../keep%20track/every%20eo.md), read the [**Undo Authoritarian Policies Critique**](../index.md), or filter live in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.com/explorer/).
 
 ---
 
@@ -85,25 +85,25 @@ Each order marked with `★` in the sidebar contains an embedded section-by-sect
 
 | Department / Agency Dossier | Executive Orders | Explorer Filter |
 | :--- | :---: | :--- |
-| [**Executive Office of the President (White House & OMB)**](../keep%20track/by_agency/White_House_EOP.md) | **267** | [Filter WHITE_HOUSE in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&q=EO) |
-| [**Department of Commerce (DOC)**](../keep%20track/by_agency/Commerce.md) | **34** | [Filter COMMERCE in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&q=EO) |
-| [**Department of Defense (DoD)**](../keep%20track/by_agency/DoD.md) | **24** | [Filter DOD in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&q=EO) |
-| [**Department of Health and Human Services (HHS)**](../keep%20track/by_agency/HHS.md) | **22** | [Filter HHS in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&q=EO) |
-| [**Department of State (DOS)**](../keep%20track/by_agency/DOS.md) | **22** | [Filter STATE in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&q=EO) |
-| [**Environmental Protection Agency (EPA)**](../keep%20track/by_agency/EPA.md) | **18** | [Filter EPA in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=EPA&q=EO) |
-| [**Department of Homeland Security (DHS)**](../keep%20track/by_agency/DHS.md) | **17** | [Filter DHS in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&q=EO) |
-| [**Department of the Treasury**](../keep%20track/by_agency/Treasury.md) | **17** | [Filter TREASURY in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&q=EO) |
-| [**Department of Education (ED)**](../keep%20track/by_agency/ED.md) | **14** | [Filter ED in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ED&q=EO) |
-| [**Department of the Interior (DOI)**](../keep%20track/by_agency/DOI.md) | **14** | [Filter INTERIOR in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTERIOR&q=EO) |
-| [**DOGE, OPM & GSA**](../keep%20track/by_agency/DOGE_OPM_GSA.md) | **12** | [Filter DOGE in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOGE&q=EO) |
-| [**Department of Justice (DOJ)**](../keep%20track/by_agency/DOJ.md) | **12** | [Filter DOJ in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&q=EO) |
-| [**Department of Energy (DOE)**](../keep%20track/by_agency/DOE.md) | **10** | [Filter ENERGY in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=ENERGY&q=EO) |
-| [**Department of Labor (DOL)**](../keep%20track/by_agency/DOL.md) | **8** | [Filter DOL in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOL&q=EO) |
-| [**Department of Agriculture (USDA)**](../keep%20track/by_agency/USDA.md) | **5** | [Filter USDA in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=USDA&q=EO) |
-| [**Department of Veterans Affairs (VA)**](../keep%20track/by_agency/VA.md) | **5** | [Filter VA in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=VA&q=EO) |
-| [**Department of Transportation (DOT)**](../keep%20track/by_agency/DOT.md) | **4** | [Filter DOT in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOT&q=EO) |
-| [**Department of Housing and Urban Development (HUD)**](../keep%20track/by_agency/HUD.md) | **3** | [Filter HUD in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&q=EO) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **2** | [Filter INDEPENDENT_AGENCY in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INDEPENDENT_AGENCY&q=EO) |
-| [**DOGE, OPM & GSA**](../keep%20track/by_agency/DOGE_OPM_GSA.md) | **1** | [Filter OPM in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&q=EO) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **1** | [Filter INTELLIGENCE in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=INTELLIGENCE&q=EO) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **1** | [Filter FERC in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FERC&q=EO) |
+| [**Executive Office of the President (White House & OMB)**](../keep%20track/by_agency/White_House_EOP.md) | **267** | [Filter WHITE_HOUSE in Explorer](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&q=EO) |
+| [**Department of Commerce (DOC)**](../keep%20track/by_agency/Commerce.md) | **34** | [Filter COMMERCE in Explorer](https://unitedprogressparty.com/explorer/?dept=COMMERCE&q=EO) |
+| [**Department of Defense (DoD)**](../keep%20track/by_agency/DoD.md) | **24** | [Filter DOD in Explorer](https://unitedprogressparty.com/explorer/?dept=DOD&q=EO) |
+| [**Department of Health and Human Services (HHS)**](../keep%20track/by_agency/HHS.md) | **22** | [Filter HHS in Explorer](https://unitedprogressparty.com/explorer/?dept=HHS&q=EO) |
+| [**Department of State (DOS)**](../keep%20track/by_agency/DOS.md) | **22** | [Filter STATE in Explorer](https://unitedprogressparty.com/explorer/?dept=STATE&q=EO) |
+| [**Environmental Protection Agency (EPA)**](../keep%20track/by_agency/EPA.md) | **18** | [Filter EPA in Explorer](https://unitedprogressparty.com/explorer/?dept=EPA&q=EO) |
+| [**Department of Homeland Security (DHS)**](../keep%20track/by_agency/DHS.md) | **17** | [Filter DHS in Explorer](https://unitedprogressparty.com/explorer/?dept=DHS&q=EO) |
+| [**Department of the Treasury**](../keep%20track/by_agency/Treasury.md) | **17** | [Filter TREASURY in Explorer](https://unitedprogressparty.com/explorer/?dept=TREASURY&q=EO) |
+| [**Department of Education (ED)**](../keep%20track/by_agency/ED.md) | **14** | [Filter ED in Explorer](https://unitedprogressparty.com/explorer/?dept=ED&q=EO) |
+| [**Department of the Interior (DOI)**](../keep%20track/by_agency/DOI.md) | **14** | [Filter INTERIOR in Explorer](https://unitedprogressparty.com/explorer/?dept=INTERIOR&q=EO) |
+| [**DOGE, OPM & GSA**](../keep%20track/by_agency/DOGE_OPM_GSA.md) | **12** | [Filter DOGE in Explorer](https://unitedprogressparty.com/explorer/?dept=DOGE&q=EO) |
+| [**Department of Justice (DOJ)**](../keep%20track/by_agency/DOJ.md) | **12** | [Filter DOJ in Explorer](https://unitedprogressparty.com/explorer/?dept=DOJ&q=EO) |
+| [**Department of Energy (DOE)**](../keep%20track/by_agency/DOE.md) | **10** | [Filter ENERGY in Explorer](https://unitedprogressparty.com/explorer/?dept=ENERGY&q=EO) |
+| [**Department of Labor (DOL)**](../keep%20track/by_agency/DOL.md) | **8** | [Filter DOL in Explorer](https://unitedprogressparty.com/explorer/?dept=DOL&q=EO) |
+| [**Department of Agriculture (USDA)**](../keep%20track/by_agency/USDA.md) | **5** | [Filter USDA in Explorer](https://unitedprogressparty.com/explorer/?dept=USDA&q=EO) |
+| [**Department of Veterans Affairs (VA)**](../keep%20track/by_agency/VA.md) | **5** | [Filter VA in Explorer](https://unitedprogressparty.com/explorer/?dept=VA&q=EO) |
+| [**Department of Transportation (DOT)**](../keep%20track/by_agency/DOT.md) | **4** | [Filter DOT in Explorer](https://unitedprogressparty.com/explorer/?dept=DOT&q=EO) |
+| [**Department of Housing and Urban Development (HUD)**](../keep%20track/by_agency/HUD.md) | **3** | [Filter HUD in Explorer](https://unitedprogressparty.com/explorer/?dept=HUD&q=EO) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **2** | [Filter INDEPENDENT_AGENCY in Explorer](https://unitedprogressparty.com/explorer/?dept=INDEPENDENT_AGENCY&q=EO) |
+| [**DOGE, OPM & GSA**](../keep%20track/by_agency/DOGE_OPM_GSA.md) | **1** | [Filter OPM in Explorer](https://unitedprogressparty.com/explorer/?dept=OPM&q=EO) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **1** | [Filter INTELLIGENCE in Explorer](https://unitedprogressparty.com/explorer/?dept=INTELLIGENCE&q=EO) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **1** | [Filter FERC in Explorer](https://unitedprogressparty.com/explorer/?dept=FERC&q=EO) |

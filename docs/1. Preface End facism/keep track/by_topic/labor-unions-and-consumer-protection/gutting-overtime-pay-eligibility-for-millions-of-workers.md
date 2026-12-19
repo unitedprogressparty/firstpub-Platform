@@ -30,7 +30,7 @@ Scrapped the 2016 overtime threshold expansion in Term 1—costing workers over 
 
 ## Verified Tracked Records & Primary Sources (6 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=overtime):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=overtime):
 
 - **[2020-06-08](../../chronological_timeline/2020-06.md#d-2020-06-08) — [Significant Final Rule (Labor Department): Fluctuating Workweek Method of Computing Overtime](https://www.federalregister.gov/documents/2020/06/08/2020-10872/fluctuating-workweek-method-of-computing-overtime)** ([DOL](../../by_agency/DOL.md)): The Department of Labor (the Department) is revising its regulation for computing overtime compensation of salaried nonexempt employees who work hours that vary each week (fluctuating workweek) under the Fair Labor Standards Act (FLSA or the Act). The final rule clarifies that payments in additio...
 - **[2024-12-30](../../chronological_timeline/2024-12.md#d-2024-12-30) — [[COMPLETED] Dept. of Labor: Return to Trump-era overtime exemption threshold.](https://www.reuters.com/legal/litigation/another-judge-blocks-biden-rule-expanding-overtime-pay-2024-12-30/)** ([DOL](../../by_agency/DOL.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Labor. Page: 592. Notes: Courts already struck down Biden expansion..

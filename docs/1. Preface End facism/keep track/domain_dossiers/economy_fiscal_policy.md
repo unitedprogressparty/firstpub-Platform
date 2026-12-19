@@ -4,7 +4,7 @@ title: "Policy Domain Dossier: Economy, Fiscal Policy"
 
 # Policy Domain Dossier: Economy, Fiscal Policy
 
-**Total Documented Canonical Events (2016–2021 & 2024–Present):** [517 events in Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy) (*[Term 1: 169](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy&term=1) · [Term 2: 348](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?domain=Economy%20%26%20Fiscal%20Policy&term=2)*)  
+**Total Documented Canonical Events (2016–2021 & 2024–Present):** [517 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Economy%20%26%20Fiscal%20Policy) (*[Term 1: 169](https://unitedprogressparty.com/explorer/?domain=Economy%20%26%20Fiscal%20Policy&term=1) · [Term 2: 348](https://unitedprogressparty.com/explorer/?domain=Economy%20%26%20Fiscal%20Policy&term=2)*)  
 **Platform Policy Reform Counterpart:** [Federal Budget & Progressive Taxation](../../../Federal%20budget.md) · [**Dedicated Sub-Topic: Tariffs & Trade Wars**](../tarrifs.md)  
 **Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
@@ -14,18 +14,18 @@ title: "Policy Domain Dossier: Economy, Fiscal Policy"
 
 | Department / Agency Dossier | Events in This Domain | Filtered Explorer View |
 | :--- | :---: | :--- |
-| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **210** | [Filter 210 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=WHITE_HOUSE&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Department of the Treasury**](../by_agency/Treasury.md) | **92** | [Filter 92 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=TREASURY&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../by_agency/Financial_and_Market_Regulators.md) | **45** | [Filter 45 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FED&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **31** | [Filter 31 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOJ&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **24** | [Filter 24 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DHS&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **17** | [Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **17** | [Filter 17 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=FCC&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **14** | [Filter 14 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=DOD&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Department of State (DOS)**](../by_agency/DOS.md) | **9** | [Filter 9 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=STATE&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Department of Housing and Urban Development (HUD)**](../by_agency/HUD.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HUD&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**Department of Commerce (DOC)**](../by_agency/Commerce.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=COMMERCE&domain=Economy%20%26%20Fiscal%20Policy) |
-| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **8** | [Filter 8 events](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=OPM&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Executive Office of the President (White House & OMB)**](../by_agency/White_House_EOP.md) | **210** | [Filter 210 events](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of the Treasury**](../by_agency/Treasury.md) | **92** | [Filter 92 events](https://unitedprogressparty.com/explorer/?dept=TREASURY&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Financial & Market Watchdogs (CFPB, SEC, FTC, Fed)**](../by_agency/Financial_and_Market_Regulators.md) | **45** | [Filter 45 events](https://unitedprogressparty.com/explorer/?dept=FED&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Justice (DOJ)**](../by_agency/DOJ.md) | **31** | [Filter 31 events](https://unitedprogressparty.com/explorer/?dept=DOJ&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Homeland Security (DHS)**](../by_agency/DHS.md) | **24** | [Filter 24 events](https://unitedprogressparty.com/explorer/?dept=DHS&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Health and Human Services (HHS)**](../by_agency/HHS.md) | **17** | [Filter 17 events](https://unitedprogressparty.com/explorer/?dept=HHS&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../by_agency/Independent_Commissions_and_IC.md) | **17** | [Filter 17 events](https://unitedprogressparty.com/explorer/?dept=FCC&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Defense (DoD)**](../by_agency/DoD.md) | **14** | [Filter 14 events](https://unitedprogressparty.com/explorer/?dept=DOD&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of State (DOS)**](../by_agency/DOS.md) | **9** | [Filter 9 events](https://unitedprogressparty.com/explorer/?dept=STATE&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Housing and Urban Development (HUD)**](../by_agency/HUD.md) | **8** | [Filter 8 events](https://unitedprogressparty.com/explorer/?dept=HUD&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**Department of Commerce (DOC)**](../by_agency/Commerce.md) | **8** | [Filter 8 events](https://unitedprogressparty.com/explorer/?dept=COMMERCE&domain=Economy%20%26%20Fiscal%20Policy) |
+| [**DOGE, OPM & GSA**](../by_agency/DOGE_OPM_GSA.md) | **8** | [Filter 8 events](https://unitedprogressparty.com/explorer/?dept=OPM&domain=Economy%20%26%20Fiscal%20Policy) |
 
 ---
 

@@ -30,7 +30,7 @@ Revoked Executive Order 14026 requiring federal contractors to pay at least \$17
 
 ## Verified Tracked Records & Primary Sources (2 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=contractor%20minimum%20wage):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=contractor%20minimum%20wage):
 
 - **[2025-03-20](../../chronological_timeline/2025-03.md#d-2025-03-20) — [Additional Rescissions of Harmful Executive Orders and Actions](https://www.federalregister.gov/documents/2025/03/20/2025-04866/additional-rescissions-of-harmful-executive-orders-and-actions)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14236 Dossier](../../../Executive%20Orders/14200-14249/EO-14236.md)): Presidential Executive Order 14236 ("Additional Rescissions of Harmful Executive Orders and Actions"), signed 2025-03-14 and published in the Federal Register (90 FR 13037) on 2025-03-20.
 - **[2026-01-06](../../chronological_timeline/2026-01.md#d-2026-01-06) — [Democracy Forward [LEGAL]: Defending Protections for Minimum Wage Restaurant Workers](https://democracyforward.org/work/legal/black-real-estate-professionals-defend-alabama-law-ensuring-diversity-on-the-states-appraisers-board/)** ([DOL](../../by_agency/DOL.md)): Defending Protections for Minimum Wage Restaurant Workers

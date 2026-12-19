@@ -30,7 +30,7 @@ Engineered the ultra-conservative Supreme Court supermajority—handpicked by Fe
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=roe%20v.%20wade):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=roe%20v.%20wade):
 
 - **[2018-09-21](../../chronological_timeline/2018-09.md#d-2018-09-21) — [American Oversight (Press-Release): Six Senators File Lawsuit for Kavanaugh Records](https://americanoversight.org/press-release/six-senators-file-lawsuit-for-kavanaugh-records/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Six Senators File Lawsuit for Kavanaugh Records
 - **[2018-07-10](../../chronological_timeline/2018-07.md#d-2018-07-10) — [American Oversight (Press-Release): New Lawsuits Seek Kavanaugh Files from DOJ and Archives](https://americanoversight.org/press-release/new-lawsuits-seek-kavanaugh-files-from-doj-and-archives/)** ([DOJ](../../by_agency/DOJ.md)): New Lawsuits Seek Kavanaugh Files from DOJ and Archives

@@ -30,7 +30,7 @@ Ordered DOJ to open criminal probes into former officials who criticized him (Mi
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=letitia%20james):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=letitia%20james):
 
 - **[2026-02-10](../../chronological_timeline/2026-02.md#d-2026-02-10) — [TAT #2509: Attorney General Pam Bondi is trying to revive cases against James Comey and Letitia James despite indictments being tos...](https://abcnews.com/US/pam-bondi-revive-cases-james-comey-tish-james/story?id=130032205)** ([DOJ](../../by_agency/DOJ.md)): Attorney General Pam Bondi is trying to revive cases against James Comey and Letitia James despite indictments being tossed. The previous cases were tossed due to a U.S. attorney's unlawful appointment.
 - **[2025-10-09](../../chronological_timeline/2025-10.md#d-2025-10-09) — [TAT #1516: New York Attorney General Letitia James, who led a civil fraud investigation against Trump in 2023, has been criminally ...](https://www.bbc.co.uk/news/articles/c4g9n4xj904o)** ([White House / OMB](../../by_agency/White_House_EOP.md)): New York Attorney General Letitia James, who led a civil fraud investigation against Trump in 2023, has been criminally indicted on mortgage fraud. In a statement, James accused the president - who recently publicly pressured prosecutors to file criminal charges against her - of a "desperate weaponi

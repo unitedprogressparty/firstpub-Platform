@@ -30,7 +30,7 @@ Bypassed Congress's constitutional war power to launch direct U.S. airstrikes on
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=iran%20strike):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=iran%20strike):
 
 - **[2025-09-02](../../chronological_timeline/2025-09.md#d-2025-09-02) — [Launch of Operation Southern Spear: Lethal Maritime Strikes in Caribbean & Pacific](https://insightcrime.org/investigations/operation-southern-spear-boat-strikes/)** ([DoD](../../by_agency/DoD.md)): Trump administration authorizes kinetic airstrikes on alleged cartel vessels, resulting in 80 strikes and 240+ deaths.
 - **[2025-11-28](../../chronological_timeline/2025-11.md#d-2025-11-28) — [TAT #1928: Officials say that Defense Secretary, Hegseth, order on first Caribbean boat strike was: Kill them all. As two men clung...](https://www.washingtonpost.com/national-security/2025/11/28/hegseth-kill-them-all-survivors-boat-strike/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Officials say that Defense Secretary, Hegseth, order on first Caribbean boat strike was: Kill them all. As two men clung to a stricken, burning ship targeted by SEAL Team 6, the Joint Special Operations commander followed the defense secretary’s order to leave no survivors.

@@ -4,7 +4,7 @@ title: "Department of Health and Human Services (HHS)"
 
 # Department of Health and Human Services (HHS)
 
-> **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,079 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Health and Human Services (HHS) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/HHS.md) · [Interactive Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?dept=HHS)
+> **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,079 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Health and Human Services (HHS) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/HHS.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=HHS)
 
 > **Navigation:** [Platform Implementation Matrix](../Branches/index.md) · [Executive Departments](./index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Congress](../Branches/Congress_Legislative_Mandate.md) · [Judiciary](../Branches/Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 

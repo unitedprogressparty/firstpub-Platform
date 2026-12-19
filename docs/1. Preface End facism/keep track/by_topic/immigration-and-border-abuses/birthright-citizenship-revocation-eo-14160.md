@@ -30,7 +30,7 @@ Signed Executive Order 14160 attempting by presidential decree to erase the 14th
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=birthright%20citizenship):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=birthright%20citizenship):
 
 - **[2025-01-20](../../chronological_timeline/2025-01.md#d-2025-01-20) — [Federal Challenge: New Hampshire Indonesian Community Support v. Donald J. Trump (D.N.H.)1:25-cv-00038](https://www.courtlistener.com/docket/69560542/new-hampshire-indonesian-community-support-v-trump/)** ([DHS](../../by_agency/DHS.md) · [EO 14160 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14160.md)): Litigation challenging 'Birthright Citizenship (Executive Order 14160)' in D.N.H.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part.
 - **[2025-06-27](../../chronological_timeline/2025-06.md#d-2025-06-27) — [Federal Challenge: Barbara v. Trump (D.N.H.)1:25-cv-00244](https://www.courtlistener.com/docket/70651853/barbara-v-trump/)** ([DHS](../../by_agency/DHS.md) · [EO 14160 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14160.md)): Litigation challenging 'Birthright Citizenship (Executive Order 14160)' in D.N.H.. Status: Government Action Blocked.

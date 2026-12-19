@@ -30,7 +30,7 @@ Signed EO 14187 threatening to revoke Medicare, Medicaid, and NIH research funds
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=14187):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=14187):
 
 - **[2025-02-03](../../chronological_timeline/2025-02.md#d-2025-02-03) — [Protecting Children From Chemical and Surgical Mutilation](https://www.federalregister.gov/documents/2025/02/03/2025-02194/protecting-children-from-chemical-and-surgical-mutilation)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14187 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14187.md)): Presidential Executive Order 14187 ("Protecting Children From Chemical and Surgical Mutilation"), signed 2025-01-28 and published in the Federal Register (90 FR 8771) on 2025-02-03.
 - **[2026-06-02](../../chronological_timeline/2026-06.md#d-2026-06-02) — [Federal Challenge: Coe v. Blanche (S.D.N.Y.)1:26-cv-04641](https://www.courtlistener.com/docket/73428721/coe-v-blanche/)** ([DOJ](../../by_agency/DOJ.md) · [EO 14168 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14168.md) · [EO 14187 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14187.md)): Litigation challenging 'Ban on Gender-Affirming Care for Individuals Under the Age of 19 (Executive Order 14168; Executive Order 14187)' in S.D.N.Y.. Status: Government Action Temporarily Blocked; Appeal Pending.

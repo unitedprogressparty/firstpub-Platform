@@ -30,7 +30,7 @@ Moved to rescind Deferred Action for Childhood Arrivals—exposing over 700,000 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=daca):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=daca):
 
 - **[2025-08-27](../../chronological_timeline/2025-08.md#d-2025-08-27) — [TAT #1109: Immigration advocates alarmed over detention of Daca recipient: ‘No legal basis’. Border patrol agents arrested Catalina...](https://www.theguardian.com/us-news/2025/aug/27/daca-recipient-detention-immigration)** ([DHS](../../by_agency/DHS.md)): Immigration advocates alarmed over detention of Daca recipient: ‘No legal basis’. Border patrol agents arrested Catalina Santiago, granted temporary protection as a Dreamer, on 3 August
 - **[2017-09-08](../../chronological_timeline/2017-09.md#d-2017-09-08) — [Federal Constitutional/APA Challenge: Department of Homeland Security v. Regents of the University of California (U.S. 18-587)](https://www.supremecourt.gov/opinions/19pdf/18-587_5ifl.pdf)** ([DHS](../../by_agency/DHS.md)): Supreme Court invalidated the Trump administration's September 2017 termination of Deferred Action for Childhood Arrivals (DACA) affecting ~700,000 Dreamers under the Administrative Procedure Act.

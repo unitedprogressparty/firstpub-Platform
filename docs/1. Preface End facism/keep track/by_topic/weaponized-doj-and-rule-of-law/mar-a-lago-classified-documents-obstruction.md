@@ -30,7 +30,7 @@ Removed hundreds of classified national-defense documents—including nuclear an
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=classified%20documents):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=classified%20documents):
 
 - **[2020-12-16](../../chronological_timeline/2020-12.md#d-2020-12-16) — [Other: National Strategy for Space Nuclear Power and Propulsion](https://www.federalregister.gov/documents/2020/12/21/2020-28272/national-strategy-for-space-nuclear-power-and-propulsion)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Other: National Strategy for Space Nuclear Power and Propulsion (85 FR 82873, signed 2020-12-16).
 - **[2019-09-09](../../chronological_timeline/2019-09.md#d-2019-09-09) — [POGO [Analysis]: The Broken Leg of America’s Nuclear Triad](https://www.pogo.org/analyses/the-broken-leg-of-americas-nuclear-triad)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Analysis] The Broken Leg of America’s Nuclear Triad. A new ICBM could be built without competition

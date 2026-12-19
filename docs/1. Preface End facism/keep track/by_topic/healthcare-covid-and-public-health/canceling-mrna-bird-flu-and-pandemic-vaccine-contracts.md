@@ -30,7 +30,7 @@ Canceled a nearly \$600 million HHS/BARDA contract for late-stage H5N1 avian-flu
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=mrna):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=mrna):
 
 - **[2026-02-10](../../chronological_timeline/2026-02.md#d-2026-02-10) — [TAT #2512: The US Food and Drug Administration (FDA) declined to review Moderna's license application and evidence from its clinica...](https://www.theguardian.com/us-news/2026/feb/10/fda-moderna-flu-vaccine)** ([HHS](../../by_agency/HHS.md)): The US Food and Drug Administration (FDA) declined to review Moderna's license application and evidence from its clinical trials for a new mRNA flu vaccine, although it had previously approved the project and its protocols. This decision could have implications for the licensing of all vaccines in t
 - **[2025-08-13](../../chronological_timeline/2025-08.md#d-2025-08-13) — [TAT #983: Dept of Health and Human Services (HHS) orders Vaxart's mRNA COVID-19 vaccine trials to stop mid-trial as part of mRNA v...](https://www.reuters.com/business/healthcare-pharmaceuticals/us-orders-vaxart-stop-covid-19-trial-amid-mrna-wind-down-2025-08-13/)** ([HHS](../../by_agency/HHS.md)): Dept of Health and Human Services (HHS) orders Vaxart's mRNA COVID-19 vaccine trials to stop mid-trial as part of mRNA vaccine wind down

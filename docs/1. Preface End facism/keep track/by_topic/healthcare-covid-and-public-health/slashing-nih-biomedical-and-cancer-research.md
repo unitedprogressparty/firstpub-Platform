@@ -30,7 +30,7 @@ Abruptly capped NIH indirect research funding at 15% and canceled thousands of a
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=nih):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=nih):
 
 - **[2026-10-19](../../chronological_timeline/2026-10.md#d-2026-10-19) — [STAT News [POLITICS]: Trump orders creation of NIH division, task force on women’s health](https://www.statnews.com/2026/10/19/executive-order-melania-trump-nih-division-on-womens-health/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): Melania Trump said a new research and policy initiative will set “a new standard for women’s health.”
 - **[2026-09-21](../../chronological_timeline/2026-09.md#d-2026-09-21) — [STAT News [POLITICS]: STAT+: Members of Congress push back on plan to create a commission of political appointees to review NIH grants](https://www.statnews.com/2026/09/21/trump-plan-for-commission-to-review-nih-grants-push-back/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): Several members of Congress voiced strong opposition about a reported plan to create a panel of political appointees to sign off on NIH grants

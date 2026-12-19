@@ -5,7 +5,7 @@ sidebar_label: "Leonard Leo"
 
 # Leonard Leo
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Leonard%20Leo)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?q=Leonard%20Leo)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -30,7 +30,7 @@ Leonard Anthony Leo is an American lawyer, businessman, and conservative legal a
 
 ## 2. Programmatic Wrongdoing & Accountability Summary
 
-- **Ledger Footprint:** Currently **0 canonical events** are tagged under explicit portfolio actor strings in `consolidated_damage_catalog.db`; oversight coverage below reflects external watchdog imports and [Tracker Search](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Leonard%20Leo).
+- **Ledger Footprint:** Currently **0 canonical events** are tagged under explicit portfolio actor strings in `consolidated_damage_catalog.db`; oversight coverage below reflects external watchdog imports and [Tracker Search](https://unitedprogressparty.com/explorer/?q=Leonard%20Leo).
 - **External Oversight Coverage:** **1 Trump-era watchdog investigation** retrieved programmatically from American Oversight (1).
 
 ---

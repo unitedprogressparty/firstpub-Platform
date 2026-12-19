@@ -30,7 +30,7 @@ Issued a signing statement rejecting congressional oversight of the \$2.2 trilli
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=glenn%20fine):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=glenn%20fine):
 
 - **[2020-04-03](../../chronological_timeline/2020-04.md#d-2020-04-03) — [POGO [Fact Sheet]: Oversight Provisions in the CARES Act: What they are, what they do, and how to make sure they work for Americans](https://www.pogo.org/fact-sheets/oversight-provisions-in-the-cares-act-what-they-are-what-they-do-and-how-to-make-sure-they-work-for-americans)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Fact Sheet] Oversight Provisions in the CARES Act: What they are, what they do, and how to make sure they work for Americans. The CARES Act created three watchdogs to patrol over \$2 trillion in stimulus funds. For them to be effective, Congress needs to pay attention to crucial details about how...
 - **[2020-06-18](../../chronological_timeline/2020-06.md#d-2020-06-18) — [POGO [Analysis]: Administration Continuing to Limit Transparency and Oversight of CARES Act Funds](https://www.pogo.org/analyses/administration-continuing-to-limit-transparency-and-oversight-of-cares-act-funds)** ([HHS](../../by_agency/HHS.md)): [Analysis] Administration Continuing to Limit Transparency and Oversight of CARES Act Funds. Reforms are needed to ensure COVID-19 relief funds are being tracked and properly spent

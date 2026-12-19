@@ -30,6 +30,6 @@ Forced out career Treasury official David Lebryk after he objected to giving unv
 
 ## Verified Tracked Records & Primary Sources (1 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=treasury%20payment):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=treasury%20payment):
 
 - **[2026-07-30](../../chronological_timeline/2026-07.md#d-2026-07-30) — [Democracy Forward [PRESS-RELEASES]: Challenge to DOGE’s Unlawful Seizure of Payment System Data Advances](https://democracyforward.org/news/press-releases/challenge-to-doges-unlawful-seizure-of-payment-system-data-advances/)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): Challenge to DOGE’s Unlawful Seizure of Payment System Data Advances

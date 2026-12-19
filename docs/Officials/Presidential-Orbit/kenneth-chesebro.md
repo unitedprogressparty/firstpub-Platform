@@ -5,7 +5,7 @@ sidebar_label: "Kenneth Chesebro"
 
 # Kenneth Chesebro
 
-> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?official=Kenneth%20Chesebro%20%28Fake%20Electors%20Architect%20/%20Legal%20Orbit%29)
+> **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=Kenneth%20Chesebro%20%28Fake%20Electors%20Architect%20/%20Legal%20Orbit%29)
 
 | Profile Field | Verified Record |
 | :--- | :--- |
@@ -41,7 +41,7 @@ Kenneth John Chesebro is an American attorney known as the architect of the Trum
 
 - **[[2026-10-29](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/2026-10.md#d-2026-10-29)] Democracy Forward [INVESTIGATIONS]: DOJ Election Monitors** (Severity 3/5 · [DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Justice, Civil Rights & Rule of Law](../../1.%20Preface%20End%20facism/keep%20track/domain_dossiers/justice_civil_rights_rule_of_law.md))
   - [DOJ](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) Election Monitors
-  - *Sources:* [Democracy Forward Case Dockets](https://democracyforward.org/work/investigations/doj-election-monitors/) · [Explorer Record](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=Democracy%20Forward%20%5BINVESTIGATIONS%5D%3A%20DOJ%20Elect)
+  - *Sources:* [Democracy Forward Case Dockets](https://democracyforward.org/work/investigations/doj-election-monitors/) · [Explorer Record](https://unitedprogressparty.com/explorer/?q=Democracy%20Forward%20%5BINVESTIGATIONS%5D%3A%20DOJ%20Elect)
 
 ### B. External Watchdog Investigations (POGO, American Oversight & CREW)
 

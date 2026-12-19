@@ -30,7 +30,7 @@ Fired at least 17 independent agency Inspectors General by late-Friday email in 
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=inspector%20general):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=inspector%20general):
 
 - **[2025-01-28](../../chronological_timeline/2025-01.md#d-2025-01-28) — [POGO [Commentary]: The Inspector General Caucus Must Stand Up Against Trump’s Illegal Firings](https://www.pogo.org/commentaries/the-inspector-general-caucus-must-stand-up-against-trumps-illegal-firings)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Commentary] The Inspector General Caucus Must Stand Up Against Trump’s Illegal Firings. Congress must ensure that Trump removes inspectors general only for legitimate reasons — and only in a legal manner.
 - **[2026-01-12](../../chronological_timeline/2026-01.md#d-2026-01-12) — [US Strike in Somalia (Jabad Godone, Middle Shabelle): Al-Shabaab - 17 to 17 killed](https://www.newamerica.org/insights/americas-counterterrorism-wars/the-war-in-somalia/)** ([DoD](../../by_agency/DoD.md)): US military strike in Jabad Godone, Middle Shabelle, Somalia targeting Al-Shabaab. Total casualties: 17-17. Civilian casualties: 0-0. Description: On January 12, the United States conducted airstrikes against al-Shabaab "in the vicinity of Godane, Somalia, approximately 60 km northeast of Mogadis...

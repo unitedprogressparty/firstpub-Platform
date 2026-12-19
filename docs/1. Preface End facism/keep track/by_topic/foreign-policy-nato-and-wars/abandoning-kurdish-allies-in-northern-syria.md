@@ -30,7 +30,7 @@ Abruptly pulled U.S. troops back in northern Syria after a phone call with Turki
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=kurd):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=kurd):
 
 - **[2019-10-09](../../chronological_timeline/2019-10.md#d-2019-10-09) — [WTFJHT First-Term Day 993 (2019-10-09): Turkey launched a bombing campaign against U.S.-allied Kurdish forces in northeastern Syria](https://www.nytimes.com/2019/10/09/world/middleeast/turkey-attacks-syria.html)** ([State Dept.](../../by_agency/DOS.md)): 1/ **Turkey launched a bombing campaign against U.S.-allied Kurdish forces in northeastern Syria** following Trump's decision to abruptly withdraw U.S. forces from the region. The attacks are aimed at crushing Kurdish militias, which have been fighting for their independence from Turkey. The Turk...
 - **[2019-10-07](../../chronological_timeline/2019-10.md#d-2019-10-07) — [WTFJHT First-Term Day 991 (2019-10-07): Turkey has worked with the U.S. in its fight against ISIS forces near Turkey's border with Syria amidst Syria'](https://www.nytimes.com/2019/10/07/us/politics/turkey-syria-trump.html)** ([DoD](../../by_agency/DoD.md)): 1/ **Trump announced that he plans to withdraw U.S. troops from northeastern Syria and allow the Turkish military to launch an attack against Kurdish militias in the area**. Trump made the decision Sunday evening during a phone call with Turkish President Recep Tayyip Erdogan. Early Monday mornin...

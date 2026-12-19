@@ -30,7 +30,7 @@ Fired OGE Director David Huitema and Office of Special Counsel head Hampton Dell
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=office%20of%20government%20ethics):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=office%20of%20government%20ethics):
 
 - **[2026-01-22](../../chronological_timeline/2026-01.md#d-2026-01-22) — [TAT #2358: Trump called former special counsel Jack Smith a "deranged animal" during Smith's public testimony over Trump's involvem...](https://www.independent.co.uk/news/world/americas/us-politics/jack-smith-testimony-today-trump-updates-b2905726.html)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump called former special counsel Jack Smith a "deranged animal" during Smith's public testimony over Trump's involvement in the attempted overturn of the 2020 election
 - **[2025-09-10](../../chronological_timeline/2025-09.md#d-2025-09-10) — [Federal Challenge: Civil Servant 1 v. U.S. Office of Special Counsel (D.D.C.)1:25-cv-03107](https://www.courtlistener.com/docket/71308223/civil-servant-1-v-us-office-of-special-counsel/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Litigation challenging 'Removal of Career Personnel' in D.D.C.. Status: Case Pending.

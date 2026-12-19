@@ -30,7 +30,7 @@ Repeatedly directed presidential travel and official delegations to private Trum
 
 ## Verified Tracked Records & Primary Sources (8 Matched)
 
-Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.github.io/firstpub-Platform/explorer/?q=mar-a-lago):
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=mar-a-lago):
 
 - **[2025-07-08](../../chronological_timeline/2025-07.md#d-2025-07-08) — [160th Anniversary of the United States Secret Service, 2025](https://www.federalregister.gov/documents/2025/07/08/2025-12731/160th-anniversary-of-the-united-states-secret-service-2025)** ([DHS](../../by_agency/DHS.md))
 - **[2026-06-18](../../chronological_timeline/2026-06.md#d-2026-06-18) — [TAT #3441: The Trump administration has quietly redirected \$352m in federal funds designated for the Secret Service toward the pres...](https://www.theguardian.com/us-news/2026/jun/18/trump-secret-service-white-house-ballroom)** ([DHS](../../by_agency/DHS.md)): The Trump administration has quietly redirected \$352m in federal funds designated for the Secret Service toward the president’s controversial White House ballroom project, despite repeated promises by Trump that the construction would be financed by private donations
