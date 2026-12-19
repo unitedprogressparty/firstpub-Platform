@@ -202,7 +202,7 @@ const config = {
             items: [
               {
                 label: 'Bylaws',
-                to: '/docs/Bylaws',
+                to: '/docs/Party Business/Bylaws',
               },
               {
                 label: 'Comparison to Other Parties',
