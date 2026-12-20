@@ -1,0 +1,46 @@
+---
+title: "By Victim — 21 High-Profile Federal & Local Cases (With Photos)"
+sidebar_label: "By Victim (Overview)"
+sidebar_position: 0
+---
+
+# Keep Track by Victim: 21 High-Profile Federal & Local Cases
+
+Authoritarian violence is not an abstract statistic—it happens to specific human beings with names, families, and faces. This section documents **clear-cut, high-profile federal and local cases** with verified photos (ordered most recent first), alongside dedicated trackers for [**U.S. Citizens Arrested, Assaulted & Killed by ICE/CBP**](./federal/us-citizens-arrested-and-assaulted-by-ice.md) and [**Local Police Killings, Jail Deaths & Civil-Rights Violation Trackers**](./local/local-police-and-jail-trackers.md).
+
+> **Jump Straight To:** [**Federal Victims (5 Cases + ICE/CBP Citizen Ledger)**](./federal/index.md) · [**Local Police & Jail Victims (16 Cases + National Trackers)**](./local/index.md) · [**Keep Track Hub**](../index.md) · [**By Topic (649 Harms)**](../by_topic/index.md)
+
+---
+
+## Federal Cases (Newest First)
+
+| Photo | Victim | Date | Location | Agency | Status |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| <img src="/img/victims/alex-pretti.jpg" alt="Alex Jeffrey Pretti" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Alex Jeffrey Pretti**](./federal/alex-pretti.md) | `2026-01-24` | Minneapolis, Minnesota | U.S. Border Patrol / CBP (Operation Metro Surge) | Ochoa charged with two counts of 2nd-degree murder (MN state court, Dec 2026); nationwide arrest war |
+| <img src="/img/victims/renee-nicole-good.jpg" alt="Renee Nicole Good" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Renee Nicole Good**](./federal/renee-nicole-good.md) | `2026-01-07` | Minneapolis, Minnesota | U.S. Immigration and Customs Enforcement (ICE) | DOJ Civil Rights Division refused to investigate; FBI cut off Minnesota state investigators from evi |
+| <img src="/img/victims/brian-sicknick.jpg" alt="Officer Brian Sicknick" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Officer Brian Sicknick**](./federal/brian-sicknick.md) | `2021-01-07` | U.S. Capitol, Washington, D.C. | Jan. 6 Insurrection Mob (Defending U.S. Capitol) | Assailant Julian Khater sentenced to 80 months (2023); Trump later granted blanket Jan. 6 clemency o |
+| <img src="/img/victims/brandon-bernard.jpg" alt="Brandon Bernard" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Brandon Bernard**](./federal/brandon-bernard.md) | `2020-12-10` | USP Terre Haute, Indiana | U.S. Department of Justice / Federal Bureau of Prisons (Term 1) | Executed Dec 10, 2020 (9th of 13 executions in 6 months during Trump's final term window). |
+| <img src="/img/victims/heather-heyer.jpg" alt="Heather Heyer" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Heather Heyer**](./federal/heather-heyer.md) | `2017-08-12` | Charlottesville, Virginia | White-Supremacist Domestic Terror Attack (Charlottesville 'Unite the Right') | Fields convicted of first-degree murder & 29 federal hate crimes; sentenced to life plus 419 years. |
+
+---
+
+## Local Police & Jail Cases (Newest First)
+
+| Photo | Victim | Date | Location | Agency | Status |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| <img src="/img/victims/sonya-massey.jpg" alt="Sonya Massey" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Sonya Massey**](./local/sonya-massey.md) | `2024-07-06` | Springfield, Illinois | Sangamon County Sheriff's Office | Grayson fired, indicted on 1st-degree murder, aggravated battery & official misconduct; \$10M family |
+| <img src="/img/victims/roger-fortson.png" alt="Senior Airman Roger Fortson" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Senior Airman Roger Fortson**](./local/roger-fortson.md) | `2024-05-03` | Fort Walton Beach, Florida | Okaloosa County Sheriff's Office | Duran fired after internal finding that shooting was unjustified; charged with manslaughter (Aug 202 |
+| <img src="/img/victims/tyre-nichols.jpg" alt="Tyre Nichols" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Tyre Nichols**](./local/tyre-nichols.md) | `2023-01-10` | Memphis, Tennessee | Memphis Police Department (SCORPION Unit) | All five federally convicted / pleaded guilty to civil-rights offenses; DOJ issued blistering patter |
+| <img src="/img/victims/jayland-walker.jpg" alt="Jayland Walker" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Jayland Walker**](./local/jayland-walker.md) | `2022-06-27` | Akron, Ohio | Akron Police Department | Grand jury declined to indict any of the eight officers (2023); \$4.85M city settlement (2024). |
+| <img src="/img/victims/amir-locke.jpg" alt="Amir Locke" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Amir Locke**](./local/amir-locke.md) | `2022-02-02` | Minneapolis, Minnesota | Minneapolis Police Department (SWAT) | No criminal charges filed against Hanneman; city banned most no-knock raids after massive backlash. |
+| <img src="/img/victims/daunte-wright.jpg" alt="Daunte Wright" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Daunte Wright**](./local/daunte-wright.md) | `2021-04-11` | Brooklyn Center, Minnesota | Brooklyn Center Police Department | Potter convicted of 1st- and 2nd-degree manslaughter (sentenced to 2 years, released 2023); \$3.25M s |
+| <img src="/img/victims/george-floyd.jpg" alt="George Floyd" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**George Floyd**](./local/george-floyd.md) | `2020-05-25` | Minneapolis, Minnesota | Minneapolis Police Department | Chauvin convicted of murder (22.5 yrs state + 21 yrs federal); other 3 officers convicted on federal |
+| <img src="/img/victims/breonna-taylor.jpg" alt="Breonna Taylor" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Breonna Taylor**](./local/breonna-taylor.md) | `2020-03-13` | Louisville, Kentucky | Louisville Metro Police Department | Federal civil-rights convictions for falsified warrant & wanton endangerment (Hankison 33 mo., Goodl |
+| <img src="/img/victims/atatiana-jefferson.jpg" alt="Atatiana Jefferson" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Atatiana Jefferson**](./local/atatiana-jefferson.md) | `2019-10-12` | Fort Worth, Texas | Fort Worth Police Department | Dean resigned, convicted of manslaughter (Dec 2022) and sentenced to 11 years 10 months. |
+| <img src="/img/victims/elijah-mcclain.jpg" alt="Elijah McClain" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Elijah McClain**](./local/elijah-mcclain.md) | `2019-08-30` | Aurora, Colorado | Aurora Police Department & Aurora Fire Rescue | Officer Roedema & both paramedics convicted (2023); \$15M settlement (largest in Aurora history). |
+| <img src="/img/victims/botham-jean.jpg" alt="Botham Jean" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Botham Jean**](./local/botham-jean.md) | `2018-09-06` | Dallas, Texas | Dallas Police Department (off-duty officer) | Guyger fired, convicted of murder (2019) & sentenced to 10 years. |
+| <img src="/img/victims/philando-castile.jpg" alt="Philando Castile" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Philando Castile**](./local/philando-castile.md) | `2016-07-06` | Falcon Heights, Minnesota | St. Anthony Police Department | Yanez acquitted of manslaughter (2017) & separated from department; \$3.8M family settlements. |
+| <img src="/img/victims/sandra-bland.jpg" alt="Sandra Bland" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Sandra Bland**](./local/sandra-bland.md) | `2015-07-13` | Waller County Jail, Texas | Texas DPS & Waller County Sheriff's Jail | Encinia fired & charged with perjury (dismissed after surrendering peace-officer license); \$1.9M wro |
+| <img src="/img/victims/freddie-gray.jpg" alt="Freddie Gray" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Freddie Gray**](./local/freddie-gray.md) | `2015-04-19` | Baltimore, Maryland | Baltimore Police Department | Zero criminal convictions (3 acquittals, 3 dropped); landmark DOJ pattern-or-practice consent decree |
+| <img src="/img/victims/tamir-rice.jpg" alt="Tamir Rice" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Tamir Rice**](./local/tamir-rice.md) | `2014-11-22` | Cleveland, Ohio | Cleveland Division of Police | No criminal indictment; Loehmann fired for lying on application (2017); \$6M settlement & DOJ consent |
+| <img src="/img/victims/eric-garner.jpg" alt="Eric Garner" width="72" style={{borderRadius: "6px", objectFit: "cover", maxHeight: "88px"}} /> | [**Eric Garner**](./local/eric-garner.md) | `2014-07-17` | Staten Island, New York | New York Police Department (NYPD) | Grand jury declined indictment & DOJ closed case under Trump Term 1 (2019); Pantaleo fired in 2019; |

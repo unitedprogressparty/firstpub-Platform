@@ -193,6 +193,10 @@ const config = {
                 label: 'By Topic (649 Harms)',
               },
               {
+                to: '/docs/Preface End facism/keep track/by_victim',
+                label: 'By Victim (Federal & Local)',
+              },
+              {
                 to: '/docs/Preface End facism/keep track/by_agency',
                 label: 'By Agency',
               },
