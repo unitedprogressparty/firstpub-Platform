@@ -372,7 +372,7 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (14)
+## Individual Harms Tracked by Topic (35)
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
@@ -381,11 +381,16 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**EPA Administrator Scott Pruitt Condo, Travel & Lobbyist Graft**](../by_topic/corruption-and-self-dealing/scott-pruitt-epa-corruption.md) *(Term 1 (2017–2021))* — Solution: [Independent OGE Enforcement & Cabinet Ethics Standards](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
 
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
+- [**EO 13777 Agency Deregulation Task Forces Stacked With Lobbyists**](../by_topic/doge-and-civil-service-purges/eo-13777-deregulation-task-forces.md) *(Term 1 (2017–2021))* — Solution: [End Corporate Capture & Restore Rulemaking Transparency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (11)
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+
+- [**Attacking Community Water Fluoridation & Dental-Health Programs**](../by_topic/healthcare-covid-and-public-health/attacking-water-fluoridation-and-public-dental-health.md) *(Term 2 (2025–Present))* — Solution: [Base Oral-Health Policy on Science & Cover Dental Care Universally](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
+
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (25)
 
 - [**Withdrawing the United States from the Paris Climate Agreement (Twice)**](../by_topic/climate-epa-and-public-lands/withdrawing-from-paris-climate-agreement-twice.md) *(Both Terms)* — Solution: [Rejoin Global Climate Treaties & Binding Carbon Commitments](../../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
 - [**Repealing the Clean Power Plan & Biden Power-Plant Carbon Standards**](../by_topic/climate-epa-and-public-lands/repealing-clean-power-plan-and-power-plant-carbon-rules.md) *(Both Terms)* — Solution: [Restore Clean Air Act Carbon Caps & Zero-Carbon Grid Mandate](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
@@ -398,3 +403,34 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Censoring Climate Science & Slashing NOAA Weather & Climate Staff**](../by_topic/climate-epa-and-public-lands/censoring-federal-climate-science-and-noaa-cuts.md) *(Both Terms)* — Solution: [Protect Scientific Integrity & Fully Fund NOAA & Climate Research](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 - [**Declaring a Fake 'Energy Emergency' for Coal Bailouts & LNG Exports**](../by_topic/climate-epa-and-public-lands/fast-tracking-lng-exports-and-coal-bailouts.md) *(Term 2 (2025–Present))* — Solution: [Phase Out Coal & Pair Clean Renewables With Safe Modern Nuclear](../../../4.%20Domestic%20Agenda/3.%20Environmental/3.%20Nuclear%20Energy.md)
 - [**Shutting Down EPA Environmental Justice Offices & Halting Polluter Enforcement**](../by_topic/climate-epa-and-public-lands/dismantling-epa-environmental-justice-and-superfund-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Restore Environmental Justice Enforcement & Polluter-Pays Superfund Cleanup](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Greenlighting the Pebble Mine Threat to Bristol Bay Salmon**](../by_topic/climate-epa-and-public-lands/greenlighting-pebble-mine-bristol-bay.md) *(Term 1 (2017–2021))* — Solution: [Protect Critical Watersheds & Indigenous Fisheries](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
+- [**Repealing the EPA Chemical-Plant Disaster Safety (RMP) Rule**](../by_topic/climate-epa-and-public-lands/repealing-epa-chemical-plant-safety-rmp-rule.md) *(Term 1 (2017–2021))* — Solution: [Enforce Chemical Plant Safety & Community Right-to-Know](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Weakening Coal-Ash Pond and Power-Plant Toxic Water Rules**](../by_topic/climate-epa-and-public-lands/weakening-coal-ash-toxic-water-rules.md) *(Term 1 (2017–2021))* — Solution: [Mandate Coal-Ash Cleanup & Zero-Discharge Toxic Standards](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Gutting TSCA Toxic Chemical Safety Evaluations**](../by_topic/climate-epa-and-public-lands/gutting-tsca-chemical-safety-reviews.md) *(Term 1 (2017–2021))* — Solution: [Enforce Full-Lifecycle Toxic Chemical Safety Reviews](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Keeping Brain-Damaging Chlorpyrifos Pesticide Legal on Food Crops**](../by_topic/climate-epa-and-public-lands/keeping-chlorpyrifos-pesticide-legal.md) *(Term 1 (2017–2021))* — Solution: [Ban Neurotoxic Pesticides & Follow EPA Science](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Opening the Door to Discontinued Asbestos Uses**](../by_topic/climate-epa-and-public-lands/allowing-asbestos-re-entry-snur.md) *(Term 1 (2017–2021))* — Solution: [Enact a Complete Ban on All Asbestos Imports & Uses](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Purging Academic Scientists from EPA Science Advisory Boards**](../by_topic/climate-epa-and-public-lands/purging-academic-scientists-epa-advisory-boards.md) *(Term 1 (2017–2021))* — Solution: [Protect Independent Federal Science Advisory Panels](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
+- [**Ordering Agencies to 'Sunset' Energy & Environmental Regulations Without Congress (EO 14270)**](../by_topic/climate-epa-and-public-lands/eo-14270-conditional-sunset-of-energy-and-env-rules.md) *(Term 2 (2025–Present))* — Solution: [Restore APA Rulemaking & End Unilateral Regulatory Sunsets](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Repealing the 2009 EPA Greenhouse Gas Endangerment Finding**](../by_topic/climate-epa-and-public-lands/rescinding-2009-epa-endangerment-finding.md) *(Term 2 (2025–Present))* — Solution: [Codify Greenhouse Gas Authority & Restore Endangerment Finding](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Dismantling the EPA Good Neighbor Cross-State Smog Rule**](../by_topic/climate-epa-and-public-lands/repealing-epa-good-neighbor-smog-plan.md) *(Term 2 (2025–Present))* — Solution: [Enforce Cross-State Clean Air Protections & Ozone Limits](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Clawing Back \$20 Billion in EPA Greenhouse Gas Reduction Fund Awards**](../by_topic/climate-epa-and-public-lands/clawing-back-20b-epa-greenhouse-gas-reduction-fund.md) *(Term 2 (2025–Present))* — Solution: [Protect Green Bank Funding & Local Clean-Energy Financing](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Dismantling EPA's Independent Office of Research and Development (ORD)**](../by_topic/climate-epa-and-public-lands/gutting-epa-office-of-research-and-development.md) *(Term 2 (2025–Present))* — Solution: [Restore Independent EPA Science & Chemical Risk Assessments](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
+- [**Rolling Back PFAS Drinking-Water Standards & Weakening Superfund Protections**](../by_topic/climate-epa-and-public-lands/rolling-back-pfas-drinking-water-and-superfund-rules.md) *(Term 2 (2025–Present))* — Solution: [Enforce Full PFAS Drinking-Water Limits & Polluter Liability](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Undermining Global Plastics Treaty & International Climate-Finance Commitments**](../by_topic/climate-epa-and-public-lands/withdrawing-from-global-plastics-and-climate-finance-talks.md) *(Term 2 (2025–Present))* — Solution: [Back Binding Global Climate Finance & Plastics Treaties](../../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
+
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+
+- [**Weakening Farmworker Pesticide Zones and Restaurant Tip Rules**](../by_topic/labor-unions-and-consumer-protection/weakening-farmworker-pesticide-and-tip-pooling-rules.md) *(Term 1 (2017–2021))* — Solution: [Protect Farmworker Safety & Stop Employer Tip Theft](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md)
+
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+
+- [**Shutting Down EPA's EJScreen & Federal Environmental-Justice Mapping Tools**](../by_topic/civil-rights-women-and-lgbtq/rescinding-ejscreen-and-climate-equity-mapping-tools.md) *(Term 2 (2025–Present))* — Solution: [Restore Public Environmental-Justice Mapping & Frontline Aid](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
+
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (1)
+
+- [**Suppressing Federal Climate, Health & Labor Datasets and Advisory Boards**](../by_topic/press-freedom-and-censorship/suppressing-federal-science-data-and-advisory-boards.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Federal Statistics & Scientific Advisory Boards](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
+
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (2)
+
+- [**Dropped Fossil Fuels, Utilities, Energy & Chemicals Enforcement Cases (9 Companies)**](../by_topic/corporate-enforcement-drops/sector-fossil-fuels-energy-and-chemicals.md) *(Term 2 (2025–Present))* — Solution: [Enforce Polluter-Pays Liability & Restore EPA/DOJ Environmental Cases](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
+- [**Dropped Enforcement Case: xAI (EPA)**](../by_topic/corporate-enforcement-drops/dropped-case-xai.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

@@ -6,7 +6,7 @@ sidebar_position: 8
 
 # Term 1 Cabinet Ethics Scandals (Price, Zinke, Ross & Carson)
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ HHS Secretary Tom Price resigned after spending over \$400,000 on private charte
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (11 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=tom%20price):
 
@@ -40,3 +40,6 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2018-04-03](../../chronological_timeline/2018-04.md#d-2018-04-03) — [Federal Constitutional/APA Challenge: Department of Commerce v. New York (U.S. 18-966)](https://www.supremecourt.gov/opinions/18pdf/18-966_bq7c.pdf)** ([Commerce](../../by_agency/Commerce.md)): Supreme Court blocked Commerce Secretary Wilbur Ross's addition of a citizenship question to the 2020 Decennial Census, holding the stated Voting Rights Act rationale was contrived pretext.
 - **[2019-09-11](../../chronological_timeline/2019-09.md#d-2019-09-11) — [WTFJHT First-Term Day 965 (2019-09-11): Boneheads.](https://www.nytimes.com/2019/09/11/us/politics/trump-alabama-noaa.html)** ([Commerce](../../by_agency/Commerce.md)): 1/ **Trump ordered Mick Mulvaney to have NOAA repudiate a tweet by weather forecasters that contradicted his statement that Hurricane Dorian posed a significant threat to Alabama**. Mulvaney then called Commerce Secretary Wilbur Ross to tell him to have the forecasters disavow their position that...
 - **[2018-03-20](../../chronological_timeline/2018-03.md#d-2018-03-20) — [American Oversight (Investigation): Questionable \$300 Million Puerto Rico Contract for Zinke-Linked Company](https://americanoversight.org/investigation/300m-puerto-rico-contract-zinke-linked-company/)** ([Interior](../../by_agency/DOI.md)): In 2017, American Oversight began investigating the decision to award a \$300 million contract for the restoration power in Puerto Rico after Hurricane Maria to a small company with potential ties to former Interior Secretary Ryan Zinke.
+- **[2017-03-29](../../chronological_timeline/2017-03.md#d-2017-03-29) — [Sabin Climate Deregulation: DOI Issues Orders to Terminate Coal Leasing Moratorium and Environmental Review, Reconsider Climate Change Policies and Guidance](https://climate.law.columbia.edu/content/doi-issues-orders-terminate-coal-leasing-moratorium-and-environmental-review-reconsider-0)** ([Interior](../../by_agency/DOI.md)): U.S. Secretary of the Interior Ryan Zinke signed two secretarial orders aimed at implementing President Trump’s Executive Order on Promoting Energy Independence and Economic Growth. Secretarial Order 3348 revokes Secretarial Order 3338, thus terminating the moratorium on federal coal leasing as w...
+- **[2017-03-18](../../chronological_timeline/2017-03.md#d-2017-03-18) — [WTFJHT First-Term Day 58 (2017-03-18): Imminent.](https://www.propublica.org/article/preet-bharara-fired-investigating-tom-price-hhs-stock-trading)** ([HHS](../../by_agency/HHS.md)): 1/ **U.S. attorney Preet Bharara was investigating HHS Secretary Tom Price when he was fired.** Trump’s head of the Department of Health and Human Services traded stocks of health-related companies while working on legislation affecting the firms. Bharara was overseeing the investigation into the...
+- **[2017-03-12](../../chronological_timeline/2017-03.md#d-2017-03-12) — [WTFJHT First-Term Day 52 (2017-03-12): Worse off.](http://www.nbcnews.com/politics/first-read/hhs-sec-tom-price-nobody-will-be-worse-financially-under-n732376)** ([HHS](../../by_agency/HHS.md)): 1/ **"Nobody will be worse off financially" under the GOP health care plan**, according to Health and Human Services Secretary Tom Price. He says no one will be adversely affected by the new bill once it's enacted and that more people would be covered. *I bet.* (NBC News) * **The White House pled...

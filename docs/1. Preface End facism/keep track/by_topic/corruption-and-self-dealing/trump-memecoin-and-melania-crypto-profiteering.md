@@ -6,7 +6,7 @@ sidebar_position: 11
 
 # \$TRUMP & \$MELANIA Memecoin Launch & Presidential Profiteering
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Days before his second inauguration, launched the \$TRUMP and \$MELANIA memecoin
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (9 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=memecoin):
 
@@ -40,3 +40,4 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2025-05-13](../../chronological_timeline/2025-05.md#d-2025-05-13) — [TAT #405: The latest foreign business to have tie with Trump's crypto business, GD Culture Group, a tiny Chinese company with eigh...](https://www.nytimes.com/2025/05/13/us/politics/trump-crypto-purchase.html)** ([White House / OMB](../../by_agency/White_House_EOP.md)): The latest foreign business to have tie with Trump's crypto business, GD Culture Group, a tiny Chinese company with eight employees and no record of revenue for 2024, spent \$300M on a stockpile of Bitcoin and the \$TRUMP memecoin.
 - **[2025-02-24](../../chronological_timeline/2025-02.md#d-2025-02-24) — [TAT #119: The SEC (Securities & Exchange Commission) closes an investigation into Robinhood, an online brokerage firm that allows ...](https://www.theverge.com/cryptocurrency/618286/robinhood-announces-the-sec-has-ended-its-investigation-into-robinhood-crypto)** ([SEC](../../by_agency/Financial_and_Market_Regulators.md)): The SEC (Securities & Exchange Commission) closes an investigation into Robinhood, an online brokerage firm that allows cryptocurrency trading, including the \$TRUMP memecoin; the company spent heavily in the election and the company CEO donated \$2 million to the Trump inauguration fund
 - **[2025-03-27](../../chronological_timeline/2025-03.md#d-2025-03-27) — [Corporate Leniency / Enforcement Halted: BitMEX (DOJ)](https://www.law360.com/articles/2317566/trump-pardons-bitmex-crypto-co-four-ex-executives)** ([DOJ](../../by_agency/DOJ.md)): DOJ enforcement against BitMEX (Crypto / FinTech) halted: Pardoned. Category: Pardoned. Unpaid penalty/restitution: \$130,000,000. Documented Trump ties: Trump's \$TRUMP “meme coin” crypto was bought and sold on the BitMEX crypto exchange platform.
+- **[2025-05-27](../../chronological_timeline/2025-05.md#d-2025-05-27) — [POGO [Newsletter Issue]: The Paper Trail: May 27, 2025](https://www.pogo.org/newsletters/the-paper-trail/2025-05-27)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Newsletter Issue] The Paper Trail: May 27, 2025. Who Attended Trump’s Meme Coin Dinner?; White House Budget Chief Mocks GAO Impoundment Opinion; Police Killings Rising Since George Floyd Murder; And More.

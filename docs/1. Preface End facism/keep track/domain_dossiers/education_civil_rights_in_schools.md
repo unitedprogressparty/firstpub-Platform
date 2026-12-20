@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Education, School Civil Rights"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [256 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools) (*[Term 1: 47](https://unitedprogressparty.com/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools&term=1) · [Term 2: 209](https://unitedprogressparty.com/explorer/?domain=Education%20%26%20Civil%20Rights%20in%20Schools&term=2)*)  
 **Platform Policy Reform Counterpart:** [Department of Education Protection & Reform](../../../Departments/ED.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (591 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 

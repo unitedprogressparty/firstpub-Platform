@@ -6,7 +6,7 @@ sidebar_position: 13
 
 # Pausing Coal-Miner Black-Lung Silica Protections & Closing MSHA Safety Offices
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

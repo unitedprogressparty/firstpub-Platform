@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # 'Find 11,780 Votes' Coercion Call to Georgia Secretary of State
 
-**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ On a recorded one-hour phone call on January 2, 2021, President Trump pressured 
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (12 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=raffensperger):
 
@@ -40,3 +40,7 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2020-10-30](../../chronological_timeline/2020-10.md#d-2020-10-30) — [American Oversight (Investigation): Pushing For Transparency in Georgia Election Administration](https://americanoversight.org/investigation/pushing-for-transparency-in-georgia-election-administration/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Despite a strong open records law, Georgia’s secretary of state tried to stonewall our requests for records related to voting rights and election administration. We’re still investigating the state’s administration of elections, as well as the work of its voter fraud task force.
 - **[2020-10-24](../../chronological_timeline/2020-10.md#d-2020-10-24) — [American Oversight (Press-Release): Georgia’s Secretary of State Releases Records in Response to American Oversight’s Lawsuit](https://americanoversight.org/press-release/georgias-secretary-of-state-releases-records-in-response-to-american-oversights-lawsuit/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Georgia’s Secretary of State Releases Records in Response to American Oversight’s Lawsuit
 - **[2021-01-05](../../chronological_timeline/2021-01.md#d-2021-01-05) — [WTFJHT First-Term Day 1447 (2021-01-05): Georgia Senate Runoff Live Blogs](https://www.nytimes.com/2021/01/05/us/politics/pence-trump-election.html)** ([HHS](../../by_agency/HHS.md)): 1/ **Trump falsely claimed that Pence has the power to unilaterally throw out electoral votes when Congress meets to certify the election results on Wednesday**. While Pence's constitutional role is to ceremonially oversee Congress's count of the Electoral College votes, Trump instead wants Pence...
+- **[2018-09-03](../../chronological_timeline/2018-09.md#d-2018-09-03) — [Silencing Science (DOI,Federal): Scientists from Oklahoma State University and the University of Georgia were engaged by th](https://climate.law.columbia.edu/content/silencing-science-tracker)** ([Interior](../../by_agency/DOI.md)): Scientists from Oklahoma State University and the University of Georgia were engaged by the Fish and Wildlife Service (FWS) to contribute to a study of the impact of farming on an endangered insect. The scientists allege that FWS officials dismissed concerns they raised about the study's methodol...
+- **[2020-12-07](../../chronological_timeline/2020-12.md#d-2020-12-07) — [WTFJHT First-Term Day 1418 (2020-12-07): Trump-Biden Transition Live Blogs](https://www.washingtonpost.com/politics/trump-kemp-call-georgia/2020/12/05/fd8d677c-3721-11eb-8d38-6aea1adb3839_story.html)** ([HHS](../../by_agency/HHS.md)): 1/ **Trump called Georgia Gov. Brian Kemp and urged him to call a special session of the state legislature so lawmakers could appoint electors who would back him at the electoral college and overturn Biden's win in the state**. Trump also asked Kemp to order an audit of absentee ballot signatures...
+- **[2020-12-07](../../chronological_timeline/2020-12.md#d-2020-12-07) — [Federal Constitutional/APA Challenge: State of Texas v. Commonwealth of Pennsylvania et al. (U.S. 22O155)](https://www.supremecourt.gov/orders/courtorders/121120zr_p860.pdf)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump-backed original-jurisdiction bid joined by 17 Republican attorneys general and 126 House Republicans seeking to overturn certified 2020 presidential election results in Georgia, Michigan, Pennsylvania, and Wisconsin (~20 million votes).
+- **[2021-01-04](../../chronological_timeline/2021-01.md#d-2021-01-04) — [American Oversight (Litigation): Complaint: American Oversight v. Nancy Boren et.al. – Muscogee County GA Records Regarding True the Vote Challenges](https://americanoversight.org/litigation/complaint-american-oversight-v-nancy-boren-et-al-muscogee-county-ga-records-regarding-true-the-votes-voter-challenges/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Lawsuit and emergency motion filed by American Oversight against the Muscogee County, GA, board of elections seeking records relating to the attempt by the right wing group True the Vote to challenge the voter registration status of Georgia voters. The lawsuit seeks records of county officials’ c...

@@ -6,7 +6,7 @@ sidebar_position: 3
 
 # Tear-Gassing Peaceful Lafayette Square Protesters for a Photo-Op
 
-**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

@@ -243,18 +243,23 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (5)
+## Individual Harms Tracked by Topic (7)
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
 
 - [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Mar-a-Lago 'Shadow VA' Trio Secretly Running Veterans Policy**](../by_topic/corruption-and-self-dealing/mar-a-lago-shadow-va-trio.md) *(Term 1 (2017–2021))* — Solution: [Stop Privatization & Protect Transparent VA Governance](../../../Departments/VA.md)
 
 ### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
 
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
 - [**Firing VA Healthcare Workers & Pushing 80,000-Position VA Cuts**](../by_topic/doge-and-civil-service-purges/gutting-va-healthcare-and-crisis-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect & Fully Staff Public VA Hospitals Alongside Universal Healthcare](../../../Departments/VA.md)
+
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+
+- [**Cutting VA PACT Act, Toxic-Exposure & Mental-Health Staffing Targets**](../by_topic/healthcare-covid-and-public-health/cutting-va-pact-act-and-veterans-mental-health-staffing.md) *(Term 2 (2025–Present))* — Solution: [Fully Staff VA Medical Centers, PACT Act Claims & Crisis Lines](../../../Departments/VA.md)
 
 ### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
 

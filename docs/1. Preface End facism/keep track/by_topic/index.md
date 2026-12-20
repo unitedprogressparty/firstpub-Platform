@@ -1,41 +1,42 @@
 ---
-title: "By Topic — Complete Catalog of 212 Individual Trump-Era Harms"
-sidebar_label: "By Topic (212 Individual Harms)"
+title: "By Topic — Complete Catalog of 591 Individual Trump-Era Harms"
+sidebar_label: "By Topic (591 Individual Harms)"
 sidebar_position: 0
 ---
 
-# Keep Track by Topic: 212 Individual Trump-Era Harms (2017–2021 & 2025–Present)
+# Keep Track by Topic: 591 Individual Trump-Era Harms (2017–2021 & 2025–Present)
 
-Every major act of corruption, authoritarian abuse, unlawful purge, trade war, rights rollback, and foreign-policy failure across all **six years of the Trump presidency** (**41 Term 1**, **113 Term 2**, and **58 spanning both terms**) has its own dedicated page below—linked directly to [**By Agency**](../by_agency/index.md), [**By Date**](../chronological_timeline/index.md), [**By Solution & Reversal**](../by_solution/index.md), [**By Official**](../../../Officials/index.md), and the standalone [**Executive Orders Library**](../../Executive%20Orders/index.md).
+Every major act of corruption, authoritarian abuse, unlawful purge, trade war, rights rollback, and foreign-policy failure across all **six years of the Trump presidency** (**202 Term 1**, **331 Term 2**, and **58 spanning both terms**) has its own dedicated page below—linked directly to [**By Agency**](../by_agency/index.md), [**By Date**](../chronological_timeline/index.md), [**By Solution & Reversal**](../by_solution/index.md), [**By Official**](../../../Officials/index.md), and the standalone [**Executive Orders Library**](../../Executive%20Orders/index.md).
 
 > **Special Cross-Cutting Trackers:** [**Tariffs & Trade Wars (Deep Dive)**](../tarrifs.md) · [**Public Statements & Conduct**](../Statements%20and%20Behavior.md) · [**Project 2025 Tracker**](../project_2025/index.md) · [**13 Policy Domain Dossiers**](../domain_dossiers/economy_fiscal_policy.md)
 
 ---
 
-## All 14 Topic Categories
+## All 15 Topic Categories
 
 | # | Category | Individual Pages | Core UPP Solution |
 | :---: | :--- | :---: | :--- |
-| **1** | [**Corruption, Bribery & Self-Dealing**](./corruption-and-self-dealing/index.md) | **30** | [Comprehensive Anti-Corruption & Public Ethics Reform](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) |
-| **2** | [**Election Subversion, Jan. 6 & Voting Attacks**](./election-subversion-and-jan-6/index.md) | **14** | [Voting Rights Restoration & Electoral Democracy Protection](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md) |
-| **3** | [**Immigration, Family Separation & ICE/CBP Abuses**](./immigration-and-border-abuses/index.md) | **17** | [Humane Immigration Reform, H-1B Abolition & Prosecuting ICE/CBP Abuses](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) |
-| **4** | [**DOGE, Civil Service Purges & Impoundments**](./doge-and-civil-service-purges/index.md) | **15** | [Merit Civil-Service Protection & Impoundment Enforcement](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) |
-| **5** | [**Tariffs, Trade Wars & Price Spikes**](./tariffs-and-trade-wars/index.md) | **10** | [Repeal Inflationary Blanket Tariffs & Build Fair Labor/Climate Trade Pacts](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md) |
-| **6** | [**Weaponized DOJ & Rule-of-Law Collapse**](./weaponized-doj-and-rule-of-law/index.md) | **15** | [Judicial Expansion, Ethics Enforcement & DOJ Independence](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) |
-| **7** | [**Healthcare, COVID-19 & Public Health Sabotage**](./healthcare-covid-and-public-health/index.md) | **13** | [Dual-Track Free National Healthcare + Robust Private/Public Insurance](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md) |
-| **8** | [**Climate Sabotage, EPA Rollbacks & Public Lands**](./climate-epa-and-public-lands/index.md) | **17** | [Rapid Decarbonization & Environmental Protection](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md) |
-| **9** | [**Billionaire Tax Giveaways, Debt & Safety-Net Cuts**](./taxes-debt-and-safety-net-cuts/index.md) | **13** | [Progressive Tax Code & Strong Social Safety Net](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) |
-| **10** | [**Union Busting, Worker Harm & Consumer Rip-Offs**](./labor-unions-and-consumer-protection/index.md) | **13** | [Strengthen Unions, Worker Protections & Consumer Watchdogs](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) |
-| **11** | [**Dismantling Public Education & Campus Coercion**](./education-and-campus-attacks/index.md) | **12** | [Fully Funded Public Education, Free College & Zero Vouchers](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md) |
-| **12** | [**Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks**](./civil-rights-women-and-lgbtq/index.md) | **14** | [Unconditional Civil Rights, Bodily Autonomy & Equality Under Law](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md) |
-| **13** | [**Press Freedom Attacks, Censorship & Cultural Purges**](./press-freedom-and-censorship/index.md) | **12** | [Ironclad Press Freedom, Shield Laws & Independent Public Media](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md) |
-| **14** | [**Foreign Policy Recklessness, NATO Sabotage & Wars**](./foreign-policy-nato-and-wars/index.md) | **17** | [Rebuild Democratic Alliances, International Law & Anti-Appeasement](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) |
+| **1** | [**Corruption, Bribery & Self-Dealing**](./corruption-and-self-dealing/index.md) | **67** | [Comprehensive Anti-Corruption & Public Ethics Reform](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) |
+| **2** | [**Election Subversion, Jan. 6 & Voting Attacks**](./election-subversion-and-jan-6/index.md) | **35** | [Voting Rights Restoration & Electoral Democracy Protection](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md) |
+| **3** | [**Immigration, Family Separation & ICE/CBP Abuses**](./immigration-and-border-abuses/index.md) | **46** | [Humane Immigration Reform, H-1B Abolition & Prosecuting ICE/CBP Abuses](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) |
+| **4** | [**DOGE, Civil Service Purges & Impoundments**](./doge-and-civil-service-purges/index.md) | **43** | [Merit Civil-Service Protection & Impoundment Enforcement](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) |
+| **5** | [**Tariffs, Trade Wars & Price Spikes**](./tariffs-and-trade-wars/index.md) | **22** | [Repeal Inflationary Blanket Tariffs & Build Fair Labor/Climate Trade Pacts](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md) |
+| **6** | [**Weaponized DOJ & Rule-of-Law Collapse**](./weaponized-doj-and-rule-of-law/index.md) | **42** | [Judicial Expansion, Ethics Enforcement & DOJ Independence](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) |
+| **7** | [**Healthcare, COVID-19 & Public Health Sabotage**](./healthcare-covid-and-public-health/index.md) | **35** | [Dual-Track Free National Healthcare + Robust Private/Public Insurance](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md) |
+| **8** | [**Climate Sabotage, EPA Rollbacks & Public Lands**](./climate-epa-and-public-lands/index.md) | **50** | [Rapid Decarbonization & Environmental Protection](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md) |
+| **9** | [**Billionaire Tax Giveaways, Debt & Safety-Net Cuts**](./taxes-debt-and-safety-net-cuts/index.md) | **29** | [Progressive Tax Code & Strong Social Safety Net](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) |
+| **10** | [**Union Busting, Worker Harm & Consumer Rip-Offs**](./labor-unions-and-consumer-protection/index.md) | **31** | [Strengthen Unions, Worker Protections & Consumer Watchdogs](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) |
+| **11** | [**Dismantling Public Education & Campus Coercion**](./education-and-campus-attacks/index.md) | **26** | [Fully Funded Public Education, Free College & Zero Vouchers](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md) |
+| **12** | [**Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks**](./civil-rights-women-and-lgbtq/index.md) | **28** | [Unconditional Civil Rights, Bodily Autonomy & Equality Under Law](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md) |
+| **13** | [**Press Freedom Attacks, Censorship & Cultural Purges**](./press-freedom-and-censorship/index.md) | **27** | [Ironclad Press Freedom, Shield Laws & Independent Public Media](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md) |
+| **14** | [**Foreign Policy Recklessness, NATO Sabotage & Wars**](./foreign-policy-nato-and-wars/index.md) | **43** | [Rebuild Democratic Alliances, International Law & Anti-Appeasement](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) |
+| **15** | [**Corporate Enforcement Drops & Donor Leniency**](./corporate-enforcement-drops/index.md) | **67** | [Re-Open Quashed Corporate Investigations & Restore Watchdog Enforcement](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) |
 
 ---
 
-## Complete Directory of All 212 Individual Harms
+## Complete Directory of All 591 Individual Harms
 
-### 1. [Corruption, Bribery & Self-Dealing](./corruption-and-self-dealing/index.md) (30)
+### 1. [Corruption, Bribery & Self-Dealing](./corruption-and-self-dealing/index.md) (67)
 
 - [**Trump International Hotel Foreign Emoluments**](./corruption-and-self-dealing/trump-international-hotel-foreign-emoluments.md) *(Term 1 (2017–2021))*
 - [**Mar-a-Lago & Bedminster Secret Service Overcharging**](./corruption-and-self-dealing/mar-a-lago-secret-service-overcharging.md) *(Both Terms)*
@@ -67,8 +68,45 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Arbitrary Tariff Exemptions Rewarding Political Donors & Allies**](./corruption-and-self-dealing/tariff-exemption-pay-to-play.md) *(Both Terms)*
 - [**White House South Lawn Tesla Infomercial & Federal Starlink Steering**](./corruption-and-self-dealing/white-house-tesla-infomercial-and-starlink-federal-push.md) *(Term 2 (2025–Present))*
 - [**Systemic Hatch Act Violations & Staging the 2020 RNC on the White House Lawn**](./corruption-and-self-dealing/hatch-act-serial-violations-white-house-rnc.md) *(Both Terms)*
+- [**Pardoning Former Campaign Chair Paul Manafort**](./corruption-and-self-dealing/pardon-term1-paul-manafort.md) *(Term 1 (2017–2021))*
+- [**Commuting & Pardoning Political Operative Roger Stone**](./corruption-and-self-dealing/pardon-term1-roger-stone.md) *(Term 1 (2017–2021))*
+- [**Pardoning Former National Security Adviser Michael Flynn**](./corruption-and-self-dealing/pardon-term1-michael-flynn.md) *(Term 1 (2017–2021))*
+- [**Pardoning Steve Bannon in the 'We Build the Wall' Fraud**](./corruption-and-self-dealing/pardon-term1-steve-bannon-build-the-wall.md) *(Term 1 (2017–2021))*
+- [**Pardoning Family Member Charles Kushner**](./corruption-and-self-dealing/pardon-term1-charles-kushner.md) *(Term 1 (2017–2021))*
+- [**Pardoning Sheriff Joe Arpaio for Defying a Federal Court**](./corruption-and-self-dealing/pardon-term1-joe-arpaio.md) *(Term 1 (2017–2021))*
+- [**Pardoning Right-Wing Commentator Dinesh D'Souza**](./corruption-and-self-dealing/pardon-term1-dinesh-dsouza.md) *(Term 1 (2017–2021))*
+- [**Commuting Corrupt Governor Rod Blagojevich's Sentence**](./corruption-and-self-dealing/pardon-term1-rod-blagojevich.md) *(Term 1 (2017–2021))*
+- [**Pardoning Corrupt Congressmen Duncan Hunter & Chris Collins**](./corruption-and-self-dealing/pardon-term1-duncan-hunter-chris-collins.md) *(Term 1 (2017–2021))*
+- [**Court-Ordered Shutdown of the Trump Foundation for Self-Dealing**](./corruption-and-self-dealing/trump-foundation-illegal-self-dealing-shutdown.md) *(Term 1 (2017–2021))*
+- [**Trump University \$25 Million Fraud Settlement**](./corruption-and-self-dealing/trump-university-25m-fraud-settlement.md) *(Term 1 (2017–2021))*
+- [**Michael Cohen Campaign-Finance Hush-Money Felony**](./corruption-and-self-dealing/michael-cohen-campaign-finance-hush-money-felony.md) *(Term 1 (2017–2021))*
+- [**2017 Inaugural Committee \$107 Million Slush Fund Investigation**](./corruption-and-self-dealing/inaugural-committee-2017-107m-slush-fund.md) *(Term 1 (2017–2021))*
+- [**HHS Secretary Tom Price \$400,000+ Private Charter Jet Scandal**](./corruption-and-self-dealing/tom-price-hhs-charter-jets-scandal.md) *(Term 1 (2017–2021))*
+- [**Interior Secretary Ryan Zinke & 18 Federal Ethics Probes**](./corruption-and-self-dealing/ryan-zinke-interior-18-ethics-probes.md) *(Term 1 (2017–2021))*
+- [**Wilbur Ross Kremlin Shipping Ties & False Census Testimony**](./corruption-and-self-dealing/wilbur-ross-kremlin-shipping-and-census-lies.md) *(Term 1 (2017–2021))*
+- [**Ben Carson \$31,000 HUD Dining Set & Family Conflicts**](./corruption-and-self-dealing/ben-carson-hud-dining-set-and-conflicts.md) *(Term 1 (2017–2021))*
+- [**Elaine Chao Family Shipping Business & Political Conflicts**](./corruption-and-self-dealing/elaine-chao-shipping-and-mcconnell-conflicts.md) *(Term 1 (2017–2021))*
+- [**Reversing ZTE Sanctions After Chinese Funding for Trump Project**](./corruption-and-self-dealing/zte-sanctions-reversal-china-favors.md) *(Term 1 (2017–2021))*
+- [**Pressuring DOJ to Drop the Halkbank Sanctions-Evasion Case**](./corruption-and-self-dealing/halkbank-doj-interference-erdogan.md) *(Term 1 (2017–2021))*
+- [**Concealing Tax Returns & Fighting Deutsche Bank Subpoenas**](./corruption-and-self-dealing/deutsche-bank-and-tax-return-concealment.md) *(Term 1 (2017–2021))*
+- [**Oval Office Goya Foods Commercial Endorsement**](./corruption-and-self-dealing/oval-office-goya-beans-endorsement.md) *(Term 1 (2017–2021))*
+- [**Blocking FBI HQ Relocation to Protect the Trump D.C. Hotel**](./corruption-and-self-dealing/gsa-fbi-hq-relocation-self-dealing.md) *(Term 1 (2017–2021))*
+- [**Mar-a-Lago 'Shadow VA' Trio Secretly Running Veterans Policy**](./corruption-and-self-dealing/mar-a-lago-shadow-va-trio.md) *(Term 1 (2017–2021))*
+- [**Selling Plum Ambassadorships to Major Campaign Donors**](./corruption-and-self-dealing/selling-ambassadorships-to-donors.md) *(Term 1 (2017–2021))*
+- [**Rick Perry Steering Ukraine Gas Board Seats to Texas Donors**](./corruption-and-self-dealing/rick-perry-ukraine-gas-cronyism.md) *(Term 1 (2017–2021))*
+- [**Postmaster General Louis DeJoy XPO Logistics Conflicts**](./corruption-and-self-dealing/louis-dejoy-xpo-logistics-conflicts.md) *(Term 1 (2017–2021))*
+- [**Arlington National Cemetery Politicization & Historical Purges**](./corruption-and-self-dealing/arlington-national-cemetery-politicization-and-purges.md) *(Term 2 (2025–Present))*
+- [**Gold Card & \$5M Platinum Card Residency-for-Sale Scheme**](./corruption-and-self-dealing/gold-card-five-million-citizenship-for-sale-scheme.md) *(Term 2 (2025–Present))*
+- [**Dismantling DOJ Public Integrity, FARA & KleptoCapture Enforcement**](./corruption-and-self-dealing/gutting-doj-public-integrity-fara-and-kleptocapture-units.md) *(Term 2 (2025–Present))*
+- [**Obstructing CIGIE & Purging Deputy Ethics and Oversight Officials**](./corruption-and-self-dealing/obstructing-cigie-and-firing-ethics-ig-deputies.md) *(Term 2 (2025–Present))*
+- [**Unilateral U.S. Sovereign Wealth Fund Without Congress (EO 14196)**](./corruption-and-self-dealing/eo-14196-sovereign-wealth-fund-without-congress.md) *(Term 2 (2025–Present))*
+- [**Clemency for Convicted Fraudsters Milton, Archer, Watson & BitMEX Founders**](./corruption-and-self-dealing/pardoning-trevor-milton-devon-archer-carlos-watson-bitmex.md) *(Term 2 (2025–Present))*
+- [**Stock-Market Timing & 'GREAT TIME TO BUY' Post Before Tariff Pause**](./corruption-and-self-dealing/great-time-to-buy-tariff-pause-market-timing.md) *(Term 2 (2025–Present))*
+- [**Steering GSA & Federal Procurement Contracts to Donor-Linked Firms**](./corruption-and-self-dealing/steering-gsa-and-federal-procurement-to-donor-firms.md) *(Term 2 (2025–Present))*
+- [**Gutting Beneficial-Ownership Rules for U.S. Shell Companies**](./corruption-and-self-dealing/dismantling-beneficial-ownership-corporate-transparency-rules.md) *(Term 2 (2025–Present))*
+- [**Strategic Crypto Reserve & Stablecoin Policy Self-Dealing**](./corruption-and-self-dealing/strategic-crypto-reserve-and-stablecoin-family-conflicts.md) *(Term 2 (2025–Present))*
 
-### 2. [Election Subversion, Jan. 6 & Voting Attacks](./election-subversion-and-jan-6/index.md) (14)
+### 2. [Election Subversion, Jan. 6 & Voting Attacks](./election-subversion-and-jan-6/index.md) (35)
 
 - [**'Find 11,780 Votes' Coercion Call to Georgia Secretary of State**](./election-subversion-and-jan-6/find-11780-votes-georgia-call.md) *(Term 1 (2017–2021))*
 - [**Seven-State Fraudulent Fake Electors Conspiracy**](./election-subversion-and-jan-6/seven-state-fake-electors-scheme.md) *(Term 1 (2017–2021))*
@@ -84,8 +122,29 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Freezing & Reversing DOJ Voting Rights Section Litigation**](./election-subversion-and-jan-6/gutting-doj-voting-rights-section.md) *(Both Terms)*
 - [**Demanding Sensitive State Voter Rolls & Intimidating Local Election Workers**](./election-subversion-and-jan-6/demanding-state-voter-rolls-and-prosecuting-election-officials.md) *(Term 2 (2025–Present))*
 - [**Draft Executive Order Ordering the Military to Seize State Voting Machines**](./election-subversion-and-jan-6/draft-executive-order-to-seize-voting-machines.md) *(Term 1 (2017–2021))*
+- [**2016 Trump Tower Russia Meeting & Air Force One Cover-Up**](./election-subversion-and-jan-6/trump-tower-june-2016-russia-meeting.md) *(Term 1 (2017–2021))*
+- [**Paul Manafort Sharing Internal Polling With Russian Intelligence**](./election-subversion-and-jan-6/manafort-polling-data-russian-intelligence.md) *(Term 1 (2017–2021))*
+- [**Roger Stone Coordinating With WikiLeaks on Stolen Emails**](./election-subversion-and-jan-6/roger-stone-wikileaks-coordination.md) *(Term 1 (2017–2021))*
+- [**Kris Kobach's Sham Voter Fraud Commission**](./election-subversion-and-jan-6/kobach-sham-voter-fraud-commission.md) *(Term 1 (2017–2021))*
+- [**Blocking Bipartisan Election-Security Legislation After 2016**](./election-subversion-and-jan-6/blocking-election-security-bills-2019.md) *(Term 1 (2017–2021))*
+- [**Publicly Soliciting China & Ukraine to Investigate Joe Biden**](./election-subversion-and-jan-6/soliciting-china-and-ukraine-interference-live-tv.md) *(Term 1 (2017–2021))*
+- [**Floating Unconstitutionally Delaying the 2020 Election**](./election-subversion-and-jan-6/floating-delaying-2020-election.md) *(Term 1 (2017–2021))*
+- [**Urging North Carolina Supporters to Commit Felony Double Voting**](./election-subversion-and-jan-6/telling-supporters-to-vote-twice.md) *(Term 1 (2017–2021))*
+- [**Telling the Proud Boys to 'Stand Back and Stand By'**](./election-subversion-and-jan-6/proud-boys-stand-back-and-stand-by.md) *(Term 1 (2017–2021))*
+- [**Blocking the 2020 GSA Transition & National-Security Briefings**](./election-subversion-and-jan-6/blocking-2020-gsa-presidential-transition.md) *(Term 1 (2017–2021))*
+- [**Filing 60+ Meritless Post-Election Fraud Lawsuits**](./election-subversion-and-jan-6/sixty-plus-meritless-post-election-lawsuits.md) *(Term 1 (2017–2021))*
+- [**Pressuring MI, AZ & PA Legislators to Overturn Certified Votes**](./election-subversion-and-jan-6/pressuring-mi-az-pa-state-legislators.md) *(Term 1 (2017–2021))*
+- [**Court-Blocked SAVE & SSA National Voter-Purge Database**](./election-subversion-and-jan-6/court-blocked-save-voter-purge-citizenship-database.md) *(Term 2 (2025–Present))*
+- [**Voter-Suppression EO Lawsuits: NAACP, LULAC, DNC & DSCC v. Trump**](./election-subversion-and-jan-6/voting-rights-lawsuits-naacp-lulac-dnc-dscc-v-trump.md) *(Term 2 (2025–Present))*
+- [**Purported Firing of FEC Chair Ellen Weintraub & Campaign-Finance Paralysis**](./election-subversion-and-jan-6/firing-fec-chair-ellen-weintraub-and-campaign-finance-collapse.md) *(Term 2 (2025–Present))*
+- [**Gutting CISA Election-Security & Disinformation Teams Before 2026 Midterms**](./election-subversion-and-jan-6/gutting-cisa-election-security-before-2026-midterms.md) *(Term 2 (2025–Present))*
+- [**Dismantling U.S. Election Assistance Commission Standards & Capacity**](./election-subversion-and-jan-6/dismantling-election-assistance-commission-capacity.md) *(Term 2 (2025–Present))*
+- [**Freeing Oath Keepers & Proud Boys Seditious Conspirators**](./election-subversion-and-jan-6/pardoning-stewart-rhodes-and-enrique-tarrio-seditious-conspirators.md) *(Term 2 (2025–Present))*
+- [**Threatening Federal Funding Over State Mail-In Voting Laws**](./election-subversion-and-jan-6/threatening-state-funding-over-mail-in-voting.md) *(Term 2 (2025–Present))*
+- [**Pressuring GOP-Led States into Extreme Mid-Decade Gerrymandering**](./election-subversion-and-jan-6/pressuring-states-into-extreme-mid-decade-gerrymandering.md) *(Term 2 (2025–Present))*
+- [**DOJ Pressure & Intimidation of County Clerks and Secretaries of State**](./election-subversion-and-jan-6/intimidating-county-clerks-and-state-secretaries-of-state.md) *(Term 2 (2025–Present))*
 
-### 3. [Immigration, Family Separation & ICE/CBP Abuses](./immigration-and-border-abuses/index.md) (17)
+### 3. [Immigration, Family Separation & ICE/CBP Abuses](./immigration-and-border-abuses/index.md) (46)
 
 - [**Muslim Travel Ban (EO 13769 & EO 13780)**](./immigration-and-border-abuses/muslim-travel-ban-eo-13769.md) *(Term 1 (2017–2021))*
 - [**'Zero Tolerance' Policy Forcibly Separating 5,500+ Migrant Children**](./immigration-and-border-abuses/zero-tolerance-family-separation.md) *(Term 1 (2017–2021))*
@@ -104,8 +163,37 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Fatal CBP Shootings, High-Speed Pursuits & Border Patrol Impunity**](./immigration-and-border-abuses/fatal-cbp-pursuits-and-use-of-force-impunity.md) *(Both Terms)*
 - [**Handing Over 40%+ of the Southern Border to Active-Duty Military Zones**](./immigration-and-border-abuses/militarizing-southern-border-and-domestic-troops.md) *(Term 2 (2025–Present))*
 - [**Deporting U.S. Citizen Children & Wrongfully Detaining American Citizens**](./immigration-and-border-abuses/deporting-us-citizen-children-and-arresting-citizens.md) *(Term 2 (2025–Present))*
+- [**Kids in Cages: Inhumane Clint & Ursula Detention Conditions**](./immigration-and-border-abuses/kids-in-cages-clint-ursula-detention.md) *(Term 1 (2017–2021))*
+- [**Trying to Gut the Flores Settlement to Detain Children Indefinitely**](./immigration-and-border-abuses/attacking-flores-settlement-child-detention.md) *(Term 1 (2017–2021))*
+- [**Public Charge Wealth Test Penalizing Legal Immigrants**](./immigration-and-border-abuses/public-charge-wealth-test-rule.md) *(Term 1 (2017–2021))*
+- [**Terminating TPS for Haiti, El Salvador, Nicaragua & Sudan**](./immigration-and-border-abuses/terminating-tps-haiti-el-salvador-term1.md) *(Term 1 (2017–2021))*
+- [**Ending DAPA & Sweeping Restrictions on Legal Visas**](./immigration-and-border-abuses/ending-dapa-and-restricting-legal-visas.md) *(Term 1 (2017–2021))*
+- [**Creating a DOJ Denaturalization Section to Strip Citizenship**](./immigration-and-border-abuses/doj-denaturalization-section-citizenship-targeting.md) *(Term 1 (2017–2021))*
+- [**Third-Country Asylum Transit Ban Cutting Off Central Americans**](./immigration-and-border-abuses/asylum-third-country-transit-ban.md) *(Term 1 (2017–2021))*
+- [**Border Port 'Metering' Turning Away Lawful Asylum Seekers**](./immigration-and-border-abuses/border-port-metering-illegal-turnbacks.md) *(Term 1 (2017–2021))*
+- [**Stripping Domestic & Gang Violence Asylum (Matter of A-B-)**](./immigration-and-border-abuses/matter-of-a-b-domestic-gang-violence-asylum.md) *(Term 1 (2017–2021))*
+- [**Tear-Gassing Migrant Families & Children at San Ysidro**](./immigration-and-border-abuses/tear-gassing-migrants-san-ysidro.md) *(Term 1 (2017–2021))*
+- [**Expanding Nationwide Fast-Track Deportations Without Judges**](./immigration-and-border-abuses/nationwide-expedited-removal-expansion.md) *(Term 1 (2017–2021))*
+- [**Blocking Congress from Inspecting ICE Detention (Neguse v. ICE)**](./immigration-and-border-abuses/blocking-congress-from-inspecting-ice-detention-neguse-v-ice.md) *(Term 2 (2025–Present))*
+- [**Revoking CHNV Humanitarian Parole for 530,000 Legal Residents**](./immigration-and-border-abuses/revoking-chnv-humanitarian-parole-530000-residents.md) *(Term 2 (2025–Present))*
+- [**Shutting Down the CBP One Asylum Appointment App**](./immigration-and-border-abuses/shutting-down-cbp-one-asylum-appointment-app.md) *(Term 2 (2025–Present))*
+- [**Cutting Legal Counsel for 26,000 Unaccompanied Children & Public-Charge Suit**](./immigration-and-border-abuses/cutting-legal-counsel-for-26000-migrant-children-clinic-v-rubio.md) *(Term 2 (2025–Present))*
+- [**Nationwide Expansion of 287(g) Local-Police ICE Deputization**](./immigration-and-border-abuses/nationwide-287g-local-police-ice-deputization.md) *(Term 2 (2025–Present))*
+- [**Military-Base & State Mega-Tent Detention Camps (Fort Bliss & Alligator Alcatraz)**](./immigration-and-border-abuses/mega-tent-detention-camps-fort-bliss-and-alligator-alcatraz.md) *(Term 2 (2025–Present))*
+- [**Ending TPS for Venezuela, Haiti, Afghanistan, Cameroon & Nepal**](./immigration-and-border-abuses/ending-tps-venezuela-haiti-afghanistan-cameroon-nepal.md) *(Term 2 (2025–Present))*
+- [**Reviving Immigrant Family Detention Camps at Dilley & Karnes**](./immigration-and-border-abuses/reviving-family-detention-camps-dilley-and-karnes.md) *(Term 2 (2025–Present))*
+- [**Demanding Confidential IRS Tax Records to Target Immigrants**](./immigration-and-border-abuses/demanding-confidential-irs-tax-records-for-ice-raids.md) *(Term 2 (2025–Present))*
+- [**Weaponizing the Social Security 'Death Master File' Against Living Immigrants**](./immigration-and-border-abuses/weaponizing-social-security-death-master-file-self-deportation.md) *(Term 2 (2025–Present))*
+- [**Arresting Immigrants at Routine USCIS Interviews & Court Check-Ins**](./immigration-and-border-abuses/arresting-immigrants-at-routine-uscis-and-court-check-ins.md) *(Term 2 (2025–Present))*
+- [**Third-Country Deportation Renditions to South Sudan, Libya, Eswatini & Panama**](./immigration-and-border-abuses/third-country-renditions-south-sudan-libya-eswatini-panama.md) *(Term 2 (2025–Present))*
+- [**Defunding 'Sanctuary' Cities & Warehouse Mega-Center Battles**](./immigration-and-border-abuses/cutting-grants-to-sanctuary-cities-and-social-circle-pushback.md) *(Term 2 (2025–Present))*
+- [**Arresting Legal Residents & Students Over Speech: Khalil, Ozturk & Mahdawi**](./immigration-and-border-abuses/detaining-legal-residents-over-speech-khalil-ozturk-mahdawi.md) *(Term 2 (2025–Present))*
+- [**\$100,000 H-1B Fee & Healthcare Visa Chaos (Global Nurse Force v. Trump)**](./immigration-and-border-abuses/h1b-100000-fee-and-healthcare-visa-chaos-global-nurse-force.md) *(Term 2 (2025–Present))*
+- [**Deputizing FBI, DEA, ATF & IRS Agents for Mass Immigration Raids**](./immigration-and-border-abuses/deputizing-fbi-dea-atf-irs-agents-for-mass-immigration-raids.md) *(Term 2 (2025–Present))*
+- [**Aggressive Workplace, Farm & Day-Laborer Immigration Sweeps**](./immigration-and-border-abuses/warrantless-workplace-farm-and-home-depot-sweeps.md) *(Term 2 (2025–Present))*
+- [**Purging 100+ Immigration Judges & Proclamation 10888 Asylum Ban**](./immigration-and-border-abuses/firing-100-immigration-judges-and-proclamation-10888-asylum-ban.md) *(Term 2 (2025–Present))*
 
-### 4. [DOGE, Civil Service Purges & Impoundments](./doge-and-civil-service-purges/index.md) (15)
+### 4. [DOGE, Civil Service Purges & Impoundments](./doge-and-civil-service-purges/index.md) (43)
 
 - [**Schedule F / 'Schedule Policy/Career' Loyalty Purge of Career Civil Servants**](./doge-and-civil-service-purges/schedule-f-civil-service-loyalty-purge.md) *(Both Terms)*
 - [**Creating Unaccountable 'DOGE' Under Unconfirmed Billionaire Elon Musk**](./doge-and-civil-service-purges/doge-creation-and-unvetted-takeover.md) *(Term 2 (2025–Present))*
@@ -122,8 +210,36 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Canceling FEMA BRIC Pre-Disaster Grants & Hollowing Out Disaster Response**](./doge-and-civil-service-purges/gutting-fema-disaster-mitigation-and-bric.md) *(Term 2 (2025–Present))*
 - [**Unlawful DOGE Pooling of IRS, SSA, Healthcare & Immigration Databases**](./doge-and-civil-service-purges/doge-cross-agency-surveillance-data-pooling.md) *(Term 2 (2025–Present))*
 - [**Chaotic GSA Mass Lease Cancellations & Public-Building Fire Sales**](./doge-and-civil-service-purges/gsa-federal-building-and-lease-selloff.md) *(Term 2 (2025–Present))*
+- [**EO 13771 'Two-for-One' Deregulation Mandate**](./doge-and-civil-service-purges/eo-13771-two-for-one-deregulation.md) *(Term 1 (2017–2021))*
+- [**EO 13777 Agency Deregulation Task Forces Stacked With Lobbyists**](./doge-and-civil-service-purges/eo-13777-deregulation-task-forces.md) *(Term 1 (2017–2021))*
+- [**Hollowing Out the State Department's Career Foreign Service**](./doge-and-civil-service-purges/hollowing-out-state-dept-foreign-service.md) *(Term 1 (2017–2021))*
+- [**Relocating USDA Research Agencies to Force Scientist Resignations**](./doge-and-civil-service-purges/usda-ers-nifa-kansas-city-relocation.md) *(Term 1 (2017–2021))*
+- [**Relocating BLM Headquarters to Grand Junction to Hollow Out Staff**](./doge-and-civil-service-purges/blm-hq-relocation-grand-junction.md) *(Term 1 (2017–2021))*
+- [**Ruling by Unlawful Acting Officials (Wolf, Cuccinelli, Pendley)**](./doge-and-civil-service-purges/unlawful-acting-officials-wolf-cuccinelli-whitaker.md) *(Term 1 (2017–2021))*
+- [**35-Day Longest Federal Shutdown in U.S. History Over Border Wall**](./doge-and-civil-service-purges/shutdown-2018-2019-longest-35-days.md) *(Term 1 (2017–2021))*
+- [**Firing Intelligence IG Michael Atkinson Over Ukraine Whistleblower**](./doge-and-civil-service-purges/firing-ig-michael-atkinson.md) *(Term 1 (2017–2021))*
+- [**Firing State Department IG Steve Linick While He Probed Pompeo**](./doge-and-civil-service-purges/firing-state-ig-steve-linick.md) *(Term 1 (2017–2021))*
+- [**Ousting HHS Watchdog Christi Grimm & DOT Watchdog Mitch Behm**](./doge-and-civil-service-purges/firing-hhs-ig-christi-grimm-dot-ig-mitch-behm.md) *(Term 1 (2017–2021))*
+- [**Shutting Down OMB's Public Federal Spending Apportionment Database**](./doge-and-civil-service-purges/shutting-down-public-omb-federal-spending-database.md) *(Term 2 (2025–Present))*
+- [**Purging Librarian of Congress Carla Hayden & Copyright Register Shira Perlmutter**](./doge-and-civil-service-purges/firing-librarian-of-congress-carla-hayden-and-shira-perlmutter.md) *(Term 2 (2025–Present))*
+- [**Firing U.S. Archivist Colleen Shogan at the National Archives**](./doge-and-civil-service-purges/firing-national-archives-archivist-colleen-shogan.md) *(Term 2 (2025–Present))*
+- [**Unlawfully Firing CPSC Democratic Commissioners (Boyle v. Trump)**](./doge-and-civil-service-purges/firing-cpsc-democratic-commissioners-boyle-v-trump.md) *(Term 2 (2025–Present))*
+- [**Gutting Quorum at the Privacy & Civil Liberties Oversight Board (PCLOB)**](./doge-and-civil-service-purges/firing-pclob-privacy-oversight-board-members.md) *(Term 2 (2025–Present))*
+- [**Firing Surface Transportation Board, NCUA & Independent Financial Regulators**](./doge-and-civil-service-purges/purging-stb-ncua-and-fdic-independent-board-members.md) *(Term 2 (2025–Present))*
+- [**Targeting & Dismantling the CDFI Fund for Underserved Communities**](./doge-and-civil-service-purges/dismantling-cdfi-fund-community-development-grants.md) *(Term 2 (2025–Present))*
+- [**Dismantling the Federal Mediation & Conciliation Service (FMCS)**](./doge-and-civil-service-purges/dismantling-fmcs-federal-labor-mediation-service.md) *(Term 2 (2025–Present))*
+- [**Gutting the Woodrow Wilson Center & U.S. African Development Foundation**](./doge-and-civil-service-purges/dismantling-woodrow-wilson-center-and-african-development-foundation.md) *(Term 2 (2025–Present))*
+- [**Gutting NSF STEM Grants, Peer Review & Career Scientific Staff**](./doge-and-civil-service-purges/gutting-nsf-stem-grants-and-firing-scientific-staff.md) *(Term 2 (2025–Present))*
+- [**Slashing NASA Earth-Science, Satellite & Climate-Monitoring Missions**](./doge-and-civil-service-purges/gutting-nasa-earth-science-and-climate-satellite-missions.md) *(Term 2 (2025–Present))*
+- [**Gutting USGS Earthquake, Volcano & Water-Monitoring Networks**](./doge-and-civil-service-purges/gutting-usgs-earthquake-water-and-geological-monitoring.md) *(Term 2 (2025–Present))*
+- [**Slashing CISA Cyber-Defense Teams & Threat-Hunting Capacity**](./doge-and-civil-service-purges/gutting-cisa-cyber-defense-and-infrastructure-protection.md) *(Term 2 (2025–Present))*
+- [**Slashing NWS Weather-Balloon Launches & Forecasting Office Staffing**](./doge-and-civil-service-purges/slashing-nws-weather-balloons-and-forecasting-offices.md) *(Term 2 (2025–Present))*
+- [**Revolving-Door IRS Commissioner Chaos Amid DOGE Power Struggles**](./doge-and-civil-service-purges/forcing-acting-irs-commissioner-turnover-and-doge-clashes.md) *(Term 2 (2025–Present))*
+- [**Threatening to Seize USPS Independence & Oust the Postal Board**](./doge-and-civil-service-purges/attacking-usps-independence-and-postal-board-of-governors.md) *(Term 2 (2025–Present))*
+- [**Weaponizing OPM '5 Things You Did Last Week' Harassment Emails**](./doge-and-civil-service-purges/weaponizing-opm-five-things-loyalty-emails.md) *(Term 2 (2025–Present))*
+- [**Coerced Return-to-Office Without Desks & Defying Grant-Unfreezing Orders**](./doge-and-civil-service-purges/coerced-return-to-office-without-desks-and-defying-grant-orders.md) *(Term 2 (2025–Present))*
 
-### 5. [Tariffs, Trade Wars & Price Spikes](./tariffs-and-trade-wars/index.md) (10)
+### 5. [Tariffs, Trade Wars & Price Spikes](./tariffs-and-trade-wars/index.md) (22)
 
 - [**Term 1 Section 232 Steel & Aluminum Tariffs on Democratic Allies**](./tariffs-and-trade-wars/term1-section-232-steel-aluminum-tariffs.md) *(Term 1 (2017–2021))*
 - [**Term 1 Section 301 China Trade War Taxing \$360B+ in Goods**](./tariffs-and-trade-wars/term1-section-301-china-trade-war.md) *(Term 1 (2017–2021))*
@@ -135,8 +251,20 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**50% Coercive Tariffs on Canada Tied to '51st State' Annexation Threats**](./tariffs-and-trade-wars/canada-50-percent-tariff-coercion-and-51st-state.md) *(Term 2 (2025–Present))*
 - [**Unlawful Executive Tariff Overreach Challenged in Court of International Trade**](./tariffs-and-trade-wars/court-of-international-trade-tariff-overreach.md) *(Term 2 (2025–Present))*
 - [**Paralyzing the WTO Appellate Body & Breaking Rules-Based Trade Enforcement**](./tariffs-and-trade-wars/paralyzing-wto-appellate-body-and-trade-dispute-rules.md) *(Term 1 (2017–2021))*
+- [**Withdrawing From TPP Without an Asia-Pacific Trade Alternative**](./tariffs-and-trade-wars/withdrawing-from-tpp-without-alternative.md) *(Term 1 (2017–2021))*
+- [**Section 201 Washing-Machine & Solar-Panel Tariffs**](./tariffs-and-trade-wars/washing-machine-and-solar-panel-tariffs.md) *(Term 1 (2017–2021))*
+- [**EU Airbus, Wine, Cheese & Whiskey Tariff Escalation**](./tariffs-and-trade-wars/eu-airbus-wine-cheese-tariff-war.md) *(Term 1 (2017–2021))*
+- [**Threatening 5% to 25% Coercive Tariffs on Mexico Over Migration**](./tariffs-and-trade-wars/mexico-border-coercion-tariff-threat-2019.md) *(Term 1 (2017–2021))*
+- [**Revoking India's GSP Duty-Free Trade Preferences**](./tariffs-and-trade-wars/revoking-india-gsp-trade-preferences.md) *(Term 1 (2017–2021))*
+- [**Chaotic NAFTA Withdrawal & Auto-Parts Tariff Threats**](./tariffs-and-trade-wars/chaotic-nafta-and-auto-tariff-threats.md) *(Term 1 (2017–2021))*
+- [**SCOTUS Ruling Striking Down IEEPA Tariffs & Immediate Replacement Evasion**](./tariffs-and-trade-wars/scotus-learning-resources-striking-ieepa-tariffs-and-evasion.md) *(Term 2 (2025–Present))*
+- [**Punitive Tariffs on Brazil to Intimidate Courts Prosecuting Bolsonaro**](./tariffs-and-trade-wars/brazil-punitive-tariffs-over-bolsonaro-prosecution.md) *(Term 2 (2025–Present))*
+- [**India 25% Secondary-Sanctions Tariffs & Diplomatic Whiplash**](./tariffs-and-trade-wars/india-25-percent-secondary-sanctions-tariffs.md) *(Term 2 (2025–Present))*
+- [**Threatening 200% Tariffs on French & European Wine and Spirits**](./tariffs-and-trade-wars/eu-and-french-wine-200-percent-tariff-threat.md) *(Term 2 (2025–Present))*
+- [**White House Attacks on Amazon for Disclosing Tariff Price Impacts**](./tariffs-and-trade-wars/attacking-amazon-over-showing-tariff-price-impacts.md) *(Term 2 (2025–Present))*
+- [**Shotgun Section 301 & Section 232 Investigation Spree Across 60 Economies**](./tariffs-and-trade-wars/section-301-investigation-spree-across-60-economies.md) *(Term 2 (2025–Present))*
 
-### 6. [Weaponized DOJ & Rule-of-Law Collapse](./weaponized-doj-and-rule-of-law/index.md) (15)
+### 6. [Weaponized DOJ & Rule-of-Law Collapse](./weaponized-doj-and-rule-of-law/index.md) (42)
 
 - [**Firing FBI Director James Comey & Ten Documented Acts of Mueller Obstruction**](./weaponized-doj-and-rule-of-law/firing-james-comey-and-mueller-obstruction.md) *(Term 1 (2017–2021))*
 - [**AG William Barr Overruling Career Prosecutors for Roger Stone & Michael Flynn**](./weaponized-doj-and-rule-of-law/barr-interference-in-stone-and-flynn-cases.md) *(Term 1 (2017–2021))*
@@ -153,8 +281,35 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Resuming Federal Execution Spree & Expanding For-Profit Private Prisons**](./weaponized-doj-and-rule-of-law/reviving-federal-executions-and-private-prisons.md) *(Both Terms)*
 - [**Deploying Unmarked Federal Agents in Portland & Federalizing Troops in Los Angeles**](./weaponized-doj-and-rule-of-law/deploying-unmarked-federal-agents-portland-and-la-troops.md) *(Both Terms)*
 - [**Purging Joint Chiefs Chair Gen. CQ Brown & Top Pentagon JAG Legal Officers**](./weaponized-doj-and-rule-of-law/purging-joint-chiefs-and-top-military-jag-lawyers.md) *(Term 2 (2025–Present))*
+- [**Firing SDNY U.S. Attorney Preet Bharara After Promising Independence**](./weaponized-doj-and-rule-of-law/firing-us-attorney-preet-bharara.md) *(Term 1 (2017–2021))*
+- [**Ousting SDNY U.S. Attorney Geoffrey Berman During Trump-Ally Probes**](./weaponized-doj-and-rule-of-law/firing-sdny-geoffrey-berman.md) *(Term 1 (2017–2021))*
+- [**Firing FBI Deputy Director Andrew McCabe Hours Before Pension**](./weaponized-doj-and-rule-of-law/firing-andrew-mccabe-before-pension.md) *(Term 1 (2017–2021))*
+- [**Firing Peter Strzok & Publicly Targeting FBI Investigators**](./weaponized-doj-and-rule-of-law/firing-peter-strzok-targeting-fbi.md) *(Term 1 (2017–2021))*
+- [**Firing Attorney General Jeff Sessions Over Mueller Recusal**](./weaponized-doj-and-rule-of-law/firing-ag-jeff-sessions-mueller-recusal.md) *(Term 1 (2017–2021))*
+- [**Installing Unconfirmed Loyalist Matthew Whitaker as Acting AG**](./weaponized-doj-and-rule-of-law/appointing-acting-ag-matthew-whitaker.md) *(Term 1 (2017–2021))*
+- [**AG Barr's Misleading Four-Page Mueller Report Summary**](./weaponized-doj-and-rule-of-law/barr-four-page-mueller-distortion.md) *(Term 1 (2017–2021))*
+- [**Weaponized Durham Special Counsel & 'Obamagate' Probe**](./weaponized-doj-and-rule-of-law/weaponized-durham-obamagate-probe.md) *(Term 1 (2017–2021))*
+- [**Pardoning Blackwater Contractors Who Massacred 14 Iraqi Civilians**](./weaponized-doj-and-rule-of-law/pardoning-blackwater-nisour-square-contractors.md) *(Term 1 (2017–2021))*
+- [**Pardoning War Criminal Eddie Gallagher & Overruling Navy Leaders**](./weaponized-doj-and-rule-of-law/pardoning-eddie-gallagher-overruling-navy.md) *(Term 1 (2017–2021))*
+- [**Firing Capt. Brett Crozier for Warning About a COVID Outbreak**](./weaponized-doj-and-rule-of-law/firing-capt-brett-crozier-uss-roosevelt.md) *(Term 1 (2017–2021))*
+- [**Charlottesville 'Very Fine People on Both Sides' After Neo-Nazi Murder**](./weaponized-doj-and-rule-of-law/charlottesville-very-fine-people-response.md) *(Term 1 (2017–2021))*
+- [**Cutting Grants to Fight Neo-Nazi & White-Supremacist Terrorism**](./weaponized-doj-and-rule-of-law/cutting-domestic-extremism-prevention-grants.md) *(Term 1 (2017–2021))*
+- [**Blanket Stonewalling of Congressional Subpoenas & Impeachment Witnesses**](./weaponized-doj-and-rule-of-law/blocking-congressional-subpoenas-impeachment.md) *(Term 1 (2017–2021))*
+- [**Retaliatory Security-Clearance Purge & Attacks on Federal Judges**](./weaponized-doj-and-rule-of-law/brennan-clearance-revocation-and-judge-attacks.md) *(Term 1 (2017–2021))*
+- [**Bondi Memo Dismantling KleptoCapture & Redirecting DOJ to Political Priorities**](./weaponized-doj-and-rule-of-law/bondi-memo-ending-kleptocapture-and-politicizing-doj-priorities.md) *(Term 2 (2025–Present))*
+- [**Disbanding the FBI Foreign Influence Task Force**](./weaponized-doj-and-rule-of-law/disbanding-fbi-foreign-influence-task-force.md) *(Term 2 (2025–Present))*
+- [**Mass Prosecutor Resignations at SDNY & D.C. U.S. Attorney's Office**](./weaponized-doj-and-rule-of-law/mass-prosecutor-resignations-sdny-and-dc-us-attorney.md) *(Term 2 (2025–Present))*
+- [**Installing Trump's Personal Criminal Defense Lawyers in Top DOJ Seats**](./weaponized-doj-and-rule-of-law/installing-personal-defense-attorneys-in-top-doj-seats.md) *(Term 2 (2025–Present))*
+- [**Deploying Armed National Guard & Federal Forces to D.C., L.A., Chicago & Portland**](./weaponized-doj-and-rule-of-law/national-guard-and-federal-agents-in-dc-la-chicago-portland.md) *(Term 2 (2025–Present))*
+- [**Threatening to Repeal D.C. Home Rule & Seize Local Metropolitan Police**](./weaponized-doj-and-rule-of-law/threatening-to-seize-dc-home-rule-and-police.md) *(Term 2 (2025–Present))*
+- [**Purging Women & Minority Senior Military Officers Across the Pentagon**](./weaponized-doj-and-rule-of-law/purging-women-and-minority-senior-military-officers.md) *(Term 2 (2025–Present))*
+- [**Reverting Fort Liberty & Fort Moore Back to Confederate Base Names**](./weaponized-doj-and-rule-of-law/renaming-us-military-bases-back-to-confederate-names.md) *(Term 2 (2025–Present))*
+- [**Gutting Military Equal-Opportunity, DEI & Harassment-Prevention Offices**](./weaponized-doj-and-rule-of-law/dismantling-military-sexual-assault-and-equal-opportunity-offices.md) *(Term 2 (2025–Present))*
+- [**Repeatedly Threatening to Invoke the Insurrection Act Against U.S. Protests**](./weaponized-doj-and-rule-of-law/threatening-to-invoke-insurrection-act-domestically.md) *(Term 2 (2025–Present))*
+- [**Targeting Federal Judges' Families & Public Attacks on Courts**](./weaponized-doj-and-rule-of-law/targeting-federal-judges-families-and-attacking-scotus.md) *(Term 2 (2025–Present))*
+- [**Gutting ATF Gun-Trafficking Enforcement & Gun-Safety Rules**](./weaponized-doj-and-rule-of-law/gutting-atf-gun-trafficking-enforcement-while-militarizing-raids.md) *(Term 2 (2025–Present))*
 
-### 7. [Healthcare, COVID-19 & Public Health Sabotage](./healthcare-covid-and-public-health/index.md) (13)
+### 7. [Healthcare, COVID-19 & Public Health Sabotage](./healthcare-covid-and-public-health/index.md) (35)
 
 - [**Deliberately Downplaying COVID-19 & Pushing to 'Slow the Testing Down'**](./healthcare-covid-and-public-health/covid-19-downplaying-and-testing-suppression.md) *(Term 1 (2017–2021))*
 - [**Forcing States Into PPE Bidding Wars & Seizing Hospital Medical Supplies**](./healthcare-covid-and-public-health/covid-ppe-hoarding-and-state-bidding-wars.md) *(Term 1 (2017–2021))*
@@ -169,8 +324,30 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Gutting FDA Food-Safety Inspectors, Lab Testing & Drug-Approval Scientists**](./healthcare-covid-and-public-health/gutting-fda-food-safety-and-drug-inspection-staff.md) *(Term 2 (2025–Present))*
 - [**Canceling mRNA Bird-Flu & Next-Generation Pandemic Vaccine Contracts**](./healthcare-covid-and-public-health/canceling-mrna-bird-flu-and-pandemic-vaccine-contracts.md) *(Term 2 (2025–Present))*
 - [**Rolling Back Minimum Safe Staffing Standards for Elder Nursing Homes**](./healthcare-covid-and-public-health/repealing-nursing-home-safe-staffing-standards.md) *(Both Terms)*
+- [**Disbanding the NSC Global Health Security Pandemic Unit**](./healthcare-covid-and-public-health/disbanding-nsc-pandemic-unit-2018.md) *(Term 1 (2017–2021))*
+- [**CDC Faulty COVID Tests & Failing to Leverage WHO Test Kits**](./healthcare-covid-and-public-health/rejecting-who-tests-and-cdc-testing-debacle.md) *(Term 1 (2017–2021))*
+- [**Mocking Masks & Turning Basic Public Health Into a Culture War**](./healthcare-covid-and-public-health/mocking-masks-and-politicizing-public-health.md) *(Term 1 (2017–2021))*
+- [**Pushing Unproven Hydroxychloroquine & Musings on Injecting Disinfectant**](./healthcare-covid-and-public-health/pushing-hydroxychloroquine-and-disinfectant.md) *(Term 1 (2017–2021))*
+- [**Pressuring the FDA on Convalescent Plasma & Pre-Election Vaccines**](./healthcare-covid-and-public-health/pressuring-fda-plasma-and-vaccine-timeline.md) *(Term 1 (2017–2021))*
+- [**Installing Scott Atlas to Push Reckless 'Herd Immunity' Strategy**](./healthcare-covid-and-public-health/installing-scott-atlas-herd-immunity.md) *(Term 1 (2017–2021))*
+- [**Political Appointees Rewriting CDC Asymptomatic Testing Guidance**](./healthcare-covid-and-public-health/altering-cdc-asymptomatic-testing-guidance.md) *(Term 1 (2017–2021))*
+- [**Terminating ACA Cost-Sharing Reduction Subsidies Overnight**](./healthcare-covid-and-public-health/terminating-aca-csr-subsidies-2017.md) *(Term 1 (2017–2021))*
+- [**Backing Texas v. Azar Lawsuit to Kill Pre-Existing Condition Protections**](./healthcare-covid-and-public-health/backing-texas-v-azar-preexisting-conditions.md) *(Term 1 (2017–2021))*
+- [**Slashing ACA Open-Enrollment Advertising & Navigator Help by 90%**](./healthcare-covid-and-public-health/slashing-aca-enrollment-outreach-90-percent.md) *(Term 1 (2017–2021))*
+- [**Repealing the ACA Individual Mandate With No Replacement Plan**](./healthcare-covid-and-public-health/repealing-aca-individual-mandate-without-replacement.md) *(Term 1 (2017–2021))*
+- [**Preventable Post-Dobbs Maternal Fatalities Under State Abortion Bans**](./healthcare-covid-and-public-health/preventable-post-dobbs-maternal-fatalities.md) *(Term 2 (2025–Present))*
+- [**Firing CDC Director Susan Monarez & Mass Infectious-Disease Leadership Exodus**](./healthcare-covid-and-public-health/firing-cdc-director-susan-monarez-and-leadership-exodus.md) *(Term 2 (2025–Present))*
+- [**Gutting HHS Infectious-Disease, HIV Prevention & STD Surveillance Programs**](./healthcare-covid-and-public-health/dismantling-hhs-office-of-infectious-disease-and-hiv-prevention.md) *(Term 2 (2025–Present))*
+- [**Clawing Back \$1B+ in Pandemic-Preparedness & Local Health Grants**](./healthcare-covid-and-public-health/canceling-1b-pandemic-preparedness-and-flu-surveillance-grants.md) *(Term 2 (2025–Present))*
+- [**Shutting Down NIOSH Worker-Health, Black-Lung & Mine-Safety Labs**](./healthcare-covid-and-public-health/shutting-down-niosh-worker-health-and-black-lung-labs.md) *(Term 2 (2025–Present))*
+- [**Attacking Community Water Fluoridation & Dental-Health Programs**](./healthcare-covid-and-public-health/attacking-water-fluoridation-and-public-dental-health.md) *(Term 2 (2025–Present))*
+- [**Pushing Debunked Autism-Vaccine Studies & Federal Autism Registry**](./healthcare-covid-and-public-health/unproven-autism-vaccine-studies-and-health-data-registry.md) *(Term 2 (2025–Present))*
+- [**Squeezing Rural Hospitals & Community Health Center Grants**](./healthcare-covid-and-public-health/defunding-rural-hospital-and-community-health-center-grants.md) *(Term 2 (2025–Present))*
+- [**Cutting VA PACT Act, Toxic-Exposure & Mental-Health Staffing Targets**](./healthcare-covid-and-public-health/cutting-va-pact-act-and-veterans-mental-health-staffing.md) *(Term 2 (2025–Present))*
+- [**Gutting ARPA-H & National Cancer Institute Research Staff**](./healthcare-covid-and-public-health/gutting-arpa-h-and-nci-cancer-research-staff.md) *(Term 2 (2025–Present))*
+- [**Restricting Respiratory & COVID Vaccine Access for Uninsured Families**](./healthcare-covid-and-public-health/ending-uninsured-respiratory-and-covid-vaccine-access.md) *(Term 2 (2025–Present))*
 
-### 8. [Climate Sabotage, EPA Rollbacks & Public Lands](./climate-epa-and-public-lands/index.md) (17)
+### 8. [Climate Sabotage, EPA Rollbacks & Public Lands](./climate-epa-and-public-lands/index.md) (50)
 
 - [**Withdrawing the United States from the Paris Climate Agreement (Twice)**](./climate-epa-and-public-lands/withdrawing-from-paris-climate-agreement-twice.md) *(Both Terms)*
 - [**Repealing the Clean Power Plan & Biden Power-Plant Carbon Standards**](./climate-epa-and-public-lands/repealing-clean-power-plan-and-power-plant-carbon-rules.md) *(Both Terms)*
@@ -189,8 +366,41 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Declaring a Fake 'Energy Emergency' for Coal Bailouts & LNG Exports**](./climate-epa-and-public-lands/fast-tracking-lng-exports-and-coal-bailouts.md) *(Term 2 (2025–Present))*
 - [**Shutting Down EPA Environmental Justice Offices & Halting Polluter Enforcement**](./climate-epa-and-public-lands/dismantling-epa-environmental-justice-and-superfund-enforcement.md) *(Term 2 (2025–Present))*
 - [**Fast-Tracking Deep-Sea Seabed Mining & Gutting Appliance Efficiency Standards**](./climate-epa-and-public-lands/deep-sea-mining-and-repealing-appliance-efficiency-standards.md) *(Both Terms)*
+- [**Repealing the Coal Stream Protection Rule**](./climate-epa-and-public-lands/repealing-coal-stream-protection-rule.md) *(Term 1 (2017–2021))*
+- [**Greenlighting the Pebble Mine Threat to Bristol Bay Salmon**](./climate-epa-and-public-lands/greenlighting-pebble-mine-bristol-bay.md) *(Term 1 (2017–2021))*
+- [**Stripping Roadless Protections from the Tongass National Forest**](./climate-epa-and-public-lands/stripping-tongass-national-forest-roadless-rule.md) *(Term 1 (2017–2021))*
+- [**Gutting NEPA Environmental Review Rules for Federal Projects**](./climate-epa-and-public-lands/gutting-nepa-environmental-reviews-2020.md) *(Term 1 (2017–2021))*
+- [**Repealing the EPA Chemical-Plant Disaster Safety (RMP) Rule**](./climate-epa-and-public-lands/repealing-epa-chemical-plant-safety-rmp-rule.md) *(Term 1 (2017–2021))*
+- [**Revoking the National Ocean Policy to Favor Resource Extraction**](./climate-epa-and-public-lands/revoking-obama-ocean-policy-eo-13840.md) *(Term 1 (2017–2021))*
+- [**Approving the Keystone XL Tar-Sands Pipeline**](./climate-epa-and-public-lands/approving-keystone-xl-pipeline-permit.md) *(Term 1 (2017–2021))*
+- [**Fast-Tracking the Dakota Access Pipeline Over Tribal Objections**](./climate-epa-and-public-lands/fast-tracking-dakota-access-pipeline.md) *(Term 1 (2017–2021))*
+- [**Proposing to Open Nearly All U.S. Coasts to Offshore Oil Drilling**](./climate-epa-and-public-lands/opening-coasts-to-offshore-oil-drilling.md) *(Term 1 (2017–2021))*
+- [**Opening the Northeast Canyons Marine Monument to Commercial Fishing**](./climate-epa-and-public-lands/shrinking-northeast-canyons-marine-monument.md) *(Term 1 (2017–2021))*
+- [**Weakening Coal-Ash Pond and Power-Plant Toxic Water Rules**](./climate-epa-and-public-lands/weakening-coal-ash-toxic-water-rules.md) *(Term 1 (2017–2021))*
+- [**Gutting TSCA Toxic Chemical Safety Evaluations**](./climate-epa-and-public-lands/gutting-tsca-chemical-safety-reviews.md) *(Term 1 (2017–2021))*
+- [**Keeping Brain-Damaging Chlorpyrifos Pesticide Legal on Food Crops**](./climate-epa-and-public-lands/keeping-chlorpyrifos-pesticide-legal.md) *(Term 1 (2017–2021))*
+- [**Opening the Door to Discontinued Asbestos Uses**](./climate-epa-and-public-lands/allowing-asbestos-re-entry-snur.md) *(Term 1 (2017–2021))*
+- [**Purging Academic Scientists from EPA Science Advisory Boards**](./climate-epa-and-public-lands/purging-academic-scientists-epa-advisory-boards.md) *(Term 1 (2017–2021))*
+- [**Weakening Post-Deepwater Horizon Blowout-Preventer Safety Rules**](./climate-epa-and-public-lands/weakening-deepwater-horizon-blowout-preventer-rules.md) *(Term 1 (2017–2021))*
+- [**Repealing Federal Flood-Risk Building Standards Days Before Harvey**](./climate-epa-and-public-lands/repealing-federal-flood-risk-building-standards.md) *(Term 1 (2017–2021))*
+- [**Ordering Agencies to 'Sunset' Energy & Environmental Regulations Without Congress (EO 14270)**](./climate-epa-and-public-lands/eo-14270-conditional-sunset-of-energy-and-env-rules.md) *(Term 2 (2025–Present))*
+- [**Repealing DOE Energy-Efficiency Standards for Appliances, Heaters & Lighting**](./climate-epa-and-public-lands/repealing-doe-appliance-efficiency-standards.md) *(Term 2 (2025–Present))*
+- [**Repealing the 2009 EPA Greenhouse Gas Endangerment Finding**](./climate-epa-and-public-lands/rescinding-2009-epa-endangerment-finding.md) *(Term 2 (2025–Present))*
+- [**Dismantling the EPA Good Neighbor Cross-State Smog Rule**](./climate-epa-and-public-lands/repealing-epa-good-neighbor-smog-plan.md) *(Term 2 (2025–Present))*
+- [**Freezing \$5 Billion in NEVI Electric-Vehicle Charging Network Funds**](./climate-epa-and-public-lands/freezing-nevi-ev-charging-network-funds.md) *(Term 2 (2025–Present))*
+- [**Clawing Back \$20 Billion in EPA Greenhouse Gas Reduction Fund Awards**](./climate-epa-and-public-lands/clawing-back-20b-epa-greenhouse-gas-reduction-fund.md) *(Term 2 (2025–Present))*
+- [**Using DOE Section 202(c) Emergency Orders to Force Aging Coal Plants Open**](./climate-epa-and-public-lands/doe-202c-orders-forcing-coal-plants-open.md) *(Term 2 (2025–Present))*
+- [**Opening Alaska's NPR-A & Western Sage-Grouse Habitat to Oil & Gas Leasing**](./climate-epa-and-public-lands/leasing-alaska-npra-and-sage-grouse-habitat.md) *(Term 2 (2025–Present))*
+- [**Rescinding Government-Wide CEQ NEPA Environmental-Review Rules**](./climate-epa-and-public-lands/rescinding-ceq-nepa-implementing-rules.md) *(Term 2 (2025–Present))*
+- [**Ordering Accelerated Clear-Cut Logging Across National Forests (EO 14225)**](./climate-epa-and-public-lands/eo-14225-accelerated-national-forest-logging.md) *(Term 2 (2025–Present))*
+- [**Dismantling EPA's Independent Office of Research and Development (ORD)**](./climate-epa-and-public-lands/gutting-epa-office-of-research-and-development.md) *(Term 2 (2025–Present))*
+- [**Rolling Back PFAS Drinking-Water Standards & Weakening Superfund Protections**](./climate-epa-and-public-lands/rolling-back-pfas-drinking-water-and-superfund-rules.md) *(Term 2 (2025–Present))*
+- [**Undermining Global Plastics Treaty & International Climate-Finance Commitments**](./climate-epa-and-public-lands/withdrawing-from-global-plastics-and-climate-finance-talks.md) *(Term 2 (2025–Present))*
+- [**Suing States (New York, Vermont) Over Climate Superfund Polluter-Pays Laws**](./climate-epa-and-public-lands/doj-lawsuits-against-ny-vt-climate-superfund-laws.md) *(Term 2 (2025–Present))*
+- [**Weakening NRC Nuclear-Safety Independence & FERC Transmission Planning**](./climate-epa-and-public-lands/weakening-nrc-independence-and-ferc-grid-planning.md) *(Term 2 (2025–Present))*
+- [**Gutting NOAA/NWS Climate Data Portals & Hurricane-Research Flight Capacity**](./climate-epa-and-public-lands/dismantling-noaa-climate-portals-and-hurricane-flights.md) *(Term 2 (2025–Present))*
 
-### 9. [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./taxes-debt-and-safety-net-cuts/index.md) (13)
+### 9. [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./taxes-debt-and-safety-net-cuts/index.md) (29)
 
 - [**2017 Tax Cuts and Jobs Act (TCJA) Billionaire & Corporate Giveaway**](./taxes-debt-and-safety-net-cuts/2017-tax-cuts-and-jobs-act-billionaire-giveaway.md) *(Term 1 (2017–2021))*
 - [**Adding \$7.8 Trillion to the National Debt in Term 1**](./taxes-debt-and-safety-net-cuts/7-8-trillion-term-1-national-debt-explosion.md) *(Term 1 (2017–2021))*
@@ -205,8 +415,24 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Intimidating the Federal Reserve & Threatening to Fire Chair Powell**](./taxes-debt-and-safety-net-cuts/attacking-federal-reserve-independence.md) *(Both Terms)*
 - [**Freezing & Politicizing DOT Transit, Rail & Bridge Infrastructure Grants**](./taxes-debt-and-safety-net-cuts/starving-public-transit-rail-and-local-infrastructure-grants.md) *(Term 2 (2025–Present))*
 - [**Excluding Poorest Families From Child Tax Credits & Starving Childcare Grants**](./taxes-debt-and-safety-net-cuts/blocking-refundable-child-tax-credit-and-childcare-aid.md) *(Both Terms)*
+- [**Capping the SALT Deduction to Punish Blue-State Taxpayers**](./taxes-debt-and-safety-net-cuts/salt-deduction-cap-punishing-blue-state-families.md) *(Term 1 (2017–2021))*
+- [**Opportunity Zone Tax Shelters Enriching Billionaire Real Estate Developers**](./taxes-debt-and-safety-net-cuts/opportunity-zone-billionaire-real-estate-shelters.md) *(Term 1 (2017–2021))*
+- [**Expanding Harsh Social Security Disability Benefit Reviews**](./taxes-debt-and-safety-net-cuts/expanding-harsh-social-security-disability-reviews.md) *(Term 1 (2017–2021))*
+- [**Proposing Annual Trillion-Dollar Cuts to Medicare and Medicaid**](./taxes-debt-and-safety-net-cuts/proposing-annual-trillion-dollar-medicare-medicaid-cuts.md) *(Term 1 (2017–2021))*
+- [**Obstructing \$20 Billion in Hurricane Maria Aid for Puerto Rico**](./taxes-debt-and-safety-net-cuts/obstructing-20-billion-puerto-rico-hurricane-maria-aid.md) *(Term 1 (2017–2021))*
+- [**Diverting FEMA Disaster Relief Funds to ICE Detention**](./taxes-debt-and-safety-net-cuts/diverting-fema-disaster-funds-to-ice-detention.md) *(Term 1 (2017–2021))*
+- [**Threatening to Withhold Federal Wildfire Relief from California**](./taxes-debt-and-safety-net-cuts/threatening-to-withhold-california-wildfire-relief.md) *(Term 1 (2017–2021))*
+- [**Cutting SNAP Food-Aid Waivers for Struggling Unemployed Adults**](./taxes-debt-and-safety-net-cuts/cutting-snap-work-waiver-flexibility-2019.md) *(Term 1 (2017–2021))*
+- [**Gutting SBA Staff & Restricting Small-Business and Disaster Lending**](./taxes-debt-and-safety-net-cuts/gutting-sba-lending-staff-and-disaster-loan-access.md) *(Term 2 (2025–Present))*
+- [**Restricting FEMA Individual Disaster Aid & Politicizing State Declarations**](./taxes-debt-and-safety-net-cuts/slashing-fema-individual-aid-and-politicizing-declarations.md) *(Term 2 (2025–Present))*
+- [**Slashing HUD Continuum of Care & Dismantling Housing-First Grants**](./taxes-debt-and-safety-net-cuts/cutting-hud-continuum-of-care-housing-first.md) *(Term 2 (2025–Present))*
+- [**Overhauling the \$42.5B BEAD Rural Broadband Program to Sideline Fiber & Municipal Networks**](./taxes-debt-and-safety-net-cuts/overhauling-bead-rural-broadband-against-fiber-and-munis.md) *(Term 2 (2025–Present))*
+- [**Targeting CDFI Community Banks & Low-Income Housing Tax Credit Protections**](./taxes-debt-and-safety-net-cuts/weakening-cdfi-community-banks-and-affordable-housing-credit.md) *(Term 2 (2025–Present))*
+- [**Slashing ACA, Medicare & Medicaid Enrollment Navigators by 90%**](./taxes-debt-and-safety-net-cuts/slashing-aca-medicare-medicaid-navigators-outreach.md) *(Term 2 (2025–Present))*
+- [**Raising Working-Family Health Premiums by Letting Enhanced ACA Tax Credits Expire**](./taxes-debt-and-safety-net-cuts/letting-enhanced-aca-premium-tax-credits-expire.md) *(Term 2 (2025–Present))*
+- [**Using Debt-Ceiling Brinkmanship to Force Austerity & Safety-Net Cuts**](./taxes-debt-and-safety-net-cuts/debt-ceiling-brinkmanship-for-austerity-cuts.md) *(Term 2 (2025–Present))*
 
-### 10. [Union Busting, Worker Harm & Consumer Rip-Offs](./labor-unions-and-consumer-protection/index.md) (13)
+### 10. [Union Busting, Worker Harm & Consumer Rip-Offs](./labor-unions-and-consumer-protection/index.md) (31)
 
 - [**Unlawfully Firing NLRB Member Gwynne Wilcox & Paralyzing Labor Law**](./labor-unions-and-consumer-protection/unlawful-firing-of-nlrb-member-gwynne-wilcox.md) *(Term 2 (2025–Present))*
 - [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](./labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) *(Both Terms)*
@@ -221,8 +447,26 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Repealing the Federal Contractor \$17.75 Minimum Wage & Prevailing-Wage Rules**](./labor-unions-and-consumer-protection/repealing-federal-contractor-minimum-wage-and-labor-standards.md) *(Term 2 (2025–Present))*
 - [**Undercutting the FTC Noncompete Ban & Airline Consumer Compensation**](./labor-unions-and-consumer-protection/blocking-federal-noncompete-ban-and-airline-refund-protections.md) *(Term 2 (2025–Present))*
 - [**Pausing Coal-Miner Black-Lung Silica Protections & Closing MSHA Safety Offices**](./labor-unions-and-consumer-protection/weakening-mine-safety-silica-rules-and-child-labor-enforcement.md) *(Term 2 (2025–Present))*
+- [**Repealing the Fair Pay and Safe Workplaces Anti-Wage-Theft Rule**](./labor-unions-and-consumer-protection/repealing-fair-pay-and-safe-workplaces-rule.md) *(Term 1 (2017–2021))*
+- [**Killing the CFPB Payday-Lending Ability-to-Repay Rule**](./labor-unions-and-consumer-protection/killing-cfpb-payday-lending-debt-trap-rule.md) *(Term 1 (2017–2021))*
+- [**Killing the CFPB Ban on Bank Forced-Arbitration Clauses**](./labor-unions-and-consumer-protection/killing-cfpb-ban-on-forced-bank-arbitration.md) *(Term 1 (2017–2021))*
+- [**Letting the DOL Retirement Fiduciary Rule Die**](./labor-unions-and-consumer-protection/repealing-dol-retirement-fiduciary-rule.md) *(Term 1 (2017–2021))*
+- [**Delaying and Weakening OSHA Beryllium and Silica Protections**](./labor-unions-and-consumer-protection/delaying-osha-beryllium-and-silica-protections.md) *(Term 1 (2017–2021))*
+- [**Rolling Back OSHA Workplace-Injury Public Reporting**](./labor-unions-and-consumer-protection/rolling-back-osha-electronic-injury-reporting.md) *(Term 1 (2017–2021))*
+- [**Term 1 NLRB Rollbacks Gutting Organizing and Joint-Employer Rules**](./labor-unions-and-consumer-protection/anti-union-term-1-nlrb-rollbacks.md) *(Term 1 (2017–2021))*
+- [**Repealing the Union-Buster Persuader Disclosure Rule**](./labor-unions-and-consumer-protection/repealing-union-buster-persuader-disclosure-rule.md) *(Term 1 (2017–2021))*
+- [**Weakening Farmworker Pesticide Zones and Restaurant Tip Rules**](./labor-unions-and-consumer-protection/weakening-farmworker-pesticide-and-tip-pooling-rules.md) *(Term 1 (2017–2021))*
+- [**Abandoning CFPB Open-Banking & Data-Broker Privacy Rules**](./labor-unions-and-consumer-protection/repealing-cfpb-open-banking-and-data-broker-rules.md) *(Term 2 (2025–Present))*
+- [**Abandoning CFPB Buy-Now-Pay-Later & Digital-Wallet Consumer Oversight**](./labor-unions-and-consumer-protection/dropping-cfpb-bnpl-and-digital-wallet-oversight.md) *(Term 2 (2025–Present))*
+- [**Weakening Corporate Merger Scrutiny & Antitrust Enforcement**](./labor-unions-and-consumer-protection/weakening-ftc-doj-merger-and-antitrust-enforcement.md) *(Term 2 (2025–Present))*
+- [**Rolling Back Davis-Bacon Prevailing-Wage & Federal-Contractor Safety Standards**](./labor-unions-and-consumer-protection/weakening-davis-bacon-and-contractor-labor-protections.md) *(Term 2 (2025–Present))*
+- [**Gutting OFCCP Equal-Pay Enforcement & Shrinking DOL Women's Workforce Oversight**](./labor-unions-and-consumer-protection/gutting-ofccp-equal-pay-and-womens-bureau-capacity.md) *(Term 2 (2025–Present))*
+- [**Attempting to Shut Down Job Corps Youth-Training Centers Nationwide**](./labor-unions-and-consumer-protection/attempting-to-shut-down-job-corps-nationwide.md) *(Term 2 (2025–Present))*
+- [**Cutting DOL Wage & Hour Division Investigators & Anti-Wage-Theft Enforcement**](./labor-unions-and-consumer-protection/cutting-dol-wage-and-hour-investigators.md) *(Term 2 (2025–Present))*
+- [**Stalling Airline Delay-Compensation & Disabled-Passenger Wheelchair Rules**](./labor-unions-and-consumer-protection/stalling-airline-passenger-compensation-and-wheelchair-rules.md) *(Term 2 (2025–Present))*
+- [**Moving to Eliminate the U.S. Chemical Safety Board (CSB)**](./labor-unions-and-consumer-protection/targeting-chemical-safety-board-elimination.md) *(Term 2 (2025–Present))*
 
-### 11. [Dismantling Public Education & Campus Coercion](./education-and-campus-attacks/index.md) (12)
+### 11. [Dismantling Public Education & Campus Coercion](./education-and-campus-attacks/index.md) (26)
 
 - [**Signing Executive Order 14242 to Dismantle the Department of Education**](./education-and-campus-attacks/executive-order-to-dismantle-department-of-education.md) *(Term 2 (2025–Present))*
 - [**Pushing Federal Tax-Credit & Public-Fund Vouchers for Private & Religious Schools**](./education-and-campus-attacks/diverting-public-school-money-to-private-religious-vouchers.md) *(Both Terms)*
@@ -236,8 +480,22 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Freezing Head Start Preschool Funding & Slashing Local School-Meal Grants**](./education-and-campus-attacks/cutting-head-start-and-free-school-meal-programs.md) *(Term 2 (2025–Present))*
 - [**Canceling \$900M in Education Research & \$600M in Teacher-Training Grants**](./education-and-campus-attacks/gutting-ies-education-research-and-teacher-prep-grants.md) *(Term 2 (2025–Present))*
 - [**Weaponizing Federal Accreditation Rules to Police Universities**](./education-and-campus-attacks/weaponizing-higher-education-accreditation.md) *(Term 2 (2025–Present))*
+- [**Rescinding Federal School-Discipline Racial-Equity Guidance**](./education-and-campus-attacks/rescinding-school-discipline-racial-equity-guidance.md) *(Term 1 (2017–2021))*
+- [**Rescinding Title IX Guidance Protecting Transgender Students**](./education-and-campus-attacks/rescinding-transgender-student-title-ix-guidance.md) *(Term 1 (2017–2021))*
+- [**Gutting Education Department Systemic Civil-Rights Probes**](./education-and-campus-attacks/gutting-ed-ocr-systemic-civil-rights-probes.md) *(Term 1 (2017–2021))*
+- [**Betsy DeVos Held in Contempt Over Defrauded Student-Loan Seizures**](./education-and-campus-attacks/devos-contempt-of-court-borrower-defense-stonewalling.md) *(Term 1 (2017–2021))*
+- [**Eliminating the Gainful Employment Rule for Predatory Colleges**](./education-and-campus-attacks/eliminating-gainful-employment-rule-2019.md) *(Term 1 (2017–2021))*
+- [**The 99% Public Service Loan Forgiveness Rejection Debacle**](./education-and-campus-attacks/99-percent-pslf-loan-forgiveness-rejection-debacle.md) *(Term 1 (2017–2021))*
+- [**The Partisan 1776 Commission Rewriting American Slavery History**](./education-and-campus-attacks/partisan-1776-commission-rewriting-slavery-history.md) *(Term 1 (2017–2021))*
+- [**Slashing Pell Grant Eligibility & Capping Graduate Student Loans**](./education-and-campus-attacks/slashing-pell-grant-eligibility-and-grad-loan-caps.md) *(Term 2 (2025–Present))*
+- [**Proposing Deep Cuts to K–12 Title I Low-Income & Rural School Funding**](./education-and-campus-attacks/targeting-title-i-and-rural-school-funding.md) *(Term 2 (2025–Present))*
+- [**Hiking University Endowment Taxes to Coerce Campus Governance**](./education-and-campus-attacks/university-endowment-tax-coercion.md) *(Term 2 (2025–Present))*
+- [**Freezing Federal Arts, Humanities & STEM Fellowships at Public Universities**](./education-and-campus-attacks/freezing-neh-nea-nsf-university-fellowships.md) *(Term 2 (2025–Present))*
+- [**Closing Regional ED Civil-Rights Offices & Weakening Special-Education Monitoring**](./education-and-campus-attacks/dismantling-ed-regional-civil-rights-and-idea-monitoring.md) *(Term 2 (2025–Present))*
+- [**Targeting Student Journalists & Suppressing Campus Free Assembly**](./education-and-campus-attacks/targeting-student-journalists-and-campus-assembly.md) *(Term 2 (2025–Present))*
+- [**Capping & Redirecting Federal Childcare and School-Infrastructure Grants**](./education-and-campus-attacks/redirecting-federal-childcare-and-school-facility-grants.md) *(Term 2 (2025–Present))*
 
-### 12. [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./civil-rights-women-and-lgbtq/index.md) (14)
+### 12. [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./civil-rights-women-and-lgbtq/index.md) (28)
 
 - [**Appointing Three Supreme Court Justices Who Overturned Roe v. Wade**](./civil-rights-women-and-lgbtq/appointing-justices-who-overturned-roe-v-wade.md) *(Term 1 (2017–2021))*
 - [**Rescinding EMTALA Emergency-Room Abortion Guidance & Gutting Clinic Protection**](./civil-rights-women-and-lgbtq/rescinding-emtala-emergency-abortion-guidance-and-face-act.md) *(Term 2 (2025–Present))*
@@ -253,8 +511,22 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Undermining Indigenous Treaties, Sacred Sites & Tribal Sovereignty**](./civil-rights-women-and-lgbtq/undermining-indigenous-treaties-and-tribal-sovereignty.md) *(Both Terms)*
 - [**Gutting Federal Disability-Rights Enforcement & Special-Education Oversight**](./civil-rights-women-and-lgbtq/weakening-ada-disability-rights-and-special-ed-oversight.md) *(Term 2 (2025–Present))*
 - [**Eliminating Minority Business Development Agency & Slashing USDA Civil Rights**](./civil-rights-women-and-lgbtq/canceling-minority-business-and-black-farmer-relief.md) *(Term 2 (2025–Present))*
+- [**Broadening Religious Exemptions for Federal Contractors to Discriminate**](./civil-rights-women-and-lgbtq/religious-exemption-rule-contractor-lgbtq-bias.md) *(Term 1 (2017–2021))*
+- [**DOJ Supreme Court Brief Arguing Employers Can Fire LGBTQ+ Workers**](./civil-rights-women-and-lgbtq/doj-bostock-brief-backing-firing-lgbtq-workers.md) *(Term 1 (2017–2021))*
+- [**Stripping ACA Section 1557 Healthcare Protections for Trans Patients**](./civil-rights-women-and-lgbtq/stripping-aca-section-1557-trans-healthcare-protections.md) *(Term 1 (2017–2021))*
+- [**Attempting to Dismantle HUD Equal Access Rules for Homeless Shelters**](./civil-rights-women-and-lgbtq/dismantling-hud-equal-access-homeless-shelter-rules.md) *(Term 1 (2017–2021))*
+- [**Labeling Democratic Cities 'Anarchist Jurisdictions' to Cut Grants**](./civil-rights-women-and-lgbtq/designating-democratic-cities-anarchist-jurisdictions.md) *(Term 1 (2017–2021))*
+- [**Term 1 Rollback of DOJ Policing Oversight and Consent Decrees**](./civil-rights-women-and-lgbtq/rolling-back-doj-policing-oversight-term-1.md) *(Term 1 (2017–2021))*
+- [**Official Xenophobic Rhetoric Driving Discriminatory Federal Policy**](./civil-rights-women-and-lgbtq/official-xenophobic-racist-rhetoric-driving-policy.md) *(Term 1 (2017–2021))*
+- [**Stripping Trans & Nonbinary Health, Housing & Prison Protections Across Agencies**](./civil-rights-women-and-lgbtq/stripping-trans-housing-health-and-prison-protections.md) *(Term 2 (2025–Present))*
+- [**Defunding Civil-Rights Legal Aid & Conditioning Domestic-Violence Shelter Grants**](./civil-rights-women-and-lgbtq/canceling-legal-aid-and-domestic-violence-shelter-grants.md) *(Term 2 (2025–Present))*
+- [**Removing Racial, Gender & LGBTQ+ Demographic Data from Federal Surveys**](./civil-rights-women-and-lgbtq/removing-demographic-and-lgbtq-data-from-federal-surveys.md) *(Term 2 (2025–Present))*
+- [**Shutting Down EPA's EJScreen & Federal Environmental-Justice Mapping Tools**](./civil-rights-women-and-lgbtq/rescinding-ejscreen-and-climate-equity-mapping-tools.md) *(Term 2 (2025–Present))*
+- [**Flipping DOJ's Civil Rights Division to Target State Anti-Discrimination Laws**](./civil-rights-women-and-lgbtq/doj-reversal-attacking-state-civil-rights-laws.md) *(Term 2 (2025–Present))*
+- [**Purging Civil-Rights & Diversity Plaques, Exhibits & Monuments Across Federal Sites**](./civil-rights-women-and-lgbtq/purging-diversity-and-history-plaques-federal-sites.md) *(Term 2 (2025–Present))*
+- [**Designating English-Only & Revoking Federal Language-Access Directives (EO 14224)**](./civil-rights-women-and-lgbtq/eo-14224-english-only-language-access-rollback.md) *(Term 2 (2025–Present))*
 
-### 13. [Press Freedom Attacks, Censorship & Cultural Purges](./press-freedom-and-censorship/index.md) (12)
+### 13. [Press Freedom Attacks, Censorship & Cultural Purges](./press-freedom-and-censorship/index.md) (27)
 
 - [**Dismantling Voice of America, Radio Free Europe & Radio Free Asia**](./press-freedom-and-censorship/dismantling-voice-of-america-and-radio-free-asia.md) *(Term 2 (2025–Present))*
 - [**Ordering the Defunding of NPR, PBS & the Corporation for Public Broadcasting**](./press-freedom-and-censorship/defunding-cpb-npr-and-pbs-public-broadcasting.md) *(Term 2 (2025–Present))*
@@ -268,8 +540,23 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Retaliating Against Whistleblowers & Gutting the Office of Special Counsel**](./press-freedom-and-censorship/retaliating-against-government-whistleblowers.md) *(Both Terms)*
 - [**Evicting Legacy Newsrooms from Pentagon Desks & Restricting Military Reporting**](./press-freedom-and-censorship/pentagon-press-office-evictions-and-access-restrictions.md) *(Term 2 (2025–Present))*
 - [**Repealing Net Neutrality & Threatening Independent Federal Economic Statistics**](./press-freedom-and-censorship/repealing-net-neutrality-and-suppressing-economic-data.md) *(Both Terms)*
+- [**Revoking CNN Correspondent Jim Acosta's White House Press Pass**](./press-freedom-and-censorship/revoking-cnn-jim-acosta-white-house-press-pass.md) *(Term 1 (2017–2021))*
+- [**Ending Formal White House Press Briefings for Over a Year**](./press-freedom-and-censorship/ending-daily-white-house-press-briefings-for-a-year.md) *(Term 1 (2017–2021))*
+- [**Sharpiegate: Doctored Hurricane Map and NOAA Gag Threat**](./press-freedom-and-censorship/sharpiegate-doctored-noaa-hurricane-map-nws-gag.md) *(Term 1 (2017–2021))*
+- [**Michael Pack's 2020 Purge of VOA and Global Broadcast Newsrooms**](./press-freedom-and-censorship/michael-pack-2020-usagm-voa-newsroom-purge.md) *(Term 1 (2017–2021))*
+- [**USPS Retaliation Threats Against Amazon and The Washington Post**](./press-freedom-and-censorship/usps-retaliation-threats-amazon-washington-post.md) *(Term 1 (2017–2021))*
+- [**Threatening to Open Up Libel Laws and Revoke NBC Licenses**](./press-freedom-and-censorship/threatening-libel-law-changes-and-nbc-licenses.md) *(Term 1 (2017–2021))*
+- [**Sustained 'Enemy of the People' Campaign and Press Intimidation**](./press-freedom-and-censorship/sustained-enemy-of-the-people-press-intimidation.md) *(Term 1 (2017–2021))*
+- [**Purging National Archives Leadership & Censoring Federal Historical Exhibits**](./press-freedom-and-censorship/purging-national-archives-and-federal-exhibits.md) *(Term 2 (2025–Present))*
+- [**Dismantling Voice of America & RFE/RL International Language Services**](./press-freedom-and-censorship/dismantling-voa-and-rferl-language-services.md) *(Term 2 (2025–Present))*
+- [**Suing Newsrooms & Pollsters (NYT, WSJ, CBS, ABC, Des Moines Register)**](./press-freedom-and-censorship/trump-lawsuits-against-nyt-wsj-cbs-abc-pollster.md) *(Term 2 (2025–Present))*
+- [**Banning Hundreds of Books Across DoDEA Schools & the U.S. Naval Academy**](./press-freedom-and-censorship/dodea-and-naval-academy-book-bans.md) *(Term 2 (2025–Present))*
+- [**Pressuring Tech Platforms & Dismantling U.S. Disinformation Research**](./press-freedom-and-censorship/pressuring-tech-platforms-and-disinfo-researchers.md) *(Term 2 (2025–Present))*
+- [**Suppressing Federal Climate, Health & Labor Datasets and Advisory Boards**](./press-freedom-and-censorship/suppressing-federal-science-data-and-advisory-boards.md) *(Term 2 (2025–Present))*
+- [**Cutting CPB Funding & Threatening Rural Public Radio/TV Emergency Stations**](./press-freedom-and-censorship/cutting-cpb-threatening-local-emergency-stations.md) *(Term 2 (2025–Present))*
+- [**Reviving DOJ Leak Subpoenas Against Investigative Journalists**](./press-freedom-and-censorship/leak-subpoenas-and-journalist-record-seizures.md) *(Term 2 (2025–Present))*
 
-### 14. [Foreign Policy Recklessness, NATO Sabotage & Wars](./foreign-policy-nato-and-wars/index.md) (17)
+### 14. [Foreign Policy Recklessness, NATO Sabotage & Wars](./foreign-policy-nato-and-wars/index.md) (43)
 
 - [**Helsinki Summit: Siding With Vladimir Putin Over U.S. Intelligence Agencies**](./foreign-policy-nato-and-wars/helsinki-summit-siding-with-putin-over-us-intelligence.md) *(Term 1 (2017–2021))*
 - [**Extorting Ukraine by Freezing Military Aid for Dirt on Biden (Impeachment 1)**](./foreign-policy-nato-and-wars/ukraine-military-aid-extortion-impeachment-1.md) *(Term 1 (2017–2021))*
@@ -288,3 +575,99 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - [**Signalgate: Leaking Live Yemen War Plans in an Unsecured Commercial Signal Chat**](./foreign-policy-nato-and-wars/hegseth-signalgate-classified-war-plans-leak.md) *(Term 2 (2025–Present))*
 - [**Embracing Dictators & Shielding Mohammed bin Salman After Khashoggi's Murder**](./foreign-policy-nato-and-wars/embracing-autocrats-and-shielding-khashoggi-murder.md) *(Both Terms)*
 - [**Unauthorized Military Strikes on Iran & Lethal Strikes on Unverified Maritime Vessels**](./foreign-policy-nato-and-wars/unilateral-strikes-on-iran-and-unauthorized-caribbean-strikes.md) *(Term 2 (2025–Present))*
+- [**Vetoing the Bipartisan Congress Yemen War-Powers Resolution**](./foreign-policy-nato-and-wars/vetoing-bipartisan-yemen-war-powers-resolution.md) *(Term 1 (2017–2021))*
+- [**Declaring a Fake Emergency to Force \$8 Billion in Saudi Arms Sales**](./foreign-policy-nato-and-wars/fake-emergency-8-billion-saudi-uae-arms-sales.md) *(Term 1 (2017–2021))*
+- [**Abruptly Ordering 12,000 U.S. Troops Out of Germany**](./foreign-policy-nato-and-wars/abruptly-pulling-12000-us-troops-from-germany.md) *(Term 1 (2017–2021))*
+- [**Extorting South Korea and Japan Over U.S. Military Basing Costs**](./foreign-policy-nato-and-wars/extorting-south-korea-and-japan-over-basing-costs.md) *(Term 1 (2017–2021))*
+- [**Moving the U.S. Embassy to Jerusalem and Closing the PLO Mission**](./foreign-policy-nato-and-wars/moving-us-embassy-jerusalem-closing-plo-mission.md) *(Term 1 (2017–2021))*
+- [**Recognizing Occupied Golan Heights and Cutting UNRWA Refugee Aid**](./foreign-policy-nato-and-wars/recognizing-golan-heights-and-cutting-unrwa-aid.md) *(Term 1 (2017–2021))*
+- [**Withdrawing from UNESCO and the UN Human Rights Council**](./foreign-policy-nato-and-wars/quitting-unesco-and-un-human-rights-council.md) *(Term 1 (2017–2021))*
+- [**Sabotaging G7 and G20 Summits and Pushing Russia's Readmission**](./foreign-policy-nato-and-wars/sabotaging-g7-and-g20-democratic-summits.md) *(Term 1 (2017–2021))*
+- [**Leaking Classified Israeli Intelligence to Russian Officials in the Oval Office**](./foreign-policy-nato-and-wars/leaking-classified-israeli-intel-to-russians-oval-office.md) *(Term 1 (2017–2021))*
+- [**Holding Secret, Undocumented One-on-One Meetings with Putin**](./foreign-policy-nato-and-wars/secret-undocumented-meetings-with-vladimir-putin.md) *(Term 1 (2017–2021))*
+- [**Ignoring Reports of Russian Bounties on U.S. Troops in Afghanistan**](./foreign-policy-nato-and-wars/ignoring-russian-bounties-us-troops-afghanistan.md) *(Term 1 (2017–2021))*
+- [**Calling Fallen Troops 'Suckers and Losers' and Attacking Gold Star Families**](./foreign-policy-nato-and-wars/calling-fallen-troops-suckers-losers-attacking-gold-star.md) *(Term 1 (2017–2021))*
+- [**Cutting Hundreds of Millions in Central America Humanitarian Aid**](./foreign-policy-nato-and-wars/cutting-central-america-humanitarian-aid-2019.md) *(Term 1 (2017–2021))*
+- [**Unilateral North Korea Concessions Amid Expanding Missile Arsenal**](./foreign-policy-nato-and-wars/unilateral-north-korea-concessions-missile-expansion.md) *(Term 1 (2017–2021))*
+- [**Operation Southern Spear: Unilateral Lethal Boat Strikes in the Caribbean & Eastern Pacific**](./foreign-policy-nato-and-wars/operation-southern-spear-caribbean-pacific-boat-strikes.md) *(Term 2 (2025–Present))*
+- [**Starving NED, IRI & NDI Global Democracy-Support Programs**](./foreign-policy-nato-and-wars/cutting-ned-iri-ndi-democracy-support-programs.md) *(Term 2 (2025–Present))*
+- [**Letting the New START Nuclear Arms-Control Treaty Expire Without Replacement**](./foreign-policy-nato-and-wars/letting-new-start-nuclear-treaty-expire.md) *(Term 2 (2025–Present))*
+- [**Coercing Wartime Ukraine Into Harsh Critical-Minerals Extraction Terms**](./foreign-policy-nato-and-wars/coercing-ukraine-over-critical-minerals-terms.md) *(Term 2 (2025–Present))*
+- [**Pulling U.S. Staff & Commitments From NATO European Deterrence Planning**](./foreign-policy-nato-and-wars/pulling-us-personnel-from-nato-deterrence-planning.md) *(Term 2 (2025–Present))*
+- [**Withdrawing From Global Health, Climate & UN Human-Rights Bodies (EO 14199)**](./foreign-policy-nato-and-wars/withdrawing-from-unhrc-who-and-rights-treaties.md) *(Term 2 (2025–Present))*
+- [**Sanctioning Foreign Judges, ICC Prosecutors & UN Human-Rights Officials**](./foreign-policy-nato-and-wars/sanctioning-foreign-judges-and-un-rights-officials.md) *(Term 2 (2025–Present))*
+- [**Alienating South Korea, Japan & Taiwan With Transactional Tariffs & Shakedowns**](./foreign-policy-nato-and-wars/alienating-japan-south-korea-taiwan-protectionism.md) *(Term 2 (2025–Present))*
+- [**Threatening Unilateral Military Intervention in Mexico & Escalating in Venezuela**](./foreign-policy-nato-and-wars/threatening-military-intervention-mexico-and-venezuela.md) *(Term 2 (2025–Present))*
+- [**Politicizing State Dept. Human-Rights Reports to Whitewash Allied Autocrats**](./foreign-policy-nato-and-wars/politicizing-state-dept-human-rights-reports.md) *(Term 2 (2025–Present))*
+- [**Dismantling USAID Disaster-Response (DART) Teams Worldwide**](./foreign-policy-nato-and-wars/dismantling-usaid-dart-disaster-response-teams.md) *(Term 2 (2025–Present))*
+- [**Slashing Global Refugee Assistance & UN Peacekeeping Contributions**](./foreign-policy-nato-and-wars/slashing-global-refugee-and-un-peacekeeping-aid.md) *(Term 2 (2025–Present))*
+
+### 15. [Corporate Enforcement Drops & Donor Leniency](./corporate-enforcement-drops/index.md) (67)
+
+- [**Dropped Banking, Credit & Consumer Finance Enforcement Cases (50 Companies)**](./corporate-enforcement-drops/sector-banking-and-consumer-finance.md) *(Term 2 (2025–Present))*
+- [**Dropped Big Tech & Software Platforms Enforcement Cases (44 Companies)**](./corporate-enforcement-drops/sector-technology.md) *(Term 2 (2025–Present))*
+- [**Dropped Crypto Exchanges & FinTech Enforcement Cases (26 Companies)**](./corporate-enforcement-drops/sector-crypto-and-fintech.md) *(Term 2 (2025–Present))*
+- [**Dropped Pharmaceuticals & Biotech Enforcement Cases (10 Companies)**](./corporate-enforcement-drops/sector-pharmaceuticals.md) *(Term 2 (2025–Present))*
+- [**Dropped Auto, Freight & Transportation Enforcement Cases (12 Companies)**](./corporate-enforcement-drops/sector-auto-and-transportation.md) *(Term 2 (2025–Present))*
+- [**Dropped Retail, Media & Consumer Products Enforcement Cases (11 Companies)**](./corporate-enforcement-drops/sector-retail-media-and-consumer-products.md) *(Term 2 (2025–Present))*
+- [**Dropped Healthcare Providers & Medical Devices Enforcement Cases (10 Companies)**](./corporate-enforcement-drops/sector-healthcare-and-medical-devices.md) *(Term 2 (2025–Present))*
+- [**Dropped Food, Beverage & Agribusiness Enforcement Cases (11 Companies)**](./corporate-enforcement-drops/sector-food-and-agribusiness.md) *(Term 2 (2025–Present))*
+- [**Dropped Other Corporate & Industrial Sectors Enforcement Cases (10 Companies)**](./corporate-enforcement-drops/sector-other-corporate-cases.md) *(Term 2 (2025–Present))*
+- [**Dropped Fossil Fuels, Utilities, Energy & Chemicals Enforcement Cases (9 Companies)**](./corporate-enforcement-drops/sector-fossil-fuels-energy-and-chemicals.md) *(Term 2 (2025–Present))*
+- [**Dropped Aerospace, Defense & Telecom Enforcement Cases (7 Companies)**](./corporate-enforcement-drops/sector-aerospace-defense-and-telecom.md) *(Term 2 (2025–Present))*
+- [**Dropped Entertainment, Hospitality & Restaurants Enforcement Cases (5 Companies)**](./corporate-enforcement-drops/sector-entertainment-hospitality-and-restaurants.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Nikola Corporation (DOJ)**](./corporate-enforcement-drops/dropped-case-nikola-corporation.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: X (SEC)**](./corporate-enforcement-drops/dropped-case-x.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: BitMEX (DOJ)**](./corporate-enforcement-drops/dropped-case-bitmex.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Navy Federal Credit Union (CFPB)**](./corporate-enforcement-drops/dropped-case-navy-federal-credit-union.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: American Therapeutic Corporation (DOJ, HHS)**](./corporate-enforcement-drops/dropped-case-american-therapeutic-corporation.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Acima (CFPB)**](./corporate-enforcement-drops/dropped-case-acima.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Toyota (DOJ, SEC)**](./corporate-enforcement-drops/dropped-case-toyota.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Grand Canyon University (ED)**](./corporate-enforcement-drops/dropped-case-grand-canyon-university.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Ozy Media (DOJ)**](./corporate-enforcement-drops/dropped-case-ozy-media.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Zoom Communications (SEC)**](./corporate-enforcement-drops/dropped-case-zoom-communications.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: National Collegiate Student Loan Trusts (CFPB)**](./corporate-enforcement-drops/dropped-case-national-collegiate-student-loan-trusts.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Goldman Sachs (DOJ)**](./corporate-enforcement-drops/dropped-case-goldman-sachs.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Exxon Mobil and Pioneer Natural Resources (FTC)**](./corporate-enforcement-drops/dropped-case-exxon-mobil-and-pioneer-natural-resources.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Bank of America (CFPB)**](./corporate-enforcement-drops/dropped-case-bank-of-america.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: PepsiCo (FTC)**](./corporate-enforcement-drops/dropped-case-pepsico.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Live Nation-Ticketmaster (DOJ)**](./corporate-enforcement-drops/dropped-case-live-nation-ticketmaster.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: GEO Group (NLRB)**](./corporate-enforcement-drops/dropped-case-geo-group.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Abbott Laboratories (DOJ)**](./corporate-enforcement-drops/dropped-case-abbott-laboratories.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Central Romana Corporation (CBP)**](./corporate-enforcement-drops/dropped-case-central-romana-corporation.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Anchorage Digital (OCC)**](./corporate-enforcement-drops/dropped-case-anchorage-digital.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: PayPal (SEC)**](./corporate-enforcement-drops/dropped-case-paypal.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Oak View Group (DOJ)**](./corporate-enforcement-drops/dropped-case-oak-view-group.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: MoneyGram (CFPB)**](./corporate-enforcement-drops/dropped-case-moneygram.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Juniper Networks (DOJ Antitrust)**](./corporate-enforcement-drops/dropped-case-juniper-networks.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Hewlett Packard Enterprise (DOJ Antitrust)**](./corporate-enforcement-drops/dropped-case-hewlett-packard-enterprise.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Uniswap Labs (SEC)**](./corporate-enforcement-drops/dropped-case-uniswap-labs.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Global Business Travel Group Inc (DOJ)**](./corporate-enforcement-drops/dropped-case-global-business-travel-group-inc.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: CWT Holdings LLC (DOJ)**](./corporate-enforcement-drops/dropped-case-cwt-holdings-llc.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Walmart (CFPB)**](./corporate-enforcement-drops/dropped-case-walmart.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Scale AI (DOL)**](./corporate-enforcement-drops/dropped-case-scale-ai.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Yuga Labs (SEC)**](./corporate-enforcement-drops/dropped-case-yuga-labs.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Fat Brands (DOJ)**](./corporate-enforcement-drops/dropped-case-fat-brands.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Consensys (SEC)**](./corporate-enforcement-drops/dropped-case-consensys.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Citibank (CFPB)**](./corporate-enforcement-drops/dropped-case-citibank.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Cognizant (DOJ)**](./corporate-enforcement-drops/dropped-case-cognizant.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Wells Fargo (CFPB)**](./corporate-enforcement-drops/dropped-case-wells-fargo.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Tesla (NHTSA)**](./corporate-enforcement-drops/dropped-case-tesla.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Pfizer (DOJ)**](./corporate-enforcement-drops/dropped-case-pfizer.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: SpaceX (NLRB)**](./corporate-enforcement-drops/dropped-case-spacex.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Polymarket (DOJ)**](./corporate-enforcement-drops/dropped-case-polymarket.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Meta (DOL)**](./corporate-enforcement-drops/dropped-case-meta.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Capital One (DOJ Antitrust)**](./corporate-enforcement-drops/dropped-case-capital-one.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Binance (DOJ)**](./corporate-enforcement-drops/dropped-case-binance.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Amazon (DOL)**](./corporate-enforcement-drops/dropped-case-amazon.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: xAI (EPA)**](./corporate-enforcement-drops/dropped-case-xai.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: T-Mobile (DOJ Antitrust)**](./corporate-enforcement-drops/dropped-case-t-mobile.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Merck (DOJ)**](./corporate-enforcement-drops/dropped-case-merck.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Halkbank (DOJ)**](./corporate-enforcement-drops/dropped-case-halkbank.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Google (DOL)**](./corporate-enforcement-drops/dropped-case-google.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Crypto.com (SEC)**](./corporate-enforcement-drops/dropped-case-crypto-com.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Coinbase (SEC)**](./corporate-enforcement-drops/dropped-case-coinbase.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Caterpillar (DOL)**](./corporate-enforcement-drops/dropped-case-caterpillar.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Apple (CFPB)**](./corporate-enforcement-drops/dropped-case-apple.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Adani Green Energy Ltd and Azure Power Global (DOJ, SEC)**](./corporate-enforcement-drops/dropped-case-adani-green-energy-ltd-and-azure-power-global.md) *(Term 2 (2025–Present))*
+- [**Dropped Enforcement Case: Activision (FTC)**](./corporate-enforcement-drops/dropped-case-activision.md) *(Term 2 (2025–Present))*

@@ -6,7 +6,7 @@ sidebar_position: 9
 
 # Eliminating GSA's 18F Digital Services Unit & Public Tech Infrastructure
 
-**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Abruptly eliminated GSA's renowned 18F software engineering team—the exact in-
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (12 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=18f):
 
@@ -40,3 +40,7 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2024-12-11](../../chronological_timeline/2024-12.md#d-2024-12-11) — [American Oversight [Litigation]: American Oversight v. DOE, DHHS, EAC, OMB, and GSA — Agency Delegation Policies](https://americanoversight.org/litigation/american-oversight-v-doe-dhhs-eac-omb-and-gsa-agency-delegation-policies/)** ([GSA](../../by_agency/DOGE_OPM_GSA.md)): Lawsuit filed by American Oversight against the Department of Energy, Department of Health and Human Services, U.S. Election Assistance Commission, Office of Management and Budget, and U.S. General Services Administration.
 - **[2025-06-27](../../chronological_timeline/2025-06.md#d-2025-06-27) — [TAT #643: Trump announces immediate end of trade talks with Canada over their plan to begin collecting Digital Services Taxes from...](https://www.nytimes.com/2025/06/27/business/trump-ends-canada-trade-talks.html?smid=url-share)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump announces immediate end of trade talks with Canada over their plan to begin collecting Digital Services Taxes from US tech giants
 - **[2024-12-06](../../chronological_timeline/2024-12.md#d-2024-12-06) — [American Oversight [Litigation]: American Oversight v. DOT, GSA, DHS and USCIS — Reduction in Force Records](https://americanoversight.org/litigation/american-oversight-v-dot-gsa-dhs-and-uscis-reduction-in-force-records/)** ([DHS](../../by_agency/DHS.md)): Lawsuit filed by American Oversight against the U.S. Department of Transportation, General Services Administration, Department of Homeland Security, and U.S. Citizenship and Immigration Services seeking to compel the release of records related Reduction in Force (RIF) policies or the agencies’ eq...
+- **[2026-04-24](../../chronological_timeline/2026-04.md#d-2026-04-24) — [TAT #3065: Donald Trump has threatened to impose “a big tariff” on the UK if it does not drop its digital services tax on US social...](https://www.theguardian.com/us-news/2026/apr/24/trump-tariff-uk-digital-services-tax-warning)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Donald Trump has threatened to impose “a big tariff” on the UK if it does not drop its digital services tax on US social media firms. Speaking to reporters from the Oval Office on Thursday, the US president said: “We’ve been looking at it and we can meet that very easily by just putting a big tariff
+- **[2025-08-07](../../chronological_timeline/2025-08.md#d-2025-08-07) — [TAT #932: State Secretary Marco Rubio orders US diplomats to launch a lobbying blitz against EU tech law (Digital Services Act) cl...](https://www.reuters.com/sustainability/society-equity/rubio-orders-us-diplomats-launch-lobbying-blitz-against-europes-tech-law-2025-08-07/)** ([State Dept.](../../by_agency/DOS.md)): State Secretary Marco Rubio orders US diplomats to launch a lobbying blitz against EU tech law (Digital Services Act) claiming it stifles free speech
+- **[2025-02-03](../../chronological_timeline/2025-02.md#d-2025-02-03) — [DOGE Cancelled Contract: General Services Administration (CRONOS CONSULTING GROUP, INC) - \$104,564.00](https://www.fpds.gov/ezsearch/jsp/viewLinkController.jsp?agencyID=4732&PIID=47QRAB24F0008&modNumber=P00001&idvAgencyID=&idvPIID=47QTCB22D0052&contractType=AWARD)** ([GSA](../../by_agency/DOGE_OPM_GSA.md)): DOGE contract termination for General Services Administration. Vendor: CRONOS CONSULTING GROUP, INC. PIID: 47QRAB24F0008. Ceiling Value: \$104,564.00. Status: TERMINATE FOR CONVENIENCE (COMPLETE OR PARTIAL). Description: THE PURPOSE OF THIS TASK ORDER IS TO PROVIDE GSA WITH EXPERTISE AND CONSULTIN...
+- **[2025-03-11](../../chronological_timeline/2025-03.md#d-2025-03-11) — [POGO [Newsletter Issue]: The Paper Trail: March 11, 2025](https://www.pogo.org/newsletters/the-paper-trail/2025-03-11)** ([GSA](../../by_agency/DOGE_OPM_GSA.md)): [Newsletter Issue] The Paper Trail: March 11, 2025. Layoffs Nearly Wipe Out Entire GSA Offices; Enola Gay a Victim of Anti-DEI Purge; Federal Officials' Financial Ties to Musk; and More.

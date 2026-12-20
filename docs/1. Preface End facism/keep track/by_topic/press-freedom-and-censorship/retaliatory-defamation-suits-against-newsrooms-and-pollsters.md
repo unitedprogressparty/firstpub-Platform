@@ -6,7 +6,7 @@ sidebar_position: 5
 
 # Filing Retaliatory Lawsuits Against CBS, ABC, Des Moines Register & Pollsters
 
-**Category:** [Press Freedom Attacks, Censorship & Cultural Purges](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Press Freedom Attacks, Censorship & Cultural Purges](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Filed meritless personal lawsuits against ABC News, CBS/Paramount (\$20B over a 
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (11 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=60%20minutes):
 
@@ -40,3 +40,6 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2026-06-14](../../chronological_timeline/2026-06.md#d-2026-06-14) — [TAT #3421: After months of meticulous courtship of the president and his senior aides, Paramount got word on Friday that the Justic...](https://www.nytimes.com/2026/06/14/business/media/trump-ufc-david-ellison.html)** ([DOJ](../../by_agency/DOJ.md)): After months of meticulous courtship of the president and his senior aides, Paramount got word on Friday that the Justice Department would not challenge its \$111 billion merger with Warner Bros. Discovery, eliminating one of the last major obstacles for the deal to close. Mr. Ellison and his father,
 - **[2025-07-25](../../chronological_timeline/2025-07.md#d-2025-07-25) — [TAT #835: US regulator FCC (Federal Communications Commission) approve Paramount/Skydance merger ( this comes after CBS, part of P...](https://www.theguardian.com/us-news/2025/jul/24/paramount-skydance-merger-fcc)** ([FCC](../../by_agency/Independent_Commissions_and_IC.md)): US regulator FCC (Federal Communications Commission) approve Paramount/Skydance merger ( this comes after CBS, part of Paramount Global settled a lawsuit with Trump). FCC's chief Brendan Carr was hand-picked by Trump
 - **[2026-04-20](../../chronological_timeline/2026-04.md#d-2026-04-20) — [TAT #3035: FBI Director Kash Patel follows through on his previous threat and filed a defamation lawsuit against the Atlantic and i...](https://www.reuters.com/world/fbi-director-kash-patel-sues-atlantic-court-records-show-2026-04-20/)** ([DOJ](../../by_agency/DOJ.md)): FBI Director Kash Patel follows through on his previous threat and filed a defamation lawsuit against the Atlantic and its reporter Sarah Fitzpatrick ​following the publication of an article alleging the director had a drinking problem that could pose a threat to national security.
+- **[2025-04-30](../../chronological_timeline/2025-04.md#d-2025-04-30) — [TAT #334: Attacking the freedom of the press, Trump threatens the New York Times over its coverage of his lawsuit against the CBS ...](https://meidasnews.com/news/trump-threatens-new-york-times-over-60-minutes-lawsuit-coverage)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Attacking the freedom of the press, Trump threatens the New York Times over its coverage of his lawsuit against the CBS program 60 Minutes.
+- **[2026-03-11](../../chronological_timeline/2026-03.md#d-2026-03-11) — [TAT #2756: Congressional Democrats are opening a probe into \$63 million private companies pledged to President Donald Trump’s plann...](https://www.washingtonpost.com/politics/2026/03/11/congressional-democrats-trump-library/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Congressional Democrats are opening a probe into \$63 million private companies pledged to President Donald Trump’s planned presidential library, asking what happened to the money. ABC, Meta, Paramount and X each committed millions of dollars to the project through legal settlements with Trump in the
+- **[2025-11-03](../../chronological_timeline/2025-11.md#d-2025-11-03) — [TAT #1725: CBS news heavily edits "60-minutes* interview with Trump. The 90-minute interview was edited down to 28 mins. This is no...](https://www.theguardian.com/us-news/2025/nov/03/trump-cbs-60-minutes-interview-edited)** ([White House / OMB](../../by_agency/White_House_EOP.md)): CBS news heavily edits "60-minutes* interview with Trump. The 90-minute interview was edited down to 28 mins. This is notable as Trump he had sued CBS over the editing of a 60 Minutes interview with then-Vice President Kamala Harris, which he alleged had been deceptively edited to help her chances

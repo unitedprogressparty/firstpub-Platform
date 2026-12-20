@@ -282,7 +282,7 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (4)
+## Individual Harms Tracked by Topic (9)
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
@@ -290,14 +290,19 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 
 - [**Elon Musk & DOGE Conflicts Across Agencies Regulating SpaceX, Tesla & xAI**](../by_topic/corruption-and-self-dealing/musk-doge-conflicts-of-interest.md) *(Term 2 (2025–Present))* — Solution: [Ban Special-Government-Employee Contractor Self-Dealing](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
 
 - [**Unlawful Shutdown & Dismantling of USAID**](../by_topic/doge-and-civil-service-purges/unlawful-dismantling-of-usaid.md) *(Term 2 (2025–Present))* — Solution: [Restore Statutory USAID & Rebuild Global Humanitarian Relief](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [**Gutting the Woodrow Wilson Center & U.S. African Development Foundation**](../by_topic/doge-and-civil-service-purges/dismantling-woodrow-wilson-center-and-african-development-foundation.md) *(Term 2 (2025–Present))* — Solution: [Protect Congressionally Chartered Research & Grassroots Aid Agencies](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
 
 ### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
 
 - [**Reinstating the Global Gag Rule & Freezing Title X Domestic Family-Planning Grants**](../by_topic/civil-rights-women-and-lgbtq/global-gag-rule-and-title-x-family-planning-cuts.md) *(Both Terms)* — Solution: [Permanently Repeal the Global Gag Rule & Fully Fund Title X](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/1.%20Body%20autonomy%20abortion.md)
 
-### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (1)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (5)
 
 - [**Freezing PEPFAR HIV Medicine, Malaria & Global Famine Relief**](../by_topic/foreign-policy-nato-and-wars/dismantling-pepfar-and-global-humanitarian-aid.md) *(Term 2 (2025–Present))* — Solution: [Fully Restore PEPFAR, Global Health Diplomacy & Humane Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [**Cutting Hundreds of Millions in Central America Humanitarian Aid**](../by_topic/foreign-policy-nato-and-wars/cutting-central-america-humanitarian-aid-2019.md) *(Term 1 (2017–2021))* — Solution: [Invest in Root-Cause Stability & Anti-Corruption Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [**Starving NED, IRI & NDI Global Democracy-Support Programs**](../by_topic/foreign-policy-nato-and-wars/cutting-ned-iri-ndi-democracy-support-programs.md) *(Term 2 (2025–Present))* — Solution: [Restore Bipartisan Global Democracy & Dissident Support](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
+- [**Dismantling USAID Disaster-Response (DART) Teams Worldwide**](../by_topic/foreign-policy-nato-and-wars/dismantling-usaid-dart-disaster-response-teams.md) *(Term 2 (2025–Present))* — Solution: [Rebuild USAID DART Rapid-Response Humanitarian Capacity](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [**Slashing Global Refugee Assistance & UN Peacekeeping Contributions**](../by_topic/foreign-policy-nato-and-wars/slashing-global-refugee-and-un-peacekeeping-aid.md) *(Term 2 (2025–Present))* — Solution: [Fully Fund Refugee Relief & UN Peacekeeping Missions](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)

@@ -6,7 +6,7 @@ sidebar_position: 9
 
 # Eliminating Entire Staff of LIHEAP Low-Income Heating & Cooling Aid
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

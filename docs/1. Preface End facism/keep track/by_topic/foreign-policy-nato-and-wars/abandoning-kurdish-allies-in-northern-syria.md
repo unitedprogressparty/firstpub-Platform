@@ -6,7 +6,7 @@ sidebar_position: 9
 
 # Abandoning Kurdish SDF Allies in Northern Syria After a Call With Erdogan
 
-**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Abruptly pulled U.S. troops back in northern Syria after a phone call with Turki
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (13 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=kurd):
 
@@ -40,3 +40,8 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2020-10-08](../../chronological_timeline/2020-10.md#d-2020-10-08) — [Notice: Continuation of the National Emergency With Respect to the Situation in and in Relation to Syria](https://www.federalregister.gov/documents/2020/10/13/2020-22769/continuation-of-the-national-emergency-with-respect-to-the-situation-in-and-in-relation-to-syria)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Notice: Continuation of the National Emergency With Respect to the Situation in and in Relation to Syria (85 FR 64941, signed 2020-10-08).
 - **[2017-05-09](../../chronological_timeline/2017-05.md#d-2017-05-09) — [Notice: Continuation of the National Emergency With Respect to the Actions of the Government of Syria](https://www.federalregister.gov/documents/2017/05/10/2017-09653/continuation-of-the-national-emergency-with-respect-to-the-actions-of-the-government-of-syria)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Notice: Continuation of the National Emergency With Respect to the Actions of the Government of Syria (82 FR 21909, signed 2017-05-09).
 - **[2017-01-28](../../chronological_timeline/2017-01.md#d-2017-01-28) — [Other: Plan To Defeat the Islamic State of Iraq and Syria](https://www.federalregister.gov/documents/2017/02/02/2017-02386/plan-to-defeat-the-islamic-state-of-iraq-and-syria)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Other: Plan To Defeat the Islamic State of Iraq and Syria (82 FR 9125, signed 2017-01-28).
+- **[2020-11-17](../../chronological_timeline/2020-11.md#d-2020-11-17) — [Brookings: Turkey’s economic recovery from COVID-19: Preparing for the long haul](https://www.brookings.edu/articles/turkeys-economic-recovery-from-covid-19-preparing-for-the-long-haul/)** ([HHS](../../by_agency/HHS.md)): Turkey’s economic recovery from COVID-19: Preparing for the long haul
+- **[2017-04-11](../../chronological_timeline/2017-04.md#d-2017-04-11) — [WTFJHT First-Term Day 82 (2017-04-11): Sean Spicer.](https://www.washingtonpost.com/news/post-politics/wp/2017/04/11/spicer-hitler-didnt-even-sink-to-using-chemical-weapons-although-he-sent-jews-to-the-holocaust-center/)** ([DoD](../../by_agency/DoD.md)): 1/ **Sean Spicer claimed Hitler "didn’t even sink to using chemical weapons." Instead he sent Jews to "the Holocaust centers."** While emphasizing how serious the US takes Assad's use of sarin gas, Spicer – unprompted – said that even someone as despicable as Adolf Hitler didn't use chemical weap...
+- **[2017-04-10](../../chronological_timeline/2017-04.md#d-2017-04-10) — [WTFJHT First-Term Day 81 (2017-04-10): Partially responsible.](https://www.washingtonpost.com/world/national-security/trump-officials-tell-russia-to-drop-its-support-for-syrias-assad/2017/04/09/c179d3ba-4713-440b-8192-a2838019554d_story.html)** ([State Dept.](../../by_agency/DOS.md)): 1/ **The Trump administration demanded that Russia stop supporting the Syrian government** with military aid and diplomatic cover. Rex Tillerson is set to meet in Moscow this week and says Russia bears partial responsibility for the chemical attack on villagers. The Kremlin said Putin has no plan...
+- **[2017-04-07](../../chronological_timeline/2017-04.md#d-2017-04-07) — [WTFJHT First-Term Day 78 (2017-04-07): Tomahawked.](http://www.nbcnews.com/news/us-news/u-s-launches-missiles-syrian-base-after-chemical-weapons-attack-n743636)** ([DoD](../../by_agency/DoD.md)): 1/ **Trump fired 59 Tomahawk cruise missiles at Syria in response to a chemical weapons attack that killed more than 100 people**. All but one of the missiles hit their intended target – a military airfield in Homs. Syria claimed at least six people were killed. Secretary of State Rex Tillerson s...
+- **[2017-03-25](../../chronological_timeline/2017-03.md#d-2017-03-25) — [WTFJHT First-Term Day 65 (2017-03-25): Shit list.](http://www.thedailybeast.com/articles/2017/03/24/bannon-tells-trump-keep-a-shit-list-of-republicans-who-opposed-you.html)** ([DoD](../../by_agency/DoD.md)): 1/ **Bannon tells Trump to "keep a shit list" of Republicans that opposed him**. The proposed “hit list” for Republicans not sufficiently loyal is to send the message that “we’ll remember you.” (The Daily Beast) 2/ **Flynn met with Turkish government ministers and discussed ideas about how to get...

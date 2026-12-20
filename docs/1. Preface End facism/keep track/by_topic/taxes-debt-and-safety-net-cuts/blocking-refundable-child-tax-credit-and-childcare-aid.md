@@ -6,7 +6,7 @@ sidebar_position: 13
 
 # Excluding Poorest Families From Child Tax Credits & Starving Childcare Grants
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,6 +32,11 @@ Structured both the 2017 TCJA and 2025 tax bills to deny full Child Tax Credits 
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=child%20tax%20credit):
 
+### Term 2 (2025–Present — 2 Matched)
+
 - **[2025-12-31](../../chronological_timeline/2025-12.md#d-2025-12-31) — [TAT #2143: Department of Health and Human Services (HHS) is freezing all childcare payments to all states,according to administrati...](https://www.theguardian.com/us-news/2025/dec/31/trump-administration-childcare-funding-freeze)** ([HHS](../../by_agency/HHS.md)): Department of Health and Human Services (HHS) is freezing all childcare payments to all states,according to administration official. States’ funds will be released “only when states prove they are being spent legitimately”. This follows HHS initially freezing childcare funding in Minnesota
 - **[2026-06-30](../../chronological_timeline/2026-06.md#d-2026-06-30) — [Democracy Forward [PRESS-RELEASES]: Unions Unite to Protect Crucial Childcare Support from Unlawful Assault](https://democracyforward.org/news/press-releases/unions-unite-to-protect-crucial-childcare-support-from-unlawful-assault/)** ([DHS](../../by_agency/DHS.md)): Unions Unite to Protect Crucial Childcare Support from Unlawful Assault
+
+### Term 1 (2017–2021 — 1 Matched)
+
 - **[2020-03-18](../../chronological_timeline/2020-03.md#d-2020-03-18) — [WTFJHT First-Term Day 1154 (2020-03-18): Rand Paul delayed the Senate vote on the aid package](https://www.usatoday.com/story/news/politics/2020/03/18/coronavirus-senate-vote-expected-house-sick-leave-testing-bill/5076063002/)** ([HHS](../../by_agency/HHS.md)): 1/ **The Senate approved a coronavirus relief package to provide sick leave, unemployment benefits, free testing, and food and medical aid to people impacted by the pandemic**. The bill now goes to Trump, who is expected to sign it. The Senate’s approval of the House-passed coronavirus bill, know...

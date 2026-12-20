@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # Forcing States Into PPE Bidding Wars & Seizing Hospital Medical Supplies
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

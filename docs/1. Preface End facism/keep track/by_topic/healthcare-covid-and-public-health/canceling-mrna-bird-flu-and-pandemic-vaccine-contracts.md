@@ -6,7 +6,7 @@ sidebar_position: 12
 
 # Canceling mRNA Bird-Flu & Next-Generation Pandemic Vaccine Contracts
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Canceled a nearly \$600 million HHS/BARDA contract for late-stage H5N1 avian-flu
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (12 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=mrna):
 
@@ -40,3 +40,7 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2025-07-16](../../chronological_timeline/2025-07.md#d-2025-07-16) — [TAT #747: FDA chief medical and scientific officer Prasad again overrides FDA vaccine reviewers on Moderna COVID-19 vaccination fo...](https://www.biospace.com/fda/vinay-prasad-overruled-reviewers-on-modernas-covid-19-shot-for-kids)** ([HHS](../../by_agency/HHS.md)): FDA chief medical and scientific officer Prasad again overrides FDA vaccine reviewers on Moderna COVID-19 vaccination for children
 - **[2025-05-28](../../chronological_timeline/2025-05.md#d-2025-05-28) — [TAT #465: The U.S. Department of Health and Human Services cancels a \$700M contract with Moderna to develop RNA vaccines against i...](https://www.reuters.com/business/healthcare-pharmaceuticals/us-cancels-more-700-million-funding-moderna-bird-flu-vaccine-2025-05-28)** ([HHS](../../by_agency/HHS.md)): The U.S. Department of Health and Human Services cancels a \$700M contract with Moderna to develop RNA vaccines against influenza strains seen as potential pandemic risks and a vaccine against the H5 avian influenza.
 - **[2025-05-02](../../chronological_timeline/2025-05.md#d-2025-05-02) — [American Oversight [Press Release]: RFK Jr. Appears to Have Skipped January CDC Planning Exercise on Bird Flu](https://americanoversight.org/press-release/rfk-jr-appears-to-have-skipped-january-cdc-planning-exercise-on-bird-flu/)** ([HHS](../../by_agency/HHS.md)): As concerns mount about the spread of bird flu, documents recently obtained by American Oversight indicate that Health Secretary Robert F. Kennedy Jr. was not present at a transition-period CDC tabletop exercise on the distribution of a vaccine.
+- **[2025-03-16](../../chronological_timeline/2025-03.md#d-2025-03-16) — [TAT #170: National Institutes of Health (NIH) officials have advised scientists to remove all references to mRNA vaccine technolog...](https://kffhealthnews.org/news/article/nih-grants-mrna-vaccines-trump-administration-hhs-rfk/)** ([HHS](../../by_agency/HHS.md)): National Institutes of Health (NIH) officials have advised scientists to remove all references to mRNA vaccine technology from their grant applications. It is unclear if the NIH will cancel mRNA vaccine grants; mRNA technology was used to develop the covid-19 vaccines, flu vaccines, and in the treat
+- **[2026-08-25](../../chronological_timeline/2026-08.md#d-2026-08-25) — [STAT News [POLITICS]: STAT+: How Trump’s funding cuts are reshaping the health system](https://www.statnews.com/2026/08/25/how-trumps-funding-cuts-are-reshaping-the-health-system/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): STAT examines Republicans’ health care funding cuts, mRNA science defeats politics, and Medicaid tries out a new way to deny drug coverage.
+- **[2026-03-05](../../chronological_timeline/2026-03.md#d-2026-03-05) — [TAT #2705: In the Trump administration, the Food and Drug Administration's (FDA) drug review process has undergone a considerable s...](https://www.nytimes.com/2026/03/05/health/fda-drugs-rare-diseases-rfk-jr.html)** ([HHS](../../by_agency/HHS.md)): In the Trump administration, the Food and Drug Administration's (FDA) drug review process has undergone a considerable shift, brought into stark relief in recent weeks by the agency’s refusal to consider Moderna’s flu vaccine, and then its reversal of that decision. The agency has increasingly issue
+- **[2025-05-22](../../chronological_timeline/2025-05.md#d-2025-05-22) — [TAT #438: One day after the U.S. Food and Drug Administration said it would require new clinical trials for approval of annual Cov...](https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-withdraws-application-covid-flu-combination-vaccine-2025-05-21/)** ([HHS](../../by_agency/HHS.md)): One day after the U.S. Food and Drug Administration said it would require new clinical trials for approval of annual Covid-19 boosters for healthy people under 65, Moderna withdraws its application for a Flu/Covid-19 combination vaccine.

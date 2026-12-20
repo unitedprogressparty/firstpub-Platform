@@ -6,7 +6,7 @@ sidebar_position: 9
 
 # Shielding Predatory For-Profit Colleges & Blocking Borrower-Defense Relief
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Under Betsy DeVos in Term 1, repealed the Gainful Employment rule and stonewalle
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (9 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=for-profit%20college):
 
@@ -40,3 +40,4 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2020-05-14](../../chronological_timeline/2020-05.md#d-2020-05-14) — [American Oversight (Press-Release): Lawsuit Seeks Records Related to Repeal of Gainful Employment Rule That Protected Student Borrowers](https://americanoversight.org/press-release/lawsuit-seeks-records-related-to-repeal-of-gainful-employment-rule-that-protected-student-borrowers/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Lawsuit Seeks Records Related to Repeal of Gainful Employment Rule That Protected Student Borrowers
 - **[2017-10-23](../../chronological_timeline/2017-10.md#d-2017-10-23) — [WTFJHT First-Term Day 277 (2017-10-23): Outdated, unnecessary, ineffective.](https://whatthefuckjusthappenedtoday.com/2017/02/07/Day-19/#2-betsy-devos-is-confirmed-as-educat)** ([Education](../../by_agency/ED.md)): 1/ **Betsy DeVos rescinded 72 guidelines that protect the rights of disabled students** under the Individuals with Disabilities Education Act and the Rehabilitation Act. The Department of Education called the policies "outdated, unnecessary, or ineffective." During her confirmation hearing in Jan...
 - **[2017-09-07](../../chronological_timeline/2017-09.md#d-2017-09-07) — [WTFJHT First-Term Day 231 (2017-09-07): Nothing to worry about.](https://www.nytimes.com/2017/09/07/us/politics/trump-russia-investigation.html)** ([Education](../../by_agency/ED.md)): 1/ **Trump Jr. met with Russian lawyer Natalia Veselnitskaya to determine Hillary Clinton's "fitness, character or qualifications" for office**, according to a prepared statement delivered to Senate Judiciary Committee investigators. He maintains that nothing came of the meeting, and he denies ex...
+- **[2017-02-28](../../chronological_timeline/2017-02.md#d-2017-02-28) — [WTFJHT First-Term Day 40 (2017-02-28): Split. Choice.](http://www.slate.com/blogs/the_slatest/2017/02/28/betsy_devos_press_release_praises_segregated_jim_crow_education_system.html)** ([Education](../../by_agency/ED.md)): 1/ **Betsy DeVos press release celebrates Jim Crow education system as a pioneer of “school choice”**, saying the legal segregation of historically black colleges and universities gave black students "more options." Trump met with the leaders of a number of HBCUs yesterday. DeVos commemorated the...

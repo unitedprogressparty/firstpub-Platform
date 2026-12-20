@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Executive Action, General Governance"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,959 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Executive%20Action%20%26%20General%20Governance) (*[Term 1: 907](https://unitedprogressparty.com/explorer/?domain=Executive%20Action%20%26%20General%20Governance&term=1) · [Term 2: 1,052](https://unitedprogressparty.com/explorer/?domain=Executive%20Action%20%26%20General%20Governance&term=2)*)  
 **Platform Policy Reform Counterpart:** [Top Urgent Post-Sweep Structural Priorities](../../4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (591 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 

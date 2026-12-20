@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # Term 1 Section 301 China Trade War Taxing \$360B+ in Goods
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

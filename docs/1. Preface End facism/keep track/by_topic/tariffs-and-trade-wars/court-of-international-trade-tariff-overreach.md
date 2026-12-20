@@ -6,7 +6,7 @@ sidebar_position: 9
 
 # Unlawful Executive Tariff Overreach Challenged in Court of International Trade
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

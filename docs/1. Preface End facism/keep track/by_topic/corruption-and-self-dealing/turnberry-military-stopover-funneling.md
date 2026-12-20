@@ -6,7 +6,7 @@ sidebar_position: 4
 
 # Diverting U.S. Air Force Crews to Trump Turnberry Resort
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

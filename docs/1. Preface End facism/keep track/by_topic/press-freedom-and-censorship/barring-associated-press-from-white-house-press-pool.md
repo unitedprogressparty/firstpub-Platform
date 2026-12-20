@@ -6,7 +6,7 @@ sidebar_position: 3
 
 # Barring the Associated Press & Seizing Control of the White House Press Pool
 
-**Category:** [Press Freedom Attacks, Censorship & Cultural Purges](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Press Freedom Attacks, Censorship & Cultural Purges](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Banned Associated Press reporters from the Oval Office and Air Force One for ref
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (11 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=associated%20press):
 
@@ -40,3 +40,6 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2025-04-14](../../chronological_timeline/2025-04.md#d-2025-04-14) — [TAT #251: Defying a federal judges' order to restore the Associated Press' (AP) access to the White House, AP journalists were not...](https://thehill.com/homenews/media/5248116-ap-blocked-white-house/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Defying a federal judges' order to restore the Associated Press' (AP) access to the White House, AP journalists were not allowed in to cover the meeting with Trump and the El Salvador President.
 - **[2025-02-21](../../chronological_timeline/2025-02.md#d-2025-02-21) — [Federal Challenge: The Associated Press v. Budowich (D.D.C.)1:25-cv-00532](https://www.courtlistener.com/docket/69662918/the-associated-press-v-budowich/)** ([DoD](../../by_agency/DoD.md)): Litigation challenging 'Restricting Press Freedom' in D.D.C.. Status: Government Action Temporarily Blocked in Part; Temporary Block Denied in Part; Appeal Pending.
 - **[2025-02-25](../../chronological_timeline/2025-02.md#d-2025-02-25) — [TAT #121: Reducing freedom of the press, the White House announces that the White House press team, instead of the White House Cor...](https://bsky.app/profile/justinbaragona.bsky.social/post/3lizijbzgtk2v)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Reducing freedom of the press, the White House announces that the White House press team, instead of the White House Correspondents' Association, will choose the White House pool reporter.
+- **[2026-04-28](../../chronological_timeline/2026-04.md#d-2026-04-28) — [TAT #3089: The official White House social media feed on X posted photo of three prominent Democrats and (falsely) accused the Demo...](https://x.com/WhiteHouse/status/2049196627861061949?s=20)** ([White House / OMB](../../by_agency/White_House_EOP.md)): The official White House social media feed on X posted photo of three prominent Democrats and (falsely) accused the Democrats of inciting the latest assassination attempt on Trump at the White House Correspondents' Dinner
+- **[2025-10-31](../../chronological_timeline/2025-10.md#d-2025-10-31) — [TAT #1708: A new White House rule issued Friday restricts the ability of credentialed journalists to freely access the offices of p...](https://www.reuters.com/business/media-telecom/white-house-issues-new-rule-restricting-access-journalists-2025-10-31/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): A new White House rule issued Friday restricts the ability of credentialed journalists to freely access the offices of press secretary Karoline Leavitt and other top communications officials in the West Wing, near the Oval Office. The White House Correspondents’ Association, which represents journal
+- **[2026-09-26](../../chronological_timeline/2026-09.md#d-2026-09-26) — [TAT #4010: Trump in response to a question from a MS Now correspondent, told her to "be quiet" and continued to attack CNN and MS N...](https://www.theguardian.com/us-news/2026/sep/26/trump-female-ms-now-reporter)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump in response to a question from a MS Now correspondent, told her to "be quiet" and continued to attack CNN and MS Now. The exchange followed after White House correspondent Akayla Gardner asked “Do you only want outlets that support you to be a part of the press pool?”, to which he repsonded “N

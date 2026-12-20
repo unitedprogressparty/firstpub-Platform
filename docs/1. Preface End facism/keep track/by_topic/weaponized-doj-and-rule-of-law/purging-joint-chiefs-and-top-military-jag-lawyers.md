@@ -6,7 +6,7 @@ sidebar_position: 15
 
 # Purging Joint Chiefs Chair Gen. CQ Brown & Top Pentagon JAG Legal Officers
 
-**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

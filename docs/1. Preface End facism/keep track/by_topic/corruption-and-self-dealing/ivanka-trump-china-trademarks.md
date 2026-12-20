@@ -6,7 +6,7 @@ sidebar_position: 6
 
 # Fast-Tracked Chinese Trademarks for Ivanka Trump
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ While serving as an official White House adviser, Ivanka Trump's brand won dozen
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (10 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=ivanka):
 
@@ -40,3 +40,5 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2017-09-25](../../chronological_timeline/2017-09.md#d-2017-09-25) — [American Oversight (Press-Release): Emails Show Ivanka Trump Used Personal Email Account at White House](https://americanoversight.org/press-release/emails-show-ivanka-trump-used-personal-email-account-white-house/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Emails Show Ivanka Trump Used Personal Email Account at White House
 - **[2020-12-02](../../chronological_timeline/2020-12.md#d-2020-12-02) — [WTFJHT First-Term Day 1413 (2020-12-02): Trump discussed whether to grant pre-emptive pardons to Trump Jr., Eric Trump, Ivanka Trump, and Jared Kushner](https://whatthefuckjusthappenedtoday.com/2017/07/12/day-174/#3-the-white-house-won%E2%80%99t-say-whether)** ([HHS](../../by_agency/HHS.md)): 1/ **Trump discussed whether to grant pre-emptive pardons to Trump Jr., Eric Trump, Ivanka Trump, and Jared Kushner**. While Trump Jr. was under investigation – but never charged – by Robert Mueller for his contacts with Russians offering damaging information on Hillary Clinton during the 2016 ca...
 - **[2017-04-18](../../chronological_timeline/2017-04.md#d-2017-04-18) — [WTFJHT First-Term Day 89 (2017-04-18): Conflict of interest.](https://apnews.com/d9e34f23a64947d99e4a7d757012c509)** ([DHS](../../by_agency/DHS.md)): 1/ **Ivanka Trump won approval from the Chinese government for three new trademarks the same night she dined with the president of China at Mar-a-Lago**. Criminal conflict of interest law prohibits federal officials, like Ivanka and Kushner, from participating in government matters that could imp...
+- **[2020-08-03](../../chronological_timeline/2020-08.md#d-2020-08-03) — [Significant Final Rule (Commerce Department): Setting and Adjusting Patent Fees During Fiscal Year 2020](https://www.federalregister.gov/documents/2020/08/03/2020-16559/setting-and-adjusting-patent-fees-during-fiscal-year-2020)** ([Commerce](../../by_agency/Commerce.md)): The United States Patent and Trademark Office (Office or USPTO) sets or adjusts patent fees as authorized by the Leahy-Smith America Invents Act (Act or AIA), as amended by the Study of Underrepresented Classes Chasing Engineering and Science Success Act of 2018 (SUCCESS Act). The USPTO is a busi...
+- **[2017-04-01](../../chronological_timeline/2017-04.md#d-2017-04-01) — [WTFJHT First-Term Day 72 (2017-04-01): Disclosures.](https://www.nytimes.com/2017/03/31/us/politics/white-house-releases-staff-financial-disclosures.html)** ([White House / OMB](../../by_agency/White_House_EOP.md)): 1/ **The Trump administration released the financial disclosures for White House staff**. Here's the tl;dr. (New York Times) * Bannon made between \$1.3 and 2.3 million last year. * Ivanka Trump and Jared Kushner still benefit from their real estate empires. (New York Times) * Gary Cohn, a former...

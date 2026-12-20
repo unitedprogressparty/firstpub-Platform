@@ -6,7 +6,7 @@ sidebar_position: 0
 
 # Keep Track: Trump Administration Accountability Hub (2016–2021 & 2024–Present)
 
-Every documented harm across all six years of the Trump presidency (**212 individual named harms**, **12,260 canonical database events** — **3,846 Term 1** and **8,414 Term 2** — **1,034 federal lawsuits**, **125 named officials & enablers**, and a standalone library of all **513 Executive Orders**, deduplicated from [40 public trackers](./trump-tracking-resources.md)) is indexed below and linked directly to the **United Progress Party solution**.
+Every documented harm across all six years of the Trump presidency (**591 individual named harms**, **12,260 canonical database events** — **3,846 Term 1** and **8,414 Term 2** — **1,034 federal lawsuits**, **125 named officials & enablers**, and a standalone library of all **513 Executive Orders**, deduplicated from [40 public trackers](./trump-tracking-resources.md)) is indexed below and linked directly to the **United Progress Party solution**.
 
 > **Separate Forward Governing Platform:** Looking purely for what a United Progress Party administration will build? See [**Departments**](../../Departments/index.md), [**Independent Agencies**](../../Agencies/2.%20Independent%20Agencies.md), and the [**Platform Implementation Matrix**](../../Branches/index.md).
 
@@ -16,7 +16,7 @@ Every documented harm across all six years of the Trump presidency (**212 indivi
 
 | View / Lens | What It Shows | Start Here |
 | :--- | :--- | :--- |
-| **1. By Topic (212 Individual Harms)** | Dedicated standalone pages for every individual act of corruption, election subversion, ICE/CBP abuse, DOGE purge, tariff wave, rights rollback, and foreign-policy failure across all 6 years—each cross-linked to Agency, Date, Solution, Officials & EOs | [**All 212 Individual Harms (14 Categories)**](./by_topic/index.md) · [**Tariffs Deep-Dive**](./tarrifs.md) · [**Public Statements**](./Statements%20and%20Behavior.md) · [**Project 2025**](./project_2025/index.md) |
+| **1. By Topic (591 Individual Harms)** | Dedicated standalone pages for every individual act of corruption, election subversion, ICE/CBP abuse, DOGE purge, tariff wave, rights rollback, and foreign-policy failure across all 6 years—each cross-linked to Agency, Date, Solution, Officials & EOs | [**All 591 Individual Harms (14 Categories)**](./by_topic/index.md) · [**Tariffs Deep-Dive**](./tarrifs.md) · [**Public Statements**](./Statements%20and%20Behavior.md) · [**Project 2025**](./project_2025/index.md) |
 | **2. By Agency (21 Dossiers)** | All harms, DOGE cuts, dropped enforcement, lawsuits & casualties organized by Cabinet Department or Independent Agency — separated from our governing mandates | [**Accountability by Department & Agency (21 Dossiers)**](./by_agency/index.md) |
 | **3. By Date (Timeline)** | Month-by-month, day-by-day chronological audit trail across `2016–2021` and `2024–Present` | [**Two-Term Chronological Timeline**](./chronological_timeline/index.md) |
 | **4. By Official & Orbit** | Individual dossiers for **125 Term-1, Term-2 & Presidential Orbit figures** (Wikipedia bio, watchdog investigations, lawsuits & agency links) | [**Officials & Presidential Orbit Directory**](../../Officials/index.md) · [**Cabinet & Agency Roster**](./cabniet.md) |

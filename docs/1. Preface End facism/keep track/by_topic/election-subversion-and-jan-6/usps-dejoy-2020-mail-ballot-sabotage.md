@@ -6,7 +6,7 @@ sidebar_position: 7
 
 # USPS Mail-Sorting Machine Dismantling Ahead of 2020 Election
 
-**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Trump openly admitted blocking emergency USPS funding to hinder universal mail-i
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (12 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=usps):
 
@@ -40,3 +40,7 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2020-08-20](../../chronological_timeline/2020-08.md#d-2020-08-20) — [POGO [Policy Letter]: POGO Files Hatch Act Complaint Against Postmaster General Louis DeJoy](https://www.pogo.org/policy-letters/pogo-files-hatch-act-complaint-against-postmaster-general-louis-dejoy)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Policy Letter] POGO Files Hatch Act Complaint Against Postmaster General Louis DeJoy. POGO requests an investigation into potential Hatch Act violations by Postmaster General Louis DeJoy for appearing to use his official authority to sway an upcoming election.
 - **[2020-09-25](../../chronological_timeline/2020-09.md#d-2020-09-25) — [WTFJHT First-Term Day 1345 (2020-09-25): Everything you need to know about mail-in and early in-person voting in every state in the age of COVID-19](https://projects.fivethirtyeight.com/how-to-vote-2020/)** ([DOJ](../../by_agency/DOJ.md)): * #### 🗳 How To Vote In The 2020 Election In Every State. * **Everything you need to know about mail-in and early in-person voting in every state in the age of COVID-19**, including the first day you can cast your ballot in the 2020 election. (FiveThirtyEight / Washington Post / NBC News / Wall S...
 - **[2020-09-24](../../chronological_timeline/2020-09.md#d-2020-09-24) — [WTFJHT First-Term Day 1344 (2020-09-24): Everything you need to know about mail-in and early in-person voting in every state in the age of COVID-19](https://projects.fivethirtyeight.com/how-to-vote-2020/)** ([HHS](../../by_agency/HHS.md)): * ### 🗳 How To Vote In The 2020 Election In Every State. * **Everything you need to know about mail-in and early in-person voting in every state in the age of COVID-19**, including the first day you can cast your ballot in the 2020 election. (FiveThirtyEight / Washington Post / NBC News / Wall St...
+- **[2020-09-23](../../chronological_timeline/2020-09.md#d-2020-09-23) — [WTFJHT First-Term Day 1343 (2020-09-23): Everything you need to know about mail-in and early in-person voting in every state in the age of COVID-19](https://projects.fivethirtyeight.com/how-to-vote-2020/)** ([HHS](../../by_agency/HHS.md)): * ### 🗳 How To Vote In The 2020 Election In Every State. * **Everything you need to know about mail-in and early in-person voting in every state in the age of COVID-19**, including the first day you can cast your ballot in the 2020 election. (FiveThirtyEight / Washington Post / NBC News / Wall St...
+- **[2020-08-13](../../chronological_timeline/2020-08.md#d-2020-08-13) — [WTFJHT First-Term Day 1302 (2020-08-13): Trump vowed to block funding for the U.S. Postal Service so Democrats "can’t have universal mail-in voting" du](https://coronavirus.jhu.edu/map.html)** ([HHS](../../by_agency/HHS.md)): * ### 😷 Dept. of "We Have It Totally Under Control." * **Global**: Total confirmed cases: \~20,729,000; deaths: \~752,000 * **U.S.**: Total confirmed cases: \~5,237,000; deaths: \~167,000
+- **[2020-11-02](../../chronological_timeline/2020-11.md#d-2020-11-02) — [WTFJHT First-Term Day 1383 (2020-11-02): Presidential Election Forecasts](https://www.axios.com/trump-claim-election-victory-ballots-97eb12b9-5e35-402f-9ea3-0ccfb47f613f.html)** ([Independent Agencies](../../by_agency/Independent_Commissions_and_IC.md)): 1/ **Trump told associates he intends to declare premature victory on Election Night in order to cast doubt on the integrity of the election and undermine the validity of uncounted mail-in ballots in the days after**. Many states, however, won't be done counting mail ballots by Tuesday night and...
+- **[2020-08-20](../../chronological_timeline/2020-08.md#d-2020-08-20) — [POGO [Commentary]: The Postal Service and the Election: Q&A with a Former Postal Regulator](https://www.pogo.org/commentaries/the-postal-service-and-the-election-q-a-with-a-former-postal-regulator)** ([Independent Agencies](../../by_agency/Independent_Commissions_and_IC.md)): [Commentary] The Postal Service and the Election: Q&A with a Former Postal Regulator. A former federal official who oversaw the U.S. Postal Service for 18 years answers POGO’s questions on mail-in voting concerns and the Postal Service’s longer-term challenges.

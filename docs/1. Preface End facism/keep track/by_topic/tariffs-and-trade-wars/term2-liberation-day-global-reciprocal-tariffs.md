@@ -6,7 +6,7 @@ sidebar_position: 5
 
 # 'Liberation Day' Universal 10% & Reciprocal Global Tariffs
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Imposed a sweeping 10% universal import tax plus steep 'reciprocal' duties up to
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (11 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=liberation%20day):
 
@@ -40,3 +40,6 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2025-08-06](../../chronological_timeline/2025-08.md#d-2025-08-06) — [Further Modifying the Reciprocal Tariff Rates](https://www.federalregister.gov/documents/2025/08/06/2025-15010/further-modifying-the-reciprocal-tariff-rates)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14326 Dossier](../../../Executive%20Orders/14300-14349/EO-14326.md)): Presidential Executive Order 14326 ("Further Modifying the Reciprocal Tariff Rates"), signed 2025-07-31 and published in the Federal Register (90 FR 37963) on 2025-08-06.
 - **[2025-07-10](../../chronological_timeline/2025-07.md#d-2025-07-10) — [Extending the Modification of the Reciprocal Tariff Rates](https://www.federalregister.gov/documents/2025/07/10/2025-12962/extending-the-modification-of-the-reciprocal-tariff-rates)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14316 Dossier](../../../Executive%20Orders/14300-14349/EO-14316.md)): Presidential Executive Order 14316 ("Extending the Modification of the Reciprocal Tariff Rates"), signed 2025-07-07 and published in the Federal Register (90 FR 30823) on 2025-07-10.
 - **[2025-05-21](../../chronological_timeline/2025-05.md#d-2025-05-21) — [Modifying Reciprocal Tariff Rates To Reflect Discussions With the People's Republic of China](https://www.federalregister.gov/documents/2025/05/21/2025-09297/modifying-reciprocal-tariff-rates-to-reflect-discussions-with-the-peoples-republic-of-china)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14298 Dossier](../../../Executive%20Orders/14250-14299/EO-14298.md)): Presidential Executive Order 14298 ("Modifying Reciprocal Tariff Rates To Reflect Discussions With the People's Republic of China"), signed 2025-05-12 and published in the Federal Register (90 FR 21831) on 2025-05-21.
+- **[2025-04-15](../../chronological_timeline/2025-04.md#d-2025-04-15) — [Modifying Reciprocal Tariff Rates To Reflect Trading Partner Retaliation and Alignment](https://www.federalregister.gov/documents/2025/04/15/2025-06462/modifying-reciprocal-tariff-rates-to-reflect-trading-partner-retaliation-and-alignment)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14266 Dossier](../../../Executive%20Orders/14250-14299/EO-14266.md)): Presidential Executive Order 14266 ("Modifying Reciprocal Tariff Rates To Reflect Trading Partner Retaliation and Alignment"), signed 2025-04-09 and published in the Federal Register (90 FR 15625) on 2025-04-15.
+- **[2025-04-14](../../chronological_timeline/2025-04.md#d-2025-04-14) — [Amendment to Reciprocal Tariffs and Updated Duties as Applied to Low-Value Imports From the People's Republic of China](https://www.federalregister.gov/documents/2025/04/14/2025-06378/amendment-to-reciprocal-tariffs-and-updated-duties-as-applied-to-low-value-imports-from-the-peoples)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14259 Dossier](../../../Executive%20Orders/14250-14299/EO-14259.md)): Presidential Executive Order 14259 ("Amendment to Reciprocal Tariffs and Updated Duties as Applied to Low-Value Imports From the People's Republic of China"), signed 2025-04-08 and published in the Federal Register (90 FR 15509) on 2025-04-14.
+- **[2025-04-10](../../chronological_timeline/2025-04.md#d-2025-04-10) — [TAT #235: Trump is accused of manipulating the stock market because he posted "it is a great time to buy" on social media hours be...](https://www.theguardian.com/us-news/2025/apr/10/donald-trump-ignites-insider-trading-accusations-after-global-tariffs-u-turn)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump is accused of manipulating the stock market because he posted "it is a great time to buy" on social media hours before he postponed his tariffs from "Liberation Day."

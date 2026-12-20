@@ -6,7 +6,7 @@ sidebar_position: 11
 
 # Repealing the Federal Contractor \$17.75 Minimum Wage & Prevailing-Wage Rules
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

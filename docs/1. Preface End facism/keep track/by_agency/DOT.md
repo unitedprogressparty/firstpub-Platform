@@ -340,28 +340,39 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (7)
+## Individual Harms Tracked by Topic (15)
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (3)
 
 - [**Elon Musk & DOGE Conflicts Across Agencies Regulating SpaceX, Tesla & xAI**](../by_topic/corruption-and-self-dealing/musk-doge-conflicts-of-interest.md) *(Term 2 (2025–Present))* — Solution: [Ban Special-Government-Employee Contractor Self-Dealing](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**White House South Lawn Tesla Infomercial & Federal Starlink Steering**](../by_topic/corruption-and-self-dealing/white-house-tesla-infomercial-and-starlink-federal-push.md) *(Term 2 (2025–Present))* — Solution: [Strict Federal Procurement Ethics & Ban on Executive Commercial Endorsements](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Elaine Chao Family Shipping Business & Political Conflicts**](../by_topic/corruption-and-self-dealing/elaine-chao-shipping-and-mcconnell-conflicts.md) *(Term 1 (2017–2021))* — Solution: [Strict Nepotism & Official-Office Misuse Penalties](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (4)
 
 - [**Reckless Firings at FAA Aviation Safety, NOAA Weather & NNSA Nuclear Security**](../by_topic/doge-and-civil-service-purges/purging-faa-noaa-and-nuclear-safety-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect Public-Safety Scientific Agencies From Political Purges](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
+- [**EO 13777 Agency Deregulation Task Forces Stacked With Lobbyists**](../by_topic/doge-and-civil-service-purges/eo-13777-deregulation-task-forces.md) *(Term 1 (2017–2021))* — Solution: [End Corporate Capture & Restore Rulemaking Transparency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Ousting HHS Watchdog Christi Grimm & DOT Watchdog Mitch Behm**](../by_topic/doge-and-civil-service-purges/firing-hhs-ig-christi-grimm-dot-ig-mitch-behm.md) *(Term 1 (2017–2021))* — Solution: [Independent Inspector General Tenure & Funding](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
+- [**Firing Surface Transportation Board, NCUA & Independent Financial Regulators**](../by_topic/doge-and-civil-service-purges/purging-stb-ncua-and-fdic-independent-board-members.md) *(Term 2 (2025–Present))* — Solution: [Codify For-Cause Removal & Independence for Financial and Safety Boards](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/5.%20Federal%20reserve.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (2)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (3)
 
 - [**Rolling Back Clean-Car Tailpipe Emissions & Fuel-Economy Rules**](../by_topic/climate-epa-and-public-lands/rolling-back-clean-car-tailpipe-and-ev-standards.md) *(Both Terms)* — Solution: [Strict Tailpipe Standards, Electrification & Public Rail Investment](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
 - [**Attacking California & Multi-State Clean Air Act Vehicle Waivers**](../by_topic/climate-epa-and-public-lands/revoking-california-clean-air-act-waiver.md) *(Both Terms)* — Solution: [Protect State Clean Air Authority & National Zero-Emission Floors](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Freezing \$5 Billion in NEVI Electric-Vehicle Charging Network Funds**](../by_topic/climate-epa-and-public-lands/freezing-nevi-ev-charging-network-funds.md) *(Term 2 (2025–Present))* — Solution: [Restore National EV Charging Rollout & Clean Transit Funding](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
 
 ### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (1)
 
 - [**Freezing & Politicizing DOT Transit, Rail & Bridge Infrastructure Grants**](../by_topic/taxes-debt-and-safety-net-cuts/starving-public-transit-rail-and-local-infrastructure-grants.md) *(Term 2 (2025–Present))* — Solution: [Reclaim Public Rail Rights-of-Way & Expand Reliable Public Transit](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (2)
 
 - [**Undercutting the FTC Noncompete Ban & Airline Consumer Compensation**](../by_topic/labor-unions-and-consumer-protection/blocking-federal-noncompete-ban-and-airline-refund-protections.md) *(Term 2 (2025–Present))* — Solution: [Statutorily Ban Noncompetes & Enforce Strict Passenger Rights](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
+- [**Stalling Airline Delay-Compensation & Disabled-Passenger Wheelchair Rules**](../by_topic/labor-unions-and-consumer-protection/stalling-airline-passenger-compensation-and-wheelchair-rules.md) *(Term 2 (2025–Present))* — Solution: [Enforce Airline Passenger Rights & Wheelchair Accessibility](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
+
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (2)
+
+- [**Dropped Aerospace, Defense & Telecom Enforcement Cases (7 Companies)**](../by_topic/corporate-enforcement-drops/sector-aerospace-defense-and-telecom.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
+- [**Dropped Enforcement Case: Tesla (NHTSA)**](../by_topic/corporate-enforcement-drops/dropped-case-tesla.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

@@ -6,7 +6,7 @@ sidebar_position: 14
 
 # Unlawful DOGE Pooling of IRS, SSA, Healthcare & Immigration Databases
 
-**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

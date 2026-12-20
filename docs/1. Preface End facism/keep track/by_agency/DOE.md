@@ -332,16 +332,20 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (8)
+## Individual Harms Tracked by Topic (14)
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
+
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+
+- [**Rick Perry Steering Ukraine Gas Board Seats to Texas Donors**](../by_topic/corruption-and-self-dealing/rick-perry-ukraine-gas-cronyism.md) *(Term 1 (2017–2021))* — Solution: [Enforce Foreign Lobbying & Energy-Sector Ethics Rules](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
 ### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
 
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
 - [**Reckless Firings at FAA Aviation Safety, NOAA Weather & NNSA Nuclear Security**](../by_topic/doge-and-civil-service-purges/purging-faa-noaa-and-nuclear-safety-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect Public-Safety Scientific Agencies From Political Purges](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (6)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (11)
 
 - [**Repealing the Clean Power Plan & Biden Power-Plant Carbon Standards**](../by_topic/climate-epa-and-public-lands/repealing-clean-power-plan-and-power-plant-carbon-rules.md) *(Both Terms)* — Solution: [Restore Clean Air Act Carbon Caps & Zero-Carbon Grid Mandate](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
 - [**Opening the Arctic National Wildlife Refuge & Public Lands to Drilling**](../by_topic/climate-epa-and-public-lands/opening-anwr-and-public-lands-to-fossil-fuel-drilling.md) *(Both Terms)* — Solution: [End New Fossil-Fuel Leasing on Public Lands & Waters](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md)
@@ -349,3 +353,8 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Halting Offshore Wind Leasing & Freezing Federal Renewable Permits**](../by_topic/climate-epa-and-public-lands/halting-offshore-and-onshore-wind-permitting.md) *(Term 2 (2025–Present))* — Solution: [Fast-Track Wind, Solar, Storage & Modern Grid Permitting](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
 - [**Declaring a Fake 'Energy Emergency' for Coal Bailouts & LNG Exports**](../by_topic/climate-epa-and-public-lands/fast-tracking-lng-exports-and-coal-bailouts.md) *(Term 2 (2025–Present))* — Solution: [Phase Out Coal & Pair Clean Renewables With Safe Modern Nuclear](../../../4.%20Domestic%20Agenda/3.%20Environmental/3.%20Nuclear%20Energy.md)
 - [**Fast-Tracking Deep-Sea Seabed Mining & Gutting Appliance Efficiency Standards**](../by_topic/climate-epa-and-public-lands/deep-sea-mining-and-repealing-appliance-efficiency-standards.md) *(Both Terms)* — Solution: [Enforce Ocean Ecosystem Moratoriums & Modern Efficiency Standards](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md)
+- [**Ordering Agencies to 'Sunset' Energy & Environmental Regulations Without Congress (EO 14270)**](../by_topic/climate-epa-and-public-lands/eo-14270-conditional-sunset-of-energy-and-env-rules.md) *(Term 2 (2025–Present))* — Solution: [Restore APA Rulemaking & End Unilateral Regulatory Sunsets](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
+- [**Repealing DOE Energy-Efficiency Standards for Appliances, Heaters & Lighting**](../by_topic/climate-epa-and-public-lands/repealing-doe-appliance-efficiency-standards.md) *(Term 2 (2025–Present))* — Solution: [Restore Binding Appliance Efficiency & Consumer Energy Savings](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
+- [**Freezing \$5 Billion in NEVI Electric-Vehicle Charging Network Funds**](../by_topic/climate-epa-and-public-lands/freezing-nevi-ev-charging-network-funds.md) *(Term 2 (2025–Present))* — Solution: [Restore National EV Charging Rollout & Clean Transit Funding](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
+- [**Using DOE Section 202(c) Emergency Orders to Force Aging Coal Plants Open**](../by_topic/climate-epa-and-public-lands/doe-202c-orders-forcing-coal-plants-open.md) *(Term 2 (2025–Present))* — Solution: [Modernize the Grid & Retire Aging Coal With Clean Storage](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/supergrid.md)
+- [**Weakening NRC Nuclear-Safety Independence & FERC Transmission Planning**](../by_topic/climate-epa-and-public-lands/weakening-nrc-independence-and-ferc-grid-planning.md) *(Term 2 (2025–Present))* — Solution: [Restore Independent Nuclear Oversight & Clean Grid Planning](../../../4.%20Domestic%20Agenda/3.%20Environmental/3.%20Nuclear%20Energy.md)

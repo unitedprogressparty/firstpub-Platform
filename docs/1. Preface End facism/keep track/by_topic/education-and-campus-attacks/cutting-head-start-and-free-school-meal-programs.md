@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Freezing Head Start Preschool Funding & Slashing Local School-Meal Grants
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

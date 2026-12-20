@@ -6,7 +6,7 @@ sidebar_position: 23
 
 # Gutting Beneficial-Ownership Shell-Company Anti-Laundering Rules
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

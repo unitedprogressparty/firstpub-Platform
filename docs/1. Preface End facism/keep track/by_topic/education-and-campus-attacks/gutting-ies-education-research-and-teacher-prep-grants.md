@@ -6,7 +6,7 @@ sidebar_position: 11
 
 # Canceling \$900M in Education Research & \$600M in Teacher-Training Grants
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

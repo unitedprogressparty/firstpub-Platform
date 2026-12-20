@@ -6,7 +6,7 @@ sidebar_position: 3
 
 # 2025 'One Big Beautiful Bill' Extending Billionaire Cuts via Safety-Net Austerity
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Pushed through a massive reconciliation package locking in over \$4 trillion in 
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (13 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=big%20beautiful%20bill):
 
@@ -40,3 +40,8 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2025-05-23](../../chronological_timeline/2025-05.md#d-2025-05-23) — [POGO [Commentary]: Reconciliation Breaks Decades of Bipartisanship](https://www.pogo.org/commentaries/reconciliation-breaks-decades-of-bipartisanship)** ([DoD](../../by_agency/DoD.md)): [Commentary] Reconciliation Breaks Decades of Bipartisanship. Using reconciliation to change the defense budget is unnecessary and destructive to congressional norms.
 - **[2025-07-04](../../chronological_timeline/2025-07.md#d-2025-07-04) — [[COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assistance Program (LIHEAP).](https://www.cnn.com/2025/04/01/health/staff-cuts-at-federal-health-agencies-have-begun/index.html)** ([USDA](../../by_agency/USDA.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Agriculture. Page: 301. Notes: All staff at LIHEAP fired (one later rehired), reconciliation bill severely limits program..
 - **[2025-07-04](../../chronological_timeline/2025-07.md#d-2025-07-04) — [[COMPLETED] Centers for Medicare & Medicaid Services: Impose Medicaid work requirements.](https://www.kff.org/medicaid/issue-brief/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-senate-reconciliation-bill/)** ([HHS](../../by_agency/HHS.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Centers for Medicare & Medicaid Services. Page: 468. Notes: Enacted as part of reconciliation bill..
+- **[2025-05-19](../../chronological_timeline/2025-05.md#d-2025-05-19) — [TAT #422: In what appears to be a method of keeping the Trump administration from being restrained when it violates the Constituti...](https://www.justsecurity.org/113529/terrible-idea-contempt-court/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): In what appears to be a method of keeping the Trump administration from being restrained when it violates the Constitution, a provision in the proposed "Big Beautiful Bill Act" restricts authority of federal courts to hold government officials in contempt when violating court orders.
+- **[2026-06-15](../../chronological_timeline/2026-06.md#d-2026-06-15) — [STAT News [POLITICS]: As states follow Trump’s Medicaid fraud playbook, people with disabilities struggle to find care](https://www.statnews.com/2026/06/15/medicaid-caregivers-state-pay-people-with-disabilities/?utm_campaign=rss)** ([HHS](../../by_agency/HHS.md)): Medicaid cuts and fraud crackdown trickle down to states, threatening people with disabilities.
+- **[2025-08-15](../../chronological_timeline/2025-08.md#d-2025-08-15) — [TAT #1006: White House has created a "loyalty" rating for companies - this is a scorecard that rates over 500 companies on how hard...](https://www.axios.com/2025/08/15/white-house-rating-big-beautiful-bill)** ([White House / OMB](../../by_agency/White_House_EOP.md)): White House has created a "loyalty" rating for companies - this is a scorecard that rates over 500 companies on how hard they've worked to promote and support Trump's "big beautiful bill"
+- **[2025-11-20](../../chronological_timeline/2025-11.md#d-2025-11-20) — [TAT #1860: Dept of Education (DoE) has excluded nursing as a "professional degree" program as it sets about implementing various me...](https://www.newsweek.com/nursing-not-professional-degree-trump-admin-11079650)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Dept of Education (DoE) has excluded nursing as a "professional degree" program as it sets about implementing various measures regarding student loans laid out in President Donald Trump's "One Big Beautiful Bill."
+- **[2025-06-30](../../chronological_timeline/2025-06.md#d-2025-06-30) — [CPR: CRA By the Numbers 2025: Update for June 30, 2025](https://progressivereform.org/cpr-blog/cra-by-the-numbers-2025-update-june-30/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Since our last update on June 17, there have been few noteworthy developments regarding Congressional Review Act (CRA) resolutions, which is consistent with our expectations based on the timing for the consideration and voting of resolutions, as well as the ongoing negotiations on the “one big be...

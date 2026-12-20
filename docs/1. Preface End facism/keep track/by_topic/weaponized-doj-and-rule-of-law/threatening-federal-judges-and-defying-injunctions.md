@@ -6,7 +6,7 @@ sidebar_position: 9
 
 # Calling to Impeach Federal Judges & Defying Court Orders
 
-**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Called for impeaching U.S. District Judge James Boasberg—drawing a rare public
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (10 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=boasberg):
 
@@ -40,3 +40,5 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2026-08-06](../../chronological_timeline/2026-08.md#d-2026-08-06) — [NIPNLG [Press-Releases]: Federal Court Finds DHS in Contempt Over Removals of Young Asylum Seekers Protected by Settlement](https://nipnlg.org/index%2ephp/news/press-releases/federal-court-finds-dhs-contempt-over-removals-young-asylum-seekers-protected)** ([DHS](../../by_agency/DHS.md)): Home Press Releases Federal Court Finds DHS In Contempt Over Removals of Young Asylum Seekers Protected By Settlement Federal Court Finds DHS in Contempt Over Removals of Young Asylum Seekers Protected by Settlement Issue area Asylum Enforceme...
 - **[2026-01-10](../../chronological_timeline/2026-01.md#d-2026-01-10) — [TAT #2225: The Smithsonian’s National Portrait Gallery removed wall text that referred to President Trump’s two impeachments. The e...](https://www.nytimes.com/2026/01/10/arts/smithsonian-trump-impeachment-portrait-gallery.html)** ([Independent Agencies](../../by_agency/Independent_Commissions_and_IC.md)): The Smithsonian’s National Portrait Gallery removed wall text that referred to President Trump’s two impeachments. The exhibition on the American presidencydoe however include information about the impeachments of former Presidents Andrew Johnson and Bill Clinton.
 - **[2025-03-20](../../chronological_timeline/2025-03.md#d-2025-03-20) — [TAT #179: Fox News host, Jesse Waters attacked Judge Boasberg's family; Boasberg is the judge who ordered the planes with Venezuel...](https://www.mediamatters.org/fox-news/jesse-watters-attacks-family-judge-ruled-against-trump-deportation-flights)** ([DHS](../../by_agency/DHS.md)): Fox News host, Jesse Waters attacked Judge Boasberg's family; Boasberg is the judge who ordered the planes with Venezuelan immigrants on their way to El Salvador to return to the U.S. Furthermore, Trump said the judge should leave defending the U.S. to the president.
+- **[2025-05-19](../../chronological_timeline/2025-05.md#d-2025-05-19) — [TAT #422: In what appears to be a method of keeping the Trump administration from being restrained when it violates the Constituti...](https://www.justsecurity.org/113529/terrible-idea-contempt-court/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): In what appears to be a method of keeping the Trump administration from being restrained when it violates the Constitution, a provision in the proposed "Big Beautiful Bill Act" restricts authority of federal courts to hold government officials in contempt when violating court orders.
+- **[2026-08-06](../../chronological_timeline/2026-08.md#d-2026-08-06) — [TAT #3684: The Senate Homeland Security Committee voted along party lines to hold the former infectious disease expert Dr Anthony F...](https://www.nytimes.com/2026/08/06/us/politics/fauci-contempt-of-congress.html?smid=url-share)** ([DOJ](../../by_agency/DOJ.md)): The Senate Homeland Security Committee voted along party lines to hold the former infectious disease expert Dr Anthony Fauci in contempt for invoking the fifth amendment during a senate committee hearing on the US Covid-19 response. This vote now clears the way for the Committee to ask the Justice D

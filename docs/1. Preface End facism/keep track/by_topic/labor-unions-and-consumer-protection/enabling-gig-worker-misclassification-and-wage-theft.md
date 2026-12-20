@@ -6,7 +6,7 @@ sidebar_position: 5
 
 # Weakening Independent-Contractor & Joint-Employer Wage-Theft Rules
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

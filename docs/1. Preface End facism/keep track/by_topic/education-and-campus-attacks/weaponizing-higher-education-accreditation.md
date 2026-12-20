@@ -6,7 +6,7 @@ sidebar_position: 12
 
 # Weaponizing Federal Accreditation Rules to Police Universities
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Signed EO 14279 threatening to strip recognition from independent university acc
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (11 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=accreditation):
 
@@ -40,3 +40,6 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2026-04-20](../../chronological_timeline/2026-04.md#d-2026-04-20) — [Federal Challenge: National Association of Diversity Officers in Higher Education v. Donald J. Trump (D. Md.)8:26-cv-01532](https://www.courtlistener.com/docket/73215723/national-association-of-diversity-officers-in-higher-education-v-donald-j/)** ([DOJ](../../by_agency/DOJ.md) · [EO 14398 Dossier](../../../Executive%20Orders/14350-14399/EO-14398.md)): Litigation challenging 'Addressing DEI Discrimination by Federal Contractors (Executive Order 14398)' in D. Md.. Status: Case Pending.
 - **[2026-05-07](../../chronological_timeline/2026-05.md#d-2026-05-07) — [Democracy Forward [PRESS-RELEASES]: Nebraska Organizations Move to Defend Access to Affordable Higher Education](https://democracyforward.org/news/press-releases/nebraska-organizations-move-to-defend-access-to-affordable-higher-education/)** ([DOJ](../../by_agency/DOJ.md)): Nebraska Organizations Move to Defend Access to Affordable Higher Education
 - **[2026-01-15](../../chronological_timeline/2026-01.md#d-2026-01-15) — [Democracy Forward [PRESS-RELEASES]: Virginia Students Move to Defend State Law that Guarantees Access to Higher Education](https://democracyforward.org/news/press-releases/virginia-students-move-to-defend-state-law-that-guarantees-access-to-higher-education/)** ([DHS](../../by_agency/DHS.md)): Virginia Students Move to Defend State Law that Guarantees Access to Higher Education
+- **[2025-09-19](../../chronological_timeline/2025-09.md#d-2025-09-19) — [TAT #1332: Oklahoma proposing a law that requires every higher education institution in the state to create a Charlie Kirk Memorial...](https://www.theguardian.com/us-news/2025/sep/20/oklahoma-republicans-charlie-kirk)** ([DHS](../../by_agency/DHS.md)): Oklahoma proposing a law that requires every higher education institution in the state to create a Charlie Kirk Memorial Plaza with statue
+- **[2026-06-21](../../chronological_timeline/2026-06.md#d-2026-06-21) — [TAT #3453: A liberal arts college seized by Florida’s hard-right governor, Ron DeSantis, and transformed into a model for conservat...](https://www.theguardian.com/us-news/2026/jun/21/florida-new-college-de-santis)** ([White House / OMB](../../by_agency/White_House_EOP.md)): A liberal arts college seized by Florida’s hard-right governor, Ron DeSantis, and transformed into a model for conservative higher education is to triple in size after state Republicans engineered a hostile takeover of a rival university’s campus. New College of Florida, which is controlled by DeSan
+- **[2025-01-29](../../chronological_timeline/2025-01.md#d-2025-01-29) — [TAT #48: Executive Order (EO) "Additional Measures to Combat Anti-Semitism" calls report identifying all civil and criminal autho...](https://edition.cnn.com/2025/02/21/business/antisemitism-college-campuses-student-protests-trump/index.html)** ([Education](../../by_agency/ED.md) · [EO 14188 Dossier](../../../Executive%20Orders/14147-14199/EO-14188.md)): Executive Order (EO) "Additional Measures to Combat Anti-Semitism" calls report identifying all civil and criminal authorities or actions that might be used to curb or combat anti-Semitism, and inventorying all pending administrative complaints against or involving K-12 and higher education alleging

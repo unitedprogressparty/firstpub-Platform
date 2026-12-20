@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Signing the Doha Deal With the Taliban & Freeing 5,000 Taliban Fighters
 
-**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Negotiated directly with the Taliban while sidelining the elected Afghan governm
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (9 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=doha):
 
@@ -40,3 +40,4 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2019-09-10](../../chronological_timeline/2019-09.md#d-2019-09-10) — [WTFJHT First-Term Day 964 (2019-09-10): Extremely complete.](https://www.washingtonpost.com/politics/trump-fires-bolton-as-national-security-adviser-saying-he-disagreed-strongly-with-many-of-his-suggestions/2019/09/10/13409e2c-d3b9-11e9-9610-fb56c5522e1c_story.html)** ([State Dept.](../../by_agency/DOS.md)): 1/ **Trump announced that he fired his national security adviser, who insists that he resigned**. John Bolton, disputing Trump's version of events, tweeted that "I offered to resign last night and President Trump said, 'Let's talk about it tomorrow.'" Trump, meanwhile, tweeted that "I informed Jo...
 - **[2019-05-20](../../chronological_timeline/2019-05.md#d-2019-05-20) — [POGO [Analysis]: How Not to Win the Afghan War](https://www.pogo.org/analyses/how-not-to-win-the-afghan-war)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Analysis] How Not to Win the Afghan War. Afghanistan’s ability to defend itself is being hurt by an American effort to help
 - **[2018-10-01](../../chronological_timeline/2018-10.md#d-2018-10-01) — [POGO [Analysis]: War…By the Numbers](https://www.pogo.org/analyses/war-by-the-numbers)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Analysis] War…By the Numbers. Charting progress in Afghanistan is tough without data
+- **[2017-04-13](../../chronological_timeline/2017-04.md#d-2017-04-13) — [WTFJHT First-Term Day 84 (2017-04-13): Misdirected.](https://www.theguardian.com/uk-news/2017/apr/13/british-spies-first-to-spot-trump-team-links-russia)** ([DoD](../../by_agency/DoD.md)): 1/ **British spies spotted the link between Trump’s campaign team and Russian intelligence operatives in late 2015**. The GCHQ alerted their counterparts in Washington of suspicious “interactions” between figures connected to Trump and Russian agents. As part of routine surveillance of Russian in...

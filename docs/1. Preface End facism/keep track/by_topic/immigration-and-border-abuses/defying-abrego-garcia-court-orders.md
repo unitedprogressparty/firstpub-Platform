@@ -6,7 +6,7 @@ sidebar_position: 8
 
 # Wrongful Rendition of Kilmar Abrego Garcia & Defying Supreme Court Return Order
 
-**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -28,7 +28,7 @@ Deported Maryland father Kilmar Abrego Garcia to El Salvador's CECOT prison in e
 
 ---
 
-## Verified Tracked Records & Primary Sources (8 Matched)
+## Verified Tracked Records & Primary Sources (13 Matched)
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=abrego%20garcia):
 
@@ -40,3 +40,8 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 - **[2025-07-07](../../chronological_timeline/2025-07.md#d-2025-07-07) — [TAT #685: Prosecutor says US will deport Abrego Garcia to a third country before his trial, if he is released from jail, undermini...](https://apnews.com/article/kilmar-abrego-garcia-deportation-trump-lawsuit-13de4083d83023e4b5feace4b7f8ea24)** ([DHS](../../by_agency/DHS.md)): Prosecutor says US will deport Abrego Garcia to a third country before his trial, if he is released from jail, undermining rule of law
 - **[2025-06-26](../../chronological_timeline/2025-06.md#d-2025-06-26) — [TAT #632: Trump administration to deport Abrego Garcia again to a third country...](https://www.axios.com/2025/06/26/trump-deport-abrego-garcia-third-country)** ([DHS](../../by_agency/DHS.md)): Trump administration to deport Abrego Garcia again to a third country
 - **[2025-04-14](../../chronological_timeline/2025-04.md#d-2025-04-14) — [TAT #249: Despite a Supreme Court ruling, El Salvador refuses to return Kilmar Abrego Garcia, who was wrongfully deported to El Sa...](https://www.ft.com/content/dd9467c5-b4c4-48e6-acf0-7f74277ad263)** ([DHS](../../by_agency/DHS.md)): Despite a Supreme Court ruling, El Salvador refuses to return Kilmar Abrego Garcia, who was wrongfully deported to El Salvador and being held in its CECOT prison (Terrorism Confinement Center).
+- **[2026-08-05](../../chronological_timeline/2026-08.md#d-2026-08-05) — [To Facilitate Positive Adjustment to Competition From Imports of Quartz Surface Products](https://www.federalregister.gov/documents/2026/08/05/2026-15975/to-facilitate-positive-adjustment-to-competition-from-imports-of-quartz-surface-products)** ([White House / OMB](../../by_agency/White_House_EOP.md))
+- **[2025-10-06](../../chronological_timeline/2025-10.md#d-2025-10-06) — [[COMPLETED] Dept. of the Interior: Approve the Ambler Road Project (proposal for a 211-mile industrial access road and is intended to facilitate the development of at least four large-scale mines).](https://www.whitehouse.gov/fact-sheets/2025/10/fact-sheet-president-donald-j-trump-approves-ambler-road-project-to-unlock-alaskas-mineral-potential/)** ([Interior](../../by_agency/DOI.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of the Interior. Page: 530. Notes: Trump approved the project on Oct. 6, 2025..
+- **[2025-04-24](../../chronological_timeline/2025-04.md#d-2025-04-24) — [[COMPLETED] Dept. of Transportation: Work to facilitate the "full integration" of automated vehicles into the national transportation system.](https://www.reuters.com/business/autos-transportation/us-agency-ease-self-driving-vehicle-deployment-hurdles-retain-reporting-rules-2025-04-24/)** ([DOT](../../by_agency/DOT.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Transportation. Page: 625. Notes: Secretary Duffy announced exemptions from safety requirements and reporting rules for self-driving vehicles..
+- **[2025-11-10](../../chronological_timeline/2025-11.md#d-2025-11-10) — [TAT #1770: US has sent \$7.5 million to Equatorial Guinea to accept noncitizen deportees. According to government data, the sum was ...](https://www.theguardian.com/us-news/2025/nov/10/deportations-equatorial-guinea-money)** ([DHS](../../by_agency/DHS.md)): US has sent \$7.5 million to Equatorial Guinea to accept noncitizen deportees. According to government data, the sum was taken from the Migration and Refugee Assistance (MRA) emergency fund (apportioned by Congress to address international refugee crises – and sometimes to facilitate the resettlement
+- **[2025-04-15](../../chronological_timeline/2025-04.md#d-2025-04-15) — [TAT #264: Justice Department (DoJ) fires immigration lawyer who argued case of mistakenly deported man. Erez Reuveni argued the g...](https://edition.cnn.com/2025/04/15/politics/doj-fires-immigration-lawyer-who-argued-abrego-garcia-case-source-says)** ([DHS](../../by_agency/DHS.md)): Justice Department (DoJ) fires immigration lawyer who argued case of mistakenly deported man. Erez Reuveni argued the government’s case in the deportation of Kilmar Armando Abrego Garcia and was initially placed on administrative leave days after he expressed frustration with the government’s inabi

@@ -6,7 +6,7 @@ sidebar_position: 8
 
 # Purging DOJ Civil Rights Division Attorneys & Halting Hate-Crime Protections
 
-**Category:** [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 212 Individual Harms](../index.md)
+**Category:** [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
 
 ## What Happened
 

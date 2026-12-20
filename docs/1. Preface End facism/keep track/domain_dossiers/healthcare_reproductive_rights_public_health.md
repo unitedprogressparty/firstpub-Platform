@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Healthcare, Reproductive Rights, Public Health"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,165 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health) (*[Term 1: 274](https://unitedprogressparty.com/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health&term=1) · [Term 2: 891](https://unitedprogressparty.com/explorer/?domain=Healthcare%2C%20Reproductive%20Rights%20%26%20Public%20Health&term=2)*)  
 **Platform Policy Reform Counterpart:** [Universal Healthcare & Public Health Agenda](../../../4.%20Domestic%20Agenda/6.%20Healthcare/index.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (212 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (591 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 
