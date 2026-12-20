@@ -2,6 +2,14 @@
 title: "Environmental Policy"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/environmental/environmental-opener.jpg"
+spread_alt: "Old-growth Hoh Rainforest watershed in Olympic National Park, Washington"
+spread_kicker: "Policy Agenda · Environmental"
+spread_caption: "Protecting and restoring America's watersheds, forests, and living ecosystems."
+spread_credit: "Doug Kerr"
+spread_license: "CC BY-SA 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Hoh_Rainforest_-_Olympic_National_Park_-_Washington_State_(9780457805)_(2).jpg"
 ---
 
 # Environmental Policy
