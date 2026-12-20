@@ -32,3 +32,17 @@
   --ifm-link-color: #8eb8c4;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* Full-bleed textbook spread pages (frontmatter spread_image) */
+.container:has(.upp-textbook-spread) {
+  max-width: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+@media (min-width: 997px) {
+  .container:has(.upp-textbook-spread) > .row {
+    margin: 0 !important;
+  }
+}
+

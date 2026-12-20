@@ -1,0 +1,97 @@
+.spreadGrid {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.spreadLeft {
+  position: relative;
+  width: 100%;
+  height: 44vh;
+  min-height: 260px;
+  max-height: 420px;
+  overflow: hidden;
+  background: #102b3a;
+}
+
+.spreadImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  filter: contrast(1.04) saturate(0.92);
+}
+
+.spreadOverlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 3.5rem 1.5rem 1.25rem;
+  background: linear-gradient(
+    to top,
+    rgba(16, 43, 58, 0.9) 0%,
+    rgba(16, 43, 58, 0.48) 55%,
+    transparent 100%
+  );
+  color: #f4f1e8;
+}
+
+.spreadKicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8eb8c4;
+  margin-bottom: 0.35rem;
+}
+
+.spreadCaption {
+  font-size: 0.92rem;
+  line-height: 1.4;
+  margin: 0 0 0.4rem;
+  color: #f4f1e8;
+  max-width: 44ch;
+}
+
+.spreadCredit {
+  font-size: 0.74rem;
+  line-height: 1.3;
+  color: rgba(244, 241, 232, 0.78);
+}
+
+.spreadCredit a {
+  color: #cfe1e7;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.spreadRight {
+  padding: 1.25rem 1rem 2.5rem;
+  min-width: 0;
+}
+
+@media (min-width: 997px) {
+  .spreadGrid {
+    display: grid;
+    grid-template-columns: minmax(340px, 44%) minmax(0, 56%);
+    align-items: start;
+    min-height: calc(100vh - var(--ifm-navbar-height));
+  }
+
+  .spreadLeft {
+    position: sticky;
+    top: var(--ifm-navbar-height);
+    height: calc(100vh - var(--ifm-navbar-height));
+    min-height: 0;
+    max-height: none;
+  }
+
+  .spreadOverlay {
+    padding: 4.5rem 2rem 1.75rem;
+  }
+
+  .spreadRight {
+    padding: 2rem 2.75rem 3.5rem;
+    max-width: 840px;
+  }
+}

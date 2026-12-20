@@ -2,6 +2,14 @@
 title: "Technology"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/technology/technology-opener.jpg"
+spread_alt: "Summit supercomputer racks at Oak Ridge National Laboratory"
+spread_kicker: "Policy Agenda · Technology"
+spread_caption: "Publicly funded science and compute infrastructure at Oak Ridge National Laboratory."
+spread_credit: "Oak Ridge National Laboratory"
+spread_license: "CC BY 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Summit_supercomputer_(44552259580).jpg"
 ---
 
 # Technology
