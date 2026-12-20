@@ -1,12 +1,12 @@
 ---
 title: "Dropped Enforcement Case: GEO Group (NLRB)"
 sidebar_label: "Dropped Enforcement Case: GEO Group (NLRB)"
-sidebar_position: 29
+sidebar_position: 48
 ---
 
 # Dropped Enforcement Case: GEO Group (NLRB)
 
-**Category:** [Corporate Enforcement Drops & Donor Leniency](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corporate Enforcement Drops & Donor Leniency](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,8 +32,8 @@ Federal regulators halted enforcement against **GEO Group** (Government Contract
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=GEO%20Group):
 
+- **[2026-05-27](../../chronological_timeline/2026-05.md#d-2026-05-27) — [POGO [Investigation]: GEO Group’s “Dark Money” Donation to a Group Tied to a Top Lawmaker](https://www.pogo.org/investigates/geo-groups-dark-money-donation-to-a-group-tied-to-a-top-lawmaker)** ([DHS](../../by_agency/DHS.md)): [Investigation] GEO Group’s “Dark Money” Donation to a Group Tied to a Top Lawmaker. ICE’s top detention contractor donated \$250,000 to a group linked to Representative Jim Jordan, who chairs a committee overseeing the agency — these types of donations are usually cloaked in secrecy.
 - **[2025-03-19](../../chronological_timeline/2025-03.md#d-2025-03-19) — Corporate Leniency / Enforcement Halted: GEO Group (NLRB)** ([NLRB / FLRA](../../by_agency/Independent_Commissions_and_IC.md)): NLRB enforcement against GEO Group (Government Contractor) halted: Case reportedly withdrawn. Category: Civil case dismissed. Documented Trump ties: GEO Group donated \$1 million to a super PAC backing Trump for president and \$500,000 to Trump's inaugural committee..
 - **[2025-02-04](../../chronological_timeline/2025-02.md#d-2025-02-04) — [Federal Challenge: John and Jane Does 1-9 v. Department of Justice (D.D.C.)1:25-cv-00325](https://www.courtlistener.com/docket/69609079/does-1-9-v-department-of-justice/)** ([DOJ](../../by_agency/DOJ.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Litigation challenging 'Department of Justice Review of FBI Personnel Involved in January 6th and Classified Documents Investigations (Executive Order 14147)' in D.D.C.. Status: Case Closed/Dismissed in Favor of Government.
-- **[2025-01-28](../../chronological_timeline/2025-01.md#d-2025-01-28) — [Ending the Weaponization of the Federal Government](https://www.federalregister.gov/documents/2025/01/28/2025-01900/ending-the-weaponization-of-the-federal-government)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Presidential Executive Order 14147 ("Ending the Weaponization of the Federal Government"), signed 2025-01-20 and published in the Federal Register (90 FR 8235) on 2025-01-28.
 - **[2025-02-04](../../chronological_timeline/2025-02.md#d-2025-02-04) — Federal Challenge: Federal Bureau of Investigation Agents Association; John Does 1-4; Jane Does 1-3 v. Department of Justice (D.D.C.)1:25-cv-00328** ([DOJ](../../by_agency/DOJ.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Litigation challenging 'Department of Justice Review of FBI Personnel Involved in January 6th and Classified Documents Investigations (Executive Order 14147)' in D.D.C.. Status: Case Closed/Dismissed in Favor of Government.
-- **[2026-05-27](../../chronological_timeline/2026-05.md#d-2026-05-27) — [POGO [Investigation]: GEO Group’s “Dark Money” Donation to a Group Tied to a Top Lawmaker](https://www.pogo.org/investigates/geo-groups-dark-money-donation-to-a-group-tied-to-a-top-lawmaker)** ([DHS](../../by_agency/DHS.md)): [Investigation] GEO Group’s “Dark Money” Donation to a Group Tied to a Top Lawmaker. ICE’s top detention contractor donated \$250,000 to a group linked to Representative Jim Jordan, who chairs a committee overseeing the agency — these types of donations are usually cloaked in secrecy.
+- **[2025-01-28](../../chronological_timeline/2025-01.md#d-2025-01-28) — [Ending the Weaponization of the Federal Government](https://www.federalregister.gov/documents/2025/01/28/2025-01900/ending-the-weaponization-of-the-federal-government)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Presidential Executive Order 14147 ("Ending the Weaponization of the Federal Government"), signed 2025-01-20 and published in the Federal Register (90 FR 8235) on 2025-01-28.

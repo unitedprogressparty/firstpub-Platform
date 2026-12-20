@@ -1,12 +1,12 @@
 ---
 title: "Blocking the 2020 GSA Transition & National-Security Briefings"
 sidebar_label: "Blocking the 2020 GSA Transition & National-Security Briefings"
-sidebar_position: 24
+sidebar_position: 27
 ---
 
 # Blocking the 2020 GSA Transition & National-Security Briefings
 
-**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ For more than two weeks after Joe Biden clearly won the 2020 election, Trump-app
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [DOGE, OPM & GSA](../../by_agency/DOGE_OPM_GSA.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of Defense (DoD)](../../by_agency/DoD.md) |
-| **By Date (Timeline)** | [**2020-11-09**](../../chronological_timeline/2020-11.md#d-2020-11-09) · [**2020-11-23**](../../chronological_timeline/2020-11.md#d-2020-11-23) |
+| **By Date (Timeline)** | [**2020-11-23**](../../chronological_timeline/2020-11.md#d-2020-11-23) · [**2020-11-09**](../../chronological_timeline/2020-11.md#d-2020-11-09) |
 | **By Solution (UPP Policy)** | [**Mandate Automatic Post-Election Transition Access**](../../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 4 — Congressional Statute & Accountability** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) |

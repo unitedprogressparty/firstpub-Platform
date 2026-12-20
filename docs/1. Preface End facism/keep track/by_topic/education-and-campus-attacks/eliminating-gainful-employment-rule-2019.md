@@ -1,12 +1,12 @@
 ---
 title: "Eliminating the Gainful Employment Rule for Predatory Colleges"
 sidebar_label: "Eliminating the Gainful Employment Rule for Predatory Colleges"
-sidebar_position: 17
+sidebar_position: 24
 ---
 
 # Eliminating the Gainful Employment Rule for Predatory Colleges
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,5 +32,5 @@ Repealed the Gainful Employment rule that cut off federal student-aid pipelines 
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=gainful%20employment):
 
-- **[2019-05-22](../../chronological_timeline/2019-05.md#d-2019-05-22) — [American Oversight (Press-Release): Investigating the Administration’s Involvement with For-Profit Colleges](https://americanoversight.org/press-release/investigating-the-administrations-involvement-with-for-profit-colleges/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Investigating the Administration’s Involvement with For-Profit Colleges
 - **[2020-05-14](../../chronological_timeline/2020-05.md#d-2020-05-14) — [American Oversight (Press-Release): Lawsuit Seeks Records Related to Repeal of Gainful Employment Rule That Protected Student Borrowers](https://americanoversight.org/press-release/lawsuit-seeks-records-related-to-repeal-of-gainful-employment-rule-that-protected-student-borrowers/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Lawsuit Seeks Records Related to Repeal of Gainful Employment Rule That Protected Student Borrowers
+- **[2019-05-22](../../chronological_timeline/2019-05.md#d-2019-05-22) — [American Oversight (Press-Release): Investigating the Administration’s Involvement with For-Profit Colleges](https://americanoversight.org/press-release/investigating-the-administrations-involvement-with-for-profit-colleges/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Investigating the Administration’s Involvement with For-Profit Colleges

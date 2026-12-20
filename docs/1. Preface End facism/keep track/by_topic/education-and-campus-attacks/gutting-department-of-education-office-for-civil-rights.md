@@ -1,12 +1,12 @@
 ---
 title: "Closing Regional Education Civil Rights Offices & Dropping Discrimination Cases"
 sidebar_label: "Closing Regional Education Civil Rights Offices & Dropping..."
-sidebar_position: 7
+sidebar_position: 15
 ---
 
 # Closing Regional Education Civil Rights Offices & Dropping Discrimination Cases
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

@@ -1,12 +1,12 @@
 ---
 title: "Gutting USGS Earthquake, Volcano & Water-Monitoring Networks"
 sidebar_label: "Gutting USGS Earthquake, Volcano & Water-Monitoring Networks"
-sidebar_position: 37
+sidebar_position: 15
 ---
 
 # Gutting USGS Earthquake, Volcano & Water-Monitoring Networks
 
-**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Mass firings, lease terminations at regional water labs, and deep proposed budge
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of the Interior (DOI)](../../by_agency/DOI.md) · [DOGE, OPM & GSA](../../by_agency/DOGE_OPM_GSA.md) |
-| **By Date (Timeline)** | [**2025-02-14**](../../chronological_timeline/2025-02.md#d-2025-02-14) · [**2025-04-01**](../../chronological_timeline/2025-04.md#d-2025-04-01) · [**2025-05-02**](../../chronological_timeline/2025-05.md#d-2025-05-02) |
+| **By Date (Timeline)** | [**2025-05-02**](../../chronological_timeline/2025-05.md#d-2025-05-02) · [**2025-04-01**](../../chronological_timeline/2025-04.md#d-2025-04-01) · [**2025-02-14**](../../chronological_timeline/2025-02.md#d-2025-02-14) |
 | **By Solution (UPP Policy)** | [**Fully Fund USGS Hazard, Water & Geological Monitoring Infrastructure**](../../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/2 — Reinstatement & Statutory Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of the Interior (DOI) Mandate](../../../../Departments/DOI.md) · [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) |

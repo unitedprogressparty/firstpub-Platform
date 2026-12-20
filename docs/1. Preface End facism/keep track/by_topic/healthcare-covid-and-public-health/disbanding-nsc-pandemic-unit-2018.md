@@ -1,12 +1,12 @@
 ---
 title: "Disbanding the NSC Global Health Security Pandemic Unit"
 sidebar_label: "Disbanding the NSC Global Health Security Pandemic Unit"
-sidebar_position: 14
+sidebar_position: 35
 ---
 
 # Disbanding the NSC Global Health Security Pandemic Unit
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

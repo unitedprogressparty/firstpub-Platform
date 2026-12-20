@@ -1,12 +1,12 @@
 ---
 title: "Cutting VA PACT Act, Toxic-Exposure & Mental-Health Staffing Targets"
 sidebar_label: "Cutting VA PACT Act, Toxic-Exposure & Mental-Health Staffin..."
-sidebar_position: 33
+sidebar_position: 5
 ---
 
 # Cutting VA PACT Act, Toxic-Exposure & Mental-Health Staffing Targets
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ VA Secretary Doug Collins drafted plans to cut up to 80,000 VA jobs—returning 
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Veterans Affairs (VA)](../../by_agency/VA.md) · [DOGE, OPM & GSA](../../by_agency/DOGE_OPM_GSA.md) |
-| **By Date (Timeline)** | [**2025-02-13**](../../chronological_timeline/2025-02.md#d-2025-02-13) · [**2025-03-05**](../../chronological_timeline/2025-03.md#d-2025-03-05) · [**2025-07-07**](../../chronological_timeline/2025-07.md#d-2025-07-07) |
+| **By Date (Timeline)** | [**2025-07-07**](../../chronological_timeline/2025-07.md#d-2025-07-07) · [**2025-03-05**](../../chronological_timeline/2025-03.md#d-2025-03-05) · [**2025-02-13**](../../chronological_timeline/2025-02.md#d-2025-02-13) |
 | **By Solution (UPP Policy)** | [**Fully Staff VA Medical Centers, PACT Act Claims & Crisis Lines**](../../../../Departments/VA.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 2/4 — Public Health Rebuilding & Universal Care** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Veterans Affairs (VA) Mandate](../../../../Departments/VA.md) · [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) |

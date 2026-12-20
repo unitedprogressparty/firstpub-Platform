@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Immigration, Border Enforcement"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [2,158 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Immigration%20%26%20Border%20Enforcement) (*[Term 1: 356](https://unitedprogressparty.com/explorer/?domain=Immigration%20%26%20Border%20Enforcement&term=1) · [Term 2: 1,802](https://unitedprogressparty.com/explorer/?domain=Immigration%20%26%20Border%20Enforcement&term=2)*)  
 **Platform Policy Reform Counterpart:** [Humane Immigration Reform & Border Standards](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (591 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (649 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Overhauling the $42.5B BEAD Rural Broadband Program to Sideline Fiber & Municipal Networks"
 sidebar_label: "Overhauling the $42.5B BEAD Rural Broadband Program to Side..."
-sidebar_position: 25
+sidebar_position: 11
 ---
 
 # Overhauling the \$42.5B BEAD Rural Broadband Program to Sideline Fiber & Municipal Networks
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,8 +32,8 @@ Commerce Secretary Howard Lutnick and NTIA rescinded Biden-era approvals under t
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=bead):
 
-- **[2025-03-04](../../chronological_timeline/2025-03.md#d-2025-03-04) — [TAT #129: Commerce Department considers changes to "Internet for All" rural broadband program, with new rules allowing the share o...](https://www.wsj.com/politics/policy/commerce-to-overhaul-internet-for-all-plan-expanding-starlink-funding-prospects-74664efc)** ([Commerce](../../by_agency/Commerce.md)): Commerce Department considers changes to "Internet for All" rural broadband program, with new rules allowing the share of Elon Musk's Starlink service to rise from \$4.2 billion to \$10-20 billion
 - **[2026-10-28](../../chronological_timeline/2026-10.md#d-2026-10-28) — [Tyranny & Foreign Influence Analysis: Turkey Arrests 85 Suspected Mafia Members. Is There a Connection to Russia’s Starlink Attacks in Europe?](https://olgalautman.substack.com/p/turkey-arrests-85-suspected-mafia)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Last week, I reported on a Russian-ordered arson attack against a Starlink ground station in Poland and the possible involvement of a Turkish organized crime group known as the Daltons.
+- **[2026-10-20](../../chronological_timeline/2026-10.md#d-2026-10-20) — [TAT #4156: SpaceX, owned by Elon Musk, restricted Starlink and Starshield speeds for Ukraine’s military during one of the heaviest ...](https://edition.cnn.com/2026/10/20/politics/starshield-ukraine-elon-musk)** ([DOGE](../../by_agency/DOGE_OPM_GSA.md)): SpaceX, owned by Elon Musk, restricted Starlink and Starshield speeds for Ukraine’s military during one of the heaviest Russian barrages of the war, with no US intelligence warning passed to Kyiv on two consecutive nights. Starshield is controlled by the US government.
 - **[2026-10-15](../../chronological_timeline/2026-10.md#d-2026-10-15) — Tyranny & Foreign Influence Analysis: EMERGENCY: Trump Backs Russia in War on Ukraine, Musk Kills Starlink** ([White House / OMB](../../by_agency/White_House_EOP.md)): A recording from Olga Lautman and Julie Roginsky's live video
 - **[2026-10-14](../../chronological_timeline/2026-10.md#d-2026-10-14) — Tyranny & Foreign Influence Analysis: Ukraine’s Military Starlink Access Restricted as Trump Moves to Help Russia** ([White House / OMB](../../by_agency/White_House_EOP.md)): It is rare to see a country switch sides so dramatically during a war, but here we are, watching Trump abandon Ukraine as it fights for its survival and instead assist Russia.
-- **[2026-10-20](../../chronological_timeline/2026-10.md#d-2026-10-20) — [TAT #4156: SpaceX, owned by Elon Musk, restricted Starlink and Starshield speeds for Ukraine’s military during one of the heaviest ...](https://edition.cnn.com/2026/10/20/politics/starshield-ukraine-elon-musk)** ([DOGE](../../by_agency/DOGE_OPM_GSA.md)): SpaceX, owned by Elon Musk, restricted Starlink and Starshield speeds for Ukraine’s military during one of the heaviest Russian barrages of the war, with no US intelligence warning passed to Kyiv on two consecutive nights. Starshield is controlled by the US government.
+- **[2025-03-04](../../chronological_timeline/2025-03.md#d-2025-03-04) — [TAT #129: Commerce Department considers changes to "Internet for All" rural broadband program, with new rules allowing the share o...](https://www.wsj.com/politics/policy/commerce-to-overhaul-internet-for-all-plan-expanding-starlink-funding-prospects-74664efc)** ([Commerce](../../by_agency/Commerce.md)): Commerce Department considers changes to "Internet for All" rural broadband program, with new rules allowing the share of Elon Musk's Starlink service to rise from \$4.2 billion to \$10-20 billion

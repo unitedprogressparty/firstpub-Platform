@@ -1,12 +1,12 @@
 ---
 title: "Pardoning Corrupt Congressmen Duncan Hunter & Chris Collins"
 sidebar_label: "Pardoning Corrupt Congressmen Duncan Hunter & Chris Collins"
-sidebar_position: 39
+sidebar_position: 51
 ---
 
 # Pardoning Corrupt Congressmen Duncan Hunter & Chris Collins
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

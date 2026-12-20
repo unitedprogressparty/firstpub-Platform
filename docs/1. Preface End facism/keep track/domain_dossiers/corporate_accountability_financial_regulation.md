@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Corporate Accountability, Financial Regulation"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [1,087 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Corporate%20Accountability%20%26%20Financial%20Regulation) (*[Term 1: 362](https://unitedprogressparty.com/explorer/?domain=Corporate%20Accountability%20%26%20Financial%20Regulation&term=1) · [Term 2: 725](https://unitedprogressparty.com/explorer/?domain=Corporate%20Accountability%20%26%20Financial%20Regulation&term=2)*)  
 **Platform Policy Reform Counterpart:** [Anti-Monopoly & Corporate Accountability Agenda](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (591 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (649 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 

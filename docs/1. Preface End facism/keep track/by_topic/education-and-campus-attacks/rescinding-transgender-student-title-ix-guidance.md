@@ -1,12 +1,12 @@
 ---
 title: "Rescinding Title IX Guidance Protecting Transgender Students"
 sidebar_label: "Rescinding Title IX Guidance Protecting Transgender Students"
-sidebar_position: 14
+sidebar_position: 27
 ---
 
 # Rescinding Title IX Guidance Protecting Transgender Students
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

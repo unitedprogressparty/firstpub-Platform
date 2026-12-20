@@ -6,7 +6,7 @@ title: "Policy Domain Dossier: Civil Service Restructuring"
 
 **Total Documented Canonical Events (2016–2021 & 2024–Present):** [527 events in Explorer](https://unitedprogressparty.com/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring) (*[Term 1: 47](https://unitedprogressparty.com/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=1) · [Term 2: 480](https://unitedprogressparty.com/explorer/?domain=Civil%20Service%20%26%20Government%20Restructuring&term=2)*)  
 **Platform Policy Reform Counterpart:** [Executive Branch & Civil Service Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)  
-**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (591 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
+**Cross-Site Navigation:** [Keep Track Hub](../index.md) · [By Topic (649 Individual Harms)](../by_topic/index.md) · [By Agency](../by_agency/index.md) · [By Solution & Reversal](../by_solution/index.md) · [Cabinet & Officials Index](../cabniet.md) · [Day-by-Day Chronological Timeline](../chronological_timeline/index.md) · [Executive Orders (513 Orders)](../../Executive%20Orders/index.md) · [Day-One Omnibus EOs](../transition_blueprints/day_one_omnibus_executive_orders.md)
 
 ---
 

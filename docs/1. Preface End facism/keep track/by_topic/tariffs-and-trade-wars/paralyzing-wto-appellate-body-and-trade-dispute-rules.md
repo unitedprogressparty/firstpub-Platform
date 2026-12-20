@@ -1,12 +1,12 @@
 ---
 title: "Paralyzing the WTO Appellate Body & Breaking Rules-Based Trade Enforcement"
 sidebar_label: "Paralyzing the WTO Appellate Body & Breaking Rules-Based Tr..."
-sidebar_position: 10
+sidebar_position: 16
 ---
 
 # Paralyzing the WTO Appellate Body & Breaking Rules-Based Trade Enforcement
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -33,5 +33,5 @@ Blocked every new judge appointment to the World Trade Organization's Appellate 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=wto):
 
 - **[2019-07-26](../../chronological_timeline/2019-07.md#d-2019-07-26) — [Memorandum: Reforming Developing-Country Status in the World Trade Organization](https://www.federalregister.gov/documents/2019/07/31/2019-16497/reforming-developing-country-status-in-the-world-trade-organization)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Memorandum: Reforming Developing-Country Status in the World Trade Organization (84 FR 37555, signed 2019-07-26).
-- **[2018-06-01](../../chronological_timeline/2018-06.md#d-2018-06-01) — [WTFJHT First-Term Day 498 (2018-06-01): The European Union opened a case at the World Trade Organization in response to Trump's steel and aluminum tar](https://www.theguardian.com/business/2018/jun/01/eu-starts-retaliation-against-donald-trumps-steel-and-aluminium-tariffs)** ([DOL](../../by_agency/DOL.md)): 1/ **The European Union opened a case at the World Trade Organization in response to Trump's steel and aluminum tariffs.** The EU is also expected to announce retaliatory tariffs against the U.S. on products such as Levi's jeans, bourbon whiskey, cranberries, and peanut butter. "The European Unio...
 - **[2018-06-29](../../chronological_timeline/2018-06.md#d-2018-06-29) — [WTFJHT First-Term Day 526 (2018-06-29): Totally screwed.](https://www.axios.com/trump-threat-withdraw-wto-world-trade-organization-f6ca180e-47d6-42aa-a3a3-f3228e97d715.html)** ([DOJ](../../by_agency/DOJ.md)): 1/ **Trump has been privately telling top White House officials that he wants the US to withdraw from the World Trade Organization**. "He's \[threatened to withdraw\] 100 times," a person who's discussed the subject with Trump. "It would totally \[screw\] us as a country." Trump's economic advise...
+- **[2018-06-01](../../chronological_timeline/2018-06.md#d-2018-06-01) — [WTFJHT First-Term Day 498 (2018-06-01): The European Union opened a case at the World Trade Organization in response to Trump's steel and aluminum tar](https://www.theguardian.com/business/2018/jun/01/eu-starts-retaliation-against-donald-trumps-steel-and-aluminium-tariffs)** ([DOL](../../by_agency/DOL.md)): 1/ **The European Union opened a case at the World Trade Organization in response to Trump's steel and aluminum tariffs.** The EU is also expected to announce retaliatory tariffs against the U.S. on products such as Levi's jeans, bourbon whiskey, cranberries, and peanut butter. "The European Unio...

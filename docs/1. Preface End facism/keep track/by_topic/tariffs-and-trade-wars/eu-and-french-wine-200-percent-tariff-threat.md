@@ -1,12 +1,12 @@
 ---
 title: "Threatening 200% Tariffs on French & European Wine and Spirits"
 sidebar_label: "Threatening 200% Tariffs on French & European Wine and Spirits"
-sidebar_position: 20
+sidebar_position: 13
 ---
 
 # Threatening 200% Tariffs on French & European Wine and Spirits
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ On March 13, 2025, Trump threatened a staggering 200% tariff on all wine, champa
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of Commerce](../../by_agency/Commerce.md) · [Department of Agriculture (USDA)](../../by_agency/USDA.md) |
-| **By Date (Timeline)** | [**2025-03-13**](../../chronological_timeline/2025-03.md#d-2025-03-13) · [**2025-03-20**](../../chronological_timeline/2025-03.md#d-2025-03-20) |
+| **By Date (Timeline)** | [**2025-03-20**](../../chronological_timeline/2025-03.md#d-2025-03-20) · [**2025-03-13**](../../chronological_timeline/2025-03.md#d-2025-03-13) |
 | **By Solution (UPP Policy)** | [**Rebuild Predictable Allied Trade Rules & End Escalatory Tariff Wars**](../../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus Tariff Rescission** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of Commerce Mandate](../../../../Departments/Commerce.md) · [Department of Agriculture (USDA) Mandate](../../../../Departments/USDA.md) |

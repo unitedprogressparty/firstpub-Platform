@@ -1,12 +1,12 @@
 ---
 title: "Opening the Northeast Canyons Marine Monument to Commercial Fishing"
 sidebar_label: "Opening the Northeast Canyons Marine Monument to Commercial..."
-sidebar_position: 27
+sidebar_position: 43
 ---
 
 # Opening the Northeast Canyons Marine Monument to Commercial Fishing
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

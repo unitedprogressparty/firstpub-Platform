@@ -1,12 +1,12 @@
 ---
 title: "Fast-Tracking the Dakota Access Pipeline Over Tribal Objections"
 sidebar_label: "Fast-Tracking the Dakota Access Pipeline Over Tribal Object..."
-sidebar_position: 25
+sidebar_position: 55
 ---
 
 # Fast-Tracking the Dakota Access Pipeline Over Tribal Objections
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Four days after taking office, issued a presidential memorandum ordering the Arm
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Defense (DoD)](../../by_agency/DoD.md) · [Department of the Interior (DOI)](../../by_agency/DOI.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2017-01-24**](../../chronological_timeline/2017-01.md#d-2017-01-24) · [**2017-02-08**](../../chronological_timeline/2017-02.md#d-2017-02-08) |
+| **By Date (Timeline)** | [**2017-02-08**](../../chronological_timeline/2017-02.md#d-2017-02-08) · [**2017-01-24**](../../chronological_timeline/2017-01.md#d-2017-01-24) |
 | **By Solution (UPP Policy)** | [**Honor Tribal Treaties & Require Full Environmental Reviews**](../../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Day-One Rescission & EPA Rulemaking Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) · [Department of the Interior (DOI) Mandate](../../../../Departments/DOI.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

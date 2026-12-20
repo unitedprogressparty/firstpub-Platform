@@ -1,12 +1,12 @@
 ---
 title: "Charlottesville 'Very Fine People on Both Sides' After Neo-Nazi Murder"
 sidebar_label: "Charlottesville 'Very Fine People on Both Sides' After Neo-..."
-sidebar_position: 27
+sidebar_position: 50
 ---
 
 # Charlottesville 'Very Fine People on Both Sides' After Neo-Nazi Murder
 
-**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ After white supremacists marched with torches chanting 'Jews will not replace us
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2017-08-12**](../../chronological_timeline/2017-08.md) · [**2017-08-15**](../../chronological_timeline/2017-08.md#d-2017-08-15) |
+| **By Date (Timeline)** | [**2017-08-15**](../../chronological_timeline/2017-08.md#d-2017-08-15) · [**2017-08-12**](../../chronological_timeline/2017-08.md) |
 | **By Solution (UPP Policy)** | [**Condemn White Supremacy & Enforce Civil Rights Protections**](../../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/3/4 — DOJ Restoration & Court Reform** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

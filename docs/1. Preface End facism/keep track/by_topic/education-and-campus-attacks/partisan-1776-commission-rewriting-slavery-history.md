@@ -1,12 +1,12 @@
 ---
 title: "The Partisan 1776 Commission Rewriting American Slavery History"
 sidebar_label: "The Partisan 1776 Commission Rewriting American Slavery His..."
-sidebar_position: 19
+sidebar_position: 21
 ---
 
 # The Partisan 1776 Commission Rewriting American Slavery History
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Created the 1776 Commission via EO 13958—bypassing professional historians of 
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2020-11-02**](../../chronological_timeline/2020-11.md#d-2020-11-02) · [**2021-01-18**](../../chronological_timeline/2021-01.md#d-2021-01-18) |
+| **By Date (Timeline)** | [**2021-01-18**](../../chronological_timeline/2021-01.md#d-2021-01-18) · [**2020-11-02**](../../chronological_timeline/2020-11.md#d-2020-11-02) |
 | **By Solution (UPP Policy)** | [**Protect Honest, Evidence-Based History Education**](../../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Rescind Dismantling Orders & Restore ED Funding** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

@@ -1,12 +1,12 @@
 ---
 title: "Revoking the National Ocean Policy to Favor Resource Extraction"
 sidebar_label: "Revoking the National Ocean Policy to Favor Resource Extrac..."
-sidebar_position: 23
+sidebar_position: 48
 ---
 
 # Revoking the National Ocean Policy to Favor Resource Extraction
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

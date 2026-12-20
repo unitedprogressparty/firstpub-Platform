@@ -1,12 +1,12 @@
 ---
 title: "Expanding Harsh Social Security Disability Benefit Reviews"
 sidebar_label: "Expanding Harsh Social Security Disability Benefit Reviews"
-sidebar_position: 16
+sidebar_position: 27
 ---
 
 # Expanding Harsh Social Security Disability Benefit Reviews
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

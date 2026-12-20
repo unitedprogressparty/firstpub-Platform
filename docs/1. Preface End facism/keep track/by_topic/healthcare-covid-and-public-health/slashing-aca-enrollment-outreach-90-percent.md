@@ -1,12 +1,12 @@
 ---
 title: "Slashing ACA Open-Enrollment Advertising & Navigator Help by 90%"
 sidebar_label: "Slashing ACA Open-Enrollment Advertising & Navigator Help b..."
-sidebar_position: 23
+sidebar_position: 34
 ---
 
 # Slashing ACA Open-Enrollment Advertising & Navigator Help by 90%
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Ahead of the 2018 enrollment season, HHS slashed the Affordable Care Act's publi
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) |
-| **By Date (Timeline)** | [**2017-08-31**](../../chronological_timeline/2017-08.md#d-2017-08-31) · [**2018-07-10**](../../chronological_timeline/2018-07.md#d-2018-07-10) |
+| **By Date (Timeline)** | [**2018-07-10**](../../chronological_timeline/2018-07.md#d-2018-07-10) · [**2017-08-31**](../../chronological_timeline/2017-08.md#d-2017-08-31) |
 | **By Solution (UPP Policy)** | [**Auto-Enrollment & Full Funding for Healthcare Outreach**](../../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 2/4 — Public Health Rebuilding & Universal Care** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) |

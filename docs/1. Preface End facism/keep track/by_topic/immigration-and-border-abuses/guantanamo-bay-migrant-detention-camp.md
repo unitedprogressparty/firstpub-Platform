@@ -1,12 +1,12 @@
 ---
 title: "Using Guantanamo Bay Military Base as a Migrant Detention Camp"
 sidebar_label: "Using Guantanamo Bay Military Base as a Migrant Detention Camp"
-sidebar_position: 10
+sidebar_position: 30
 ---
 
 # Using Guantanamo Bay Military Base as a Migrant Detention Camp
 
-**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Ordered Pentagon and DHS crews to build an offshore migrant detention camp at Gu
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Defense (DoD)](../../by_agency/DoD.md) · [Department of Homeland Security (DHS)](../../by_agency/DHS.md) |
-| **By Date (Timeline)** | [**2025-01-29**](../../chronological_timeline/2025-01.md#d-2025-01-29) · [**2025-02-04**](../../chronological_timeline/2025-02.md#d-2025-02-04) |
+| **By Date (Timeline)** | [**2025-02-04**](../../chronological_timeline/2025-02.md#d-2025-02-04) · [**2025-01-29**](../../chronological_timeline/2025-01.md#d-2025-01-29) |
 | **By Solution (UPP Policy)** | [**Close Offshore Migrant Detention & End Militarized Immigration Custody**](../../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus EOs & DOJ Prosecutions** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) · [Department of Homeland Security (DHS) Mandate](../../../../Departments/DHS.md) |

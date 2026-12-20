@@ -1,12 +1,12 @@
 ---
 title: "Telling the Proud Boys to 'Stand Back and Stand By'"
 sidebar_label: "Telling the Proud Boys to 'Stand Back and Stand By'"
-sidebar_position: 23
+sidebar_position: 28
 ---
 
 # Telling the Proud Boys to 'Stand Back and Stand By'
 
-**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

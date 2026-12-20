@@ -282,7 +282,7 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (9)
+## Individual Harms Tracked by Topic (10)
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
@@ -292,8 +292,12 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 
 ### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
 
-- [**Unlawful Shutdown & Dismantling of USAID**](../by_topic/doge-and-civil-service-purges/unlawful-dismantling-of-usaid.md) *(Term 2 (2025–Present))* — Solution: [Restore Statutory USAID & Rebuild Global Humanitarian Relief](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
 - [**Gutting the Woodrow Wilson Center & U.S. African Development Foundation**](../by_topic/doge-and-civil-service-purges/dismantling-woodrow-wilson-center-and-african-development-foundation.md) *(Term 2 (2025–Present))* — Solution: [Protect Congressionally Chartered Research & Grassroots Aid Agencies](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [**Unlawful Shutdown & Dismantling of USAID**](../by_topic/doge-and-civil-service-purges/unlawful-dismantling-of-usaid.md) *(Term 2 (2025–Present))* — Solution: [Restore Statutory USAID & Rebuild Global Humanitarian Relief](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+
+- [**Killing \$45 Million in Life-Saving U.S. HIV Response Aid to Namibia**](../by_topic/healthcare-covid-and-public-health/ending-45-million-namibia-hiv-aid-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore PEPFAR & Global Life-Saving Health Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
 
 ### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
 
@@ -301,8 +305,8 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 
 ### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (5)
 
+- [**Slashing Global Refugee Assistance & UN Peacekeeping Contributions**](../by_topic/foreign-policy-nato-and-wars/slashing-global-refugee-and-un-peacekeeping-aid.md) *(Term 2 (2025–Present))* — Solution: [Fully Fund Refugee Relief & UN Peacekeeping Missions](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
+- [**Dismantling USAID Disaster-Response (DART) Teams Worldwide**](../by_topic/foreign-policy-nato-and-wars/dismantling-usaid-dart-disaster-response-teams.md) *(Term 2 (2025–Present))* — Solution: [Rebuild USAID DART Rapid-Response Humanitarian Capacity](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [**Starving NED, IRI & NDI Global Democracy-Support Programs**](../by_topic/foreign-policy-nato-and-wars/cutting-ned-iri-ndi-democracy-support-programs.md) *(Term 2 (2025–Present))* — Solution: [Restore Bipartisan Global Democracy & Dissident Support](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
 - [**Freezing PEPFAR HIV Medicine, Malaria & Global Famine Relief**](../by_topic/foreign-policy-nato-and-wars/dismantling-pepfar-and-global-humanitarian-aid.md) *(Term 2 (2025–Present))* — Solution: [Fully Restore PEPFAR, Global Health Diplomacy & Humane Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
 - [**Cutting Hundreds of Millions in Central America Humanitarian Aid**](../by_topic/foreign-policy-nato-and-wars/cutting-central-america-humanitarian-aid-2019.md) *(Term 1 (2017–2021))* — Solution: [Invest in Root-Cause Stability & Anti-Corruption Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
-- [**Starving NED, IRI & NDI Global Democracy-Support Programs**](../by_topic/foreign-policy-nato-and-wars/cutting-ned-iri-ndi-democracy-support-programs.md) *(Term 2 (2025–Present))* — Solution: [Restore Bipartisan Global Democracy & Dissident Support](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
-- [**Dismantling USAID Disaster-Response (DART) Teams Worldwide**](../by_topic/foreign-policy-nato-and-wars/dismantling-usaid-dart-disaster-response-teams.md) *(Term 2 (2025–Present))* — Solution: [Rebuild USAID DART Rapid-Response Humanitarian Capacity](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
-- [**Slashing Global Refugee Assistance & UN Peacekeeping Contributions**](../by_topic/foreign-policy-nato-and-wars/slashing-global-refugee-and-un-peacekeeping-aid.md) *(Term 2 (2025–Present))* — Solution: [Fully Fund Refugee Relief & UN Peacekeeping Missions](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)

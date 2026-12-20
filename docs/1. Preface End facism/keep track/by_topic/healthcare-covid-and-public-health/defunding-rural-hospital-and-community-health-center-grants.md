@@ -1,12 +1,12 @@
 ---
 title: "Squeezing Rural Hospitals & Community Health Center Grants"
 sidebar_label: "Squeezing Rural Hospitals & Community Health Center Grants"
-sidebar_position: 32
+sidebar_position: 6
 ---
 
 # Squeezing Rural Hospitals & Community Health Center Grants
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Between HRSA staffing purges, delayed grant disbursements to Federally Qualified
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2025-02-14**](../../chronological_timeline/2025-02.md#d-2025-02-14) · [**2025-03-25**](../../chronological_timeline/2025-03.md#d-2025-03-25) · [**2025-07-04**](../../chronological_timeline/2025-07.md#d-2025-07-04) |
+| **By Date (Timeline)** | [**2025-07-04**](../../chronological_timeline/2025-07.md#d-2025-07-04) · [**2025-03-25**](../../chronological_timeline/2025-03.md#d-2025-03-25) · [**2025-02-14**](../../chronological_timeline/2025-02.md#d-2025-02-14) |
 | **By Solution (UPP Policy)** | [**Guarantee Universal Healthcare & Stabilize Rural Hospital Funding**](../../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 2/4 — Public Health Rebuilding & Universal Care** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

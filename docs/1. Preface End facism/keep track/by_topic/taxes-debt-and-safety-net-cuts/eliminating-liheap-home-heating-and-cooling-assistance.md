@@ -1,12 +1,12 @@
 ---
 title: "Eliminating Entire Staff of LIHEAP Low-Income Heating & Cooling Aid"
 sidebar_label: "Eliminating Entire Staff of LIHEAP Low-Income Heating & Coo..."
-sidebar_position: 9
+sidebar_position: 16
 ---
 
 # Eliminating Entire Staff of LIHEAP Low-Income Heating & Cooling Aid
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,6 +32,6 @@ Fired the entire federal staff administering the Low Income Home Energy Assistan
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=liheap):
 
-- **[2025-07-04](../../chronological_timeline/2025-07.md#d-2025-07-04) — [[COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assistance Program (LIHEAP).](https://www.cnn.com/2025/04/01/health/staff-cuts-at-federal-health-agencies-have-begun/index.html)** ([USDA](../../by_agency/USDA.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Agriculture. Page: 301. Notes: All staff at LIHEAP fired (one later rehired), reconciliation bill severely limits program..
-- **[2025-10-14](../../chronological_timeline/2025-10.md#d-2025-10-14) — [CPR: New Report Recommends Equitable Approach to Heating Equipment Standards for a Cleaner, More Affordable Future for Marylanders](https://progressivereform.org/cpr-blog/new-report-recommends-equitable-approach-to-heating-equipment-standards-maryland/)** ([EPA](../../by_agency/EPA.md)): In the past year, Maryland residents have seen their heating bills skyrocket, which has largely been tied to increased costs of methane gas distribution. These costs are expected to worsen as increased spending on the distribution system must be repaid over the next several decades. At the same t...
 - **[2026-06-06](../../chronological_timeline/2026-06.md#d-2026-06-06) — [TAT #3373: A federal prosecutor in California has opened probes into alleged voter fraud in the state after President Trump accused...](https://thehill.com/homenews/state-watch/5912737-california-election-fraud-probes/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): A federal prosecutor in California has opened probes into alleged voter fraud in the state after President Trump accused Democrats of “cheating” in the primary elections this week.
+- **[2025-10-14](../../chronological_timeline/2025-10.md#d-2025-10-14) — [CPR: New Report Recommends Equitable Approach to Heating Equipment Standards for a Cleaner, More Affordable Future for Marylanders](https://progressivereform.org/cpr-blog/new-report-recommends-equitable-approach-to-heating-equipment-standards-maryland/)** ([EPA](../../by_agency/EPA.md)): In the past year, Maryland residents have seen their heating bills skyrocket, which has largely been tied to increased costs of methane gas distribution. These costs are expected to worsen as increased spending on the distribution system must be repaid over the next several decades. At the same t...
+- **[2025-07-04](../../chronological_timeline/2025-07.md#d-2025-07-04) — [[COMPLETED] Dept. of Agriculture: Restrict the Low-Income Heat and Energy Assistance Program (LIHEAP).](https://www.cnn.com/2025/04/01/health/staff-cuts-at-federal-health-agencies-have-begun/index.html)** ([USDA](../../by_agency/USDA.md)): Project 2025 Mandate Implementation (COMPLETED). Agency: Dept. of Agriculture. Page: 301. Notes: All staff at LIHEAP fired (one later rehired), reconciliation bill severely limits program..

@@ -1,12 +1,12 @@
 ---
 title: "Attempting to Award the G7 Summit to Trump National Doral"
 sidebar_label: "Attempting to Award the G7 Summit to Trump National Doral"
-sidebar_position: 3
+sidebar_position: 62
 ---
 
 # Attempting to Award the G7 Summit to Trump National Doral
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Announced plans to host the 2020 G7 summit of world leaders at Trump's financial
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of State (DOS)](../../by_agency/DOS.md) |
-| **By Date (Timeline)** | [**2019-10-17**](../../chronological_timeline/2019-10.md#d-2019-10-17) · [**2019-10-19**](../../chronological_timeline/2019-10.md) |
+| **By Date (Timeline)** | [**2019-10-19**](../../chronological_timeline/2019-10.md) · [**2019-10-17**](../../chronological_timeline/2019-10.md#d-2019-10-17) |
 | **By Solution (UPP Policy)** | [**Strict Federal Conflict-of-Interest & Divestiture Statute**](../../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 4 — Statutory Reform & Criminal Accountability** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) |

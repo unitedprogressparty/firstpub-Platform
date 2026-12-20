@@ -1,12 +1,12 @@
 ---
 title: "Sabotaging G7 and G20 Summits and Pushing Russia's Readmission"
 sidebar_label: "Sabotaging G7 and G20 Summits and Pushing Russia's Readmission"
-sidebar_position: 25
+sidebar_position: 47
 ---
 
 # Sabotaging G7 and G20 Summits and Pushing Russia's Readmission
 
-**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

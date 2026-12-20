@@ -1,12 +1,12 @@
 ---
 title: "Betsy DeVos Held in Contempt Over Defrauded Student-Loan Seizures"
 sidebar_label: "Betsy DeVos Held in Contempt Over Defrauded Student-Loan Se..."
-sidebar_position: 16
+sidebar_position: 22
 ---
 
 # Betsy DeVos Held in Contempt Over Defrauded Student-Loan Seizures
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

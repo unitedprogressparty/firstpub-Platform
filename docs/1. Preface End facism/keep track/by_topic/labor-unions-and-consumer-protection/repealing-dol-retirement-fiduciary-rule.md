@@ -1,12 +1,12 @@
 ---
 title: "Letting the DOL Retirement Fiduciary Rule Die"
 sidebar_label: "Letting the DOL Retirement Fiduciary Rule Die"
-sidebar_position: 17
+sidebar_position: 29
 ---
 
 # Letting the DOL Retirement Fiduciary Rule Die
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

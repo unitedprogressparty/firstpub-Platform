@@ -1,12 +1,12 @@
 ---
 title: "Withdrawing from UNESCO and the UN Human Rights Council"
 sidebar_label: "Withdrawing from UNESCO and the UN Human Rights Council"
-sidebar_position: 24
+sidebar_position: 46
 ---
 
 # Withdrawing from UNESCO and the UN Human Rights Council
 
-**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Pulled the United States out of UNESCO and abandoned its seat on the UN Human Ri
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of State (DOS)](../../by_agency/DOS.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2017-10-12**](../../chronological_timeline/2017-10.md#d-2017-10-12) · [**2018-06-19**](../../chronological_timeline/2018-06.md#d-2018-06-19) |
+| **By Date (Timeline)** | [**2018-06-19**](../../chronological_timeline/2018-06.md#d-2018-06-19) · [**2017-10-12**](../../chronological_timeline/2017-10.md#d-2017-10-12) |
 | **By Solution (UPP Policy)** | [**Rejoin & Reform Multilateral Human-Rights Institutions**](../../../../5.%20Foreign%20Policy/5.%20Political%20Issues/4.%20International%20Institutions.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

@@ -1,12 +1,12 @@
 ---
 title: "Michael Pack's 2020 Purge of VOA and Global Broadcast Newsrooms"
 sidebar_label: "Michael Pack's 2020 Purge of VOA and Global Broadcast Newsr..."
-sidebar_position: 16
+sidebar_position: 24
 ---
 
 # Michael Pack's 2020 Purge of VOA and Global Broadcast Newsrooms
 
-**Category:** [Press Freedom Attacks, Censorship & Cultural Purges](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Press Freedom Attacks, Censorship & Cultural Purges](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

@@ -1,12 +1,12 @@
 ---
 title: "CDC Faulty COVID Tests & Failing to Leverage WHO Test Kits"
 sidebar_label: "CDC Faulty COVID Tests & Failing to Leverage WHO Test Kits"
-sidebar_position: 15
+sidebar_position: 33
 ---
 
 # CDC Faulty COVID Tests & Failing to Leverage WHO Test Kits
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ During the decisive opening weeks of COVID-19 in February 2020, the U.S. did not
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2020-02-06**](../../chronological_timeline/2020-02.md#d-2020-02-06) · [**2020-02-29**](../../chronological_timeline/2020-02.md#d-2020-02-29) |
+| **By Date (Timeline)** | [**2020-02-29**](../../chronological_timeline/2020-02.md#d-2020-02-29) · [**2020-02-06**](../../chronological_timeline/2020-02.md#d-2020-02-06) |
 | **By Solution (UPP Policy)** | [**Rapid Emergency Diagnostics & International Health Coordination**](../../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 2/4 — Public Health Rebuilding & Universal Care** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

@@ -1,12 +1,12 @@
 ---
 title: "Repealing the EPA Chemical-Plant Disaster Safety (RMP) Rule"
 sidebar_label: "Repealing the EPA Chemical-Plant Disaster Safety (RMP) Rule"
-sidebar_position: 22
+sidebar_position: 44
 ---
 
 # Repealing the EPA Chemical-Plant Disaster Safety (RMP) Rule
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

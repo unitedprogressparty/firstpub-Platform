@@ -1,12 +1,12 @@
 ---
 title: "Excluding Poorest Families From Child Tax Credits & Starving Childcare Grants"
 sidebar_label: "Excluding Poorest Families From Child Tax Credits & Starvin..."
-sidebar_position: 13
+sidebar_position: 12
 ---
 
 # Excluding Poorest Families From Child Tax Credits & Starving Childcare Grants
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Structured both the 2017 TCJA and 2025 tax bills to deny full Child Tax Credits 
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of the Treasury](../../by_agency/Treasury.md) · [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2017-12-22**](../../chronological_timeline/2017-12.md#d-2017-12-22) · [**2025-05-22**](../../chronological_timeline/2025-05.md#d-2025-05-22) |
+| **By Date (Timeline)** | [**2025-05-22**](../../chronological_timeline/2025-05.md#d-2025-05-22) · [**2017-12-22**](../../chronological_timeline/2017-12.md#d-2017-12-22) |
 | **By Solution (UPP Policy)** | [**Universal Basic Income, Fully Refundable Child Credits & Universal Childcare**](../../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/2.%20Establish%20Ubi.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 4 — Congressional Fiscal Repeal & Progressive Revenue Enactment** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of the Treasury Mandate](../../../../Departments/Treasury.md) · [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
@@ -34,8 +34,8 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 
 ### Term 2 (2025–Present — 2 Matched)
 
-- **[2025-12-31](../../chronological_timeline/2025-12.md#d-2025-12-31) — [TAT #2143: Department of Health and Human Services (HHS) is freezing all childcare payments to all states,according to administrati...](https://www.theguardian.com/us-news/2025/dec/31/trump-administration-childcare-funding-freeze)** ([HHS](../../by_agency/HHS.md)): Department of Health and Human Services (HHS) is freezing all childcare payments to all states,according to administration official. States’ funds will be released “only when states prove they are being spent legitimately”. This follows HHS initially freezing childcare funding in Minnesota
 - **[2026-06-30](../../chronological_timeline/2026-06.md#d-2026-06-30) — [Democracy Forward [PRESS-RELEASES]: Unions Unite to Protect Crucial Childcare Support from Unlawful Assault](https://democracyforward.org/news/press-releases/unions-unite-to-protect-crucial-childcare-support-from-unlawful-assault/)** ([DHS](../../by_agency/DHS.md)): Unions Unite to Protect Crucial Childcare Support from Unlawful Assault
+- **[2025-12-31](../../chronological_timeline/2025-12.md#d-2025-12-31) — [TAT #2143: Department of Health and Human Services (HHS) is freezing all childcare payments to all states,according to administrati...](https://www.theguardian.com/us-news/2025/dec/31/trump-administration-childcare-funding-freeze)** ([HHS](../../by_agency/HHS.md)): Department of Health and Human Services (HHS) is freezing all childcare payments to all states,according to administration official. States’ funds will be released “only when states prove they are being spent legitimately”. This follows HHS initially freezing childcare funding in Minnesota
 
 ### Term 1 (2017–2021 — 1 Matched)
 

@@ -1,0 +1,44 @@
+---
+title: "Hosting the 2026 G20 Summit at Trump National Doral Miami & Mar-a-Lago"
+sidebar_label: "Hosting the 2026 G20 Summit at Trump National Doral Miami &..."
+sidebar_position: 2
+---
+
+# Hosting the 2026 G20 Summit at Trump National Doral Miami & Mar-a-Lago
+
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
+
+## What Happened
+
+On December 14–15, 2026, Trump succeeded where his aborted 2019 G7 bid failed: he hosted the 2026 G20 Leaders' Summit at his own Trump National Doral Miami golf resort and held the leaders' dinner at his Mar-a-Lago club in Palm Beach, capping the event with the 'Doral Declaration.' Foreign delegations and massive entourages poured taxpayer and sovereign funds directly into Trump's private businesses in a textbook Foreign and Domestic Emoluments Clause violation. He also weaponized the guest list—shutting out G20 member South Africa while letting Vladimir Putin join virtually—and snapped at CNN's Kaitlan Collins during the post-summit press conference when asked about voter anger over corruption and the Doral venue.
+
+---
+
+## Cross-Links Across Keep Track & Our Solution
+
+| View / Dimension | Linked Records & Platform Counterparts |
+| :--- | :--- |
+| **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of State (DOS)](../../by_agency/DOS.md) |
+| **By Date (Timeline)** | **2026-12-15** ([Timeline Index](../../chronological_timeline/index.md)) · **2026-12-14** ([Timeline Index](../../chronological_timeline/index.md)) |
+| **By Solution (UPP Policy)** | [**End Government Corruption & Enforce Emoluments**](../../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **Reversal Mechanism** | **Tier 1/2 — Subpoena Audit, Emoluments Clawback & Federal Venue Ban** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) |
+| **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Marco Rubio](../../../../Officials/Term-2-Cabinet/marco-rubio.md) |
+| **Executive Orders (Standalone)** | Non-EO executive action, agency directive, or statutory abuse · [Browse All 513 Executive Orders](../../../Executive%20Orders/index.md) |
+
+---
+
+## Verified Tracked Records & Primary Sources (10 Matched)
+
+Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=G20):
+
+- **2026-12-15 — 2026 G20 Leaders' Summit Hosted at Trump National Doral Miami & Mar-a-Lago** ([White House / OMB](../../by_agency/White_House_EOP.md)): On December 14–15, 2026, Trump hosted the 2026 G20 Leaders' Summit at his own Trump National Doral Miami golf resort, with a leaders' dinner at his Mar-a-Lago club in Palm Beach, issuing the Doral Declaration. G20 member South Africa was left off the invitation list while Vladimir Putin participa...
+- **[2026-10-21](../../chronological_timeline/2026-10.md#d-2026-10-21) — [TAT #4161: Trump attacked CNN's reporter Kaitlan Collins saying “You don’t know what you’re talking about. You’re a dummy. You’re a...](https://bsky.app/profile/vincedmonroy.bsky.social/post/3myg45z5kas2w)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump attacked CNN's reporter Kaitlan Collins saying “You don’t know what you’re talking about. You’re a dummy. You’re a low-IQ person, you’re a dummy, and you work for CNN.”
+- **[2026-09-23](../../chronological_timeline/2026-09.md#d-2026-09-23) — [TAT #3984: After barring CNN, MS NOW and Politico from the White House, Trump told CNN’s Kaitlan Collins that she “should not be he...](https://thehill.com/homenews/media/6105932-donald-trump-kaitlan-collins-un-general-assembly-coverage-media-ban/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): After barring CNN, MS NOW and Politico from the White House, Trump told CNN’s Kaitlan Collins that she “should not be here” covering him at the UN, despite CNN continuing to cover him using UN credentials. He subsequently called the targeted outlets “treasonous” and described the judge hearing their
+- **[2026-06-03](../../chronological_timeline/2026-06.md#d-2026-06-03) — [TAT #3345: Trump attacked CNN journalist Kaitlan Collins during a press briefing, accusing her of having “hatred in her eyes”. He f...](https://thehill.com/homenews/administration/5908663-trump-attacks-cnn-kaitlan-collins/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump attacked CNN journalist Kaitlan Collins during a press briefing, accusing her of having “hatred in her eyes”. He further attacked CNN calling it “crooked as hell” and “a very corrupt organization”
+- **[2026-05-07](../../chronological_timeline/2026-05.md#d-2026-05-07) — [TAT #3160: A towering gold statue of Donald Trump was unveiled at the president’s golf course in Doral, Florida, during an emotiona...](https://www.independent.co.uk/news/world/americas/us-politics/trump-gold-statue-golf-course-pastor-b2972303.html)** ([White House / OMB](../../by_agency/White_House_EOP.md)): A towering gold statue of Donald Trump was unveiled at the president’s golf course in Doral, Florida, during an emotionally charged ceremony presided over by an Evangelical pastor. Placed on a pedestal in a clearing of palm trees, the 22‑foot colossus depicts the president thrusting his fist into th
+- **[2026-02-03](../../chronological_timeline/2026-02.md#d-2026-02-03) — [TAT #2461: President Trump attacked the CNN correspondent Kaitlan Collins in the Oval Office on Tuesday, calling her “the worst rep...](https://www.nytimes.com/2026/02/03/us/politics/kaitlan-collins-smile-trump.html)** ([White House / OMB](../../by_agency/White_House_EOP.md)): President Trump attacked the CNN correspondent Kaitlan Collins in the Oval Office on Tuesday, calling her “the worst reporter” and scolding her for not smiling as she tried to ask about the latest release of files related to Jeffrey Epstein. Mr. Trump has often singled out female journalists for att
+- **[2025-12-06](../../chronological_timeline/2025-12.md#d-2025-12-06) — [TAT #1997: Donald Trump calls CNN's Kaitlan Collins 'stupid and nasty' after she reports on White House ballroom plans...](https://ew.com/donald-trump-calls-cnn-host-kaitlan-collins-stupid-and-nasty-after-ballroom-remarks-11863660)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Donald Trump calls CNN's Kaitlan Collins 'stupid and nasty' after she reports on White House ballroom plans
+- **[2025-11-07](../../chronological_timeline/2025-11.md#d-2025-11-07) — [TAT #1757: Trump says US will skip G20 in South Africa, stating on his Truth Social Media: “Afrikaners (People who are descended fr...](https://thehill.com/homenews/administration/5596076-trump-g20-summit-south-africa/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Trump says US will skip G20 in South Africa, stating on his Truth Social Media: “Afrikaners (People who are descended from Dutch settlers, and also French and German immigrants) are being killed and slaughtered, and their land and farms are being illegally confiscated,”
+- **[2025-05-27](../../chronological_timeline/2025-05.md#d-2025-05-27) — [TAT #453: After Paul Wasczak's mother attended a \$1M per person dinner at Mar-a-Lago, Trump pardoned Mr. Wasczak, a former nursing...](https://www.nytimes.com/2025/05/27/us/politics/trump-pardon-paul-walczak-tax-crimes.html)** ([White House / OMB](../../by_agency/White_House_EOP.md)): After Paul Wasczak's mother attended a \$1M per person dinner at Mar-a-Lago, Trump pardoned Mr. Wasczak, a former nursing home director who had pled guilty to tax crimes, sparing him from 18 months in prison and having to pay \$4.4M in restitution.
+- **[2025-03-04](../../chronological_timeline/2025-03.md#d-2025-03-04) — [TAT #132: Individuals and businesses were sent invitations by MAGA, Inc., a Trump political action committee (PAC), to dine with T...](https://www.wired.com/story/people-paying-millions-donald-trump-mar-a-lago/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Individuals and businesses were sent invitations by MAGA, Inc., a Trump political action committee (PAC), to dine with Trump at Mar-a-Lago. The nature, timing, location, and price tag of these dinners all raise ethical concerns.

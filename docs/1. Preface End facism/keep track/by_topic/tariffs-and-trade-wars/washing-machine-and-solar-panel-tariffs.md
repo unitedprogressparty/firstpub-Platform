@@ -1,12 +1,12 @@
 ---
 title: "Section 201 Washing-Machine & Solar-Panel Tariffs"
 sidebar_label: "Section 201 Washing-Machine & Solar-Panel Tariffs"
-sidebar_position: 12
+sidebar_position: 23
 ---
 
 # Section 201 Washing-Machine & Solar-Panel Tariffs
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

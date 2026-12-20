@@ -41,7 +41,7 @@ const sidebars = {
           items: [
             {
               type: 'category',
-              label: 'By Topic (591 Individual Harms)',
+              label: 'By Topic (649 Individual Harms)',
               link: {type: 'doc', id: 'Preface End facism/keep track/by_topic/index'},
               collapsed: true,
               items: [

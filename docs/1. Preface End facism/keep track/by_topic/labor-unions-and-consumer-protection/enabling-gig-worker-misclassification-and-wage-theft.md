@@ -1,12 +1,12 @@
 ---
 title: "Weakening Independent-Contractor & Joint-Employer Wage-Theft Rules"
 sidebar_label: "Weakening Independent-Contractor & Joint-Employer Wage-Thef..."
-sidebar_position: 5
+sidebar_position: 13
 ---
 
 # Weakening Independent-Contractor & Joint-Employer Wage-Theft Rules
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Narrowed joint-employer liability and loosened independent-contractor rules in b
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Labor (DOL)](../../by_agency/DOL.md) · [Independent Commissions, SSA, Intelligence & Cultural Agencies](../../by_agency/Independent_Commissions_and_IC.md) |
-| **By Date (Timeline)** | [**2020-01-12**](../../chronological_timeline/2020-01.md) · [**2021-01-06**](../../chronological_timeline/2021-01.md#d-2021-01-06) · [**2025-05-01**](../../chronological_timeline/2025-05.md#d-2025-05-01) |
+| **By Date (Timeline)** | [**2025-05-01**](../../chronological_timeline/2025-05.md#d-2025-05-01) · [**2021-01-06**](../../chronological_timeline/2021-01.md#d-2021-01-06) · [**2020-01-12**](../../chronological_timeline/2020-01.md) |
 | **By Solution (UPP Policy)** | [**National ABC Test Against Misclassification & Living Minimum Wage**](../../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Immediate Board Restoration & Rulemaking** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Labor (DOL) Mandate](../../../../Departments/DOL.md) · [Independent Commissions, SSA, Intelligence & Cultural Agencies Mandate](../../../../Agencies/Independent_Commissions_and_IC.md) |

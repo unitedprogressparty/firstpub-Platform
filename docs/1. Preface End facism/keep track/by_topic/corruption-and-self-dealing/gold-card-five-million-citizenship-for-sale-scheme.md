@@ -1,12 +1,12 @@
 ---
 title: "Gold Card & $5M Platinum Card Residency-for-Sale Scheme"
 sidebar_label: "Gold Card & $5M Platinum Card Residency-for-Sale Scheme"
-sidebar_position: 59
+sidebar_position: 17
 ---
 
 # Gold Card & \$5M Platinum Card Residency-for-Sale Scheme
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Trump pitched a \$5 million 'Gold Card' visa scheme to replace the congressional
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Commerce](../../by_agency/Commerce.md) · [Department of Homeland Security (DHS)](../../by_agency/DHS.md) · [Department of State (DOS)](../../by_agency/DOS.md) · [Department of the Treasury](../../by_agency/Treasury.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2025-02-25**](../../chronological_timeline/2025-02.md#d-2025-02-25) · [**2025-09-19**](../../chronological_timeline/2025-09.md#d-2025-09-19) |
+| **By Date (Timeline)** | [**2025-09-19**](../../chronological_timeline/2025-09.md#d-2025-09-19) · [**2025-02-25**](../../chronological_timeline/2025-02.md#d-2025-02-25) |
 | **By Solution (UPP Policy)** | [**Ban Executive Visa-for-Cash Schemes & Require Congressional Authority**](../../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 4 — Statutory Reform & Criminal Accountability** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Commerce Mandate](../../../../Departments/Commerce.md) · [Department of Homeland Security (DHS) Mandate](../../../../Departments/DHS.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Department of the Treasury Mandate](../../../../Departments/Treasury.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

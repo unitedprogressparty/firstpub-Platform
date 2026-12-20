@@ -1,12 +1,12 @@
 ---
 title: "Urging North Carolina Supporters to Commit Felony Double Voting"
 sidebar_label: "Urging North Carolina Supporters to Commit Felony Double Vo..."
-sidebar_position: 22
+sidebar_position: 29
 ---
 
 # Urging North Carolina Supporters to Commit Felony Double Voting
 
-**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,7 +32,7 @@ During a September 2, 2020 interview in North Carolina, Trump told voters to mai
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=vote%20twice):
 
-- **[2018-06-22](../../chronological_timeline/2018-06.md#d-2018-06-22) — [Silencing Science (NC, State): The North Carolina legislature rejected a proposal from Governor Roy Cooper to increase fu](https://climate.law.columbia.edu/content/silencing-science-tracker)** ([State Dept.](../../by_agency/DOS.md)): The North Carolina legislature rejected a proposal from Governor Roy Cooper to increase funding for the state Department of Environmental Quality to enable it to hire scientists to work on water pollution issues. Instead, the legislature voted to cut the Department's funding by \$1.8 million, whic...
-- **[2018-07-24](../../chronological_timeline/2018-07.md#d-2018-07-24) — [POGO [Analysis]: Racial Discrimination in the Courts: The Case of Marcus Robinson](https://www.pogo.org/analyses/racial-discrimination-in-courts-case-of-marcus-robinson)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Analysis] Racial Discrimination in the Courts: The Case of Marcus Robinson. Racial discrimination in jury selection threatens the criminal justice system and the integrity and application of the Constitution. In one case, North Carolina seeks to ignore it.
 - **[2019-12-04](../../chronological_timeline/2019-12.md#d-2019-12-04) — [WTFJHT First-Term Day 1049 (2019-12-04): Takeaways from the Judiciary Committee's first impeachment hearing](https://www.nytimes.com/2019/12/04/us/politics/trump-impeachment.html)** ([DOJ](../../by_agency/DOJ.md)): 1/ **Trump committed impeachable offenses, according to three constitutional scholars who testified during the House Judiciary Committee's first impeachment hearing** into Trump's efforts to pressure Ukraine for political gain. Noah Feldman, a professor at Harvard, Michael Gerhardt, a professor a...
 - **[2019-09-13](../../chronological_timeline/2019-09.md#d-2019-09-13) — [American Oversight (Litigation): Amicus Brief: Common Cause v. Lewis](https://americanoversight.org/litigation/amicus-brief-common-cause-v-lewis/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Amicus curiae brief filed by American Oversight in support of Common Cause in their litigation opposing partisan gerrymandering in North Carolina.
+- **[2018-07-24](../../chronological_timeline/2018-07.md#d-2018-07-24) — [POGO [Analysis]: Racial Discrimination in the Courts: The Case of Marcus Robinson](https://www.pogo.org/analyses/racial-discrimination-in-courts-case-of-marcus-robinson)** ([White House / OMB](../../by_agency/White_House_EOP.md)): [Analysis] Racial Discrimination in the Courts: The Case of Marcus Robinson. Racial discrimination in jury selection threatens the criminal justice system and the integrity and application of the Constitution. In one case, North Carolina seeks to ignore it.
+- **[2018-06-22](../../chronological_timeline/2018-06.md#d-2018-06-22) — [Silencing Science (NC, State): The North Carolina legislature rejected a proposal from Governor Roy Cooper to increase fu](https://climate.law.columbia.edu/content/silencing-science-tracker)** ([State Dept.](../../by_agency/DOS.md)): The North Carolina legislature rejected a proposal from Governor Roy Cooper to increase funding for the state Department of Environmental Quality to enable it to hire scientists to work on water pollution issues. Instead, the legislature voted to cut the Department's funding by \$1.8 million, whic...

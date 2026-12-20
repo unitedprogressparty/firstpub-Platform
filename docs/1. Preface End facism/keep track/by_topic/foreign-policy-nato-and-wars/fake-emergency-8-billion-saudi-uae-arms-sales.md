@@ -1,12 +1,12 @@
 ---
 title: "Declaring a Fake Emergency to Force $8 Billion in Saudi Arms Sales"
 sidebar_label: "Declaring a Fake Emergency to Force $8 Billion in Saudi Arm..."
-sidebar_position: 19
+sidebar_position: 37
 ---
 
 # Declaring a Fake Emergency to Force \$8 Billion in Saudi Arms Sales
 
-**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

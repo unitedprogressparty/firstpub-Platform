@@ -1,12 +1,12 @@
 ---
 title: "Cutting SNAP Food-Aid Waivers for Struggling Unemployed Adults"
 sidebar_label: "Cutting SNAP Food-Aid Waivers for Struggling Unemployed Adults"
-sidebar_position: 21
+sidebar_position: 26
 ---
 
 # Cutting SNAP Food-Aid Waivers for Struggling Unemployed Adults
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

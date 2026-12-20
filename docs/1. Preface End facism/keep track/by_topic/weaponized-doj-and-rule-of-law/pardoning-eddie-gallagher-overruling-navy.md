@@ -1,12 +1,12 @@
 ---
 title: "Pardoning War Criminal Eddie Gallagher & Overruling Navy Leaders"
 sidebar_label: "Pardoning War Criminal Eddie Gallagher & Overruling Navy Le..."
-sidebar_position: 25
+sidebar_position: 41
 ---
 
 # Pardoning War Criminal Eddie Gallagher & Overruling Navy Leaders
 
-**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Defying Pentagon leadership and the Uniform Code of Military Justice, Trump inte
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Defense (DoD)](../../by_agency/DoD.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2019-11-15**](../../chronological_timeline/2019-11.md#d-2019-11-15) · [**2019-11-24**](../../chronological_timeline/2019-11.md) |
+| **By Date (Timeline)** | [**2019-11-24**](../../chronological_timeline/2019-11.md) · [**2019-11-15**](../../chronological_timeline/2019-11.md#d-2019-11-15) |
 | **By Solution (UPP Policy)** | [**Protect Military Justice & Geneva Convention Accountability**](../../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/3/4 — DOJ Restoration & Court Reform** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

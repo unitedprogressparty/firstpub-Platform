@@ -1,12 +1,12 @@
 ---
 title: "Term 1 Section 301 China Trade War Taxing $360B+ in Goods"
 sidebar_label: "Term 1 Section 301 China Trade War Taxing $360B+ in Goods"
-sidebar_position: 2
+sidebar_position: 21
 ---
 
 # Term 1 Section 301 China Trade War Taxing \$360B+ in Goods
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Imposed escalating Section 301 tariffs on over \$360 billion of imports from Chi
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Commerce](../../by_agency/Commerce.md) · [Department of the Treasury](../../by_agency/Treasury.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2018-07-06**](../../chronological_timeline/2018-07.md#d-2018-07-06) · [**2018-09-24**](../../chronological_timeline/2018-09.md#d-2018-09-24) · [**2019-05-10**](../../chronological_timeline/2019-05.md#d-2019-05-10) |
+| **By Date (Timeline)** | [**2019-05-10**](../../chronological_timeline/2019-05.md#d-2019-05-10) · [**2018-09-24**](../../chronological_timeline/2018-09.md#d-2018-09-24) · [**2018-07-06**](../../chronological_timeline/2018-07.md#d-2018-07-06) |
 | **By Solution (UPP Policy)** | [**Targeted Friend-Shoring & Domestic Investment Over Regressive Consumer Tariffs**](../../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus Tariff Rescission** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Commerce Mandate](../../../../Departments/Commerce.md) · [Department of the Treasury Mandate](../../../../Departments/Treasury.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

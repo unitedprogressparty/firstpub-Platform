@@ -1,12 +1,12 @@
 ---
 title: "Mar-a-Lago 'Shadow VA' Trio Secretly Running Veterans Policy"
 sidebar_label: "Mar-a-Lago 'Shadow VA' Trio Secretly Running Veterans Policy"
-sidebar_position: 54
+sidebar_position: 73
 ---
 
 # Mar-a-Lago 'Shadow VA' Trio Secretly Running Veterans Policy
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

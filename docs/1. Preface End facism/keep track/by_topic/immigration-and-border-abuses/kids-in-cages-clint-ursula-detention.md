@@ -1,12 +1,12 @@
 ---
 title: "Kids in Cages: Inhumane Clint & Ursula Detention Conditions"
 sidebar_label: "Kids in Cages: Inhumane Clint & Ursula Detention Conditions"
-sidebar_position: 18
+sidebar_position: 44
 ---
 
 # Kids in Cages: Inhumane Clint & Ursula Detention Conditions
 
-**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Inspections by court-appointed monitors and the DHS Inspector General exposed ho
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Homeland Security (DHS)](../../by_agency/DHS.md) |
-| **By Date (Timeline)** | [**2018-06-17**](../../chronological_timeline/2018-06.md) · [**2019-06-21**](../../chronological_timeline/2019-06.md#d-2019-06-21) · [**2019-07-02**](../../chronological_timeline/2019-07.md#d-2019-07-02) |
+| **By Date (Timeline)** | [**2019-07-02**](../../chronological_timeline/2019-07.md#d-2019-07-02) · [**2019-06-21**](../../chronological_timeline/2019-06.md#d-2019-06-21) · [**2018-06-17**](../../chronological_timeline/2018-06.md) |
 | **By Solution (UPP Policy)** | [**Enforce Humane Detention Standards & End Child Caging**](../../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus EOs & DOJ Prosecutions** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Homeland Security (DHS) Mandate](../../../../Departments/DHS.md) |

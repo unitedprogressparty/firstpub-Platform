@@ -1,12 +1,12 @@
 ---
 title: "Purging Women & Minority Senior Military Officers Across the Pentagon"
 sidebar_label: "Purging Women & Minority Senior Military Officers Across th..."
-sidebar_position: 37
+sidebar_position: 23
 ---
 
 # Purging Women & Minority Senior Military Officers Across the Pentagon
 
-**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Weaponized DOJ & Rule-of-Law Collapse](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Alongside firing Joint Chiefs Chair Gen. CQ Brown, Defense Secretary Pete Hegset
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Defense (DoD)](../../by_agency/DoD.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2025-01-21**](../../chronological_timeline/2025-01.md#d-2025-01-21) · [**2025-02-21**](../../chronological_timeline/2025-02.md#d-2025-02-21) · [**2025-04-07**](../../chronological_timeline/2025-04.md#d-2025-04-07) |
+| **By Date (Timeline)** | [**2025-04-07**](../../chronological_timeline/2025-04.md#d-2025-04-07) · [**2025-02-21**](../../chronological_timeline/2025-02.md#d-2025-02-21) · [**2025-01-21**](../../chronological_timeline/2025-01.md#d-2025-01-21) |
 | **By Solution (UPP Policy)** | [**Insulate Senior Military Promotions from Partisan & Demographic Purges**](../../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/3/4 — DOJ Restoration & Court Reform** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

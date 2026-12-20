@@ -1,12 +1,12 @@
 ---
 title: "Revoking India's GSP Duty-Free Trade Preferences"
 sidebar_label: "Revoking India's GSP Duty-Free Trade Preferences"
-sidebar_position: 15
+sidebar_position: 18
 ---
 
 # Revoking India's GSP Duty-Free Trade Preferences
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Effective June 5, 2019, Trump terminated India's decades-old status under the Ge
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of Commerce](../../by_agency/Commerce.md) |
-| **By Date (Timeline)** | [**2019-05-31**](../../chronological_timeline/2019-05.md#d-2019-05-31) · [**2019-06-05**](../../chronological_timeline/2019-06.md#d-2019-06-05) |
+| **By Date (Timeline)** | [**2019-06-05**](../../chronological_timeline/2019-06.md#d-2019-06-05) · [**2019-05-31**](../../chronological_timeline/2019-05.md#d-2019-05-31) |
 | **By Solution (UPP Policy)** | [**Strategic Indo-Pacific Trade Cooperation**](../../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus Tariff Rescission** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of Commerce Mandate](../../../../Departments/Commerce.md) |
@@ -32,5 +32,5 @@ Effective June 5, 2019, Trump terminated India's decades-old status under the Ge
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=india):
 
+- **[2020-10-30](../../chronological_timeline/2020-10.md#d-2020-10-30) — [Proclamation: To Modify Duty-Free Treatment Under the Generalized System of Preferences and for Other Purposes](https://www.federalregister.gov/documents/2020/11/04/2020-24589/to-modify-duty-free-treatment-under-the-generalized-system-of-preferences-and-for-other-purposes)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Proclamation: To Modify Duty-Free Treatment Under the Generalized System of Preferences and for Other Purposes (85 FR 70027, signed 2020-10-30).
 - **[2018-10-30](../../chronological_timeline/2018-10.md#d-2018-10-30) — [Proclamation: To Modify the List of Products Eligible for Duty- Free Treatment Under the Generalized System of Preferences](https://www.federalregister.gov/documents/2018/10/31/2018-24032/to-modify-the-list-of-products-eligible-for-duty--free-treatment-under-the-generalized-system-of)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Proclamation: To Modify the List of Products Eligible for Duty- Free Treatment Under the Generalized System of Preferences (83 FR 54853, signed 2018-10-30).
-- **[2017-06-29](../../chronological_timeline/2017-06.md#d-2017-06-29) — [Proclamation: To Modify Duty-Free Treatment Under the Generalized System of Preferences and for Other Purposes](https://www.federalregister.gov/documents/2017/06/30/2017-14063/to-modify-duty-free-treatment-under-the-generalized-system-of-preferences-and-for-other-purposes)** ([White House / OMB](../../by_agency/White_House_EOP.md)): First-Term Proclamation: To Modify Duty-Free Treatment Under the Generalized System of Preferences and for Other Purposes (82 FR 30711, signed 2017-06-29).

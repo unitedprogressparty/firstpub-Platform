@@ -1,12 +1,12 @@
 ---
 title: "Leaking Classified Israeli Intelligence to Russian Officials in the Oval Office"
 sidebar_label: "Leaking Classified Israeli Intelligence to Russian Official..."
-sidebar_position: 26
+sidebar_position: 49
 ---
 
 # Leaking Classified Israeli Intelligence to Russian Officials in the Oval Office
 
-**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

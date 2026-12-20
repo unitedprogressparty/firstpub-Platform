@@ -1,12 +1,12 @@
 ---
 title: "Abusing Title 42 Public-Health Authority to Expel Asylum Seekers"
 sidebar_label: "Abusing Title 42 Public-Health Authority to Expel Asylum Se..."
-sidebar_position: 4
+sidebar_position: 38
 ---
 
 # Abusing Title 42 Public-Health Authority to Expel Asylum Seekers
 
-**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

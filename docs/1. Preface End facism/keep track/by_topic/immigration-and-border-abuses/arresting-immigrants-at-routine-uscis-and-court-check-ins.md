@@ -1,12 +1,12 @@
 ---
 title: "Arresting Immigrants at Routine USCIS Interviews & Court Check-Ins"
 sidebar_label: "Arresting Immigrants at Routine USCIS Interviews & Court Ch..."
-sidebar_position: 39
+sidebar_position: 16
 ---
 
 # Arresting Immigrants at Routine USCIS Interviews & Court Check-Ins
 
-**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Plainclothes ICE agents began ambushing immigrants inside USCIS offices and immi
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Homeland Security (DHS)](../../by_agency/DHS.md) · [Department of Justice (DOJ)](../../by_agency/DOJ.md) |
-| **By Date (Timeline)** | [**2025-04-14**](../../chronological_timeline/2025-04.md#d-2025-04-14) · [**2025-05-20**](../../chronological_timeline/2025-05.md#d-2025-05-20) · [**2025-06-05**](../../chronological_timeline/2025-06.md#d-2025-06-05) |
+| **By Date (Timeline)** | [**2025-06-05**](../../chronological_timeline/2025-06.md#d-2025-06-05) · [**2025-05-20**](../../chronological_timeline/2025-05.md#d-2025-05-20) · [**2025-04-14**](../../chronological_timeline/2025-04.md#d-2025-04-14) |
 | **By Solution (UPP Policy)** | [**Ban Courthouse & USCIS Ambush Arrests and Guarantee Due Process**](../../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus EOs & DOJ Prosecutions** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Homeland Security (DHS) Mandate](../../../../Departments/DHS.md) · [Department of Justice (DOJ) Mandate](../../../../Departments/DOJ.md) |

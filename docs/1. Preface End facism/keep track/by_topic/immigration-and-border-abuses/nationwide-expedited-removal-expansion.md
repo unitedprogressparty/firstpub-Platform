@@ -1,12 +1,12 @@
 ---
 title: "Expanding Nationwide Fast-Track Deportations Without Judges"
 sidebar_label: "Expanding Nationwide Fast-Track Deportations Without Judges"
-sidebar_position: 28
+sidebar_position: 35
 ---
 
 # Expanding Nationwide Fast-Track Deportations Without Judges
 
-**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ On July 23, 2019, DHS expanded 'expedited removal' nationwide—letting low-leve
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Homeland Security (DHS)](../../by_agency/DHS.md) |
-| **By Date (Timeline)** | [**2019-07-23**](../../chronological_timeline/2019-07.md#d-2019-07-23) · [**2020-06-23**](../../chronological_timeline/2020-06.md#d-2020-06-23) |
+| **By Date (Timeline)** | [**2020-06-23**](../../chronological_timeline/2020-06.md#d-2020-06-23) · [**2019-07-23**](../../chronological_timeline/2019-07.md#d-2019-07-23) |
 | **By Solution (UPP Policy)** | [**Guarantee Due Process & Immigration Court Hearings**](../../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus EOs & DOJ Prosecutions** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Homeland Security (DHS) Mandate](../../../../Departments/DHS.md) |

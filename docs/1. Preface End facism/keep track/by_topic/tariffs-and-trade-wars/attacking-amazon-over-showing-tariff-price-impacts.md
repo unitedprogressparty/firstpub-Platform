@@ -1,12 +1,12 @@
 ---
 title: "White House Attacks on Amazon for Disclosing Tariff Price Impacts"
 sidebar_label: "White House Attacks on Amazon for Disclosing Tariff Price I..."
-sidebar_position: 21
+sidebar_position: 11
 ---
 
 # White House Attacks on Amazon for Disclosing Tariff Price Impacts
 
-**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Tariffs, Trade Wars & Price Spikes](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

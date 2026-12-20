@@ -1,12 +1,12 @@
 ---
 title: "Resuming Forced Wage, Tax-Refund & Social Security Garnishments on Student Borrowers"
 sidebar_label: "Resuming Forced Wage, Tax-Refund & Social Security Garnishm..."
-sidebar_position: 4
+sidebar_position: 10
 ---
 
 # Resuming Forced Wage, Tax-Refund & Social Security Garnishments on Student Borrowers
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Restarted aggressive involuntary collections against more than 5 million default
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Education (ED)](../../by_agency/ED.md) · [Department of the Treasury](../../by_agency/Treasury.md) |
-| **By Date (Timeline)** | [**2025-04-21**](../../chronological_timeline/2025-04.md#d-2025-04-21) · [**2025-05-05**](../../chronological_timeline/2025-05.md#d-2025-05-05) |
+| **By Date (Timeline)** | [**2025-05-05**](../../chronological_timeline/2025-05.md#d-2025-05-05) · [**2025-04-21**](../../chronological_timeline/2025-04.md#d-2025-04-21) |
 | **By Solution (UPP Policy)** | [**End Debt Garnishment & Fund Higher Education as a Public Right**](../../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/1.%20Tuition%20Free%20College.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Rescind Dismantling Orders & Restore ED Funding** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Education (ED) Mandate](../../../../Departments/ED.md) · [Department of the Treasury Mandate](../../../../Departments/Treasury.md) |

@@ -1,12 +1,12 @@
 ---
 title: "Killing the CFPB Ban on Bank Forced-Arbitration Clauses"
 sidebar_label: "Killing the CFPB Ban on Bank Forced-Arbitration Clauses"
-sidebar_position: 16
+sidebar_position: 30
 ---
 
 # Killing the CFPB Ban on Bank Forced-Arbitration Clauses
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -33,7 +33,7 @@ After Vice President Pence cast the tie-breaking Senate vote, Trump signed H.J.R
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=forced%20arbitration):
 
 - **[2020-07-01](../../chronological_timeline/2020-07.md#d-2020-07-01) — [POGO [Analysis]: Seila Law v. CFPB: What’s Unconstitutional for One May Not Be Unconstitutional for All](https://www.pogo.org/analyses/seila-law-v-cfpb-whats-unconstitutional-for-one-may-not-be-unconstitutional-for-all)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): [Analysis] Seila Law v. CFPB: What’s Unconstitutional for One May Not Be Unconstitutional for All. The Supreme Court struck down CFPB removal protections as unconstitutional, but it sets the stage for Congress to grant those same protections to inspectors general.
+- **[2020-01-23](../../chronological_timeline/2020-01.md#d-2020-01-23) — [POGO [Policy Letter]: Amicus Brief: Precedent Shows Removal Protections Aren’t Unconstitutional](https://www.pogo.org/policy-letters/amicus-brief-precedent-shows-removal-protections-arent-unconstitutional)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): [Policy Letter] Amicus Brief: Precedent Shows Removal Protections Aren’t Unconstitutional. The outcome of Seila Law LLC v CFPB could run counter to the founding fathers’ vision of checks and balances. POGO defends the Constitution citing largely ignored historical precedent.
 - **[2019-01-25](../../chronological_timeline/2019-01.md#d-2019-01-25) — [American Oversight (Litigation): American Oversight v. CFPB – Hensarling Office Communications](https://americanoversight.org/litigation/complaint-american-oversight-v-cfpb-hensarling-office-communications/)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): Lawsuit filed by American Oversight against CFPB to force the release of records containing communications between Representative Hensarling’s office and CFPB.
 - **[2018-07-25](../../chronological_timeline/2018-07.md#d-2018-07-25) — [American Oversight (Litigation): Complaint: Allied Progress v. OMB and CFPB – Kraninger Records](https://americanoversight.org/litigation/complaint-allied-progress-v-omb-and-cfpb-kraninger-records/)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): American Oversight’s lawsuit representing Allied Progress, an organization suing to uncover the records related to CFPB nominee Kathy Kraninger.
 - **[2018-02-05](../../chronological_timeline/2018-02.md#d-2018-02-05) — [Corporate Restitution & Payday Lending Enforcement Collapse (Consumer Financial Protection Bureau (Mick Mulvaney / Kathy Kraninger))](https://www.citizen.org/article/soft-on-corporate-crime-justice-department-refuses-to-prosecute-corporate-lawbreakers-fails-to-deter-repeat-offenders/)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): Under Acting Director Mick Mulvaney and Director Kathy Kraninger, CFPB dropped active payday-lender lawsuits, repealed the Payday Lending ability-to-repay rule, and slashed average consumer restitution by over 75% (costing consumers &gt;\$1.5B annually per Consumer Federation of America & Public Citi...
-- **[2020-01-23](../../chronological_timeline/2020-01.md#d-2020-01-23) — [POGO [Policy Letter]: Amicus Brief: Precedent Shows Removal Protections Aren’t Unconstitutional](https://www.pogo.org/policy-letters/amicus-brief-precedent-shows-removal-protections-arent-unconstitutional)** ([CFPB](../../by_agency/Financial_and_Market_Regulators.md)): [Policy Letter] Amicus Brief: Precedent Shows Removal Protections Aren’t Unconstitutional. The outcome of Seila Law LLC v CFPB could run counter to the founding fathers’ vision of checks and balances. POGO defends the Constitution citing largely ignored historical precedent.

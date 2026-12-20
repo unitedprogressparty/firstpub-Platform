@@ -1,12 +1,12 @@
 ---
 title: "Attempting to Dismantle HUD Equal Access Rules for Homeless Shelters"
 sidebar_label: "Attempting to Dismantle HUD Equal Access Rules for Homeless..."
-sidebar_position: 18
+sidebar_position: 25
 ---
 
 # Attempting to Dismantle HUD Equal Access Rules for Homeless Shelters
 
-**Category:** [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,6 +32,6 @@ Proposed gutting HUD's Equal Access Rule to allow federally funded single-sex ho
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=equal%20access%20rule):
 
+- **[2018-02-20](../../chronological_timeline/2018-02.md#d-2018-02-20) — [American Oversight (Investigation): Ben Carson’s Family Involvement at the Department of Housing and Urban Development](https://americanoversight.org/investigation/ben-carsons-family-involvement-department-housing-urban-development/)** ([HUD](../../by_agency/HUD.md)): Housing and Urban Development Secretary Ben Carson has allowed his family members to be involved in the operations of the department in ways that could benefit them. In particular, Carson’s son Ben Carson Jr. and his daughter-in-law Merlynn Carson appear to have exercised an unusual amount of inf...
 - **[2018-02-01](../../chronological_timeline/2018-02.md#d-2018-02-01) — [American Oversight (Press-Release): New HUD Emails Show Secretary Ben Carson’s Son Taking Role at Agency](https://americanoversight.org/press-release/new-hud-emails-show-secretary-ben-carsons-son-taking-role-agency/)** ([HUD](../../by_agency/HUD.md)): New HUD Emails Show Secretary Ben Carson’s Son Taking Role at Agency
 - **[2017-10-10](../../chronological_timeline/2017-10.md#d-2017-10-10) — [American Oversight (Press-Release): New Lawsuit Seeks Answers about Ben Carson’s Management of HUD](https://americanoversight.org/press-release/new-lawsuit-seeks-answers-ben-carsons-management-hud/)** ([HUD](../../by_agency/HUD.md)): New Lawsuit Seeks Answers about Ben Carson’s Management of HUD
-- **[2018-02-20](../../chronological_timeline/2018-02.md#d-2018-02-20) — [American Oversight (Investigation): Ben Carson’s Family Involvement at the Department of Housing and Urban Development](https://americanoversight.org/investigation/ben-carsons-family-involvement-department-housing-urban-development/)** ([HUD](../../by_agency/HUD.md)): Housing and Urban Development Secretary Ben Carson has allowed his family members to be involved in the operations of the department in ways that could benefit them. In particular, Carson’s son Ben Carson Jr. and his daughter-in-law Merlynn Carson appear to have exercised an unusual amount of inf...

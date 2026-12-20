@@ -1,12 +1,12 @@
 ---
 title: "Opening the Door to Discontinued Asbestos Uses"
 sidebar_label: "Opening the Door to Discontinued Asbestos Uses"
-sidebar_position: 31
+sidebar_position: 49
 ---
 
 # Opening the Door to Discontinued Asbestos Uses
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

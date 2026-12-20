@@ -1,12 +1,12 @@
 ---
 title: "Weaponizing OPM '5 Things You Did Last Week' Harassment Emails"
 sidebar_label: "Weaponizing OPM '5 Things You Did Last Week' Harassment Emails"
-sidebar_position: 42
+sidebar_position: 28
 ---
 
 # Weaponizing OPM '5 Things You Did Last Week' Harassment Emails
 
-**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ On February 22, 2025, Elon Musk announced on X that federal workers would get an
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [DOGE, OPM & GSA](../../by_agency/DOGE_OPM_GSA.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2025-02-22**](../../chronological_timeline/2025-02.md#d-2025-02-22) · [**2025-02-24**](../../chronological_timeline/2025-02.md#d-2025-02-24) · [**2025-03-01**](../../chronological_timeline/2025-03.md#d-2025-03-01) |
+| **By Date (Timeline)** | [**2025-03-01**](../../chronological_timeline/2025-03.md#d-2025-03-01) · [**2025-02-24**](../../chronological_timeline/2025-02.md#d-2025-02-24) · [**2025-02-22**](../../chronological_timeline/2025-02.md#d-2025-02-22) |
 | **By Solution (UPP Policy)** | [**End Unlawful OPM Surveillance & Protect Nonpartisan Civil Service**](../../../../Agencies/DOGE_OPM_GSA.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/2 — Reinstatement & Statutory Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

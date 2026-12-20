@@ -1,12 +1,12 @@
 ---
 title: "Revoking CNN Correspondent Jim Acosta's White House Press Pass"
 sidebar_label: "Revoking CNN Correspondent Jim Acosta's White House Press Pass"
-sidebar_position: 13
+sidebar_position: 27
 ---
 
 # Revoking CNN Correspondent Jim Acosta's White House Press Pass
 
-**Category:** [Press Freedom Attacks, Censorship & Cultural Purges](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Press Freedom Attacks, Censorship & Cultural Purges](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Stripped CNN reporter Jim Acosta's White House hard pass after he pressed Trump 
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2018-11-07**](../../chronological_timeline/2018-11.md#d-2018-11-07) · [**2018-11-16**](../../chronological_timeline/2018-11.md#d-2018-11-16) |
+| **By Date (Timeline)** | [**2018-11-16**](../../chronological_timeline/2018-11.md#d-2018-11-16) · [**2018-11-07**](../../chronological_timeline/2018-11.md#d-2018-11-07) |
 | **By Solution (UPP Policy)** | [**Protect Press Credentials from Arbitrary Political Revocation**](../../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Rescind Retaliatory Orders & Pass Federal Press Shield Law** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

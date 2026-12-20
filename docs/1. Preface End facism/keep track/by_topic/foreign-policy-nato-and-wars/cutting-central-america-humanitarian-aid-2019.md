@@ -1,12 +1,12 @@
 ---
 title: "Cutting Hundreds of Millions in Central America Humanitarian Aid"
 sidebar_label: "Cutting Hundreds of Millions in Central America Humanitaria..."
-sidebar_position: 30
+sidebar_position: 39
 ---
 
 # Cutting Hundreds of Millions in Central America Humanitarian Aid
 
-**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

@@ -1,12 +1,12 @@
 ---
 title: "Commuting Corrupt Governor Rod Blagojevich's Sentence"
 sidebar_label: "Commuting Corrupt Governor Rod Blagojevich's Sentence"
-sidebar_position: 38
+sidebar_position: 59
 ---
 
 # Commuting Corrupt Governor Rod Blagojevich's Sentence
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

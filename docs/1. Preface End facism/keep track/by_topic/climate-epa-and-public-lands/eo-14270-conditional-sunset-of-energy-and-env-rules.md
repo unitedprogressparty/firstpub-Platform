@@ -1,12 +1,12 @@
 ---
 title: "Ordering Agencies to 'Sunset' Energy & Environmental Regulations Without Congress (EO 14270)"
 sidebar_label: "Ordering Agencies to 'Sunset' Energy & Environmental Regula..."
-sidebar_position: 35
+sidebar_position: 23
 ---
 
 # Ordering Agencies to 'Sunset' Energy & Environmental Regulations Without Congress (EO 14270)
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,9 +32,9 @@ Signed EO 14270 ('Zero-Based Regulatory Budgeting to Unleash American Energy') d
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=14270):
 
-- **[2025-04-15](../../chronological_timeline/2025-04.md#d-2025-04-15) — [Zero-Based Regulatory Budgeting To Unleash American Energy](https://www.federalregister.gov/documents/2025/04/15/2025-06466/zero-based-regulatory-budgeting-to-unleash-american-energy)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14270 Dossier](../../../Executive%20Orders/14250-14299/EO-14270.md)): Presidential Executive Order 14270 ("Zero-Based Regulatory Budgeting To Unleash American Energy"), signed 2025-04-09 and published in the Federal Register (90 FR 15643) on 2025-04-15.
-- **[2025-04-09](../../chronological_timeline/2025-04.md#d-2025-04-09) — [Climate Deregulation: President Trump Seeks to "Sunset" All Existing Energy Regulations](https://climate.law.columbia.edu/content/president-trump-seeks-sunset-all-existing-energy-regulations)** ([Energy (DOE)](../../by_agency/DOE.md)): White House - President Trump issued an executive order directing agencies to adopt a "sunset rule" which would make all "covered [energy] regulations" cease to be effective on the date indicated in the sunset rule.
 - **[2026-05-29](../../chronological_timeline/2026-05.md#d-2026-05-29) — Climate Deregulation: DOE Proposes Inserting Sunset Provision for Voluntary Greenhouse Gas Reporting Program** ([EPA](../../by_agency/EPA.md)): DOE - DOE proposed inserting a sunset provision into the agency’s regulations for its Voluntary Greenhouse Gas Reporting Program. Under the proposed amendment, this program would automatically expire after 365 days, unless DOE makes a written determination that an extension (of up to five years)...
 - **[2025-12-18](../../chronological_timeline/2025-12.md#d-2025-12-18) — [Climate Deregulation: FERC Rescinds Proposed Sunset Clause for Smart Grid Standards](https://climate.law.columbia.edu/content/ferc-rescinds-proposed-sunset-clause-smart-grid-standards)** ([FERC / NRC](../../by_agency/Independent_Commissions_and_IC.md)): FERC - FERC rescinded its proposed sunset provision regarding the Availability of North American Energy Standards Board (NAESB) Smart Grid Standards after receiving significant adverse comment.
 - **[2025-10-21](../../chronological_timeline/2025-10.md#d-2025-10-21) — [Climate Deregulation: FERC Proposes Sunset Provisions for Existing Regulations](https://climate.law.columbia.edu/content/ferc-proposes-sunset-provisions-existing-regulations)** ([FERC / NRC](../../by_agency/Independent_Commissions_and_IC.md)): FERC - FERC proposed to implement President Trump’s “Unleash American Energy” agenda by introducing a one-year sunset provision for many existing energy regulations, requiring review and approval or expiration of the regulations.
 - **[2025-05-16](../../chronological_timeline/2025-05.md#d-2025-05-16) — Climate Deregulation: DOE Proposes Rescinding Renewable Energy Production Incentives Program Regulations** ([White House / OMB](../../by_agency/White_House_EOP.md)): DOE - DOE proposed rescinding its regulations for the Renewable Energy Production Incentives program at the end of fiscal year 2026, in coordination with the program's statutory sunset date.
+- **[2025-04-15](../../chronological_timeline/2025-04.md#d-2025-04-15) — [Zero-Based Regulatory Budgeting To Unleash American Energy](https://www.federalregister.gov/documents/2025/04/15/2025-06466/zero-based-regulatory-budgeting-to-unleash-american-energy)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14270 Dossier](../../../Executive%20Orders/14250-14299/EO-14270.md)): Presidential Executive Order 14270 ("Zero-Based Regulatory Budgeting To Unleash American Energy"), signed 2025-04-09 and published in the Federal Register (90 FR 15643) on 2025-04-15.
+- **[2025-04-09](../../chronological_timeline/2025-04.md#d-2025-04-09) — [Climate Deregulation: President Trump Seeks to "Sunset" All Existing Energy Regulations](https://climate.law.columbia.edu/content/president-trump-seeks-sunset-all-existing-energy-regulations)** ([Energy (DOE)](../../by_agency/DOE.md)): White House - President Trump issued an executive order directing agencies to adopt a "sunset rule" which would make all "covered [energy] regulations" cease to be effective on the date indicated in the sunset rule.

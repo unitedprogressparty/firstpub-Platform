@@ -1,12 +1,12 @@
 ---
 title: "Repealing the Union-Buster Persuader Disclosure Rule"
 sidebar_label: "Repealing the Union-Buster Persuader Disclosure Rule"
-sidebar_position: 21
+sidebar_position: 28
 ---
 
 # Repealing the Union-Buster Persuader Disclosure Rule
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,4 +32,4 @@ Rescinded the 2016 persuader rule that would have required employers to publicly
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=persuader%20rule):
 
-- **[2020-03-06](../../chronological_timeline/2020-03.md#d-2020-03-06) — [Significant Final Rule (Labor Department): Labor Organization Annual Financial Reports For Trusts In Which A Labor Organization Is Interested, Form T-1](https://www.federalregister.gov/documents/2020/03/06/2020-03958/labor-organization-annual-financial-reports-for-trusts-in-which-a-labor-organization-is-interested)** ([DOL](../../by_agency/DOL.md)): In this rule, the Department revises the forms required by labor organizations under the Labor-Management Reporting and Disclosure Act ("LMRDA" or "Act"). Under the rule, specified labor organizations file annual reports (Form T-1) concerning trusts in which they are interested. This document als...
+- **[2020-03-30](../../chronological_timeline/2020-03.md#d-2020-03-30) — [Significant Final Rule (Labor Department): Labor Organization Annual Financial Reports for Trusts in Which a Labor Organization Is Interested, Form T-1; Correction](https://www.federalregister.gov/documents/2020/03/30/2020-06079/labor-organization-annual-financial-reports-for-trusts-in-which-a-labor-organization-is-interested)** ([DOL](../../by_agency/DOL.md)): The Department of Labor, Office of Labor-Management Standards is correcting a final rule that appeared in the Federal Register of March 6, 2020. That document revised the forms required by labor organizations under the Labor-Management Reporting and Disclosure Act ("LMRDA" or "Act"). Under the ru...

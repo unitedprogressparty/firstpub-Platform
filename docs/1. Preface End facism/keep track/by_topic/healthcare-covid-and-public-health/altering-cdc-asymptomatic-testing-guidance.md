@@ -1,12 +1,12 @@
 ---
 title: "Political Appointees Rewriting CDC Asymptomatic Testing Guidance"
 sidebar_label: "Political Appointees Rewriting CDC Asymptomatic Testing Gui..."
-sidebar_position: 20
+sidebar_position: 28
 ---
 
 # Political Appointees Rewriting CDC Asymptomatic Testing Guidance
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Over the fierce objections of CDC scientists, political appointees at HHS—led 
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2020-08-24**](../../chronological_timeline/2020-08.md#d-2020-08-24) · [**2020-09-18**](../../chronological_timeline/2020-09.md#d-2020-09-18) |
+| **By Date (Timeline)** | [**2020-09-18**](../../chronological_timeline/2020-09.md#d-2020-09-18) · [**2020-08-24**](../../chronological_timeline/2020-08.md#d-2020-08-24) |
 | **By Solution (UPP Policy)** | [**Firewall CDC Scientific Guidance From Political Appointees**](../../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 2/4 — Public Health Rebuilding & Universal Care** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

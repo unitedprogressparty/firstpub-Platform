@@ -1,12 +1,12 @@
 ---
 title: "'Fork in the Road' Unfunded Deferred-Resignation Coercion"
 sidebar_label: "'Fork in the Road' Unfunded Deferred-Resignation Coercion"
-sidebar_position: 8
+sidebar_position: 36
 ---
 
 # 'Fork in the Road' Unfunded Deferred-Resignation Coercion
 
-**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -33,5 +33,5 @@ Blasted a mass email to 2 million federal employees modeled on Musk's Twitter ta
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=fork%20in%20the%20road):
 
 - **[2025-04-29](../../chronological_timeline/2025-04.md#d-2025-04-29) — [TAT #327: The remaining Peace Corp staff have been confronted with a second deferred resignation program offer by the Department o...](https://www.theguardian.com/us-news/2025/apr/28/peace-corps-doge-elon-musk)** ([DOGE](../../by_agency/DOGE_OPM_GSA.md)): The remaining Peace Corp staff have been confronted with a second deferred resignation program offer by the Department of Government Efficiency (DOGE) which strongly encourages staff to resign as there is no guarantee as to which positions will remain after restructuring the agency.
-- **[2025-02-04](../../chronological_timeline/2025-02.md#d-2025-02-04) — [Federal Challenge: American Federation of Gov’t Employees, AFL-CIO v. Ezell (D. Mass.)1:25-cv-10276](https://www.courtlistener.com/docket/69610323/american-federation-of-government-employees-afl-cio-v-ezell/)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): Litigation challenging '“Fork Directive” Deferred Resignation Offer to Federal Employees (OPM Directive)' in D. Mass.. Status: Block of Government Action Denied; Appeal Pending.
 - **[2025-02-21](../../chronological_timeline/2025-02.md#d-2025-02-21) — [POGO [Newsletter Issue]: The Paper Trail: February 21, 2025](https://www.pogo.org/newsletters/the-paper-trail/2025-02-21)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): [Newsletter Issue] The Paper Trail: February 21, 2025. Trump Expands Power Over Agencies; They Took the “Fork in the Road” Deal—Then Got Fired; Pentagon Looks to “Realign” 8% of Its Budget; and More.
+- **[2025-02-04](../../chronological_timeline/2025-02.md#d-2025-02-04) — [Federal Challenge: American Federation of Gov’t Employees, AFL-CIO v. Ezell (D. Mass.)1:25-cv-10276](https://www.courtlistener.com/docket/69610323/american-federation-of-government-employees-afl-cio-v-ezell/)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): Litigation challenging '“Fork Directive” Deferred Resignation Offer to Federal Employees (OPM Directive)' in D. Mass.. Status: Block of Government Action Denied; Appeal Pending.

@@ -1,12 +1,12 @@
 ---
 title: "Stripping ACA Section 1557 Healthcare Protections for Trans Patients"
 sidebar_label: "Stripping ACA Section 1557 Healthcare Protections for Trans..."
-sidebar_position: 17
+sidebar_position: 26
 ---
 
 # Stripping ACA Section 1557 Healthcare Protections for Trans Patients
 
-**Category:** [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

@@ -1,12 +1,12 @@
 ---
 title: "Withdrawing the United States from the Paris Climate Agreement (Twice)"
 sidebar_label: "Withdrawing the United States from the Paris Climate Agreem..."
-sidebar_position: 1
+sidebar_position: 36
 ---
 
 # Withdrawing the United States from the Paris Climate Agreement (Twice)
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Both Terms` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Pulled the world's largest historic carbon emitter out of the Paris Climate Acco
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of State (DOS)](../../by_agency/DOS.md) · [Environmental Protection Agency (EPA)](../../by_agency/EPA.md) |
-| **By Date (Timeline)** | [**2017-06-01**](../../chronological_timeline/2017-06.md#d-2017-06-01) · [**2020-11-04**](../../chronological_timeline/2020-11.md#d-2020-11-04) · [**2025-01-20**](../../chronological_timeline/2025-01.md#d-2025-01-20) |
+| **By Date (Timeline)** | [**2025-01-20**](../../chronological_timeline/2025-01.md#d-2025-01-20) · [**2020-11-04**](../../chronological_timeline/2020-11.md#d-2020-11-04) · [**2017-06-01**](../../chronological_timeline/2017-06.md#d-2017-06-01) |
 | **By Solution (UPP Policy)** | [**Rejoin Global Climate Treaties & Binding Carbon Commitments**](../../../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Day-One Rescission & EPA Rulemaking Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Environmental Protection Agency (EPA) Mandate](../../../../Agencies/EPA.md) |
@@ -34,10 +34,10 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 
 ### Term 2 (2025–Present — 4 Matched)
 
-- **[2025-01-30](../../chronological_timeline/2025-01.md#d-2025-01-30) — [Putting America First in International Environmental Agreements](https://www.federalregister.gov/documents/2025/01/30/2025-02010/putting-america-first-in-international-environmental-agreements)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14162 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14162.md)): Presidential Executive Order 14162 ("Putting America First in International Environmental Agreements"), signed 2025-01-20 and published in the Federal Register (90 FR 8455) on 2025-01-30.
 - **[2026-01-27](../../chronological_timeline/2026-01.md#d-2026-01-27) — [TAT #2393: Following through on Trump's promise at the beginning of his second term, the US has officially exited the Paris climate...](https://www.theguardian.com/us-news/2026/jan/27/trump-withdraws-paris-climate-agreement)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Following through on Trump's promise at the beginning of his second term, the US has officially exited the Paris climate agreement for the second time. The move leaves the US as the only country to have withdrawn from the pact, placing it alongside Iran, Libya and Yemen as the only countries not par
-- **[2025-01-20](../../chronological_timeline/2025-01.md#d-2025-01-20) — [Climate Deregulation: Trump Administration Orders Withdrawal from Paris Agreement](https://www.whitehouse.gov/presidential-actions/2025/01/putting-america-first-in-international-environmental-agreements/)** ([Treasury](../../by_agency/Treasury.md)): White House - President Trump issued an Executive Order directing the Ambassador to the United Nations to immediately withdraw the United States from the Paris Agreement. It also includes other steps to implement the administration's policy to "put[] America first in international environmental a...
 - **[2025-02-03](../../chronological_timeline/2025-02.md#d-2025-02-03) — [CPR: From Threatening to Fire Essential EPA Staff to Rolling Back Key Environmental Policies, Second Trump Administration Actions Are Dangerous and Damaging](https://progressivereform.org/cpr-blog/from-threatening-essential-epa-staff-to-rolling-back-key-environmental-policies-trump-administration-actions-dangerous-damaging/)** ([EPA](../../by_agency/EPA.md)): The second Trump administration’s disastrous early-term actions do nothing to address the economic inequality that our political classes have long ignored. In its first two weeks, the administration has withdrawn from the Paris Climate Accords, reversed federal initiatives on environmental justic...
+- **[2025-01-30](../../chronological_timeline/2025-01.md#d-2025-01-30) — [Putting America First in International Environmental Agreements](https://www.federalregister.gov/documents/2025/01/30/2025-02010/putting-america-first-in-international-environmental-agreements)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14162 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14162.md)): Presidential Executive Order 14162 ("Putting America First in International Environmental Agreements"), signed 2025-01-20 and published in the Federal Register (90 FR 8455) on 2025-01-30.
+- **[2025-01-20](../../chronological_timeline/2025-01.md#d-2025-01-20) — [Climate Deregulation: Trump Administration Orders Withdrawal from Paris Agreement](https://www.whitehouse.gov/presidential-actions/2025/01/putting-america-first-in-international-environmental-agreements/)** ([Treasury](../../by_agency/Treasury.md)): White House - President Trump issued an Executive Order directing the Ambassador to the United Nations to immediately withdraw the United States from the Paris Agreement. It also includes other steps to implement the administration's policy to "put[] America first in international environmental a...
 
 ### Term 1 (2017–2021 — 5 Matched)
 

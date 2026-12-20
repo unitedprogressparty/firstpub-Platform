@@ -1,12 +1,12 @@
 ---
 title: "$239 Million Corporate Inaugural Fund Shakedown"
 sidebar_label: "$239 Million Corporate Inaugural Fund Shakedown"
-sidebar_position: 21
+sidebar_position: 28
 ---
 
 # \$239 Million Corporate Inaugural Fund Shakedown
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Extracted a record \$239 million—more than double any inauguration in U.S. his
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Independent Commissions, SSA, Intelligence & Cultural Agencies](../../by_agency/Independent_Commissions_and_IC.md) |
-| **By Date (Timeline)** | [**2025-01-20**](../../chronological_timeline/2025-01.md#d-2025-01-20) · [**2025-04-20**](../../chronological_timeline/2025-04.md) |
+| **By Date (Timeline)** | [**2025-04-20**](../../chronological_timeline/2025-04.md) · [**2025-01-20**](../../chronological_timeline/2025-01.md#d-2025-01-20) |
 | **By Solution (UPP Policy)** | [**Cap Inaugural Donations & Ban Corporate Dark Money**](../../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 4 — Statutory Reform & Criminal Accountability** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Independent Commissions, SSA, Intelligence & Cultural Agencies Mandate](../../../../Agencies/Independent_Commissions_and_IC.md) |

@@ -1,12 +1,12 @@
 ---
 title: "Repealing the Fair Pay and Safe Workplaces Anti-Wage-Theft Rule"
 sidebar_label: "Repealing the Fair Pay and Safe Workplaces Anti-Wage-Theft..."
-sidebar_position: 14
+sidebar_position: 32
 ---
 
 # Repealing the Fair Pay and Safe Workplaces Anti-Wage-Theft Rule
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

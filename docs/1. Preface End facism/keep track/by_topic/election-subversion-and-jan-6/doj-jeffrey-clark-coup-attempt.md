@@ -1,12 +1,12 @@
 ---
 title: "Attempting to Install Jeffrey Clark at DOJ to Send False Fraud Letters"
 sidebar_label: "Attempting to Install Jeffrey Clark at DOJ to Send False Fr..."
-sidebar_position: 4
+sidebar_position: 21
 ---
 
 # Attempting to Install Jeffrey Clark at DOJ to Send False Fraud Letters
 
-**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

@@ -8,7 +8,7 @@ sidebar_position: 0
 
 Instead of treating accountability and positive policy as disconnected lists, this index groups all **12,260 documented Trump-era harms** directly by the **United Progress Party platform solution** and **five-tier transition reversal mechanism** that undo and permanently prevent them.
 
-> **Navigate Other Views:** [**Keep Track Hub**](../index.md) · [**By Topic (591 Individual Harms)**](../by_topic/index.md) · [**By Agency**](../by_agency/index.md) · [**By Date**](../chronological_timeline/index.md) · [**By Official**](../../../Officials/index.md) · [**Executive Orders (Standalone)**](../../Executive%20Orders/index.md) · [**Master Platform Matrix**](../../../Branches/index.md)
+> **Navigate Other Views:** [**Keep Track Hub**](../index.md) · [**By Topic (649 Individual Harms)**](../by_topic/index.md) · [**By Agency**](../by_agency/index.md) · [**By Date**](../chronological_timeline/index.md) · [**By Official**](../../../Officials/index.md) · [**Executive Orders (Standalone)**](../../Executive%20Orders/index.md) · [**Master Platform Matrix**](../../../Branches/index.md)
 
 ---
 
@@ -45,9 +45,9 @@ Instead of treating accountability and positive policy as disconnected lists, th
 
 ---
 
-## 3. All 591 Individual Harms Organized by UPP Solution
+## 3. All 649 Individual Harms Organized by UPP Solution
 
-The same [591 individual harm pages](../by_topic/index.md), regrouped under the exact platform policy that undoes and prevents each one:
+The same [649 individual harm pages](../by_topic/index.md), regrouped under the exact platform policy that undoes and prevents each one:
 
 ### [In government](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) (57)
 

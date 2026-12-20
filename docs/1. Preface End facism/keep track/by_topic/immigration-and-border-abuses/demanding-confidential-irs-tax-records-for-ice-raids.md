@@ -1,12 +1,12 @@
 ---
 title: "Demanding Confidential IRS Tax Records to Target Immigrants"
 sidebar_label: "Demanding Confidential IRS Tax Records to Target Immigrants"
-sidebar_position: 37
+sidebar_position: 25
 ---
 
 # Demanding Confidential IRS Tax Records to Target Immigrants
 
-**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ In April 2025, Treasury and DHS signed an unprecedented memorandum of understand
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of the Treasury](../../by_agency/Treasury.md) · [Department of Homeland Security (DHS)](../../by_agency/DHS.md) |
-| **By Date (Timeline)** | [**2025-02-28**](../../chronological_timeline/2025-02.md#d-2025-02-28) · [**2025-04-07**](../../chronological_timeline/2025-04.md#d-2025-04-07) |
+| **By Date (Timeline)** | [**2025-04-07**](../../chronological_timeline/2025-04.md#d-2025-04-07) · [**2025-02-28**](../../chronological_timeline/2025-02.md#d-2025-02-28) |
 | **By Solution (UPP Policy)** | [**Restore Strict IRS Taxpayer Confidentiality & Repeal ICE Data Sharing**](../../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus EOs & DOJ Prosecutions** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of the Treasury Mandate](../../../../Departments/Treasury.md) · [Department of Homeland Security (DHS) Mandate](../../../../Departments/DHS.md) |

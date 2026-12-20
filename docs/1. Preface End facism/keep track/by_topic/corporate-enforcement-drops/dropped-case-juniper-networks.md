@@ -1,12 +1,12 @@
 ---
 title: "Dropped Enforcement Case: Juniper Networks (DOJ Antitrust)"
 sidebar_label: "Dropped Enforcement Case: Juniper Networks (DOJ Antitrust)"
-sidebar_position: 36
+sidebar_position: 55
 ---
 
 # Dropped Enforcement Case: Juniper Networks (DOJ Antitrust)
 
-**Category:** [Corporate Enforcement Drops & Donor Leniency](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corporate Enforcement Drops & Donor Leniency](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

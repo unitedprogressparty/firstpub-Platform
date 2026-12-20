@@ -1,12 +1,12 @@
 ---
 title: "Repealing the Coal Stream Protection Rule"
 sidebar_label: "Repealing the Coal Stream Protection Rule"
-sidebar_position: 18
+sidebar_position: 54
 ---
 
 # Repealing the Coal Stream Protection Rule
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

@@ -1,12 +1,12 @@
 ---
 title: "Weakening Farmworker Pesticide Zones and Restaurant Tip Rules"
 sidebar_label: "Weakening Farmworker Pesticide Zones and Restaurant Tip Rules"
-sidebar_position: 22
+sidebar_position: 24
 ---
 
 # Weakening Farmworker Pesticide Zones and Restaurant Tip Rules
 
-**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Union Busting, Worker Harm & Consumer Rip-Offs](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Shrank EPA's pesticide Application Exclusion Zone safety buffer around sprayed f
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Environmental Protection Agency (EPA)](../../by_agency/EPA.md) · [Department of Labor (DOL)](../../by_agency/DOL.md) |
-| **By Date (Timeline)** | [**2020-10-30**](../../chronological_timeline/2020-10.md#d-2020-10-30) · [**2020-12-22**](../../chronological_timeline/2020-12.md#d-2020-12-22) |
+| **By Date (Timeline)** | [**2020-12-22**](../../chronological_timeline/2020-12.md#d-2020-12-22) · [**2020-10-30**](../../chronological_timeline/2020-10.md#d-2020-10-30) |
 | **By Solution (UPP Policy)** | [**Protect Farmworker Safety & Stop Employer Tip Theft**](../../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Immediate Board Restoration & Rulemaking** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Environmental Protection Agency (EPA) Mandate](../../../../Agencies/EPA.md) · [Department of Labor (DOL) Mandate](../../../../Departments/DOL.md) |

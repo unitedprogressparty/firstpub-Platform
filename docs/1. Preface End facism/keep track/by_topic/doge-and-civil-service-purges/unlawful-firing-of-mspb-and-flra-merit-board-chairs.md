@@ -1,12 +1,12 @@
 ---
 title: "Unlawfully Firing MSPB & FLRA Chairs to Strip Fired Workers of Legal Appeals"
 sidebar_label: "Unlawfully Firing MSPB & FLRA Chairs to Strip Fired Workers..."
-sidebar_position: 11
+sidebar_position: 32
 ---
 
 # Unlawfully Firing MSPB & FLRA Chairs to Strip Fired Workers of Legal Appeals
 
-**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,6 +32,6 @@ Fired Merit Systems Protection Board Chair Cathy Harris and FLRA Chair Susan Tsu
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=mspb):
 
-- **[2025-02-25](../../chronological_timeline/2025-02.md#d-2025-02-25) — [Democracy Forward [PRESS-RELEASES]: BREAKING: Merit Systems Protection Board Stays Termination of Six Probationary Federal Workers](https://democracyforward.org/news/press-releases/breaking-merit-systems-protection-board-stays-termination-of-six-probationary-federal-workers/)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): BREAKING: Merit Systems Protection Board Stays Termination of Six Probationary Federal Workers
 - **[2026-06-28](../../chronological_timeline/2026-06.md#d-2026-06-28) — [TAT #3484: The White House sought to influence an independent body, the Merit Systems Protection Board, whose purpose is to protect...](https://www.nytimes.com/2026/06/28/us/politics/trump-firings-workers-merit-systems-protection-board.html)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): The White House sought to influence an independent body, the Merit Systems Protection Board, whose purpose is to protect civil servants from politically motivated dismissal. This raises concerns about executive interference in an institution intended to act as an impartial check on presidential powe
 - **[2026-01-20](../../chronological_timeline/2026-01.md#d-2026-01-20) — [TAT #2330: Since the Civil Service Reform Act of 1978 (CSRA), Congress has assigned primary responsibility for adjudicating federal...](https://www.lawfaremedia.org/article/the-merit-systems-protection-board-s-independence-is-dead)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): Since the Civil Service Reform Act of 1978 (CSRA), Congress has assigned primary responsibility for adjudicating federal employment disputes to the Merit Systems Protection Board (MSPB). The MSPB is now a shell of its former self, after Donald Trump removed its Chair and has left it non-quorate. Thi
+- **[2025-02-25](../../chronological_timeline/2025-02.md#d-2025-02-25) — [Democracy Forward [PRESS-RELEASES]: BREAKING: Merit Systems Protection Board Stays Termination of Six Probationary Federal Workers](https://democracyforward.org/news/press-releases/breaking-merit-systems-protection-board-stays-termination-of-six-probationary-federal-workers/)** ([OPM](../../by_agency/DOGE_OPM_GSA.md)): BREAKING: Merit Systems Protection Board Stays Termination of Six Probationary Federal Workers

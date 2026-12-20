@@ -1,12 +1,12 @@
 ---
 title: "Using Debt-Ceiling Brinkmanship to Force Austerity & Safety-Net Cuts"
 sidebar_label: "Using Debt-Ceiling Brinkmanship to Force Austerity & Safety..."
-sidebar_position: 29
+sidebar_position: 5
 ---
 
 # Using Debt-Ceiling Brinkmanship to Force Austerity & Safety-Net Cuts
 
-**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Repeatedly leveraged the federal debt ceiling—first demanding its abolition be
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of the Treasury](../../by_agency/Treasury.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2024-12-18**](../../chronological_timeline/2024-12.md#d-2024-12-18) · [**2025-05-22**](../../chronological_timeline/2025-05.md#d-2025-05-22) · [**2025-07-04**](../../chronological_timeline/2025-07.md#d-2025-07-04) |
+| **By Date (Timeline)** | [**2025-07-04**](../../chronological_timeline/2025-07.md#d-2025-07-04) · [**2025-05-22**](../../chronological_timeline/2025-05.md#d-2025-05-22) · [**2024-12-18**](../../chronological_timeline/2024-12.md#d-2024-12-18) |
 | **By Solution (UPP Policy)** | [**Abolish Debt-Ceiling Hostage-Taking & Fund Budgets Fairly**](../../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/1.%20National%20Debt.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 4 — Congressional Fiscal Repeal & Progressive Revenue Enactment** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of the Treasury Mandate](../../../../Departments/Treasury.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

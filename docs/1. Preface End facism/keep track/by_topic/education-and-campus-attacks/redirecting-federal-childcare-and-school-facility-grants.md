@@ -1,12 +1,12 @@
 ---
 title: "Capping & Redirecting Federal Childcare and School-Infrastructure Grants"
 sidebar_label: "Capping & Redirecting Federal Childcare and School-Infrastr..."
-sidebar_position: 26
+sidebar_position: 6
 ---
 
 # Capping & Redirecting Federal Childcare and School-Infrastructure Grants
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Sought to eliminate the CCAMPIS campus childcare program helping student parents
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) · [Department of Education (ED)](../../by_agency/ED.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2025-05-02**](../../chronological_timeline/2025-05.md#d-2025-05-02) · [**2025-07-01**](../../chronological_timeline/2025-07.md#d-2025-07-01) |
+| **By Date (Timeline)** | [**2025-07-01**](../../chronological_timeline/2025-07.md#d-2025-07-01) · [**2025-05-02**](../../chronological_timeline/2025-05.md#d-2025-05-02) |
 | **By Solution (UPP Policy)** | [**Guarantee Public Childcare & Safe Modern School Facilities**](../../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Rescind Dismantling Orders & Restore ED Funding** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) · [Department of Education (ED) Mandate](../../../../Departments/ED.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

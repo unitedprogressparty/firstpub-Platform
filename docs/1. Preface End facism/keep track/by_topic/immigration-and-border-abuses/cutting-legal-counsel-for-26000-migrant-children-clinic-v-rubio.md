@@ -1,12 +1,12 @@
 ---
 title: "Cutting Legal Counsel for 26,000 Unaccompanied Children & Public-Charge Suit"
 sidebar_label: "Cutting Legal Counsel for 26,000 Unaccompanied Children & P..."
-sidebar_position: 32
+sidebar_position: 11
 ---
 
 # Cutting Legal Counsel for 26,000 Unaccompanied Children & Public-Charge Suit
 
-**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Immigration, Family Separation & ICE/CBP Abuses](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ The administration abruptly terminated federal funding providing lawyers to roug
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of the Interior (DOI)](../../by_agency/DOI.md) · [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) · [Department of State (DOS)](../../by_agency/DOS.md) · [Department of Justice (DOJ)](../../by_agency/DOJ.md) |
-| **By Date (Timeline)** | [**2025-02-18**](../../chronological_timeline/2025-02.md#d-2025-02-18) · [**2025-03-21**](../../chronological_timeline/2025-03.md#d-2025-03-21) · [**2026-01-21**](../../chronological_timeline/2026-01.md#d-2026-01-21) |
+| **By Date (Timeline)** | [**2026-01-21**](../../chronological_timeline/2026-01.md#d-2026-01-21) · [**2025-03-21**](../../chronological_timeline/2025-03.md#d-2025-03-21) · [**2025-02-18**](../../chronological_timeline/2025-02.md#d-2025-02-18) |
 | **By Solution (UPP Policy)** | [**Guarantee Appointed Legal Counsel for All Children in Immigration Court**](../../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus EOs & DOJ Prosecutions** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of the Interior (DOI) Mandate](../../../../Departments/DOI.md) · [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Department of Justice (DOJ) Mandate](../../../../Departments/DOJ.md) |

@@ -1,12 +1,12 @@
 ---
 title: "DOGE Seizure of Treasury's $6 Trillion Federal Payment System"
 sidebar_label: "DOGE Seizure of Treasury's $6 Trillion Federal Payment System"
-sidebar_position: 3
+sidebar_position: 33
 ---
 
 # DOGE Seizure of Treasury's \$6 Trillion Federal Payment System
 
-**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [DOGE, Civil Service Purges & Impoundments](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Forced out career Treasury official David Lebryk after he objected to giving unv
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of the Treasury](../../by_agency/Treasury.md) · [DOGE, OPM & GSA](../../by_agency/DOGE_OPM_GSA.md) |
-| **By Date (Timeline)** | [**2025-01-31**](../../chronological_timeline/2025-01.md#d-2025-01-31) · [**2025-02-08**](../../chronological_timeline/2025-02.md#d-2025-02-08) |
+| **By Date (Timeline)** | [**2025-02-08**](../../chronological_timeline/2025-02.md#d-2025-02-08) · [**2025-01-31**](../../chronological_timeline/2025-01.md#d-2025-01-31) |
 | **By Solution (UPP Policy)** | [**Lock Down Federal Payment Privacy & Criminalize Unauthorized Access**](../../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/2 — Reinstatement & Statutory Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of the Treasury Mandate](../../../../Departments/Treasury.md) · [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) |

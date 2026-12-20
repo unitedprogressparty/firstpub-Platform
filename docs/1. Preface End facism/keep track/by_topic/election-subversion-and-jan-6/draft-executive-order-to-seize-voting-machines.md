@@ -1,12 +1,12 @@
 ---
 title: "Draft Executive Order Ordering the Military to Seize State Voting Machines"
 sidebar_label: "Draft Executive Order Ordering the Military to Seize State..."
-sidebar_position: 14
+sidebar_position: 23
 ---
 
 # Draft Executive Order Ordering the Military to Seize State Voting Machines
 
-**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Election Subversion, Jan. 6 & Voting Attacks](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

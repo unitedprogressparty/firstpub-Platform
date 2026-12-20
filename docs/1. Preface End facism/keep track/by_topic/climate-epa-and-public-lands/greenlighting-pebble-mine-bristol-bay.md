@@ -1,12 +1,12 @@
 ---
 title: "Greenlighting the Pebble Mine Threat to Bristol Bay Salmon"
 sidebar_label: "Greenlighting the Pebble Mine Threat to Bristol Bay Salmon"
-sidebar_position: 19
+sidebar_position: 41
 ---
 
 # Greenlighting the Pebble Mine Threat to Bristol Bay Salmon
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Withdrew EPA's proposed Clean Water Act veto shielding Alaska's Bristol Bay wate
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Environmental Protection Agency (EPA)](../../by_agency/EPA.md) · [Department of Defense (DoD)](../../by_agency/DoD.md) |
-| **By Date (Timeline)** | [**2019-07-30**](../../chronological_timeline/2019-07.md#d-2019-07-30) · [**2020-07-24**](../../chronological_timeline/2020-07.md#d-2020-07-24) |
+| **By Date (Timeline)** | [**2020-07-24**](../../chronological_timeline/2020-07.md#d-2020-07-24) · [**2019-07-30**](../../chronological_timeline/2019-07.md#d-2019-07-30) |
 | **By Solution (UPP Policy)** | [**Protect Critical Watersheds & Indigenous Fisheries**](../../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Day-One Rescission & EPA Rulemaking Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Environmental Protection Agency (EPA) Mandate](../../../../Agencies/EPA.md) · [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) |

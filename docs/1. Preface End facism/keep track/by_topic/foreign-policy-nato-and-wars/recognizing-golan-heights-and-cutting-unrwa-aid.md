@@ -1,12 +1,12 @@
 ---
 title: "Recognizing Occupied Golan Heights and Cutting UNRWA Refugee Aid"
 sidebar_label: "Recognizing Occupied Golan Heights and Cutting UNRWA Refuge..."
-sidebar_position: 23
+sidebar_position: 40
 ---
 
 # Recognizing Occupied Golan Heights and Cutting UNRWA Refugee Aid
 
-**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Foreign Policy Recklessness, NATO Sabotage & Wars](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Ended all U.S. funding—roughly \$360 million a year—to UNRWA, starving schoo
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of State (DOS)](../../by_agency/DOS.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2018-08-31**](../../chronological_timeline/2018-08.md#d-2018-08-31) · [**2019-03-25**](../../chronological_timeline/2019-03.md#d-2019-03-25) |
+| **By Date (Timeline)** | [**2019-03-25**](../../chronological_timeline/2019-03.md#d-2019-03-25) · [**2018-08-31**](../../chronological_timeline/2018-08.md#d-2018-08-31) |
 | **By Solution (UPP Policy)** | [**Uphold International Law & Fund Humanitarian Refugee Relief**](../../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

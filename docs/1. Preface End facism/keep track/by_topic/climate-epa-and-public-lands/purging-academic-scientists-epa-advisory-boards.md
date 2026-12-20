@@ -1,12 +1,12 @@
 ---
 title: "Purging Academic Scientists from EPA Science Advisory Boards"
 sidebar_label: "Purging Academic Scientists from EPA Science Advisory Boards"
-sidebar_position: 32
+sidebar_position: 51
 ---
 
 # Purging Academic Scientists from EPA Science Advisory Boards
 
-**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Climate Sabotage, EPA Rollbacks & Public Lands](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

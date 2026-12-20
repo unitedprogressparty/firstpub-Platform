@@ -1,12 +1,12 @@
 ---
 title: "Rescinding Federal School-Discipline Racial-Equity Guidance"
 sidebar_label: "Rescinding Federal School-Discipline Racial-Equity Guidance"
-sidebar_position: 13
+sidebar_position: 25
 ---
 
 # Rescinding Federal School-Discipline Racial-Equity Guidance
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 

@@ -1,12 +1,12 @@
 ---
 title: "Pushing Unproven Hydroxychloroquine & Musings on Injecting Disinfectant"
 sidebar_label: "Pushing Unproven Hydroxychloroquine & Musings on Injecting..."
-sidebar_position: 17
+sidebar_position: 31
 ---
 
 # Pushing Unproven Hydroxychloroquine & Musings on Injecting Disinfectant
 
-**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Healthcare, COVID-19 & Public Health Sabotage](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ From the White House briefing room, Trump repeatedly hyped the malaria drug hydr
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) |
-| **By Date (Timeline)** | [**2020-03-19**](../../chronological_timeline/2020-03.md#d-2020-03-19) · [**2020-04-23**](../../chronological_timeline/2020-04.md#d-2020-04-23) |
+| **By Date (Timeline)** | [**2020-04-23**](../../chronological_timeline/2020-04.md#d-2020-04-23) · [**2020-03-19**](../../chronological_timeline/2020-03.md#d-2020-03-19) |
 | **By Solution (UPP Policy)** | [**Combat Deadly Medical Misinformation & Protect Scientific Authority**](../../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 2/4 — Public Health Rebuilding & Universal Care** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) |

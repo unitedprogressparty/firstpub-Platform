@@ -1,12 +1,12 @@
 ---
 title: "Dismantling DOJ Public Integrity, FARA & KleptoCapture Enforcement"
 sidebar_label: "Dismantling DOJ Public Integrity, FARA & KleptoCapture Enfo..."
-sidebar_position: 60
+sidebar_position: 40
 ---
 
 # Dismantling DOJ Public Integrity, FARA & KleptoCapture Enforcement
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ On February 5, 2025, Attorney General Pam Bondi disbanded Task Force KleptoCaptu
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Justice (DOJ)](../../by_agency/DOJ.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
-| **By Date (Timeline)** | [**2025-02-05**](../../chronological_timeline/2025-02.md#d-2025-02-05) · [**2025-02-13**](../../chronological_timeline/2025-02.md#d-2025-02-13) |
+| **By Date (Timeline)** | [**2025-02-13**](../../chronological_timeline/2025-02.md#d-2025-02-13) · [**2025-02-05**](../../chronological_timeline/2025-02.md#d-2025-02-05) |
 | **By Solution (UPP Policy)** | [**Restore Independent Anti-Corruption, FARA & Asset-Forfeiture Units**](../../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 4 — Statutory Reform & Criminal Accountability** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Justice (DOJ) Mandate](../../../../Departments/DOJ.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |

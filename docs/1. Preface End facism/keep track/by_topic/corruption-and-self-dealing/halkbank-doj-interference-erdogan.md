@@ -1,12 +1,12 @@
 ---
 title: "Pressuring DOJ to Drop the Halkbank Sanctions-Evasion Case"
 sidebar_label: "Pressuring DOJ to Drop the Halkbank Sanctions-Evasion Case"
-sidebar_position: 50
+sidebar_position: 64
 ---
 
 # Pressuring DOJ to Drop the Halkbank Sanctions-Evasion Case
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,9 +32,9 @@ According to former National Security Adviser John Bolton's memoir and federal r
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=halkbank):
 
-- **[2019-10-09](../../chronological_timeline/2019-10.md#d-2019-10-09) — [WTFJHT First-Term Day 993 (2019-10-09): Turkey launched a bombing campaign against U.S.-allied Kurdish forces in northeastern Syria](https://www.nytimes.com/2019/10/09/world/middleeast/turkey-attacks-syria.html)** ([State Dept.](../../by_agency/DOS.md)): 1/ **Turkey launched a bombing campaign against U.S.-allied Kurdish forces in northeastern Syria** following Trump's decision to abruptly withdraw U.S. forces from the region. The attacks are aimed at crushing Kurdish militias, which have been fighting for their independence from Turkey. The Turk...
-- **[2019-10-07](../../chronological_timeline/2019-10.md#d-2019-10-07) — [WTFJHT First-Term Day 991 (2019-10-07): Turkey has worked with the U.S. in its fight against ISIS forces near Turkey's border with Syria amidst Syria'](https://www.nytimes.com/2019/10/07/us/politics/turkey-syria-trump.html)** ([DoD](../../by_agency/DoD.md)): 1/ **Trump announced that he plans to withdraw U.S. troops from northeastern Syria and allow the Turkish military to launch an attack against Kurdish militias in the area**. Trump made the decision Sunday evening during a phone call with Turkish President Recep Tayyip Erdogan. Early Monday mornin...
 - **[2020-11-18](../../chronological_timeline/2020-11.md#d-2020-11-18) — [Brookings: Repairing the rift with Turkey](https://www.brookings.edu/articles/repairing-the-rift-with-turkey/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): Repairing the rift with Turkey
 - **[2020-11-17](../../chronological_timeline/2020-11.md#d-2020-11-17) — [Brookings: Turkey’s economic recovery from COVID-19: Preparing for the long haul](https://www.brookings.edu/articles/turkeys-economic-recovery-from-covid-19-preparing-for-the-long-haul/)** ([HHS](../../by_agency/HHS.md)): Turkey’s economic recovery from COVID-19: Preparing for the long haul
 - **[2020-02-18](../../chronological_timeline/2020-02.md#d-2020-02-18) — [American Oversight (Investigation): Trump Administration Efforts on Behalf of Turkish Bank](https://americanoversight.org/investigation/trump-administration-efforts-on-behalf-of-turkish-bank/)** ([White House / OMB](../../by_agency/White_House_EOP.md)): The Turkish state-owned Halkbank was charged with fraud and money laundering — charges former President Trump and AG Barr had reportedly attempted to prevent.
+- **[2019-10-09](../../chronological_timeline/2019-10.md#d-2019-10-09) — [WTFJHT First-Term Day 993 (2019-10-09): Turkey launched a bombing campaign against U.S.-allied Kurdish forces in northeastern Syria](https://www.nytimes.com/2019/10/09/world/middleeast/turkey-attacks-syria.html)** ([State Dept.](../../by_agency/DOS.md)): 1/ **Turkey launched a bombing campaign against U.S.-allied Kurdish forces in northeastern Syria** following Trump's decision to abruptly withdraw U.S. forces from the region. The attacks are aimed at crushing Kurdish militias, which have been fighting for their independence from Turkey. The Turk...
+- **[2019-10-07](../../chronological_timeline/2019-10.md#d-2019-10-07) — [WTFJHT First-Term Day 991 (2019-10-07): Turkey has worked with the U.S. in its fight against ISIS forces near Turkey's border with Syria amidst Syria'](https://www.nytimes.com/2019/10/07/us/politics/turkey-syria-trump.html)** ([DoD](../../by_agency/DoD.md)): 1/ **Trump announced that he plans to withdraw U.S. troops from northeastern Syria and allow the Turkish military to launch an attack against Kurdish militias in the area**. Trump made the decision Sunday evening during a phone call with Turkish President Recep Tayyip Erdogan. Early Monday mornin...
 - **[2017-05-18](../../chronological_timeline/2017-05.md#d-2017-05-18) — [WTFJHT First-Term Day 119 (2017-05-18): Undisclosed.](http://www.reuters.com/article/us-usa-trump-russia-contacts-idUSKCN18E106)** ([DOJ](../../by_agency/DOJ.md)): 1/ **The Trump campaign had at least 18 undisclosed contacts with Russians** during the last seven months of the election. Six of the previously undisclosed contacts were phone calls between Sergei Kislyak, the Russian ambassador to the US, and Trump advisers, including Michael Flynn. (Reuters) 2...

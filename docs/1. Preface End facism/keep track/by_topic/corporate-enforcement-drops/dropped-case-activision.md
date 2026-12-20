@@ -1,12 +1,12 @@
 ---
 title: "Dropped Enforcement Case: Activision (FTC)"
 sidebar_label: "Dropped Enforcement Case: Activision (FTC)"
-sidebar_position: 67
+sidebar_position: 37
 ---
 
 # Dropped Enforcement Case: Activision (FTC)
 
-**Category:** [Corporate Enforcement Drops & Donor Leniency](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corporate Enforcement Drops & Donor Leniency](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -34,5 +34,5 @@ Filtered from our deduplicated database (`title` + `summary` match only) — [se
 
 - **[2025-05-07](../../chronological_timeline/2025-05.md#d-2025-05-07) — [Corporate Leniency / Enforcement Halted: Activision (FTC)](https://www.ftc.gov/legal-library/browse/cases-proceedings/2210077-microsoftactivision-blizzard-matter)** ([FTC / CFTC](../../by_agency/Financial_and_Market_Regulators.md)): FTC enforcement against Activision (Technology) halted: Dismissed. Category: Civil case dismissed. Documented Trump ties: Hired former Trump admin CIA official Brian Bulatao as an executive.
 - **[2025-02-04](../../chronological_timeline/2025-02.md#d-2025-02-04) — [Federal Challenge: John and Jane Does 1-9 v. Department of Justice (D.D.C.)1:25-cv-00325](https://www.courtlistener.com/docket/69609079/does-1-9-v-department-of-justice/)** ([DOJ](../../by_agency/DOJ.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Litigation challenging 'Department of Justice Review of FBI Personnel Involved in January 6th and Classified Documents Investigations (Executive Order 14147)' in D.D.C.. Status: Case Closed/Dismissed in Favor of Government.
-- **[2025-01-28](../../chronological_timeline/2025-01.md#d-2025-01-28) — [Ending the Weaponization of the Federal Government](https://www.federalregister.gov/documents/2025/01/28/2025-01900/ending-the-weaponization-of-the-federal-government)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Presidential Executive Order 14147 ("Ending the Weaponization of the Federal Government"), signed 2025-01-20 and published in the Federal Register (90 FR 8235) on 2025-01-28.
 - **[2025-02-04](../../chronological_timeline/2025-02.md#d-2025-02-04) — Federal Challenge: Federal Bureau of Investigation Agents Association; John Does 1-4; Jane Does 1-3 v. Department of Justice (D.D.C.)1:25-cv-00328** ([DOJ](../../by_agency/DOJ.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Litigation challenging 'Department of Justice Review of FBI Personnel Involved in January 6th and Classified Documents Investigations (Executive Order 14147)' in D.D.C.. Status: Case Closed/Dismissed in Favor of Government.
+- **[2025-01-28](../../chronological_timeline/2025-01.md#d-2025-01-28) — [Ending the Weaponization of the Federal Government](https://www.federalregister.gov/documents/2025/01/28/2025-01900/ending-the-weaponization-of-the-federal-government)** ([White House / OMB](../../by_agency/White_House_EOP.md) · [EO 14147 Dossier & Deep-Dive](../../../Executive%20Orders/14147-14199/EO-14147.md)): Presidential Executive Order 14147 ("Ending the Weaponization of the Federal Government"), signed 2025-01-20 and published in the Federal Register (90 FR 8235) on 2025-01-28.

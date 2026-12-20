@@ -1,12 +1,12 @@
 ---
 title: "Gutting Beneficial-Ownership Shell-Company Anti-Laundering Rules"
 sidebar_label: "Gutting Beneficial-Ownership Shell-Company Anti-Laundering..."
-sidebar_position: 23
+sidebar_position: 36
 ---
 
 # Gutting Beneficial-Ownership Shell-Company Anti-Laundering Rules
 
-**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Corruption, Bribery & Self-Dealing](./index.md) · **Period:** `Term 2 (2025–Present)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -32,7 +32,7 @@ Treasury announced it would stop enforcing the bipartisan Corporate Transparency
 
 Filtered from our deduplicated database (`title` + `summary` match only) — [search live in the Public Explorer](https://unitedprogressparty.com/explorer/?q=corporate%20transparency%20act):
 
-- **[2025-03-03](../../chronological_timeline/2025-03.md#d-2025-03-03) — [TAT #128: The Treasury Department ends enforcement of the beneficial ownership information database meant to stop shell company fo...](https://apnews.com/article/treasury-beneficial-ownership-database-finance-bessent-trump-a903100907851cca1930511f96e9686d)** ([Treasury](../../by_agency/Treasury.md)): The Treasury Department ends enforcement of the beneficial ownership information database meant to stop shell company formation and money laundering
-- **[2025-03-05](../../chronological_timeline/2025-03.md#d-2025-03-05) — [TAT #138: U.S. Treasury Department announced that it will not enforce the Corporate Transparency Act rule requiring small business...](https://apnews.com/article/treasury-beneficial-ownership-database-finance-bessent-trump-a903100907851cca1930511f96e9686d)** ([Treasury](../../by_agency/Treasury.md)): U.S. Treasury Department announced that it will not enforce the Corporate Transparency Act rule requiring small businesses to with the Treasury's Financial Crimes and Enforcement Network. This rule was meant to curb money laundering and shell company formation
-- **[2026-08-12](../../chronological_timeline/2026-08.md#d-2026-08-12) — [TAT #3726: The Treasury Department announced it will no longer enforce reporting requirements of the 2021 Corporate Transparency Ac...](https://www.nytimes.com/2026/08/12/us/politics/treasury-scrutiny-shell-companies.html)** ([Treasury](../../by_agency/Treasury.md)): The Treasury Department announced it will no longer enforce reporting requirements of the 2021 Corporate Transparency Act, which was intended to crack down on money laundering. The law, which passed with bipartisan support, was intended to prevent the illicit use of shell companies by giving law enf
 - **[2026-10-27](../../chronological_timeline/2026-10.md#d-2026-10-27) — [Federal Challenge: State of Oregon v. Bessent (D. Or.)6:26-cv-02359](https://www.courtlistener.com/docket/75026391/state-of-oregon-v-bessent/#entry-1)** ([Treasury](../../by_agency/Treasury.md)): Litigation challenging 'Corporate Transparency Act Beneficial Ownership Reporting Exemptions' in D. Or.. Status: Case Pending.
+- **[2026-08-12](../../chronological_timeline/2026-08.md#d-2026-08-12) — [TAT #3726: The Treasury Department announced it will no longer enforce reporting requirements of the 2021 Corporate Transparency Ac...](https://www.nytimes.com/2026/08/12/us/politics/treasury-scrutiny-shell-companies.html)** ([Treasury](../../by_agency/Treasury.md)): The Treasury Department announced it will no longer enforce reporting requirements of the 2021 Corporate Transparency Act, which was intended to crack down on money laundering. The law, which passed with bipartisan support, was intended to prevent the illicit use of shell companies by giving law enf
+- **[2025-03-05](../../chronological_timeline/2025-03.md#d-2025-03-05) — [TAT #138: U.S. Treasury Department announced that it will not enforce the Corporate Transparency Act rule requiring small business...](https://apnews.com/article/treasury-beneficial-ownership-database-finance-bessent-trump-a903100907851cca1930511f96e9686d)** ([Treasury](../../by_agency/Treasury.md)): U.S. Treasury Department announced that it will not enforce the Corporate Transparency Act rule requiring small businesses to with the Treasury's Financial Crimes and Enforcement Network. This rule was meant to curb money laundering and shell company formation
+- **[2025-03-03](../../chronological_timeline/2025-03.md#d-2025-03-03) — [TAT #128: The Treasury Department ends enforcement of the beneficial ownership information database meant to stop shell company fo...](https://apnews.com/article/treasury-beneficial-ownership-database-finance-bessent-trump-a903100907851cca1930511f96e9686d)** ([Treasury](../../by_agency/Treasury.md)): The Treasury Department ends enforcement of the beneficial ownership information database meant to stop shell company formation and money laundering

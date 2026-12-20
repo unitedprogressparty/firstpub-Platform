@@ -1,12 +1,12 @@
 ---
 title: "Gutting Education Department Systemic Civil-Rights Probes"
 sidebar_label: "Gutting Education Department Systemic Civil-Rights Probes"
-sidebar_position: 15
+sidebar_position: 26
 ---
 
 # Gutting Education Department Systemic Civil-Rights Probes
 
-**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 591 Individual Harms](../index.md)
+**Category:** [Dismantling Public Education & Campus Coercion](./index.md) · **Period:** `Term 1 (2017–2021)` · **Master Index:** [All 649 Individual Harms](../index.md)
 
 ## What Happened
 
@@ -19,7 +19,7 @@ Issued internal Education Department Office for Civil Rights directives ending a
 | View / Dimension | Linked Records & Platform Counterparts |
 | :--- | :--- |
 | **By Department & Agency** | [Department of Education (ED)](../../by_agency/ED.md) |
-| **By Date (Timeline)** | [**2017-06-08**](../../chronological_timeline/2017-06.md#d-2017-06-08) · [**2018-03-05**](../../chronological_timeline/2018-03.md#d-2018-03-05) |
+| **By Date (Timeline)** | [**2018-03-05**](../../chronological_timeline/2018-03.md#d-2018-03-05) · [**2017-06-08**](../../chronological_timeline/2017-06.md#d-2017-06-08) |
 | **By Solution (UPP Policy)** | [**Fully Staff & Restore Systemic Civil-Rights Enforcement**](../../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Rescind Dismantling Orders & Restore ED Funding** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Education (ED) Mandate](../../../../Departments/ED.md) |
