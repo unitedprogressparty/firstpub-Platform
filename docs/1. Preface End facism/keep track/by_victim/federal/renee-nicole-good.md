@@ -1,7 +1,7 @@
 ---
 title: "Renee Nicole Good (2026)"
 sidebar_label: "Renee Nicole Good (2026-01-07)"
-sidebar_position: 3
+sidebar_position: 7
 ---
 
 # Renee Nicole Good

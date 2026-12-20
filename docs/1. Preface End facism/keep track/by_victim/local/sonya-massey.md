@@ -1,7 +1,7 @@
 ---
 title: "Sonya Massey (2024)"
 sidebar_label: "Sonya Massey (2024-07-06)"
-sidebar_position: 2
+sidebar_position: 3
 ---
 
 # Sonya Massey

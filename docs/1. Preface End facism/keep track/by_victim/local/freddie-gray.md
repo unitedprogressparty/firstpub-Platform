@@ -1,7 +1,7 @@
 ---
 title: "Freddie Gray (2015)"
 sidebar_label: "Freddie Gray (2015-04-19)"
-sidebar_position: 15
+sidebar_position: 23
 ---
 
 # Freddie Gray

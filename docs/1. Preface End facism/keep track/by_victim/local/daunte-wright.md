@@ -1,7 +1,7 @@
 ---
 title: "Daunte Wright (2021)"
 sidebar_label: "Daunte Wright (2021-04-11)"
-sidebar_position: 7
+sidebar_position: 10
 ---
 
 # Daunte Wright

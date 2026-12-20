@@ -1,7 +1,7 @@
 ---
 title: "Brandon Bernard (2020)"
 sidebar_label: "Brandon Bernard (2020-12-10)"
-sidebar_position: 5
+sidebar_position: 11
 ---
 
 # Brandon Bernard

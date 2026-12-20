@@ -258,6 +258,11 @@ const config = {
             ],
           },
           {
+            to: '/search',
+            label: 'Search',
+            position: 'right',
+          },
+          {
             href: 'https://unitedprogressparty.com/explorer/',
             label: 'Live Explorer',
             position: 'right',

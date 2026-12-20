@@ -1,7 +1,7 @@
 ---
 title: "Breonna Taylor (2020)"
 sidebar_label: "Breonna Taylor (2020-03-13)"
-sidebar_position: 9
+sidebar_position: 13
 ---
 
 # Breonna Taylor

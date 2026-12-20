@@ -1,7 +1,7 @@
 ---
 title: "Senior Airman Roger Fortson (2024)"
 sidebar_label: "Senior Airman Roger Fortson (2024-05-03)"
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 # Senior Airman Roger Fortson

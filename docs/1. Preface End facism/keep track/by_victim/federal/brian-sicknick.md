@@ -1,7 +1,7 @@
 ---
 title: "Officer Brian Sicknick (2021)"
 sidebar_label: "Officer Brian Sicknick (2021-01-07)"
-sidebar_position: 4
+sidebar_position: 10
 ---
 
 # Officer Brian Sicknick

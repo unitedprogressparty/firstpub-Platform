@@ -1,7 +1,7 @@
 ---
 title: "Tyre Nichols (2023)"
 sidebar_label: "Tyre Nichols (2023-01-10)"
-sidebar_position: 4
+sidebar_position: 5
 ---
 
 # Tyre Nichols

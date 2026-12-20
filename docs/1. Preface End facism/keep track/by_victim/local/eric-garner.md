@@ -1,7 +1,7 @@
 ---
 title: "Eric Garner (2014)"
 sidebar_label: "Eric Garner (2014-07-17)"
-sidebar_position: 17
+sidebar_position: 27
 ---
 
 # Eric Garner

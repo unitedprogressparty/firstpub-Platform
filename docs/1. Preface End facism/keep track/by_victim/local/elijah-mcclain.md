@@ -1,7 +1,7 @@
 ---
 title: "Elijah McClain (2019)"
 sidebar_label: "Elijah McClain (2019-08-30)"
-sidebar_position: 11
+sidebar_position: 17
 ---
 
 # Elijah McClain

@@ -1,7 +1,7 @@
 ---
 title: "Sandra Bland (2015)"
 sidebar_label: "Sandra Bland (2015-07-13)"
-sidebar_position: 14
+sidebar_position: 22
 ---
 
 # Sandra Bland

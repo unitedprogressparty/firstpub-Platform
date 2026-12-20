@@ -1,7 +1,7 @@
 ---
 title: "George Floyd (2020)"
 sidebar_label: "George Floyd (2020-05-25)"
-sidebar_position: 8
+sidebar_position: 11
 ---
 
 # George Floyd

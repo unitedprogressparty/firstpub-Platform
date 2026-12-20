@@ -1,7 +1,7 @@
 ---
 title: "Philando Castile (2016)"
 sidebar_label: "Philando Castile (2016-07-06)"
-sidebar_position: 13
+sidebar_position: 20
 ---
 
 # Philando Castile

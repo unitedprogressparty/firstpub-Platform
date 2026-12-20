@@ -1,7 +1,7 @@
 ---
 title: "Alex Jeffrey Pretti (2026)"
 sidebar_label: "Alex Jeffrey Pretti (2026-01-24)"
-sidebar_position: 2
+sidebar_position: 6
 ---
 
 # Alex Jeffrey Pretti

@@ -1,7 +1,7 @@
 ---
 title: "Tamir Rice (2014)"
 sidebar_label: "Tamir Rice (2014-11-22)"
-sidebar_position: 16
+sidebar_position: 25
 ---
 
 # Tamir Rice

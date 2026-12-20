@@ -1,7 +1,7 @@
 ---
 title: "Amir Locke (2022)"
 sidebar_label: "Amir Locke (2022-02-02)"
-sidebar_position: 6
+sidebar_position: 9
 ---
 
 # Amir Locke

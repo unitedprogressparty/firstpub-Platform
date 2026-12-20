@@ -1,20 +1,20 @@
 {
-  "total_events": 12260,
+  "total_events": 12269,
   "term1_events": 3846,
-  "term2_events": 8414,
-  "max_date": "2026-11-27",
+  "term2_events": 8423,
+  "max_date": "2026-12-15",
   "total_lawsuits": 1034,
   "confirmed_deaths": 8057,
   "total_dollars_affected": 18505053017.0,
   "departments": {
-    "WHITE_HOUSE": 4001,
-    "DHS": 1909,
-    "DOJ": 1215,
+    "WHITE_HOUSE": 4003,
+    "DHS": 1912,
+    "DOJ": 1217,
     "DOD": 1099,
     "HHS": 1079,
     "EPA": 442,
     "STATE": 296,
-    "INTERIOR": 273,
+    "INTERIOR": 274,
     "TREASURY": 191,
     "ED": 149,
     "INDEPENDENT_AGENCY": 136,
@@ -23,7 +23,7 @@
     "DOT": 114,
     "USDA": 113,
     "INTELLIGENCE": 113,
-    "COMMERCE": 111,
+    "COMMERCE": 112,
     "CFPB": 93,
     "SEC": 81,
     "OPM": 80,
@@ -41,8 +41,8 @@
     "FERC": 20
   },
   "officials": {
-    "Donald Trump (President)": 8271,
-    "Russell Vought (OMB Director)": 2992,
+    "Donald Trump (President)": 8278,
+    "Russell Vought (OMB Director)": 2993,
     "Kristi Noem (DHS Secretary)": 1605,
     "Tom Homan (Border Czar)": 1598,
     "Stephen Miller (Senior Policy Advisor)": 1273,
@@ -123,7 +123,7 @@
     "Corey Lewandowski (Campaign & DHS Unofficial Advisor)": 26
   },
   "domains": {
-    "Immigration & Border Enforcement": 2158,
+    "Immigration & Border Enforcement": 2160,
     "Executive Action & General Governance": 1959,
     "National Security, Defense & Foreign Policy": 1543,
     "Healthcare, Reproductive Rights & Public Health": 1165,
@@ -131,10 +131,12 @@
     "Corporate Accountability & Financial Regulation": 1087,
     "Justice, Civil Rights & Rule of Law": 1075,
     "Civil Service & Government Restructuring": 527,
-    "Intelligence, Surveillance & Freedom of the Press": 525,
-    "Economy & Fiscal Policy": 517,
+    "Intelligence, Surveillance & Freedom of the Press": 526,
+    "Economy & Fiscal Policy": 518,
     "Education & Civil Rights in Schools": 256,
     "Democracy, Elections & Ethics": 192,
-    "Labor & Worker Rights": 137
+    "Labor & Worker Rights": 137,
+    "Corruption, Ethics & Conflicts of Interest": 3,
+    "Justice, Courts & Rule of Law": 2
   }
 }
