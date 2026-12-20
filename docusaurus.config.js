@@ -158,6 +158,10 @@ const config = {
             position: 'left',
             items: [
               {
+                to: '/docs/Branches',
+                label: 'Overview (Implementation Matrix)',
+              },
+              {
                 to: '/docs/Departments',
                 label: 'Cabinet Departments',
               },
@@ -166,8 +170,12 @@ const config = {
                 label: 'Independent Agencies',
               },
               {
-                to: '/docs/Branches',
-                label: 'Implementation Matrix',
+                to: '/docs/Branches/Congress_Legislative_Mandate',
+                label: 'U.S. Congress',
+              },
+              {
+                to: '/docs/Branches/Judiciary_and_State_Compacts',
+                label: 'Federal Judiciary & State Compacts',
               },
             ],
           },
