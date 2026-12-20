@@ -2,6 +2,14 @@
 title: "Political Reform"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/political-reform/political-reform-opener.jpg"
+spread_alt: "U.S. Constitution display inside the National Archives Rotunda in Washington, D.C."
+spread_kicker: "Policy Agenda · Political Reform"
+spread_caption: "Democratic self-government only works when institutions remain accountable to equal citizens."
+spread_credit: "Runner1928"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Constitution.jpg"
 ---
 
 # Political Reform

@@ -2,6 +2,14 @@
 title: "Voting Rights"
 sidebar_label: "Voting Rights"
 sidebar_position: 6
+hide_table_of_contents: true
+spread_image: "/img/agenda/political-reform/voting-rights.jpg"
+spread_alt: "Citizens waiting in line to cast early ballots in Indianapolis, Indiana"
+spread_kicker: "Political Reform · Voting Access"
+spread_caption: "Every eligible citizen deserves equal, unobstructed access to the ballot box."
+spread_credit: "Jaireeodell"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Early_voting_line_October_27,_2020,_Indianapolis,_IN.jpg"
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->
