@@ -1,10 +1,10 @@
 ---
-title: "Union Busting, Worker Harm & Consumer Rip-Offs (32 Individual Harms)"
+title: "Union Busting, Worker Harm & Consumer Rip-Offs"
 sidebar_label: "Union Busting, Worker Harm & Consumer Rip-Offs Overview"
 sidebar_position: 0
 ---
 
-# Union Busting, Worker Harm & Consumer Rip-Offs (32 Documented Harms)
+# Union Busting, Worker Harm & Consumer Rip-Offs
 
 Attacks on unions, collective bargaining, overtime pay, workplace safety, CFPB consumer protections, junk-fee caps, and corporate antitrust enforcement.
 

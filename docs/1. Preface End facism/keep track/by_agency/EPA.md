@@ -372,25 +372,25 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (38)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**EPA Administrator Scott Pruitt Condo, Travel & Lobbyist Graft**](../by_topic/corruption-and-self-dealing/scott-pruitt-epa-corruption.md) *(Term 1 (2017–2021))* — Solution: [Independent OGE Enforcement & Cabinet Ethics Standards](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
 - [**EO 13777 Agency Deregulation Task Forces Stacked With Lobbyists**](../by_topic/doge-and-civil-service-purges/eo-13777-deregulation-task-forces.md) *(Term 1 (2017–2021))* — Solution: [End Corporate Capture & Restore Rulemaking Transparency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md)
 
 - [**Attacking Community Water Fluoridation & Dental-Health Programs**](../by_topic/healthcare-covid-and-public-health/attacking-water-fluoridation-and-public-dental-health.md) *(Term 2 (2025–Present))* — Solution: [Base Oral-Health Policy on Science & Cover Dental Care Universally](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (28)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Fall 2026 EPA/DOT Blitz: Repealing Power-Plant, Vehicle GHG & Methane Rules**](../by_topic/climate-epa-and-public-lands/epa-repeals-power-plant-carbon-vehicle-ghg-and-methane-rules-2026.md) *(Term 2 (2025–Present))* — Solution: [Re-Enact Binding Carbon, Methane & Vehicle Standards](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
 - [**CEQ Formally Rescinds Federal NEPA Environmental Review Rules Nationwide**](../by_topic/climate-epa-and-public-lands/ceq-rescinds-nepa-environmental-review-rules-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore Binding NEPA Environmental & Community Reviews](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
@@ -421,19 +421,19 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Purging Academic Scientists from EPA Science Advisory Boards**](../by_topic/climate-epa-and-public-lands/purging-academic-scientists-epa-advisory-boards.md) *(Term 1 (2017–2021))* — Solution: [Protect Independent Federal Science Advisory Panels](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 - [**Gutting TSCA Toxic Chemical Safety Evaluations**](../by_topic/climate-epa-and-public-lands/gutting-tsca-chemical-safety-reviews.md) *(Term 1 (2017–2021))* — Solution: [Enforce Full-Lifecycle Toxic Chemical Safety Reviews](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Weakening Farmworker Pesticide Zones and Restaurant Tip Rules**](../by_topic/labor-unions-and-consumer-protection/weakening-farmworker-pesticide-and-tip-pooling-rules.md) *(Term 1 (2017–2021))* — Solution: [Protect Farmworker Safety & Stop Employer Tip Theft](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Shutting Down EPA's EJScreen & Federal Environmental-Justice Mapping Tools**](../by_topic/civil-rights-women-and-lgbtq/rescinding-ejscreen-and-climate-equity-mapping-tools.md) *(Term 2 (2025–Present))* — Solution: [Restore Public Environmental-Justice Mapping & Frontline Aid](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (1)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Suppressing Federal Climate, Health & Labor Datasets and Advisory Boards**](../by_topic/press-freedom-and-censorship/suppressing-federal-science-data-and-advisory-boards.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Federal Statistics & Scientific Advisory Boards](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (2)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Enforcement Case: xAI (EPA)**](../by_topic/corporate-enforcement-drops/dropped-case-xai.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 - [**Dropped Fossil Fuels, Utilities, Energy & Chemicals Enforcement Cases (9 Companies)**](../by_topic/corporate-enforcement-drops/sector-fossil-fuels-energy-and-chemicals.md) *(Term 2 (2025–Present))* — Solution: [Enforce Polluter-Pays Liability & Restore EPA/DOJ Environmental Cases](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)

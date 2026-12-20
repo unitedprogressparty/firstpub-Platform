@@ -1,7 +1,7 @@
 ---
-title: "Amber Nicole Thurman & Candi Miller (2024)"
-sidebar_label: "Amber Nicole Thurman & Candi Miller (2024-11-15)"
-sidebar_position: 9
+title: "Amber Nicole Thurman & Candi Miller"
+sidebar_label: "Amber Nicole Thurman & Candi Miller"
+sidebar_position: 15
 ---
 
 # Amber Nicole Thurman & Candi Miller
@@ -41,11 +41,11 @@ Georgia's own state maternal mortality review committee ruled Thurman's death ex
 
 ---
 
-## Verified Database Records (2 Matched)
+## Verified Database Records
 
 - **`2024-11-15` — Preventable Maternal Fatality: Amber Nicole Thurman (GA)**: Loss of life from withheld emergency reproductive care: Georgia state maternal mortality committee officially classified Amber Thurman's death as 'preventable' after hospital staff delayed a routine D&C procedure for 20 hours while her infection worsened.
 - **`2024-11-10` — Preventable Maternal Fatality: Candi Miller (GA)**: Loss of life from withheld emergency reproductive care: Candi Miller, a mother of three with lupus and chronic hypertension, died at home from an incomplete abortion after avoiding hospital care due to fears of criminal prosecution under Georgia's ban.
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Amber%20Nicole%20Thurman%20%26%20Candi%20Miller)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Amber%20Nicole%20Thurman%20%26%20Candi%20Miller)

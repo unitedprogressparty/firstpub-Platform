@@ -326,28 +326,28 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (11)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (3)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Term 1 Cabinet Ethics Scandals (Price, Zinke, Ross & Carson)**](../by_topic/corruption-and-self-dealing/cabinet-ethics-scandals-price-zinke-ross-carson.md) *(Term 1 (2017–2021))* — Solution: [Strict Cabinet Financial Disclosure & Inspector General Independence](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Ben Carson \$31,000 HUD Dining Set & Family Conflicts**](../by_topic/corruption-and-self-dealing/ben-carson-hud-dining-set-and-conflicts.md) *(Term 1 (2017–2021))* — Solution: [Whistleblower Protection & Agency Spending Oversight](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (1)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Repealing Federal Flood-Risk Building Standards Days Before Harvey**](../by_topic/climate-epa-and-public-lands/repealing-federal-flood-risk-building-standards.md) *(Term 1 (2017–2021))* — Solution: [Mandate Climate-Resilient Federal Building & Flood Standards](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 
-### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (4)
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md)
 
 - [**Slashing HUD Continuum of Care & Dismantling Housing-First Grants**](../by_topic/taxes-debt-and-safety-net-cuts/cutting-hud-continuum-of-care-housing-first.md) *(Term 2 (2025–Present))* — Solution: [Protect Housing First & Expand Permanent Supportive Housing](../../../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/6.%20Expand%20Public%20Housing.md)
 - [**Targeting CDFI Community Banks & Low-Income Housing Tax Credit Protections**](../by_topic/taxes-debt-and-safety-net-cuts/weakening-cdfi-community-banks-and-affordable-housing-credit.md) *(Term 2 (2025–Present))* — Solution: [Fund CDFI Community Lenders & Low-Income Housing](../../../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/6.%20Expand%20Public%20Housing.md)
 - [**Slashing HUD Staff, Section 8 Vouchers & Homelessness Grants**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-hud-section-8-and-homelessness-housing-aid.md) *(Both Terms)* — Solution: [Massive Public Housing Expansion, Rent Caps & Housing First](../../../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/6.%20Expand%20Public%20Housing.md)
 - [**Obstructing \$20 Billion in Hurricane Maria Aid for Puerto Rico**](../by_topic/taxes-debt-and-safety-net-cuts/obstructing-20-billion-puerto-rico-hurricane-maria-aid.md) *(Term 1 (2017–2021))* — Solution: [Mandate Timely, Non-Discriminatory Disaster Recovery Aid](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (3)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Repealing Fair Housing Segregation & Disparate-Impact Protections**](../by_topic/civil-rights-women-and-lgbtq/gutting-fair-housing-disparate-impact-and-affh-rules.md) *(Both Terms)* — Solution: [Enforce Strict Fair Housing & Disparate-Impact Civil-Rights Remedies](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 - [**Stripping Trans & Nonbinary Health, Housing & Prison Protections Across Agencies**](../by_topic/civil-rights-women-and-lgbtq/stripping-trans-housing-health-and-prison-protections.md) *(Term 2 (2025–Present))* — Solution: [Restore Trans Healthcare, Housing & Custodial Safety Rights](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)

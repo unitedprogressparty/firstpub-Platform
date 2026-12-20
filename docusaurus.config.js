@@ -190,7 +190,7 @@ const config = {
               },
               {
                 to: '/docs/Preface End facism/keep track/by_topic',
-                label: 'By Topic (649 Harms)',
+                label: 'By Topic',
               },
               {
                 to: '/docs/Preface End facism/keep track/by_victim',

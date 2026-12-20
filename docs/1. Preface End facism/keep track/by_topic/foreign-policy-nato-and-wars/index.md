@@ -1,10 +1,10 @@
 ---
-title: "Foreign Policy Recklessness, NATO Sabotage & Wars (49 Individual Harms)"
+title: "Foreign Policy Recklessness, NATO Sabotage & Wars"
 sidebar_label: "Foreign Policy Recklessness, NATO Sabotage & Wars Overview"
 sidebar_position: 0
 ---
 
-# Foreign Policy Recklessness, NATO Sabotage & Wars (49 Documented Harms)
+# Foreign Policy Recklessness, NATO Sabotage & Wars
 
 Siding with autocrats, extorting Ukraine, undermining NATO and democratic allies, imperialist annexation threats, tearing up nuclear and arms-control treaties, and reckless unilateral military strikes.
 

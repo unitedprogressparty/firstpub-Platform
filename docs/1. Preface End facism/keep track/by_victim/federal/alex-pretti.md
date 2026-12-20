@@ -1,7 +1,7 @@
 ---
-title: "Alex Jeffrey Pretti (2026)"
-sidebar_label: "Alex Jeffrey Pretti (2026-01-24)"
-sidebar_position: 6
+title: "Alex Jeffrey Pretti"
+sidebar_label: "Alex Jeffrey Pretti"
+sidebar_position: 9
 ---
 
 # Alex Jeffrey Pretti
@@ -42,7 +42,7 @@ Homeland Security Secretary Kristi Noem publicly smeared both Pretti and Renee N
 
 ---
 
-## Verified Database Records (7 Matched)
+## Verified Database Records
 
 - **`2026-10-23` — TAT #4173: According to Minnesota state investigators, the federal government has stopped sharing evidence with Minnesota authoriti...**: According to Minnesota state investigators, the federal government has stopped sharing evidence with Minnesota authorities who are investigating the killings of Renee Good and Alex Pretti by federal officers during anti-immigration protests
 - **`2026-03-03` — TAT #2688: U.S. Homeland Security Secretary Kristi Noem stood by her remarks calling the acts of two U.S. citizens shot dead by fed...**: U.S. Homeland Security Secretary Kristi Noem stood by her remarks calling the acts of two U.S. citizens shot dead by federal immigration officers in Minneapolis "domestic terrorism." during Congressional testimony. Shortly after Renee Good and Alex Pretti w...
@@ -54,4 +54,4 @@ Homeland Security Secretary Kristi Noem publicly smeared both Pretti and Renee N
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Alex%20Jeffrey%20Pretti)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Alex%20Jeffrey%20Pretti)

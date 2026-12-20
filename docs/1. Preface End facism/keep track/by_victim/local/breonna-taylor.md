@@ -1,7 +1,7 @@
 ---
-title: "Breonna Taylor (2020)"
-sidebar_label: "Breonna Taylor (2020-03-13)"
-sidebar_position: 13
+title: "Breonna Taylor"
+sidebar_label: "Breonna Taylor"
+sidebar_position: 17
 ---
 
 # Breonna Taylor
@@ -41,4 +41,4 @@ Kentucky prosecutors initially charged no officer with Taylor's death; later, fe
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Breonna%20Taylor)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Breonna%20Taylor)

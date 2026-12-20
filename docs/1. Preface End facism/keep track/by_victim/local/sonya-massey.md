@@ -1,6 +1,6 @@
 ---
-title: "Sonya Massey (2024)"
-sidebar_label: "Sonya Massey (2024-07-06)"
+title: "Sonya Massey"
+sidebar_label: "Sonya Massey"
 sidebar_position: 3
 ---
 
@@ -42,4 +42,4 @@ Grayson had cycled through **six law-enforcement agencies in four years** despit
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Sonya%20Massey)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Sonya%20Massey)

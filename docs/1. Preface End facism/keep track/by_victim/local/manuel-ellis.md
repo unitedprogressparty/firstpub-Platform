@@ -1,7 +1,7 @@
 ---
-title: "Manuel 'Manny' Ellis (2020)"
-sidebar_label: "Manuel 'Manny' Ellis (2020-03-03)"
-sidebar_position: 15
+title: "Manuel 'Manny' Ellis"
+sidebar_label: "Manuel 'Manny' Ellis"
+sidebar_position: 19
 ---
 
 # Manuel 'Manny' Ellis
@@ -41,4 +41,4 @@ Despite video from bystander Keyon Lowery showing officers striking Ellis, a jur
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Manuel%20%27Manny%27%20Ellis)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Manuel%20%27Manny%27%20Ellis)

@@ -1,6 +1,6 @@
 ---
-title: "Lorenzo Salgado Araujo (2026)"
-sidebar_label: "Lorenzo Salgado Araujo (2026-07-07)"
+title: "Lorenzo Salgado Araujo"
+sidebar_label: "Lorenzo Salgado Araujo"
 sidebar_position: 4
 ---
 
@@ -41,7 +41,7 @@ Human Rights Watch and the National Immigration Project demanded independent acc
 
 ---
 
-## Verified Database Records (4 Matched)
+## Verified Database Records
 
 - **`2026-07-10` — TAT #3540: Three men ​who witnessed the killing of Lorenzo Salgado Araujo by a U.S. agent in Houston on Tuesday have challenged the...**: Three men ​who witnessed the killing of Lorenzo Salgado Araujo by a U.S. agent in Houston on Tuesday have challenged the explanation offered by Immigration and Customs ‌Enforcement, a lawyer for two of the witnesses told reporters in a press conference. Hou...
 - **`2026-07-09` — NIPNLG [Press-Releases]: ICE Killed Lorenzo Salgado Araujo. We Demand Accountability.**: Home Press Releases ICE Killed Lorenzo Salgado Araujo. We Demand Accountability. ICE Killed Lorenzo Salgado Araujo. We Demand Accountability. Issue area Enforcement Posted: Jul 9, 2026 FOR IMMEDIATE RELEASE July 9, 2026 CONTACT Li...
@@ -50,4 +50,4 @@ Human Rights Watch and the National Immigration Project demanded independent acc
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Lorenzo%20Salgado%20Araujo)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Lorenzo%20Salgado%20Araujo)

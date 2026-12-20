@@ -1,7 +1,7 @@
 ---
-title: "Renee Nicole Good (2026)"
-sidebar_label: "Renee Nicole Good (2026-01-07)"
-sidebar_position: 7
+title: "Renee Nicole Good"
+sidebar_label: "Renee Nicole Good"
+sidebar_position: 10
 ---
 
 # Renee Nicole Good
@@ -42,7 +42,7 @@ Within 24 hours, Vice President JD Vance publicly defended Ross on camera and Ho
 
 ---
 
-## Verified Database Records (10 Matched)
+## Verified Database Records
 
 - **`2026-10-23` — TAT #4173: According to Minnesota state investigators, the federal government has stopped sharing evidence with Minnesota authoriti...**: According to Minnesota state investigators, the federal government has stopped sharing evidence with Minnesota authorities who are investigating the killings of Renee Good and Alex Pretti by federal officers during anti-immigration protests
 - **`2026-03-03` — TAT #2688: U.S. Homeland Security Secretary Kristi Noem stood by her remarks calling the acts of two U.S. citizens shot dead by fed...**: U.S. Homeland Security Secretary Kristi Noem stood by her remarks calling the acts of two U.S. citizens shot dead by federal immigration officers in Minneapolis "domestic terrorism." during Congressional testimony. Shortly after Renee Good and Alex Pretti w...
@@ -57,4 +57,4 @@ Within 24 hours, Vice President JD Vance publicly defended Ross on camera and Ho
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Renee%20Nicole%20Good)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Renee%20Nicole%20Good)

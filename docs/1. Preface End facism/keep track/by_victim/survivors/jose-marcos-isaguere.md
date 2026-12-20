@@ -1,6 +1,6 @@
 ---
-title: "Jose Marcos Isaguere (2026)"
-sidebar_label: "Jose Marcos Isaguere (2026-12-10)"
+title: "Jose Marcos Isaguere"
+sidebar_label: "Jose Marcos Isaguere"
 sidebar_position: 1
 ---
 
@@ -41,4 +41,4 @@ Local San Antonio police and ICE opened separate reviews amid rising alarm over 
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Jose%20Marcos%20Isaguere)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Jose%20Marcos%20Isaguere)

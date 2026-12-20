@@ -7,6 +7,15 @@ sidebar_label: "Steve Bannon"
 
 > **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: White House / OMB](../../1.%20Preface%20End%20facism/keep%20track/by_agency/White_House_EOP.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=Steve%20Bannon%20%28White%20House%20Chief%20Strategist%2C%20Term%201%29)
 
+<div style={{display: "flex", alignItems: "center", gap: "1rem", margin: "0.75rem 0 1.25rem"}}>
+  <img src="/img/officials/steve-bannon.jpg" alt="Portrait of Steve Bannon" width="130" style={{width: "130px", height: "160px", objectFit: "cover", objectPosition: "top", borderRadius: "8px", border: "1px solid var(--ifm-color-emphasis-300)", flexShrink: 0}} />
+  <div>
+    <div style={{fontSize: "1.05rem", fontWeight: 700}}>Steve Bannon</div>
+    <div style={{opacity: 0.85, fontSize: "0.92rem"}}>White House Chief Strategist, Term 1 · Official (Federal Officeholder)</div>
+    <div style={{opacity: 0.7, fontSize: "0.8rem", marginTop: "0.25rem"}}>Portrait via Wikimedia / Wikipedia public record.</div>
+  </div>
+</div>
+
 | Profile Field | Verified Record |
 | :--- | :--- |
 | **Name** | **Steve Bannon** |

@@ -1,10 +1,10 @@
 ---
-title: "Weaponized DOJ & Rule-of-Law Collapse (51 Individual Harms)"
+title: "Weaponized DOJ & Rule-of-Law Collapse"
 sidebar_label: "Weaponized DOJ & Rule-of-Law Collapse Overview"
 sidebar_position: 0
 ---
 
-# Weaponized DOJ & Rule-of-Law Collapse (51 Documented Harms)
+# Weaponized DOJ & Rule-of-Law Collapse
 
 Individual abuses of the Department of Justice, FBI, federal courts, law firms, and presidential immunity across both terms.
 

@@ -7,6 +7,15 @@ sidebar_label: "Tulsi Gabbard"
 
 > **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: Intelligence (ODNI/CIA/USAGM)](../../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=Tulsi%20Gabbard%20%28DNI%29)
 
+<div style={{display: "flex", alignItems: "center", gap: "1rem", margin: "0.75rem 0 1.25rem"}}>
+  <img src="/img/officials/tulsi-gabbard.jpg" alt="Portrait of Tulsi Gabbard" width="130" style={{width: "130px", height: "160px", objectFit: "cover", objectPosition: "top", borderRadius: "8px", border: "1px solid var(--ifm-color-emphasis-300)", flexShrink: 0}} />
+  <div>
+    <div style={{fontSize: "1.05rem", fontWeight: 700}}>Tulsi Gabbard</div>
+    <div style={{opacity: 0.85, fontSize: "0.92rem"}}>DNI · Official (Federal Officeholder)</div>
+    <div style={{opacity: 0.7, fontSize: "0.8rem", marginTop: "0.25rem"}}>Portrait via Wikimedia / Wikipedia public record.</div>
+  </div>
+</div>
+
 | Profile Field | Verified Record |
 | :--- | :--- |
 | **Name** | **Tulsi Gabbard** |

@@ -1,7 +1,7 @@
 ---
-title: "Porsha Ngumezi & Nevaeh Crain (2025)"
-sidebar_label: "Porsha Ngumezi & Nevaeh Crain (2025-01-25)"
-sidebar_position: 8
+title: "Porsha Ngumezi & Nevaeh Crain"
+sidebar_label: "Porsha Ngumezi & Nevaeh Crain"
+sidebar_position: 14
 ---
 
 # Porsha Ngumezi & Nevaeh Crain
@@ -41,11 +41,11 @@ Instead of enforcing federal Emergency Medical Treatment and Labor Act (EMTALA) 
 
 ---
 
-## Verified Database Records (2 Matched)
+## Verified Database Records
 
 - **`2025-01-25` — Preventable Maternal Fatality: Porsha Ngumezi (TX)**: Loss of life from withheld emergency reproductive care: Porsha Ngumezi bled to death from an unmanaged miscarriage after emergency doctors declined to perform an immediate D&C, administering misoprostol instead to avoid legal scrutiny.
 - **`2024-11-28` — Preventable Maternal Fatality: Nevaeh Crain (TX)**: Loss of life from withheld emergency reproductive care: 18-year-old Nevaeh Crain died from sepsis after being discharged from two separate emergency rooms while in labor with high fever, as medical staff delayed confirmation of fetal demise before administe...
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Porsha%20Ngumezi%20%26%20Nevaeh%20Crain)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Porsha%20Ngumezi%20%26%20Nevaeh%20Crain)

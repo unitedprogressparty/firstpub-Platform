@@ -1,10 +1,10 @@
 ---
-title: "Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks (29 Individual Harms)"
+title: "Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks"
 sidebar_label: "Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks Overview"
 sidebar_position: 0
 ---
 
-# Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks (29 Documented Harms)
+# Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks
 
 Destruction of Roe v. Wade, attacks on abortion and contraception, anti-transgender bans, dismantling of federal civil-rights and DEI enforcement, and attacks on fair housing and tribal sovereignty.
 

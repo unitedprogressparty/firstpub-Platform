@@ -243,28 +243,28 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (7)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Mar-a-Lago 'Shadow VA' Trio Secretly Running Veterans Policy**](../by_topic/corruption-and-self-dealing/mar-a-lago-shadow-va-trio.md) *(Term 1 (2017–2021))* — Solution: [Stop Privatization & Protect Transparent VA Governance](../../../Departments/VA.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Firing VA Healthcare Workers & Pushing 80,000-Position VA Cuts**](../by_topic/doge-and-civil-service-purges/gutting-va-healthcare-and-crisis-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect & Fully Staff Public VA Hospitals Alongside Universal Healthcare](../../../Departments/VA.md)
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
 
-### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md)
 
 - [**Cutting VA PACT Act, Toxic-Exposure & Mental-Health Staffing Targets**](../by_topic/healthcare-covid-and-public-health/cutting-va-pact-act-and-veterans-mental-health-staffing.md) *(Term 2 (2025–Present))* — Solution: [Fully Staff VA Medical Centers, PACT Act Claims & Crisis Lines](../../../Departments/VA.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) *(Both Terms)* — Solution: [Codify Unconditional Federal & Public-Sector Collective Bargaining](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Ordering Federal Funding Bans Against Hospitals Providing Gender-Affirming Care**](../by_topic/civil-rights-women-and-lgbtq/attacking-gender-affirming-healthcare-for-youth-and-adults.md) *(Term 2 (2025–Present))* — Solution: [Protect Evidence-Based Gender-Affirming Care Under Universal Healthcare](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)

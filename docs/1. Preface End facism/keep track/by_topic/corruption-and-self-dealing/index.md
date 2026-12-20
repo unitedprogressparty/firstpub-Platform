@@ -1,10 +1,10 @@
 ---
-title: "Corruption, Bribery & Self-Dealing (81 Individual Harms)"
+title: "Corruption, Bribery & Self-Dealing"
 sidebar_label: "Corruption, Bribery & Self-Dealing Overview"
 sidebar_position: 0
 ---
 
-# Corruption, Bribery & Self-Dealing (81 Documented Harms)
+# Corruption, Bribery & Self-Dealing
 
 Individual acts of financial self-dealing, emoluments, crypto profiteering, pay-to-play pardons, dropped corporate investigations, and ethics dismantling across both terms.
 

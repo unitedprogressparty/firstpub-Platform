@@ -1,9 +1,9 @@
 ---
-title: "Project 2025: Completed Objectives (141)"
-sidebar_label: "Completed Actions (141)"
+title: "Project 2025: Completed Objectives"
+sidebar_label: "Completed Actions"
 ---
 
-# Project 2025: Completed Objectives (141)
+# Project 2025: Completed Objectives
 
 > **Project 2025 Navigation:** [Scorecard Overview](./index.md) · [Completed (141)](./completed_actions.md) · [In Progress (70)](./in_progress_actions.md) · [Not Started Pipeline (110)](./not_started_pipeline.md) · [By Federal Agency](./by_agency.md) · [Day-One Reversal EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Cabinet Ledger](../cabniet.md)
 

@@ -394,16 +394,16 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (75)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (2)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Term 1 Cabinet Ethics Scandals (Price, Zinke, Ross & Carson)**](../by_topic/corruption-and-self-dealing/cabinet-ethics-scandals-price-zinke-ross-carson.md) *(Term 1 (2017–2021))* — Solution: [Strict Cabinet Financial Disclosure & Inspector General Independence](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**HHS Secretary Tom Price \$400,000+ Private Charter Jet Scandal**](../by_topic/corruption-and-self-dealing/tom-price-hhs-charter-jets-scandal.md) *(Term 1 (2017–2021))* — Solution: [Mandatory Cabinet Travel Audits & Full Restitution](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (5)
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md)
 
 - [**Cutting Legal Counsel for 26,000 Unaccompanied Children & Public-Charge Suit**](../by_topic/immigration-and-border-abuses/cutting-legal-counsel-for-26000-migrant-children-clinic-v-rubio.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Appointed Legal Counsel for All Children in Immigration Court](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Indefinite Suspension of U.S. Refugee Resettlement & Abandoning Afghan Allies**](../by_topic/immigration-and-border-abuses/dismantling-us-refugee-resettlement.md) *(Both Terms)* — Solution: [Restore Vetted Refugee Admissions & Honor Afghan Ally Commitments](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
@@ -411,22 +411,22 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Trying to Gut the Flores Settlement to Detain Children Indefinitely**](../by_topic/immigration-and-border-abuses/attacking-flores-settlement-child-detention.md) *(Term 1 (2017–2021))* — Solution: [Codify Child-Welfare Limits & Alternatives to Detention](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**'Zero Tolerance' Policy Forcibly Separating 5,500+ Migrant Children**](../by_topic/immigration-and-border-abuses/zero-tolerance-family-separation.md) *(Term 1 (2017–2021))* — Solution: [Permanent Statutory Ban on Family Separation & DOJ Prosecution of Abuses](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (4)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Leaving 55%+ of Inspector General Posts Vacant & Nominating Conflicted Watchdog Eric Ueland**](../by_topic/doge-and-civil-service-purges/leaving-55-percent-inspector-general-posts-vacant-2026.md) *(Term 2 (2025–Present))* — Solution: [Mandate Independent, Fully Staffed Inspectors General](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
 - [**Unlawful OMB Blanket Freeze of Federal Grants, Medicaid Portals & Loans**](../by_topic/doge-and-civil-service-purges/unlawful-omb-federal-grant-freeze-impoundment.md) *(Term 2 (2025–Present))* — Solution: [Enforce Impoundment Control Act With Automatic Judicial Remedies](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 - [**Ousting HHS Watchdog Christi Grimm & DOT Watchdog Mitch Behm**](../by_topic/doge-and-civil-service-purges/firing-hhs-ig-christi-grimm-dot-ig-mitch-behm.md) *(Term 1 (2017–2021))* — Solution: [Independent Inspector General Tenure & Funding](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (1)
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md)
 
 - [**2025–2026 Sectoral Tariffs on Autos, Steel, Aluminum, Copper & Generic Drugs**](../by_topic/tariffs-and-trade-wars/term2-sectoral-auto-metals-pharma-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Public Domestic Generic-Drug Manufacturing Instead of Medicine Tariffs](../../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
 
-### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (1)
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md)
 
 - [**Stripping Security Details & Clearances From Former Officials & Critics**](../by_topic/weaponized-doj-and-rule-of-law/stripping-security-protection-from-critics.md) *(Term 2 (2025–Present))* — Solution: [Threat-Based Non-Partisan Protective Detail Decisions](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 
-### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (36)
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md)
 
 - [**EOs 14407 & 14420: RFK Jr. Dismantling Core U.S. Childhood Vaccine Standards**](../by_topic/healthcare-covid-and-public-health/eo-14407-14420-rfk-jr-gutting-childhood-vaccine-schedule-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore Evidence-Based CDC/FDA Vaccine Science](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md)
 - [**Killing \$45 Million in Life-Saving U.S. HIV Response Aid to Namibia**](../by_topic/healthcare-covid-and-public-health/ending-45-million-namibia-hiv-aid-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore PEPFAR & Global Life-Saving Health Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
@@ -465,7 +465,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Repealing the ACA Individual Mandate With No Replacement Plan**](../by_topic/healthcare-covid-and-public-health/repealing-aca-individual-mandate-without-replacement.md) *(Term 1 (2017–2021))* — Solution: [Replace Patchwork Mandates With Free Universal Healthcare](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
 - [**Terminating ACA Cost-Sharing Reduction Subsidies Overnight**](../by_topic/healthcare-covid-and-public-health/terminating-aca-csr-subsidies-2017.md) *(Term 1 (2017–2021))* — Solution: [Expand Affordable Universal Coverage & Protect Subsidies](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
 
-### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (9)
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md)
 
 - [**FEMA Withholds Minnesota Disaster Relief in Post-Midterm Retribution**](../by_topic/taxes-debt-and-safety-net-cuts/fema-withholding-minnesota-disaster-relief-post-midterm-retribution-2026.md) *(Term 2 (2025–Present))* — Solution: [Outlaw Political Conditions on Emergency Disaster Relief](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Slashing HUD Continuum of Care & Dismantling Housing-First Grants**](../by_topic/taxes-debt-and-safety-net-cuts/cutting-hud-continuum-of-care-housing-first.md) *(Term 2 (2025–Present))* — Solution: [Protect Housing First & Expand Permanent Supportive Housing](../../../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/6.%20Expand%20Public%20Housing.md)
@@ -477,17 +477,17 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Slashing ACA, Medicare & Medicaid Enrollment Navigators by 90%**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-aca-medicare-medicaid-navigators-outreach.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Universal Healthcare & Full Enrollment Outreach](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
 - [**Proposing Annual Trillion-Dollar Cuts to Medicare and Medicaid**](../by_topic/taxes-debt-and-safety-net-cuts/proposing-annual-trillion-dollar-medicare-medicaid-cuts.md) *(Term 1 (2017–2021))* — Solution: [Protect Medicare & Medicaid and Expand Universal Coverage](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Pausing Coal-Miner Black-Lung Silica Protections & Closing MSHA Safety Offices**](../by_topic/labor-unions-and-consumer-protection/weakening-mine-safety-silica-rules-and-child-labor-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Enforce Strict Mine Safety, Black-Lung Care & Zero-Tolerance Child-Labor Laws](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/3.%20Child%20Protections.md)
 
-### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (3)
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md)
 
 - [**Capping & Redirecting Federal Childcare and School-Infrastructure Grants**](../by_topic/education-and-campus-attacks/redirecting-federal-childcare-and-school-facility-grants.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Public Childcare & Safe Modern School Facilities](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
 - [**Freezing Billions in Harvard, Columbia & University Research Grants for Political Control**](../by_topic/education-and-campus-attacks/extorting-universities-via-billions-in-research-grant-freezes.md) *(Term 2 (2025–Present))* — Solution: [Protect Academic Freedom & Merit-Based Federal Science Grants](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/1.%20Tuition%20Free%20College.md)
 - [**Freezing Head Start Preschool Funding & Slashing Local School-Meal Grants**](../by_topic/education-and-campus-attacks/cutting-head-start-and-free-school-meal-programs.md) *(Term 2 (2025–Present))* — Solution: [Universal Free Public Childcare, Pre-K & Free School Meals](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (10)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Rescinding EMTALA Emergency-Room Abortion Guidance & Gutting Clinic Protection**](../by_topic/civil-rights-women-and-lgbtq/rescinding-emtala-emergency-abortion-guidance-and-face-act.md) *(Term 2 (2025–Present))* — Solution: [Enforce Nationwide EMTALA Care, Protect Clinics & Guarantee Mifepristone Access](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/1.%20Body%20autonomy%20abortion.md)
 - [**Defunding Civil-Rights Legal Aid & Conditioning Domestic-Violence Shelter Grants**](../by_topic/civil-rights-women-and-lgbtq/canceling-legal-aid-and-domestic-violence-shelter-grants.md) *(Term 2 (2025–Present))* — Solution: [Fully Fund Domestic-Violence Shelters & Free Civil Legal Aid](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/2.%20Gender-Based%20Violence%20and%20Abuse.md)
@@ -500,11 +500,11 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Ordering Federal Funding Bans Against Hospitals Providing Gender-Affirming Care**](../by_topic/civil-rights-women-and-lgbtq/attacking-gender-affirming-healthcare-for-youth-and-adults.md) *(Term 2 (2025–Present))* — Solution: [Protect Evidence-Based Gender-Affirming Care Under Universal Healthcare](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
 - [**Stripping ACA Section 1557 Healthcare Protections for Trans Patients**](../by_topic/civil-rights-women-and-lgbtq/stripping-aca-section-1557-trans-healthcare-protections.md) *(Term 1 (2017–2021))* — Solution: [Guarantee Non-Discriminatory Healthcare Under Section 1557](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (2)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Suppressing Federal Climate, Health & Labor Datasets and Advisory Boards**](../by_topic/press-freedom-and-censorship/suppressing-federal-science-data-and-advisory-boards.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Federal Statistics & Scientific Advisory Boards](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 - [**Purging Thousands of Federal Health, Climate, Civil-Rights & History Webpages**](../by_topic/press-freedom-and-censorship/purging-federal-websites-datasets-and-historical-archives.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Open Public Datasets & Independent Archival Integrity](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
 
-### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (1)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
 - [**Withdrawing From Global Health, Climate & UN Human-Rights Bodies (EO 14199)**](../by_topic/foreign-policy-nato-and-wars/withdrawing-from-unhrc-who-and-rights-treaties.md) *(Term 2 (2025–Present))* — Solution: [Rejoin WHO, UN Human-Rights Bodies & Multilateral Treaties](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/4.%20International%20Institutions.md)

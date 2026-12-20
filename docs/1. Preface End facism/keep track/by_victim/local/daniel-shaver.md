@@ -1,7 +1,7 @@
 ---
-title: "Daniel Shaver (2016)"
-sidebar_label: "Daniel Shaver (2016-01-18)"
-sidebar_position: 21
+title: "Daniel Shaver"
+sidebar_label: "Daniel Shaver"
+sidebar_position: 30
 ---
 
 # Daniel Shaver
@@ -41,4 +41,4 @@ The judge kept Brailsford's engraved rifle phrase hidden from jurors; he was acq
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Daniel%20Shaver)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Daniel%20Shaver)

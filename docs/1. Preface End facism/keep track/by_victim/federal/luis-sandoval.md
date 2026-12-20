@@ -1,6 +1,6 @@
 ---
-title: "Luis Sandoval (2026)"
-sidebar_label: "Luis Sandoval (2026-10-24)"
+title: "Luis Sandoval"
+sidebar_label: "Luis Sandoval"
 sidebar_position: 3
 ---
 
@@ -41,10 +41,10 @@ Watchdogs and human-rights monitors demanded independent medical autopsies and c
 
 ---
 
-## Verified Database Records (1 Matched)
+## Verified Database Records
 
 - **`2026-10-24` — TAT #4180: Luis Sandoval, a 48-year-old Salvadoran man, died in ICE custody at a Georgia detention complex, the 60th death in immig...**: Luis Sandoval, a 48-year-old Salvadoran man, died in ICE custody at a Georgia detention complex, the 60th death in immigration custody since Trump began his second term, according to the report. The death comes amid a hunger strike by detainees protesting p...
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Luis%20Sandoval)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Luis%20Sandoval)

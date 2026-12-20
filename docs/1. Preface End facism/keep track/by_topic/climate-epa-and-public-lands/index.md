@@ -1,10 +1,10 @@
 ---
-title: "Climate Sabotage, EPA Rollbacks & Public Lands (55 Individual Harms)"
+title: "Climate Sabotage, EPA Rollbacks & Public Lands"
 sidebar_label: "Climate Sabotage, EPA Rollbacks & Public Lands Overview"
 sidebar_position: 0
 ---
 
-# Climate Sabotage, EPA Rollbacks & Public Lands (55 Documented Harms)
+# Climate Sabotage, EPA Rollbacks & Public Lands
 
 Individual environmental rollbacks, fossil-fuel giveaways, public-lands seizures, clean-energy sabotage, and toxic-pollution deregulation across both terms.
 

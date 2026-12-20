@@ -1,7 +1,7 @@
 ---
-title: "Elijah McClain (2019)"
-sidebar_label: "Elijah McClain (2019-08-30)"
-sidebar_position: 17
+title: "Elijah McClain"
+sidebar_label: "Elijah McClain"
+sidebar_position: 21
 ---
 
 # Elijah McClain
@@ -41,4 +41,4 @@ Local prosecutors initially refused to file charges until massive public pressur
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Elijah%20McClain)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Elijah%20McClain)

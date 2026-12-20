@@ -1,7 +1,7 @@
 ---
-title: "Donavan La Bella & 2020 Federal Protest Maimings (2020)"
-sidebar_label: "Donavan La Bella & 2020 Federal Protest Maimings (2020-07-11)"
-sidebar_position: 4
+title: "Donavan La Bella & 2020 Federal Protest Maimings"
+sidebar_label: "Donavan La Bella & 2020 Federal Protest Maimings"
+sidebar_position: 6
 ---
 
 # Donavan La Bella & 2020 Federal Protest Maimings
@@ -41,4 +41,4 @@ Trump deployed unmarked CBP BORTAC squads to snatch protesters off Portland stre
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Donavan%20La%20Bella%20%26%202020%20Federal%20Protest%20Maimings)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Donavan%20La%20Bella%20%26%202020%20Federal%20Protest%20Maimings)

@@ -1,7 +1,7 @@
 ---
-title: "Patrick Lyoya (2022)"
-sidebar_label: "Patrick Lyoya (2022-04-04)"
-sidebar_position: 8
+title: "Patrick Lyoya"
+sidebar_label: "Patrick Lyoya"
+sidebar_position: 11
 ---
 
 # Patrick Lyoya
@@ -41,4 +41,4 @@ Schurr was fired and charged with second-degree murder. After a deadlocked 2025 
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Patrick%20Lyoya)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Patrick%20Lyoya)

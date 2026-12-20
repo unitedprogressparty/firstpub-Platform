@@ -1,9 +1,9 @@
 ---
-title: "Project 2025: Queued Pipeline (Not Started) (110)"
-sidebar_label: "Queued Pipeline (110)"
+title: "Project 2025: Queued Pipeline (Not Started)"
+sidebar_label: "Queued Pipeline"
 ---
 
-# Project 2025: Queued Pipeline (Not Started) (110)
+# Project 2025: Queued Pipeline (Not Started)
 
 > **Project 2025 Navigation:** [Scorecard Overview](./index.md) · [Completed (141)](./completed_actions.md) · [In Progress (70)](./in_progress_actions.md) · [Not Started Pipeline (110)](./not_started_pipeline.md) · [By Federal Agency](./by_agency.md) · [Day-One Reversal EOs](../transition_blueprints/day_one_omnibus_executive_orders.md) · [Cabinet Ledger](../cabniet.md)
 

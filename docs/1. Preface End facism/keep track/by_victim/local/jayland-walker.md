@@ -1,7 +1,7 @@
 ---
-title: "Jayland Walker (2022)"
-sidebar_label: "Jayland Walker (2022-06-27)"
-sidebar_position: 7
+title: "Jayland Walker"
+sidebar_label: "Jayland Walker"
+sidebar_position: 10
 ---
 
 # Jayland Walker
@@ -41,4 +41,4 @@ In April 2023, an Ohio grand jury declined to indict any of the eight officers, 
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Jayland%20Walker)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Jayland%20Walker)

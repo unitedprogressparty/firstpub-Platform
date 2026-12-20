@@ -384,18 +384,18 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (91)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (4)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Whistleblower Exposes Insider Ties to Private Deportation Contractor**](../by_topic/corruption-and-self-dealing/private-deportation-contractor-whistleblower-scandal-2026.md) *(Term 2 (2025–Present))* — Solution: [Abolish For-Profit Deportation & Prosecute Abuses](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**\$400M White House Ballroom: \$333M Donors, Foreign Steel & \$352M Diverted Secret Service Funds**](../by_topic/corruption-and-self-dealing/white-house-ballroom-333m-donors-352m-secret-service-diversion-2026.md) *(Term 2 (2025–Present))* — Solution: [Ban Private Donor Slush Funds & Protect Appropriations](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Gold Card & \$5M Platinum Card Residency-for-Sale Scheme**](../by_topic/corruption-and-self-dealing/gold-card-five-million-citizenship-for-sale-scheme.md) *(Term 2 (2025–Present))* — Solution: [Ban Executive Visa-for-Cash Schemes & Require Congressional Authority](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Mar-a-Lago & Bedminster Secret Service Overcharging**](../by_topic/corruption-and-self-dealing/mar-a-lago-secret-service-overcharging.md) *(Both Terms)* — Solution: [Prohibit Federal Spending at Presidential Properties](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (11)
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md)
 
 - [**DOJ's Largest-Ever Partisan Midterm Election-Monitor Push & Leo Terrell Abuses**](../by_topic/election-subversion-and-jan-6/doj-largest-ever-partisan-midterm-election-monitors-2026.md) *(Term 2 (2025–Present))* — Solution: [Protect Nonpartisan Election Administration](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
 - [**Conditioning North Carolina Disaster Aid on GOP Midterm Wins**](../by_topic/election-subversion-and-jan-6/threatening-north-carolina-disaster-aid-for-midterm-wins-2026.md) *(Term 2 (2025–Present))* — Solution: [Criminalize Quid-Pro-Quo Threats Over Federal Aid](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
@@ -409,7 +409,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Blocking Bipartisan Election-Security Legislation After 2016**](../by_topic/election-subversion-and-jan-6/blocking-election-security-bills-2019.md) *(Term 1 (2017–2021))* — Solution: [Mandatory Paper Ballots & Federal Election Security Funding](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
 - [**Kris Kobach's Sham Voter Fraud Commission**](../by_topic/election-subversion-and-jan-6/kobach-sham-voter-fraud-commission.md) *(Term 1 (2017–2021))* — Solution: [Federal Voting Rights Protection & Data Privacy](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
 
-### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (48)
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md)
 
 - [**EO 14442: Ideological Visa & Green Card Bans ('Foreign Extremism')**](../by_topic/immigration-and-border-abuses/eo-14442-foreign-extremism-entry-ban-and-vetting-crackdown-2026.md) *(Term 2 (2025–Present))* — Solution: [End Ideological Visa Screening & Restore Due Process](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**ICE Shock Gloves, Detention Hunger Strikes & Re-Arresting Immigrants After Release**](../by_topic/immigration-and-border-abuses/ice-shock-gloves-hunger-strikes-and-rearrests-after-release-2026.md) *(Term 2 (2025–Present))* — Solution: [Abolish Abusive ICE Operations & Prosecute Current Leadership](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
@@ -460,7 +460,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Terminating TPS for Haiti, El Salvador, Nicaragua & Sudan**](../by_topic/immigration-and-border-abuses/terminating-tps-haiti-el-salvador-term1.md) *(Term 1 (2017–2021))* — Solution: [Provide Permanent Residency Pathways for Long-Term TPS Holders](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Muslim Travel Ban (EO 13769 & EO 13780)**](../by_topic/immigration-and-border-abuses/muslim-travel-ban-eo-13769.md) *(Term 1 (2017–2021))* — Solution: [NO BAN Act Codification & Non-Discriminatory Legal Pathways](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (5)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Slashing CISA Cyber-Defense Teams & Threat-Hunting Capacity**](../by_topic/doge-and-civil-service-purges/gutting-cisa-cyber-defense-and-infrastructure-protection.md) *(Term 2 (2025–Present))* — Solution: [Rebuild Nonpartisan Civilian Cyber Defense for Critical Infrastructure](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 - [**Unlawful DOGE Pooling of IRS, SSA, Healthcare & Immigration Databases**](../by_topic/doge-and-civil-service-purges/doge-cross-agency-surveillance-data-pooling.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Privacy Act Enforcement & Prohibition on Domestic Data Pooling](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
@@ -468,13 +468,13 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Ruling by Unlawful Acting Officials (Wolf, Cuccinelli, Pendley)**](../by_topic/doge-and-civil-service-purges/unlawful-acting-officials-wolf-cuccinelli-whitaker.md) *(Term 1 (2017–2021))* — Solution: [Enforce Senate Confirmation & Tighten Vacancies Act](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 - [**35-Day Longest Federal Shutdown in U.S. History Over Border Wall**](../by_topic/doge-and-civil-service-purges/shutdown-2018-2019-longest-35-days.md) *(Term 1 (2017–2021))* — Solution: [Automatic Continuing Resolutions to End Shutdown Hostage-Taking](../../../Federal%20budget.md)
 
-### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (3)
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md)
 
 - [**Abrupt Repeal of Duty-Free De Minimis Treatment for Everyday Parcels**](../by_topic/tariffs-and-trade-wars/de-minimis-exemption-repeal.md) *(Term 2 (2025–Present))* — Solution: [Targeted Forced-Labor & Safety Customs Rules Without Regressive Fees](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
 - [**2025 IEEPA Emergency 25% Tariffs on Canada & Mexico**](../by_topic/tariffs-and-trade-wars/term2-ieepa-canada-mexico-25-percent-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Day-One Rescission of Unlawful IEEPA Blanket Tariffs](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
 - [**Threatening 5% to 25% Coercive Tariffs on Mexico Over Migration**](../by_topic/tariffs-and-trade-wars/mexico-border-coercion-tariff-threat-2019.md) *(Term 1 (2017–2021))* — Solution: [End Emergency-Power Tariff Coercion Against Allies](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
 
-### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (8)
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md)
 
 - [**Conspiracy Charges Against 15 Minneapolis Anti-ICE Protesters & Olympian David Hearn**](../by_topic/weaponized-doj-and-rule-of-law/charging-minneapolis-ice-protesters-and-indicting-olympian-david-hearn-2026.md) *(Term 2 (2025–Present))* — Solution: [Protect Peaceful Protest & Drop Retaliatory Indictments](../../10.%20Peaceful%20Resistance%20Guide.md)
 - [**Judge Throws Out Vindictive DOJ Indictment Against Kilmar Ábrego García**](../by_topic/weaponized-doj-and-rule-of-law/vindictive-prosecution-kilmar-abrego-garcia-dismissed-2026.md) *(Term 2 (2025–Present))* — Solution: [Sanction Prosecutors for Vindictive Indictments](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
@@ -485,35 +485,35 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Stripping Security Details & Clearances From Former Officials & Critics**](../by_topic/weaponized-doj-and-rule-of-law/stripping-security-protection-from-critics.md) *(Term 2 (2025–Present))* — Solution: [Threat-Based Non-Partisan Protective Detail Decisions](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 - [**Cutting Grants to Fight Neo-Nazi & White-Supremacist Terrorism**](../by_topic/weaponized-doj-and-rule-of-law/cutting-domestic-extremism-prevention-grants.md) *(Term 1 (2017–2021))* — Solution: [Restore Domestic Terrorism Prevention & Extremism Monitoring](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
 
-### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md)
 
 - [**Forcing States Into PPE Bidding Wars & Seizing Hospital Medical Supplies**](../by_topic/healthcare-covid-and-public-health/covid-ppe-hoarding-and-state-bidding-wars.md) *(Term 1 (2017–2021))* — Solution: [Public Domestic Medical Manufacturing & Strategic Reserves](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (1)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Repealing Federal Flood-Risk Building Standards Days Before Harvey**](../by_topic/climate-epa-and-public-lands/repealing-federal-flood-risk-building-standards.md) *(Term 1 (2017–2021))* — Solution: [Mandate Climate-Resilient Federal Building & Flood Standards](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 
-### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (4)
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md)
 
 - [**FEMA Withholds Minnesota Disaster Relief in Post-Midterm Retribution**](../by_topic/taxes-debt-and-safety-net-cuts/fema-withholding-minnesota-disaster-relief-post-midterm-retribution-2026.md) *(Term 2 (2025–Present))* — Solution: [Outlaw Political Conditions on Emergency Disaster Relief](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Restricting FEMA Individual Disaster Aid & Politicizing State Declarations**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-fema-individual-aid-and-politicizing-declarations.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Nonpartisan Disaster Relief & Full FEMA Funding](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Threatening to Withhold Federal Wildfire Relief from California**](../by_topic/taxes-debt-and-safety-net-cuts/threatening-to-withhold-california-wildfire-relief.md) *(Term 1 (2017–2021))* — Solution: [Guarantee Non-Partisan Disaster Aid to All States](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Diverting FEMA Disaster Relief Funds to ICE Detention**](../by_topic/taxes-debt-and-safety-net-cuts/diverting-fema-disaster-funds-to-ice-detention.md) *(Term 1 (2017–2021))* — Solution: [Ring-Fence Disaster Relief Funds from Enforcement Diversion](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) *(Both Terms)* — Solution: [Codify Unconditional Federal & Public-Sector Collective Bargaining](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
 
-### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (2)
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md)
 
 - [**Mass Revocation of International Student Visas Over Campus Speech**](../by_topic/education-and-campus-attacks/revoking-international-student-visas-and-sevis-records.md) *(Term 2 (2025–Present))* — Solution: [First Amendment Due Process & Open Scholarly Exchange](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Targeting Student Journalists & Suppressing Campus Free Assembly**](../by_topic/education-and-campus-attacks/targeting-student-journalists-and-campus-assembly.md) *(Term 2 (2025–Present))* — Solution: [Safeguard First Amendment Speech & Campus Assembly Rights](../../10.%20Peaceful%20Resistance%20Guide.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (1)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Pressuring Tech Platforms & Dismantling U.S. Disinformation Research**](../by_topic/press-freedom-and-censorship/pressuring-tech-platforms-and-disinfo-researchers.md) *(Term 2 (2025–Present))* — Solution: [Rebuild Nonpartisan Foreign-Influence Defense & Transparency](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (2)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Food, Beverage & Agribusiness Enforcement Cases (11 Companies)**](../by_topic/corporate-enforcement-drops/sector-food-and-agribusiness.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 - [**Dropped Enforcement Case: Central Romana Corporation (CBP)**](../by_topic/corporate-enforcement-drops/dropped-case-central-romana-corporation.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

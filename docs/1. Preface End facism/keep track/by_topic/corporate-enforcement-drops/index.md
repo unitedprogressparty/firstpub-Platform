@@ -1,10 +1,10 @@
 ---
-title: "Corporate Enforcement Drops & Donor Leniency (67 Individual Harms)"
+title: "Corporate Enforcement Drops & Donor Leniency"
 sidebar_label: "Corporate Enforcement Drops & Donor Leniency Overview"
 sidebar_position: 0
 ---
 
-# Corporate Enforcement Drops & Donor Leniency (67 Documented Harms)
+# Corporate Enforcement Drops & Donor Leniency
 
 Standalone dossiers for marquee halted/dismissed/pardoned corporate enforcement cases plus 12 complete industry-sector ledgers cataloging every dropped company in our database (205+ firms, 231 enforcement actions).
 

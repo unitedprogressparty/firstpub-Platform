@@ -1,7 +1,7 @@
 ---
-title: "Tyre Nichols (2023)"
-sidebar_label: "Tyre Nichols (2023-01-10)"
-sidebar_position: 5
+title: "Tyre Nichols"
+sidebar_label: "Tyre Nichols"
+sidebar_position: 7
 ---
 
 # Tyre Nichols
@@ -41,4 +41,4 @@ Memphis disbanded the SCORPION unit, fired the officers, and five were prosecute
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Tyre%20Nichols)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Tyre%20Nichols)

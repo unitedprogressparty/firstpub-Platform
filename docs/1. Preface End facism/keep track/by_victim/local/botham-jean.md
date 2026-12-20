@@ -1,7 +1,7 @@
 ---
-title: "Botham Jean (2018)"
-sidebar_label: "Botham Jean (2018-09-06)"
-sidebar_position: 18
+title: "Botham Jean"
+sidebar_label: "Botham Jean"
+sidebar_position: 23
 ---
 
 # Botham Jean
@@ -41,4 +41,4 @@ Initial police union spin even searched Jean's apartment and leaked notes about 
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Botham%20Jean)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Botham%20Jean)

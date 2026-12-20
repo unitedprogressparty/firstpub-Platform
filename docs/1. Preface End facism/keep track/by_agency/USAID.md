@@ -282,28 +282,28 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (10)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Elon Musk & DOGE Conflicts Across Agencies Regulating SpaceX, Tesla & xAI**](../by_topic/corruption-and-self-dealing/musk-doge-conflicts-of-interest.md) *(Term 2 (2025–Present))* — Solution: [Ban Special-Government-Employee Contractor Self-Dealing](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Gutting the Woodrow Wilson Center & U.S. African Development Foundation**](../by_topic/doge-and-civil-service-purges/dismantling-woodrow-wilson-center-and-african-development-foundation.md) *(Term 2 (2025–Present))* — Solution: [Protect Congressionally Chartered Research & Grassroots Aid Agencies](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
 - [**Unlawful Shutdown & Dismantling of USAID**](../by_topic/doge-and-civil-service-purges/unlawful-dismantling-of-usaid.md) *(Term 2 (2025–Present))* — Solution: [Restore Statutory USAID & Rebuild Global Humanitarian Relief](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
 
-### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (1)
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md)
 
 - [**Killing \$45 Million in Life-Saving U.S. HIV Response Aid to Namibia**](../by_topic/healthcare-covid-and-public-health/ending-45-million-namibia-hiv-aid-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore PEPFAR & Global Life-Saving Health Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Reinstating the Global Gag Rule & Freezing Title X Domestic Family-Planning Grants**](../by_topic/civil-rights-women-and-lgbtq/global-gag-rule-and-title-x-family-planning-cuts.md) *(Both Terms)* — Solution: [Permanently Repeal the Global Gag Rule & Fully Fund Title X](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/1.%20Body%20autonomy%20abortion.md)
 
-### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (5)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
 - [**Slashing Global Refugee Assistance & UN Peacekeeping Contributions**](../by_topic/foreign-policy-nato-and-wars/slashing-global-refugee-and-un-peacekeeping-aid.md) *(Term 2 (2025–Present))* — Solution: [Fully Fund Refugee Relief & UN Peacekeeping Missions](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md)
 - [**Dismantling USAID Disaster-Response (DART) Teams Worldwide**](../by_topic/foreign-policy-nato-and-wars/dismantling-usaid-dart-disaster-response-teams.md) *(Term 2 (2025–Present))* — Solution: [Rebuild USAID DART Rapid-Response Humanitarian Capacity](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)

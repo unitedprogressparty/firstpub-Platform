@@ -360,11 +360,11 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (65)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (13)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**CFTC Probes Suspicious Oil Trades Placed Before Trump Iran War Announcements**](../by_topic/corruption-and-self-dealing/cftc-oil-insider-trading-probe-iran-war-2026.md) *(Term 2 (2025–Present))* — Solution: [Crack Down on Insider Trading & War Profiteering](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 - [**Trump Crypto Empire Passes \$1B: \$100M Bobby Zhou WLFI Deal & VIP Meme-Coin Dinners**](../by_topic/corruption-and-self-dealing/trump-crypto-empire-passes-1-billion-and-bobby-zhou-wlfi-deal-2026.md) *(Term 2 (2025–Present))* — Solution: [Outlaw Presidential Crypto & Commercial Self-Dealing](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
@@ -380,19 +380,19 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**World Liberty Financial & Pausing SEC Fraud Case Against Justin Sun**](../by_topic/corruption-and-self-dealing/world-liberty-financial-and-justin-sun-sec-pause.md) *(Term 2 (2025–Present))* — Solution: [Independent SEC Enforcement & Anti-Corruption Clawbacks](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 - [**Suspending Foreign Corrupt Practices Act (FCPA) Anti-Bribery Enforcement**](../by_topic/corruption-and-self-dealing/suspending-fcpa-foreign-bribery-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Restore Full FCPA Prosecution & Anti-Bribery Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Firing Surface Transportation Board, NCUA & Independent Financial Regulators**](../by_topic/doge-and-civil-service-purges/purging-stb-ncua-and-fdic-independent-board-members.md) *(Term 2 (2025–Present))* — Solution: [Codify For-Cause Removal & Independence for Financial and Safety Boards](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/5.%20Federal%20reserve.md)
 
-### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (1)
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md)
 
 - [**EO 14147 'Ending Weaponization' Retribution Directive Against Investigators**](../by_topic/weaponized-doj-and-rule-of-law/eo-14147-weaponization-retribution-order.md) *(Term 2 (2025–Present))* — Solution: [Day-One Rescission of EO 14147 & Whistleblower/Prosecutor Shields](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (1)
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md)
 
 - [**Intimidating the Federal Reserve & Threatening to Fire Chair Powell**](../by_topic/taxes-debt-and-safety-net-cuts/attacking-federal-reserve-independence.md) *(Both Terms)* — Solution: [Protect Central Bank Independence With Full-Employment Accountability](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/5.%20Federal%20reserve.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (12)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**SEC Moves to Rescind Rule 14a-8 Shareholder Proposal Rights**](../by_topic/labor-unions-and-consumer-protection/sec-gutting-rule-14a-8-shareholder-accountability-2026.md) *(Term 2 (2025–Present))* — Solution: [Strengthen Worker & Shareholder Corporate Governance](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
 - [**Killing the Ban on Putting Medical Debt on Consumer Credit Reports**](../by_topic/labor-unions-and-consumer-protection/killing-medical-debt-credit-reporting-ban.md) *(Term 2 (2025–Present))* — Solution: [Eliminate Medical Bankruptcy & Ban Medical Debt Credit Reporting](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
@@ -407,11 +407,11 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Killing the CFPB Payday-Lending Ability-to-Repay Rule**](../by_topic/labor-unions-and-consumer-protection/killing-cfpb-payday-lending-debt-trap-rule.md) *(Term 1 (2017–2021))* — Solution: [Cap Predatory Interest Rates & Restore Lending Guardrails](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
 - [**Killing the CFPB Ban on Bank Forced-Arbitration Clauses**](../by_topic/labor-unions-and-consumer-protection/killing-cfpb-ban-on-forced-bank-arbitration.md) *(Term 1 (2017–2021))* — Solution: [Ban Forced Arbitration & Restore Consumer Day in Court](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (1)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Pressuring Tech Platforms & Dismantling U.S. Disinformation Research**](../by_topic/press-freedom-and-censorship/pressuring-tech-platforms-and-disinfo-researchers.md) *(Term 2 (2025–Present))* — Solution: [Rebuild Nonpartisan Foreign-Influence Defense & Transparency](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (36)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Other Corporate & Industrial Sectors Enforcement Cases (10 Companies)**](../by_topic/corporate-enforcement-drops/sector-other-corporate-cases.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 - [**Dropped Retail, Media & Consumer Products Enforcement Cases (11 Companies)**](../by_topic/corporate-enforcement-drops/sector-retail-media-and-consumer-products.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

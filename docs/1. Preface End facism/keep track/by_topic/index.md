@@ -1,10 +1,10 @@
 ---
-title: "By Topic — Complete Catalog of 649 Individual Trump-Era Harms"
-sidebar_label: "By Topic (649 Individual Harms)"
+title: "By Topic — Complete Catalog of Trump-Era Harms"
+sidebar_label: "By Topic"
 sidebar_position: 0
 ---
 
-# Keep Track by Topic: 649 Individual Trump-Era Harms (2017–2021 & 2025–Present)
+# Keep Track by Topic: Complete Catalog of Trump-Era Harms
 
 Every major act of corruption, authoritarian abuse, unlawful purge, trade war, rights rollback, and foreign-policy failure across all **six years of the Trump presidency** (**202 Term 1**, **389 Term 2**, and **58 spanning both terms**) has its own dedicated page below—**ordered most recent first (December 2026 → 2017)** across every sidebar, table, and index, and linked directly to [**By Agency**](../by_agency/index.md), [**By Date**](../chronological_timeline/index.md), [**By Solution & Reversal**](../by_solution/index.md), [**By Official**](../../../Officials/index.md), and the standalone [**Executive Orders Library**](../../Executive%20Orders/index.md).
 
@@ -12,7 +12,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 
 ---
 
-## Latest Harms (Most Recent First — Late 2026)
+## Latest Harms
 
 | Date | Individual Harm | Category | Agencies |
 | :--- | :--- | :--- | :--- |
@@ -39,7 +39,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 
 ---
 
-## All 15 Topic Categories
+## Topic Categories
 
 | # | Category | Individual Pages | Core UPP Solution |
 | :---: | :--- | :---: | :--- |
@@ -61,9 +61,9 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 
 ---
 
-## Complete Directory of All 649 Individual Harms (Newest First)
+## Complete Directory of Individual Harms
 
-### 1. [Corruption, Bribery & Self-Dealing](./corruption-and-self-dealing/index.md) (81)
+### [Corruption, Bribery & Self-Dealing](./corruption-and-self-dealing/index.md)
 
 - `2026-12-15` · [**Whistleblower Exposes Insider Ties to Private Deportation Contractor**](./corruption-and-self-dealing/private-deportation-contractor-whistleblower-scandal-2026.md) *(Term 2 (2025–Present))*
 - `2026-12-15` · [**Hosting the 2026 G20 Summit at Trump National Doral Miami & Mar-a-Lago**](./corruption-and-self-dealing/g20-summit-trump-national-doral-mar-a-lago-2026.md) *(Term 2 (2025–Present))*
@@ -147,7 +147,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2017-09-29` · [**HHS Secretary Tom Price \$400,000+ Private Charter Jet Scandal**](./corruption-and-self-dealing/tom-price-hhs-charter-jets-scandal.md) *(Term 1 (2017–2021))*
 - `2017-08-25` · [**Pardoning Sheriff Joe Arpaio for Defying a Federal Court**](./corruption-and-self-dealing/pardon-term1-joe-arpaio.md) *(Term 1 (2017–2021))*
 
-### 2. [Election Subversion, Jan. 6 & Voting Attacks](./election-subversion-and-jan-6/index.md) (38)
+### [Election Subversion, Jan. 6 & Voting Attacks](./election-subversion-and-jan-6/index.md)
 
 - `2026-11-03` · [**DOJ's Largest-Ever Partisan Midterm Election-Monitor Push & Leo Terrell Abuses**](./election-subversion-and-jan-6/doj-largest-ever-partisan-midterm-election-monitors-2026.md) *(Term 2 (2025–Present))*
 - `2026-10-21` · [**Conditioning North Carolina Disaster Aid on GOP Midterm Wins**](./election-subversion-and-jan-6/threatening-north-carolina-disaster-aid-for-midterm-wins-2026.md) *(Term 2 (2025–Present))*
@@ -188,7 +188,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2018-01-03` · [**Kris Kobach's Sham Voter Fraud Commission**](./election-subversion-and-jan-6/kobach-sham-voter-fraud-commission.md) *(Term 1 (2017–2021))*
 - `2017-07-11` · [**2016 Trump Tower Russia Meeting & Air Force One Cover-Up**](./election-subversion-and-jan-6/trump-tower-june-2016-russia-meeting.md) *(Term 1 (2017–2021))*
 
-### 3. [Immigration, Family Separation & ICE/CBP Abuses](./immigration-and-border-abuses/index.md) (50)
+### [Immigration, Family Separation & ICE/CBP Abuses](./immigration-and-border-abuses/index.md)
 
 - `2026-12-09` · [**EO 14442: Ideological Visa & Green Card Bans ('Foreign Extremism')**](./immigration-and-border-abuses/eo-14442-foreign-extremism-entry-ban-and-vetting-crackdown-2026.md) *(Term 2 (2025–Present))*
 - `2026-11-24` · [**ICE Shock Gloves, Detention Hunger Strikes & Re-Arresting Immigrants After Release**](./immigration-and-border-abuses/ice-shock-gloves-hunger-strikes-and-rearrests-after-release-2026.md) *(Term 2 (2025–Present))*
@@ -241,7 +241,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2018-01-08` · [**Terminating TPS for Haiti, El Salvador, Nicaragua & Sudan**](./immigration-and-border-abuses/terminating-tps-haiti-el-salvador-term1.md) *(Term 1 (2017–2021))*
 - `2017-03-06` · [**Muslim Travel Ban (EO 13769 & EO 13780)**](./immigration-and-border-abuses/muslim-travel-ban-eo-13769.md) *(Term 1 (2017–2021))*
 
-### 4. [DOGE, Civil Service Purges & Impoundments](./doge-and-civil-service-purges/index.md) (48)
+### [DOGE, Civil Service Purges & Impoundments](./doge-and-civil-service-purges/index.md)
 
 - `2026-11-18` · [**Leaving 55%+ of Inspector General Posts Vacant & Nominating Conflicted Watchdog Eric Ueland**](./doge-and-civil-service-purges/leaving-55-percent-inspector-general-posts-vacant-2026.md) *(Term 2 (2025–Present))*
 - `2026-11-01` · [**Weaponizing Official SSA & IRS Mass Emails for Partisan Pro-Trump Propaganda**](./doge-and-civil-service-purges/ssa-irs-partisan-emails-praising-trump-2026.md) *(Term 2 (2025–Present))*
@@ -292,7 +292,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2017-02-24` · [**EO 13777 Agency Deregulation Task Forces Stacked With Lobbyists**](./doge-and-civil-service-purges/eo-13777-deregulation-task-forces.md) *(Term 1 (2017–2021))*
 - `2017-01-30` · [**EO 13771 'Two-for-One' Deregulation Mandate**](./doge-and-civil-service-purges/eo-13771-two-for-one-deregulation.md) *(Term 1 (2017–2021))*
 
-### 5. [Tariffs, Trade Wars & Price Spikes](./tariffs-and-trade-wars/index.md) (24)
+### [Tariffs, Trade Wars & Price Spikes](./tariffs-and-trade-wars/index.md)
 
 - `2026-09-02` · [**50% Tariffs on Canada, 200% Wine Threats & 'Transshipment Scam' Trade War**](./tariffs-and-trade-wars/fifty-percent-canada-tariffs-and-transshipment-trade-war-2026.md) *(Term 2 (2025–Present))*
 - `2026-08-24` · [**50% Coercive Tariffs on Canada Tied to '51st State' Annexation Threats**](./tariffs-and-trade-wars/canada-50-percent-tariff-coercion-and-51st-state.md) *(Term 2 (2025–Present))*
@@ -319,7 +319,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2018-01-22` · [**Section 201 Washing-Machine & Solar-Panel Tariffs**](./tariffs-and-trade-wars/washing-machine-and-solar-panel-tariffs.md) *(Term 1 (2017–2021))*
 - `2017-01-23` · [**Withdrawing From TPP Without an Asia-Pacific Trade Alternative**](./tariffs-and-trade-wars/withdrawing-from-tpp-without-alternative.md) *(Term 1 (2017–2021))*
 
-### 6. [Weaponized DOJ & Rule-of-Law Collapse](./weaponized-doj-and-rule-of-law/index.md) (51)
+### [Weaponized DOJ & Rule-of-Law Collapse](./weaponized-doj-and-rule-of-law/index.md)
 
 - `2026-12-10` · [**EO 14443: 'National Compact to Defeat Violent Crime' Coercing State Policing**](./weaponized-doj-and-rule-of-law/eo-14443-federal-crime-compact-coercing-states-2026.md) *(Term 2 (2025–Present))*
 - `2026-12-09` · [**EO 14441: Rewriting the DOJ Order of Succession to Lock In Loyalists**](./weaponized-doj-and-rule-of-law/eo-14441-doj-order-of-succession-loyalist-lock-in-2026.md) *(Term 2 (2025–Present))*
@@ -373,7 +373,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2017-08-15` · [**Charlottesville 'Very Fine People on Both Sides' After Neo-Nazi Murder**](./weaponized-doj-and-rule-of-law/charlottesville-very-fine-people-response.md) *(Term 1 (2017–2021))*
 - `2017-03-11` · [**Firing SDNY U.S. Attorney Preet Bharara After Promising Independence**](./weaponized-doj-and-rule-of-law/firing-us-attorney-preet-bharara.md) *(Term 1 (2017–2021))*
 
-### 7. [Healthcare, COVID-19 & Public Health Sabotage](./healthcare-covid-and-public-health/index.md) (37)
+### [Healthcare, COVID-19 & Public Health Sabotage](./healthcare-covid-and-public-health/index.md)
 
 - `2026-11-24` · [**EOs 14407 & 14420: RFK Jr. Dismantling Core U.S. Childhood Vaccine Standards**](./healthcare-covid-and-public-health/eo-14407-14420-rfk-jr-gutting-childhood-vaccine-schedule-2026.md) *(Term 2 (2025–Present))*
 - `2026-09-05` · [**Killing \$45 Million in Life-Saving U.S. HIV Response Aid to Namibia**](./healthcare-covid-and-public-health/ending-45-million-namibia-hiv-aid-2026.md) *(Term 2 (2025–Present))*
@@ -413,7 +413,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2017-12-22` · [**Repealing the ACA Individual Mandate With No Replacement Plan**](./healthcare-covid-and-public-health/repealing-aca-individual-mandate-without-replacement.md) *(Term 1 (2017–2021))*
 - `2017-10-12` · [**Terminating ACA Cost-Sharing Reduction Subsidies Overnight**](./healthcare-covid-and-public-health/terminating-aca-csr-subsidies-2017.md) *(Term 1 (2017–2021))*
 
-### 8. [Climate Sabotage, EPA Rollbacks & Public Lands](./climate-epa-and-public-lands/index.md) (55)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](./climate-epa-and-public-lands/index.md)
 
 - `2026-10-29` · [**Fall 2026 EPA/DOT Blitz: Repealing Power-Plant, Vehicle GHG & Methane Rules**](./climate-epa-and-public-lands/epa-repeals-power-plant-carbon-vehicle-ghg-and-methane-rules-2026.md) *(Term 2 (2025–Present))*
 - `2026-10-22` · [**Invoking War Powers for Domestic Oil & 32M-Acre Deep-Sea Mining Off American Samoa**](./climate-epa-and-public-lands/war-powers-domestic-petroleum-and-deep-sea-mining-american-samoa-2026.md) *(Term 2 (2025–Present))*
@@ -471,7 +471,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2017-02-16` · [**Repealing the Coal Stream Protection Rule**](./climate-epa-and-public-lands/repealing-coal-stream-protection-rule.md) *(Term 1 (2017–2021))*
 - `2017-02-08` · [**Fast-Tracking the Dakota Access Pipeline Over Tribal Objections**](./climate-epa-and-public-lands/fast-tracking-dakota-access-pipeline.md) *(Term 1 (2017–2021))*
 
-### 9. [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./taxes-debt-and-safety-net-cuts/index.md) (31)
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./taxes-debt-and-safety-net-cuts/index.md)
 
 - `2026-12-01` · [**FEMA Withholds Minnesota Disaster Relief in Post-Midterm Retribution**](./taxes-debt-and-safety-net-cuts/fema-withholding-minnesota-disaster-relief-post-midterm-retribution-2026.md) *(Term 2 (2025–Present))*
 - `2026-01-28` · [**OMB Secret Spending Defiance & Threatening Sanctuary-State Funding Cutoffs**](./taxes-debt-and-safety-net-cuts/omb-illegal-secret-spending-and-sanctuary-state-funding-blackmail-2026.md) *(Term 2 (2025–Present))*
@@ -505,7 +505,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2017-12-22` · [**Capping the SALT Deduction to Punish Blue-State Taxpayers**](./taxes-debt-and-safety-net-cuts/salt-deduction-cap-punishing-blue-state-families.md) *(Term 1 (2017–2021))*
 - `2017-12-22` · [**2017 Tax Cuts and Jobs Act (TCJA) Billionaire & Corporate Giveaway**](./taxes-debt-and-safety-net-cuts/2017-tax-cuts-and-jobs-act-billionaire-giveaway.md) *(Term 1 (2017–2021))*
 
-### 10. [Union Busting, Worker Harm & Consumer Rip-Offs](./labor-unions-and-consumer-protection/index.md) (32)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](./labor-unions-and-consumer-protection/index.md)
 
 - `2026-09-21` · [**SEC Moves to Rescind Rule 14a-8 Shareholder Proposal Rights**](./labor-unions-and-consumer-protection/sec-gutting-rule-14a-8-shareholder-accountability-2026.md) *(Term 2 (2025–Present))*
 - `2025-09-04` · [**Stalling Airline Delay-Compensation & Disabled-Passenger Wheelchair Rules**](./labor-unions-and-consumer-protection/stalling-airline-passenger-compensation-and-wheelchair-rules.md) *(Term 2 (2025–Present))*
@@ -540,7 +540,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2017-06-27` · [**Delaying and Weakening OSHA Beryllium and Silica Protections**](./labor-unions-and-consumer-protection/delaying-osha-beryllium-and-silica-protections.md) *(Term 1 (2017–2021))*
 - `2017-03-27` · [**Repealing the Fair Pay and Safe Workplaces Anti-Wage-Theft Rule**](./labor-unions-and-consumer-protection/repealing-fair-pay-and-safe-workplaces-rule.md) *(Term 1 (2017–2021))*
 
-### 11. [Dismantling Public Education & Campus Coercion](./education-and-campus-attacks/index.md) (27)
+### [Dismantling Public Education & Campus Coercion](./education-and-campus-attacks/index.md)
 
 - `2026-11-25` · [**NSF Impounds \$1.4B in Science Grants & Chills Foreign Student Enrollment**](./education-and-campus-attacks/nsf-impounding-1-4-billion-federal-research-grants-2026.md) *(Term 2 (2025–Present))*
 - `2025-10-10` · [**Closing Regional ED Civil-Rights Offices & Weakening Special-Education Monitoring**](./education-and-campus-attacks/dismantling-ed-regional-civil-rights-and-idea-monitoring.md) *(Term 2 (2025–Present))*
@@ -570,7 +570,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2018-03-05` · [**Gutting Education Department Systemic Civil-Rights Probes**](./education-and-campus-attacks/gutting-ed-ocr-systemic-civil-rights-probes.md) *(Term 1 (2017–2021))*
 - `2017-02-22` · [**Rescinding Title IX Guidance Protecting Transgender Students**](./education-and-campus-attacks/rescinding-transgender-student-title-ix-guidance.md) *(Term 1 (2017–2021))*
 
-### 12. [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./civil-rights-women-and-lgbtq/index.md) (29)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](./civil-rights-women-and-lgbtq/index.md)
 
 - `2026-11-19` · [**Court Blocks USDA Secretary Brooke Rollins From Proselytizing Federal Workers**](./civil-rights-women-and-lgbtq/usda-secretary-rollins-proselytizing-federal-workers-2026.md) *(Term 2 (2025–Present))*
 - `2025-06-03` · [**Rescinding EMTALA Emergency-Room Abortion Guidance & Gutting Clinic Protection**](./civil-rights-women-and-lgbtq/rescinding-emtala-emergency-abortion-guidance-and-face-act.md) *(Term 2 (2025–Present))*
@@ -602,7 +602,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2019-07-14` · [**Official Xenophobic Rhetoric Driving Discriminatory Federal Policy**](./civil-rights-women-and-lgbtq/official-xenophobic-racist-rhetoric-driving-policy.md) *(Term 1 (2017–2021))*
 - `2018-11-07` · [**Term 1 Rollback of DOJ Policing Oversight and Consent Decrees**](./civil-rights-women-and-lgbtq/rolling-back-doj-policing-oversight-term-1.md) *(Term 1 (2017–2021))*
 
-### 13. [Press Freedom Attacks, Censorship & Cultural Purges](./press-freedom-and-censorship/index.md) (30)
+### [Press Freedom Attacks, Censorship & Cultural Purges](./press-freedom-and-censorship/index.md)
 
 - `2026-12-04` · [**EO 14440 & EO 14422: Culture-War Renaming ('Lake America' & John Wayne)**](./press-freedom-and-censorship/eo-14422-renaming-lake-ontario-lake-america-and-john-wayne-order-2026.md) *(Term 2 (2025–Present))*
 - `2026-11-25` · [**FCC Regulatory Giveaway to Massive Media Conglomerates**](./press-freedom-and-censorship/fcc-media-consolidation-giveaway-2026.md) *(Term 2 (2025–Present))*
@@ -635,7 +635,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2018-04-12` · [**USPS Retaliation Threats Against Amazon and The Washington Post**](./press-freedom-and-censorship/usps-retaliation-threats-amazon-washington-post.md) *(Term 1 (2017–2021))*
 - `2018-01-10` · [**Threatening to Open Up Libel Laws and Revoke NBC Licenses**](./press-freedom-and-censorship/threatening-libel-law-changes-and-nbc-licenses.md) *(Term 1 (2017–2021))*
 
-### 14. [Foreign Policy Recklessness, NATO Sabotage & Wars](./foreign-policy-nato-and-wars/index.md) (49)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](./foreign-policy-nato-and-wars/index.md)
 
 - `2026-11-10` · [**Watchdog Calls to Impeach Defense Secretary Pete Hegseth**](./foreign-policy-nato-and-wars/pogo-impeachment-call-defense-secretary-hegseth-2026.md) *(Term 2 (2025–Present))*
 - `2026-11-02` · [**Slowing & Halting Intelligence Sharing With Congress**](./foreign-policy-nato-and-wars/halting-intelligence-sharing-with-congress-2026.md) *(Term 2 (2025–Present))*
@@ -687,7 +687,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2018-05-08` · [**Tearing Up the Iran Nuclear Deal (JCPOA) & Enabling Breakout Enrichment**](./foreign-policy-nato-and-wars/withdrawing-from-iran-nuclear-deal-jcpoa.md) *(Term 1 (2017–2021))*
 - `2017-05-10` · [**Leaking Classified Israeli Intelligence to Russian Officials in the Oval Office**](./foreign-policy-nato-and-wars/leaking-classified-israeli-intel-to-russians-oval-office.md) *(Term 1 (2017–2021))*
 
-### 15. [Corporate Enforcement Drops & Donor Leniency](./corporate-enforcement-drops/index.md) (67)
+### [Corporate Enforcement Drops & Donor Leniency](./corporate-enforcement-drops/index.md)
 
 - `2026-07-19` · [**Dropped Enforcement Case: Meta (DOL)**](./corporate-enforcement-drops/dropped-case-meta.md) *(Term 2 (2025–Present))*
 - `2026-07-19` · [**Dropped Enforcement Case: Google (DOL)**](./corporate-enforcement-drops/dropped-case-google.md) *(Term 2 (2025–Present))*

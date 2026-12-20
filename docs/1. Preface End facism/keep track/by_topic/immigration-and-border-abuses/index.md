@@ -1,10 +1,10 @@
 ---
-title: "Immigration, Family Separation & ICE/CBP Abuses (50 Individual Harms)"
+title: "Immigration, Family Separation & ICE/CBP Abuses"
 sidebar_label: "Immigration, Family Separation & ICE/CBP Abuses Overview"
 sidebar_position: 0
 ---
 
-# Immigration, Family Separation & ICE/CBP Abuses (50 Documented Harms)
+# Immigration, Family Separation & ICE/CBP Abuses
 
 Individual immigration, asylum, detention, family separation, rendition, and ICE/CBP enforcement abuses across both terms—paired with humane reform and prosecuting current ICE & CBP abuses.
 

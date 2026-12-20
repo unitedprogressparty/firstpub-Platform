@@ -337,11 +337,11 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (50)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (9)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Ethics & Lobbying Probes Into Howard Lutnick, Nvidia Access & China Chip Smuggling**](../by_topic/corruption-and-self-dealing/lutnick-nvidia-china-chip-smuggling-ethics-probe-2026.md) *(Term 2 (2025–Present))* — Solution: [End Corporate Capture & Lobbying Access](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Gold Card & \$5M Platinum Card Residency-for-Sale Scheme**](../by_topic/corruption-and-self-dealing/gold-card-five-million-citizenship-for-sale-scheme.md) *(Term 2 (2025–Present))* — Solution: [Ban Executive Visa-for-Cash Schemes & Require Congressional Authority](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
@@ -353,17 +353,17 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Fast-Tracked Chinese Trademarks for Ivanka Trump**](../by_topic/corruption-and-self-dealing/ivanka-trump-china-trademarks.md) *(Term 1 (2017–2021))* — Solution: [Anti-Nepotism Enforcement & Family Divestiture Rules](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Reversing ZTE Sanctions After Chinese Funding for Trump Project**](../by_topic/corruption-and-self-dealing/zte-sanctions-reversal-china-favors.md) *(Term 1 (2017–2021))* — Solution: [Foreign Emoluments Enforcement & Sanctions Integrity](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (1)
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md)
 
 - [**2020 Census Manipulation & Attempted Exclusion of Residents From Apportionment**](../by_topic/election-subversion-and-jan-6/2020-census-citizenship-question-and-undercount.md) *(Term 1 (2017–2021))* — Solution: [Independent Non-Partisan Census Bureau & House Expansion](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (3)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Slashing NWS Weather-Balloon Launches & Forecasting Office Staffing**](../by_topic/doge-and-civil-service-purges/slashing-nws-weather-balloons-and-forecasting-offices.md) *(Term 2 (2025–Present))* — Solution: [Fully Staff Weather Forecasting Offices & Free Public Warning Systems](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Threatening to Seize USPS Independence & Oust the Postal Board**](../by_topic/doge-and-civil-service-purges/attacking-usps-independence-and-postal-board-of-governors.md) *(Term 2 (2025–Present))* — Solution: [Protect Public USPS Independence & Universal Rural Mail Delivery](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)
 - [**Reckless Firings at FAA Aviation Safety, NOAA Weather & NNSA Nuclear Security**](../by_topic/doge-and-civil-service-purges/purging-faa-noaa-and-nuclear-safety-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect Public-Safety Scientific Agencies From Political Purges](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 
-### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (22)
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md)
 
 - [**50% Tariffs on Canada, 200% Wine Threats & 'Transshipment Scam' Trade War**](../by_topic/tariffs-and-trade-wars/fifty-percent-canada-tariffs-and-transshipment-trade-war-2026.md) *(Term 2 (2025–Present))* — Solution: [End Erratic Unilateral Tariffs & Rebuild Allied Trade](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
 - [**50% Coercive Tariffs on Canada Tied to '51st State' Annexation Threats**](../by_topic/tariffs-and-trade-wars/canada-50-percent-tariff-coercion-and-51st-state.md) *(Term 2 (2025–Present))* — Solution: [Restore Respectful North American Trade & Labor/Climate Standards](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
@@ -388,7 +388,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Section 201 Washing-Machine & Solar-Panel Tariffs**](../by_topic/tariffs-and-trade-wars/washing-machine-and-solar-panel-tariffs.md) *(Term 1 (2017–2021))* — Solution: [Target Subsidies & Invest in Clean Manufacturing Instead of Broad Taxes](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md)
 - [**Withdrawing From TPP Without an Asia-Pacific Trade Alternative**](../by_topic/tariffs-and-trade-wars/withdrawing-from-tpp-without-alternative.md) *(Term 1 (2017–2021))* — Solution: [Rebuild Fair Multilateral Trade Alliances](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (7)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Gutting NOAA/NWS Climate Data Portals & Hurricane-Research Flight Capacity**](../by_topic/climate-epa-and-public-lands/dismantling-noaa-climate-portals-and-hurricane-flights.md) *(Term 2 (2025–Present))* — Solution: [Protect NOAA Weather Forecasting & Public Climate Data](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Fast-Tracking Deep-Sea Seabed Mining & Gutting Appliance Efficiency Standards**](../by_topic/climate-epa-and-public-lands/deep-sea-mining-and-repealing-appliance-efficiency-standards.md) *(Both Terms)* — Solution: [Enforce Ocean Ecosystem Moratoriums & Modern Efficiency Standards](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md)
@@ -398,25 +398,25 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Opening the Northeast Canyons Marine Monument to Commercial Fishing**](../by_topic/climate-epa-and-public-lands/shrinking-northeast-canyons-marine-monument.md) *(Term 1 (2017–2021))* — Solution: [Restore Full Marine Monument & Deep-Sea Habitat Protections](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
 - [**Revoking the National Ocean Policy to Favor Resource Extraction**](../by_topic/climate-epa-and-public-lands/revoking-obama-ocean-policy-eo-13840.md) *(Term 1 (2017–2021))* — Solution: [Restore Science-Based Ocean Stewardship & Conservation](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md)
 
-### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (1)
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md)
 
 - [**Overhauling the \$42.5B BEAD Rural Broadband Program to Sideline Fiber & Municipal Networks**](../by_topic/taxes-debt-and-safety-net-cuts/overhauling-bead-rural-broadband-against-fiber-and-munis.md) *(Term 2 (2025–Present))* — Solution: [Invest in Open Fiber & Municipal Rural Broadband](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (2)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Eliminating Minority Business Development Agency & Slashing USDA Civil Rights**](../by_topic/civil-rights-women-and-lgbtq/canceling-minority-business-and-black-farmer-relief.md) *(Term 2 (2025–Present))* — Solution: [Close the Racial Wealth Gap & Enforce Equitable Economic Access](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 - [**Removing Racial, Gender & LGBTQ+ Demographic Data from Federal Surveys**](../by_topic/civil-rights-women-and-lgbtq/removing-demographic-and-lgbtq-data-from-federal-surveys.md) *(Term 2 (2025–Present))* — Solution: [Mandate Transparent, Inclusive Federal Demographic Data](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (3)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Suppressing Federal Climate, Health & Labor Datasets and Advisory Boards**](../by_topic/press-freedom-and-censorship/suppressing-federal-science-data-and-advisory-boards.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Federal Statistics & Scientific Advisory Boards](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 - [**Repealing Net Neutrality & Threatening Independent Federal Economic Statistics**](../by_topic/press-freedom-and-censorship/repealing-net-neutrality-and-suppressing-economic-data.md) *(Both Terms)* — Solution: [Restore Net Neutrality & Statutory Independence of Federal Data Agencies](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 - [**Sharpiegate: Doctored Hurricane Map and NOAA Gag Threat**](../by_topic/press-freedom-and-censorship/sharpiegate-doctored-noaa-hurricane-map-nws-gag.md) *(Term 1 (2017–2021))* — Solution: [Enact Binding Scientific Integrity Laws Shielding Forecasters](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 
-### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (1)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
 - [**Alienating South Korea, Japan & Taiwan With Transactional Tariffs & Shakedowns**](../by_topic/foreign-policy-nato-and-wars/alienating-japan-south-korea-taiwan-protectionism.md) *(Term 2 (2025–Present))* — Solution: [Rebuild Trusted Indo-Pacific Trade & Defense Alliances](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (1)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Auto, Freight & Transportation Enforcement Cases (12 Companies)**](../by_topic/corporate-enforcement-drops/sector-auto-and-transportation.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

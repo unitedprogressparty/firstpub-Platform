@@ -7,6 +7,15 @@ sidebar_label: "Dan Brouillette"
 
 > **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: Energy (DOE)](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOE.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=Dan%20Brouillette%20%28Energy%20Secretary%2C%20Term%201%29)
 
+<div style={{display: "flex", alignItems: "center", gap: "1rem", margin: "0.75rem 0 1.25rem"}}>
+  <img src="/img/officials/dan-brouillette.jpg" alt="Portrait of Dan Brouillette" width="130" style={{width: "130px", height: "160px", objectFit: "cover", objectPosition: "top", borderRadius: "8px", border: "1px solid var(--ifm-color-emphasis-300)", flexShrink: 0}} />
+  <div>
+    <div style={{fontSize: "1.05rem", fontWeight: 700}}>Dan Brouillette</div>
+    <div style={{opacity: 0.85, fontSize: "0.92rem"}}>Energy Secretary, Term 1 · Official (Federal Officeholder)</div>
+    <div style={{opacity: 0.7, fontSize: "0.8rem", marginTop: "0.25rem"}}>Portrait via Wikimedia / Wikipedia public record.</div>
+  </div>
+</div>
+
 | Profile Field | Verified Record |
 | :--- | :--- |
 | **Name** | **Dan Brouillette** |

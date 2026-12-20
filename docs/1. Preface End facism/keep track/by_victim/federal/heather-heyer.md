@@ -1,7 +1,7 @@
 ---
-title: "Heather Heyer (2017)"
-sidebar_label: "Heather Heyer (2017-08-12)"
-sidebar_position: 13
+title: "Heather Heyer"
+sidebar_label: "Heather Heyer"
+sidebar_position: 21
 ---
 
 # Heather Heyer
@@ -41,7 +41,7 @@ Fields was convicted on 29 federal hate-crime counts and state first-degree murd
 
 ---
 
-## Verified Database Records (6 Matched)
+## Verified Database Records
 
 - **`2019-04-26` — WTFJHT First-Term Day 827 (2019-04-26): Defensive.**: 1/ **Trump defended his 2017 comment that there were "very fine people on both sides" of the white supremacist protests in Charlottesville**, in which an avowed neo-Nazi rammed his car into a group of protesters, killing a woman and injuring dozens of other...
 - **`2017-08-25` — WTFJHT First-Term Day 218 (2017-08-25): Must do better.**: 1/ **Trump’s top economic adviser said the White House “must do better in consistently and unequivocally” condemning hate groups**. Gary Cohn, a prominent Jewish member of Trump’s administration, drafted a letter of resignation after Trump defended the whit...
@@ -52,4 +52,4 @@ Fields was convicted on 29 federal hate-crime counts and state first-degree murd
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Heather%20Heyer)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Heather%20Heyer)

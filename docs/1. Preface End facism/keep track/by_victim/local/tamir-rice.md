@@ -1,7 +1,7 @@
 ---
-title: "Tamir Rice (2014)"
-sidebar_label: "Tamir Rice (2014-11-22)"
-sidebar_position: 25
+title: "Tamir Rice"
+sidebar_label: "Tamir Rice"
+sidebar_position: 35
 ---
 
 # Tamir Rice
@@ -41,4 +41,4 @@ Loehmann had previously been deemed emotionally unfit for duty at a smaller poli
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Tamir%20Rice)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Tamir%20Rice)

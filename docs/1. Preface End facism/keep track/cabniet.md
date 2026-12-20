@@ -1,5 +1,5 @@
 ---
-title: "Cabinet, Agencies, Leadership Accountability Index (2016–2021, 2024–Present)"
+title: "Cabinet, Agencies & Leadership Accountability Index"
 sidebar_label: "Cabinet, Agencies, Officials"
 ---
 

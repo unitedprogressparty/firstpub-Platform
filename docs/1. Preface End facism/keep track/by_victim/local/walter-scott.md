@@ -1,7 +1,7 @@
 ---
-title: "Walter Scott (2015)"
-sidebar_label: "Walter Scott (2015-04-04)"
-sidebar_position: 24
+title: "Walter Scott"
+sidebar_label: "Walter Scott"
+sidebar_position: 34
 ---
 
 # Walter Scott
@@ -41,4 +41,4 @@ After a hung state jury, Slager pleaded guilty in federal court to violating Sco
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Walter%20Scott)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Walter%20Scott)

@@ -350,11 +350,11 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (65)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (6)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**250-Foot Triumphal Arch Vanity Project Near Arlington Blocked by Court**](../by_topic/corruption-and-self-dealing/court-blocks-250-foot-triumphal-arch-arlington-vanity-project-2026.md) *(Term 2 (2025–Present))* — Solution: [Stop Unappropriated Vanity Construction](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Arlington National Cemetery Politicization & Historical Purges**](../by_topic/corruption-and-self-dealing/arlington-national-cemetery-politicization-and-purges.md) *(Term 2 (2025–Present))* — Solution: [Protect Military Cemeteries from Partisan Misuse & Historical Erasure](../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md)
@@ -363,20 +363,20 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Firing Pandemic Oversight Chair & Stripping \$2T Relief Transparency**](../by_topic/corruption-and-self-dealing/ppp-pandemic-oversight-gutting.md) *(Term 1 (2017–2021))* — Solution: [Real-Time Public Federal Spending Ledgers & Protected IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Diverting U.S. Air Force Crews to Trump Turnberry Resort**](../by_topic/corruption-and-self-dealing/turnberry-military-stopover-funneling.md) *(Term 1 (2017–2021))* — Solution: [Mandatory Divestiture & Pentagon Contracting Audits](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (3)
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md)
 
 - [**Inciting the January 6 Capitol Insurrection & 187 Minutes of Inaction**](../by_topic/election-subversion-and-jan-6/january-6-capitol-attack-and-187-minutes.md) *(Term 1 (2017–2021))* — Solution: [Enforce 14th Amendment Insurrection Disqualification & Anti-Fascist Safeguards](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md)
 - [**Draft Executive Order Ordering the Military to Seize State Voting Machines**](../by_topic/election-subversion-and-jan-6/draft-executive-order-to-seize-voting-machines.md) *(Term 1 (2017–2021))* — Solution: [Constitutional Guardrails Prohibiting Military Interference in Elections](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md)
 - [**Blocking the 2020 GSA Transition & National-Security Briefings**](../by_topic/election-subversion-and-jan-6/blocking-2020-gsa-presidential-transition.md) *(Term 1 (2017–2021))* — Solution: [Mandate Automatic Post-Election Transition Access](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 
-### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (4)
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md)
 
 - [**Military-Base & State Mega-Tent Detention Camps (Fort Bliss & Alligator Alcatraz)**](../by_topic/immigration-and-border-abuses/mega-tent-detention-camps-fort-bliss-and-alligator-alcatraz.md) *(Term 2 (2025–Present))* — Solution: [Ban Makeshift Tent Camps & Enforce Humane Detention Standards](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Handing Over 40%+ of the Southern Border to Active-Duty Military Zones**](../by_topic/immigration-and-border-abuses/militarizing-southern-border-and-domestic-troops.md) *(Term 2 (2025–Present))* — Solution: [Restore Posse Comitatus Firewall & Civilian Border Stewardship](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Using Guantanamo Bay Military Base as a Migrant Detention Camp**](../by_topic/immigration-and-border-abuses/guantanamo-bay-migrant-detention-camp.md) *(Term 2 (2025–Present))* — Solution: [Close Offshore Migrant Detention & End Militarized Immigration Custody](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Fake National Emergency to Divert \$10B+ Pentagon Funds to Border Wall**](../by_topic/immigration-and-border-abuses/border-wall-pentagon-fund-diversion.md) *(Term 1 (2017–2021))* — Solution: [Reform National Emergencies Act & Enforce Congressional Power of the Purse](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 
-### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (12)
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md)
 
 - [**Repeatedly Threatening to Invoke the Insurrection Act Against U.S. Protests**](../by_topic/weaponized-doj-and-rule-of-law/threatening-to-invoke-insurrection-act-domestically.md) *(Term 2 (2025–Present))* — Solution: [Reform the Insurrection Act to Require Rapid Congressional Approval](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md)
 - [**Deploying Armed National Guard & Federal Forces to D.C., L.A., Chicago & Portland**](../by_topic/weaponized-doj-and-rule-of-law/national-guard-and-federal-agents-in-dc-la-chicago-portland.md) *(Term 2 (2025–Present))* — Solution: [Tighten Posse Comitatus Limits & Require Consent for Domestic Troops](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md)
@@ -391,7 +391,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Blanket Stonewalling of Congressional Subpoenas & Impeachment Witnesses**](../by_topic/weaponized-doj-and-rule-of-law/blocking-congressional-subpoenas-impeachment.md) *(Term 1 (2017–2021))* — Solution: [Enforceable Congressional Subpoena Power & Fast-Track Judicial Review](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)
 - [**Pardoning War Criminal Eddie Gallagher & Overruling Navy Leaders**](../by_topic/weaponized-doj-and-rule-of-law/pardoning-eddie-gallagher-overruling-navy.md) *(Term 1 (2017–2021))* — Solution: [Protect Military Justice & Geneva Convention Accountability](../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (5)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**EPA Repeals 2009 Greenhouse Gas Endangerment Finding & 'Dept. of War' Coal Order**](../by_topic/climate-epa-and-public-lands/epa-repeals-greenhouse-gas-endangerment-finding-and-coal-war-order-2026.md) *(Term 2 (2025–Present))* — Solution: [Codify Greenhouse Gas Regulation & Carbon Pricing](../../../4.%20Domestic%20Agenda/3.%20Environmental/2.%20Carbon%20Tax.md)
 - [**Ordering Agencies to 'Sunset' Energy & Environmental Regulations Without Congress (EO 14270)**](../by_topic/climate-epa-and-public-lands/eo-14270-conditional-sunset-of-energy-and-env-rules.md) *(Term 2 (2025–Present))* — Solution: [Restore APA Rulemaking & End Unilateral Regulatory Sunsets](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
@@ -399,27 +399,27 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Greenlighting the Pebble Mine Threat to Bristol Bay Salmon**](../by_topic/climate-epa-and-public-lands/greenlighting-pebble-mine-bristol-bay.md) *(Term 1 (2017–2021))* — Solution: [Protect Critical Watersheds & Indigenous Fisheries](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
 - [**Fast-Tracking the Dakota Access Pipeline Over Tribal Objections**](../by_topic/climate-epa-and-public-lands/fast-tracking-dakota-access-pipeline.md) *(Term 1 (2017–2021))* — Solution: [Honor Tribal Treaties & Require Full Environmental Reviews](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) *(Both Terms)* — Solution: [Codify Unconditional Federal & Public-Sector Collective Bargaining](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
 
-### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (1)
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md)
 
 - [**Threatening K–12 Schools Over History Curriculum & Banning Books on Military Bases**](../by_topic/education-and-campus-attacks/federal-curriculum-censorship-and-k12-book-bans.md) *(Both Terms)* — Solution: [Outlaw Ideological Censorship & Guarantee Honest History Instruction](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (2)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Purging Civil-Rights & Diversity Plaques, Exhibits & Monuments Across Federal Sites**](../by_topic/civil-rights-women-and-lgbtq/purging-diversity-and-history-plaques-federal-sites.md) *(Term 2 (2025–Present))* — Solution: [Protect Honest Public History & Veterans' Memorials](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 - [**Banning & Purging Transgender Service Members from the U.S. Military**](../by_topic/civil-rights-women-and-lgbtq/banning-transgender-service-members-from-us-military.md) *(Both Terms)* — Solution: [Guarantee Full Open Military Service & Equal Benefits for LGBTQ+ Troops](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (4)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Banning Hundreds of Books Across DoDEA Schools & the U.S. Naval Academy**](../by_topic/press-freedom-and-censorship/dodea-and-naval-academy-book-bans.md) *(Term 2 (2025–Present))* — Solution: [Ban Federal Censorship & Protect School Library Freedom](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
 - [**Evicting Legacy Newsrooms from Pentagon Desks & Restricting Military Reporting**](../by_topic/press-freedom-and-censorship/pentagon-press-office-evictions-and-access-restrictions.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Nonpartisan Press Access Across Defense & Executive Agencies](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 - [**Purging Thousands of Federal Health, Climate, Civil-Rights & History Webpages**](../by_topic/press-freedom-and-censorship/purging-federal-websites-datasets-and-historical-archives.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Open Public Datasets & Independent Archival Integrity](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
 - [**Retaliating Against Whistleblowers & Gutting the Office of Special Counsel**](../by_topic/press-freedom-and-censorship/retaliating-against-government-whistleblowers.md) *(Both Terms)* — Solution: [Ironclad Whistleblower Protections & Independent Special Counsel](../../10.%20Peaceful%20Resistance%20Guide.md)
 
-### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (27)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
 - [**Watchdog Calls to Impeach Defense Secretary Pete Hegseth**](../by_topic/foreign-policy-nato-and-wars/pogo-impeachment-call-defense-secretary-hegseth-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore Civilian Military Accountability & Oversight](../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md)
 - [**Slowing & Halting Intelligence Sharing With Congress**](../by_topic/foreign-policy-nato-and-wars/halting-intelligence-sharing-with-congress-2026.md) *(Term 2 (2025–Present))* — Solution: [Enforce Mandatory Intelligence-Committee Briefings](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)

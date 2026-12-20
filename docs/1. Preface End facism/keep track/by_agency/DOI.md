@@ -359,11 +359,11 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (37)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (5)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**250-Foot Triumphal Arch Vanity Project Near Arlington Blocked by Court**](../by_topic/corruption-and-self-dealing/court-blocks-250-foot-triumphal-arch-arlington-vanity-project-2026.md) *(Term 2 (2025–Present))* — Solution: [Stop Unappropriated Vanity Construction](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**\$400M White House Ballroom: \$333M Donors, Foreign Steel & \$352M Diverted Secret Service Funds**](../by_topic/corruption-and-self-dealing/white-house-ballroom-333m-donors-352m-secret-service-diversion-2026.md) *(Term 2 (2025–Present))* — Solution: [Ban Private Donor Slush Funds & Protect Appropriations](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
@@ -371,13 +371,13 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Term 1 Cabinet Ethics Scandals (Price, Zinke, Ross & Carson)**](../by_topic/corruption-and-self-dealing/cabinet-ethics-scandals-price-zinke-ross-carson.md) *(Term 1 (2017–2021))* — Solution: [Strict Cabinet Financial Disclosure & Inspector General Independence](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Interior Secretary Ryan Zinke & 18 Federal Ethics Probes**](../by_topic/corruption-and-self-dealing/ryan-zinke-interior-18-ethics-probes.md) *(Term 1 (2017–2021))* — Solution: [Enforceable Cabinet Ethics Codes & IG Referrals](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (3)
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md)
 
 - [**Border-Wall Bulldozers Cutting Through Ancient Las Playas Intaglio Indigenous Geoglyph**](../by_topic/immigration-and-border-abuses/border-wall-destroying-las-playas-intaglio-indigenous-geoglyph-2026.md) *(Term 2 (2025–Present))* — Solution: [Halt Border Wall Waivers & Honor Tribal Heritage Treaties](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md)
 - [**Handing Over 40%+ of the Southern Border to Active-Duty Military Zones**](../by_topic/immigration-and-border-abuses/militarizing-southern-border-and-domestic-troops.md) *(Term 2 (2025–Present))* — Solution: [Restore Posse Comitatus Firewall & Civilian Border Stewardship](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Cutting Legal Counsel for 26,000 Unaccompanied Children & Public-Charge Suit**](../by_topic/immigration-and-border-abuses/cutting-legal-counsel-for-26000-migrant-children-clinic-v-rubio.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Appointed Legal Counsel for All Children in Immigration Court](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (5)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Gutting USGS Earthquake, Volcano & Water-Monitoring Networks**](../by_topic/doge-and-civil-service-purges/gutting-usgs-earthquake-water-and-geological-monitoring.md) *(Term 2 (2025–Present))* — Solution: [Fully Fund USGS Hazard, Water & Geological Monitoring Infrastructure](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
@@ -385,11 +385,11 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Relocating BLM Headquarters to Grand Junction to Hollow Out Staff**](../by_topic/doge-and-civil-service-purges/blm-hq-relocation-grand-junction.md) *(Term 1 (2017–2021))* — Solution: [Restore Career Public-Lands Leadership & Expertise](../../../Agencies/DOGE_OPM_GSA.md)
 - [**EO 13777 Agency Deregulation Task Forces Stacked With Lobbyists**](../by_topic/doge-and-civil-service-purges/eo-13777-deregulation-task-forces.md) *(Term 1 (2017–2021))* — Solution: [End Corporate Capture & Restore Rulemaking Transparency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (1)
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md)
 
 - [**Tear-Gassing Peaceful Lafayette Square Protesters for a Photo-Op**](../by_topic/weaponized-doj-and-rule-of-law/lafayette-square-peaceful-protester-assault.md) *(Term 1 (2017–2021))* — Solution: [FPAUDJA: End Qualified Immunity, Demilitarize Police & Protect Peaceful Assembly](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (18)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Invoking War Powers for Domestic Oil & 32M-Acre Deep-Sea Mining Off American Samoa**](../by_topic/climate-epa-and-public-lands/war-powers-domestic-petroleum-and-deep-sea-mining-american-samoa-2026.md) *(Term 2 (2025–Present))* — Solution: [Ban Destructive Deep-Sea Mining & Abuse of War Powers](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md)
 - [**EO 14408 & DOI Arctic Drilling Blitz: Opening NPR-A & Cutting Fossil-Fuel Royalties**](../by_topic/climate-epa-and-public-lands/arctic-npra-public-lands-oil-drilling-and-royalty-giveaway-2026.md) *(Term 2 (2025–Present))* — Solution: [End Public-Land Oil Giveaways & Restore Royalty Rates](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md)
@@ -410,16 +410,16 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Repealing the Coal Stream Protection Rule**](../by_topic/climate-epa-and-public-lands/repealing-coal-stream-protection-rule.md) *(Term 1 (2017–2021))* — Solution: [Ban Toxic Mining Waste Dumping & Restore Water Protections](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
 - [**Fast-Tracking the Dakota Access Pipeline Over Tribal Objections**](../by_topic/climate-epa-and-public-lands/fast-tracking-dakota-access-pipeline.md) *(Term 1 (2017–2021))* — Solution: [Honor Tribal Treaties & Require Full Environmental Reviews](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (2)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Purging Civil-Rights & Diversity Plaques, Exhibits & Monuments Across Federal Sites**](../by_topic/civil-rights-women-and-lgbtq/purging-diversity-and-history-plaques-federal-sites.md) *(Term 2 (2025–Present))* — Solution: [Protect Honest Public History & Veterans' Memorials](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 - [**Undermining Indigenous Treaties, Sacred Sites & Tribal Sovereignty**](../by_topic/civil-rights-women-and-lgbtq/undermining-indigenous-treaties-and-tribal-sovereignty.md) *(Both Terms)* — Solution: [Honor All Tribal Treaties, Sacred Lands & Fully Fund Tribal Services](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (2)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**EO 14440 & EO 14422: Culture-War Renaming ('Lake America' & John Wayne)**](../by_topic/press-freedom-and-censorship/eo-14422-renaming-lake-ontario-lake-america-and-john-wayne-order-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore Nonpartisan Geographic Naming Boards](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 - [**Purging Thousands of Federal Health, Climate, Civil-Rights & History Webpages**](../by_topic/press-freedom-and-censorship/purging-federal-websites-datasets-and-historical-archives.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Open Public Datasets & Independent Archival Integrity](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (1)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Pharmaceuticals & Biotech Enforcement Cases (10 Companies)**](../by_topic/corporate-enforcement-drops/sector-pharmaceuticals.md) *(Term 2 (2025–Present))* — Solution: [End Pharma Monopoly Leniency & Prosecute Healthcare Fraud](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)

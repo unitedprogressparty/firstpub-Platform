@@ -1,6 +1,6 @@
 ---
-title: "Mohammad Nazeer Paktyawal (2026)"
-sidebar_label: "Mohammad Nazeer Paktyawal (2026-03-15)"
+title: "Mohammad Nazeer Paktyawal"
+sidebar_label: "Mohammad Nazeer Paktyawal"
 sidebar_position: 5
 ---
 
@@ -41,10 +41,10 @@ Veteran groups and human-rights advocates condemned the detention and rapid deat
 
 ---
 
-## Verified Database Records (1 Matched)
+## Verified Database Records
 
 - **`2026-03-15` — TAT #2779: Mohammad Nazeer Paktyawal, an Afghan who had fought for US Special Forces, died in ICE custody within a day of his arres...**: Mohammad Nazeer Paktyawal, an Afghan who had fought for US Special Forces, died in ICE custody within a day of his arrest.
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Mohammad%20Nazeer%20Paktyawal)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Mohammad%20Nazeer%20Paktyawal)

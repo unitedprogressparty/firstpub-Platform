@@ -1,7 +1,7 @@
 ---
-title: "Ryan Whitaker (2020)"
-sidebar_label: "Ryan Whitaker (2020-05-21)"
-sidebar_position: 12
+title: "Ryan Whitaker"
+sidebar_label: "Ryan Whitaker"
+sidebar_position: 16
 ---
 
 # Ryan Whitaker
@@ -41,4 +41,4 @@ No officer was criminally charged. Phoenix paid a \$3 million wrongful-death set
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Ryan%20Whitaker)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Ryan%20Whitaker)

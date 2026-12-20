@@ -1,7 +1,7 @@
 ---
-title: "George Floyd (2020)"
-sidebar_label: "George Floyd (2020-05-25)"
-sidebar_position: 11
+title: "George Floyd"
+sidebar_label: "George Floyd"
+sidebar_position: 15
 ---
 
 # George Floyd
@@ -41,4 +41,4 @@ Chauvin was convicted of state murder and manslaughter (22.5 years) and pleaded 
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=George%20Floyd)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=George%20Floyd)

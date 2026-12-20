@@ -1,7 +1,7 @@
 ---
-title: "Daunte Wright (2021)"
-sidebar_label: "Daunte Wright (2021-04-11)"
-sidebar_position: 10
+title: "Daunte Wright"
+sidebar_label: "Daunte Wright"
+sidebar_position: 14
 ---
 
 # Daunte Wright
@@ -41,4 +41,4 @@ Potter was convicted of first- and second-degree manslaughter in December 2021, 
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Daunte%20Wright)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Daunte%20Wright)

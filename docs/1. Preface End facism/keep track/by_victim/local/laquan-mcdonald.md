@@ -1,7 +1,7 @@
 ---
-title: "Laquan McDonald (2014)"
-sidebar_label: "Laquan McDonald (2014-10-20)"
-sidebar_position: 26
+title: "Laquan McDonald"
+sidebar_label: "Laquan McDonald"
+sidebar_position: 36
 ---
 
 # Laquan McDonald
@@ -41,4 +41,4 @@ Van Dyke became the first Chicago officer convicted of murder in half a century 
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Laquan%20McDonald)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Laquan%20McDonald)

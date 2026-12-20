@@ -1,10 +1,10 @@
 ---
-title: "DOGE, Civil Service Purges & Impoundments (48 Individual Harms)"
+title: "DOGE, Civil Service Purges & Impoundments"
 sidebar_label: "DOGE, Civil Service Purges & Impoundments Overview"
 sidebar_position: 0
 ---
 
-# DOGE, Civil Service Purges & Impoundments (48 Documented Harms)
+# DOGE, Civil Service Purges & Impoundments
 
 Individual acts dismantling federal agencies, firing career public servants, seizing Treasury payment systems, and unlawfully impounding congressional appropriations.
 

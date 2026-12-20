@@ -370,11 +370,11 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (62)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (9)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Obstructing CIGIE & Purging Deputy Ethics and Oversight Officials**](../by_topic/corruption-and-self-dealing/obstructing-cigie-and-firing-ethics-ig-deputies.md) *(Term 2 (2025–Present))* — Solution: [Enforce For-Cause Removal & Dedicated Funding for Inspectors General](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Steering GSA & Federal Procurement Contracts to Donor-Linked Firms**](../by_topic/corruption-and-self-dealing/steering-gsa-and-federal-procurement-to-donor-firms.md) *(Term 2 (2025–Present))* — Solution: [Mandate Independent Procurement Review & Conflict-of-Interest Bans](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
@@ -386,17 +386,17 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Trump International Hotel Foreign Emoluments**](../by_topic/corruption-and-self-dealing/trump-international-hotel-foreign-emoluments.md) *(Term 1 (2017–2021))* — Solution: [Mandatory Blind Trusts, Divestiture & Emoluments Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Blocking FBI HQ Relocation to Protect the Trump D.C. Hotel**](../by_topic/corruption-and-self-dealing/gsa-fbi-hq-relocation-self-dealing.md) *(Term 1 (2017–2021))* — Solution: [Ban Presidential Interference in Federal Real-Estate Deals](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (3)
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md)
 
 - [**Court-Blocked SAVE & SSA National Voter-Purge Database**](../by_topic/election-subversion-and-jan-6/court-blocked-save-voter-purge-citizenship-database.md) *(Term 2 (2025–Present))* — Solution: [Ban Unlawful Federal Voter-Purge Databases & Enforce Privacy Act](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
 - [**Dismantling U.S. Election Assistance Commission Standards & Capacity**](../by_topic/election-subversion-and-jan-6/dismantling-election-assistance-commission-capacity.md) *(Term 2 (2025–Present))* — Solution: [Protect EAC Independence & Mandatory Election Infrastructure Grants](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
 - [**Blocking the 2020 GSA Transition & National-Security Briefings**](../by_topic/election-subversion-and-jan-6/blocking-2020-gsa-presidential-transition.md) *(Term 1 (2017–2021))* — Solution: [Mandate Automatic Post-Election Transition Access](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 
-### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (1)
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md)
 
 - [**Weaponizing the Social Security 'Death Master File' Against Living Immigrants**](../by_topic/immigration-and-border-abuses/weaponizing-social-security-death-master-file-self-deportation.md) *(Term 2 (2025–Present))* — Solution: [Prohibit Falsifying Social Security Records for Enforcement Coercion](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/3.%20Social%20Security.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (25)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Leaving 55%+ of Inspector General Posts Vacant & Nominating Conflicted Watchdog Eric Ueland**](../by_topic/doge-and-civil-service-purges/leaving-55-percent-inspector-general-posts-vacant-2026.md) *(Term 2 (2025–Present))* — Solution: [Mandate Independent, Fully Staffed Inspectors General](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Forcing U.S. Forest Service Headquarters Relocation to Purge Career Experts**](../by_topic/doge-and-civil-service-purges/forest-service-headquarters-relocation-purge-2026.md) *(Term 2 (2025–Present))* — Solution: [Reverse Political Relocations & Rebuild Forest Service Staff](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
@@ -424,53 +424,53 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Creating Unaccountable 'DOGE' Under Unconfirmed Billionaire Elon Musk**](../by_topic/doge-and-civil-service-purges/doge-creation-and-unvetted-takeover.md) *(Term 2 (2025–Present))* — Solution: [Abolish DOGE, Audit All Data Access & Enforce Appointments Clause](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 - [**35-Day Longest Federal Shutdown in U.S. History Over Border Wall**](../by_topic/doge-and-civil-service-purges/shutdown-2018-2019-longest-35-days.md) *(Term 1 (2017–2021))* — Solution: [Automatic Continuing Resolutions to End Shutdown Hostage-Taking](../../../Federal%20budget.md)
 
-### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (1)
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md)
 
 - [**Unconstitutional Retaliatory Executive Orders Punishing Law Firms**](../by_topic/weaponized-doj-and-rule-of-law/retaliatory-orders-against-major-law-firms.md) *(Term 2 (2025–Present))* — Solution: [Day-One Rescission & Statutory Ban on Retaliatory Executive Blacklists](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 
-### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (3)
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md)
 
 - [**Cutting VA PACT Act, Toxic-Exposure & Mental-Health Staffing Targets**](../by_topic/healthcare-covid-and-public-health/cutting-va-pact-act-and-veterans-mental-health-staffing.md) *(Term 2 (2025–Present))* — Solution: [Fully Staff VA Medical Centers, PACT Act Claims & Crisis Lines](../../../Departments/VA.md)
 - [**Gutting ARPA-H & National Cancer Institute Research Staff**](../by_topic/healthcare-covid-and-public-health/gutting-arpa-h-and-nci-cancer-research-staff.md) *(Term 2 (2025–Present))* — Solution: [Restore Predictable Cancer, ARPA-H & Clinical-Trial Funding](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md)
 - [**Freezing Billions in NIH Cancer, Alzheimer's & Clinical Trial Grants**](../by_topic/healthcare-covid-and-public-health/slashing-nih-biomedical-and-cancer-research.md) *(Term 2 (2025–Present))* — Solution: [Expand Open-Source Public Biomedical Research Labs & Stable NIH Funding](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (3)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Dismantling EPA's Independent Office of Research and Development (ORD)**](../by_topic/climate-epa-and-public-lands/gutting-epa-office-of-research-and-development.md) *(Term 2 (2025–Present))* — Solution: [Restore Independent EPA Science & Chemical Risk Assessments](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 - [**Gutting NOAA/NWS Climate Data Portals & Hurricane-Research Flight Capacity**](../by_topic/climate-epa-and-public-lands/dismantling-noaa-climate-portals-and-hurricane-flights.md) *(Term 2 (2025–Present))* — Solution: [Protect NOAA Weather Forecasting & Public Climate Data](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Mass Firings Across the National Park Service & U.S. Forest Service**](../by_topic/climate-epa-and-public-lands/gutting-national-park-service-and-forest-service-staff.md) *(Term 2 (2025–Present))* — Solution: [Fully Staff Public Lands, Rangers & Federal Wildfire Corps](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 
-### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (4)
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md)
 
 - [**Gutting SBA Staff & Restricting Small-Business and Disaster Lending**](../by_topic/taxes-debt-and-safety-net-cuts/gutting-sba-lending-staff-and-disaster-loan-access.md) *(Term 2 (2025–Present))* — Solution: [Rebuild SBA Field Offices & Expand Small-Business Capital](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
 - [**Killing Free IRS Direct File & Firing Billionaire Tax Auditors**](../by_topic/taxes-debt-and-safety-net-cuts/killing-free-irs-direct-file-and-gutting-billionaire-audits.md) *(Term 2 (2025–Present))* — Solution: [Permanent Free Direct File & Mandatory Ultra-Wealthy Audits](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md)
 - [**Gutting Social Security Administration Staff, Phone Access & Field Offices**](../by_topic/taxes-debt-and-safety-net-cuts/gutting-social-security-administration-offices-and-staff.md) *(Term 2 (2025–Present))* — Solution: [Scrap the Payroll Tax Cap & Expand Social Security Benefits](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/3.%20Social%20Security.md)
 - [**Slashing HUD Staff, Section 8 Vouchers & Homelessness Grants**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-hud-section-8-and-homelessness-housing-aid.md) *(Both Terms)* — Solution: [Massive Public Housing Expansion, Rent Caps & Housing First](../../../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/6.%20Expand%20Public%20Housing.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (4)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Cutting DOL Wage & Hour Division Investigators & Anti-Wage-Theft Enforcement**](../by_topic/labor-unions-and-consumer-protection/cutting-dol-wage-and-hour-investigators.md) *(Term 2 (2025–Present))* — Solution: [Double Wage-Theft Investigators & Raise Penalties](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md)
 - [**Pausing Coal-Miner Black-Lung Silica Protections & Closing MSHA Safety Offices**](../by_topic/labor-unions-and-consumer-protection/weakening-mine-safety-silica-rules-and-child-labor-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Enforce Strict Mine Safety, Black-Lung Care & Zero-Tolerance Child-Labor Laws](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/3.%20Child%20Protections.md)
 - [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) *(Both Terms)* — Solution: [Codify Unconditional Federal & Public-Sector Collective Bargaining](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
 - [**Shutting Down the Consumer Financial Protection Bureau (CFPB)**](../by_topic/labor-unions-and-consumer-protection/shutting-down-cfpb-and-halting-consumer-protection.md) *(Both Terms)* — Solution: [Fully Fund & Empower the CFPB Against Predatory Finance](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
 
-### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (4)
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md)
 
 - [**Closing Regional ED Civil-Rights Offices & Weakening Special-Education Monitoring**](../by_topic/education-and-campus-attacks/dismantling-ed-regional-civil-rights-and-idea-monitoring.md) *(Term 2 (2025–Present))* — Solution: [Restore OCR Field Offices & Enforce Special-Education Rights](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
 - [**Freezing Federal Arts, Humanities & STEM Fellowships at Public Universities**](../by_topic/education-and-campus-attacks/freezing-neh-nea-nsf-university-fellowships.md) *(Term 2 (2025–Present))* — Solution: [Protect Peer-Reviewed STEM, Arts & Humanities Fellowships](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 - [**Signing Executive Order 14242 to Dismantle the Department of Education**](../by_topic/education-and-campus-attacks/executive-order-to-dismantle-department-of-education.md) *(Term 2 (2025–Present))* — Solution: [Rebuild the Department of Education & Fully Fund Universal Public Schools](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
 - [**Canceling \$900M in Education Research & \$600M in Teacher-Training Grants**](../by_topic/education-and-campus-attacks/gutting-ies-education-research-and-teacher-prep-grants.md) *(Term 2 (2025–Present))* — Solution: [Invest in Evidence-Based Instruction & Fully Funded Teacher Pipelines](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/falling%20performance,%20prepare%20for%20the%20future.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (1)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Revoking LBJ's 1965 Civil-Rights Order (EO 11246) & Purging Federal DEI**](../by_topic/civil-rights-women-and-lgbtq/repealing-1965-equal-employment-order-and-dismantling-dei.md) *(Term 2 (2025–Present))* — Solution: [Restore Equal-Opportunity Contracting & Anti-Discrimination Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (2)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Gutting Federal Library (IMLS), Museum, Arts (NEA) & Humanities (NEH) Agencies**](../by_topic/press-freedom-and-censorship/gutting-imls-libraries-museums-nea-and-neh.md) *(Term 2 (2025–Present))* — Solution: [Protect & Expand Federal Funding for Public Libraries, Arts & Humanities](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
 - [**Retaliating Against Whistleblowers & Gutting the Office of Special Counsel**](../by_topic/press-freedom-and-censorship/retaliating-against-government-whistleblowers.md) *(Both Terms)* — Solution: [Ironclad Whistleblower Protections & Independent Special Counsel](../../10.%20Peaceful%20Resistance%20Guide.md)
 
-### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (2)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
 - [**Dismantling USAID Disaster-Response (DART) Teams Worldwide**](../by_topic/foreign-policy-nato-and-wars/dismantling-usaid-dart-disaster-response-teams.md) *(Term 2 (2025–Present))* — Solution: [Rebuild USAID DART Rapid-Response Humanitarian Capacity](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
 - [**Starving NED, IRI & NDI Global Democracy-Support Programs**](../by_topic/foreign-policy-nato-and-wars/cutting-ned-iri-ndi-democracy-support-programs.md) *(Term 2 (2025–Present))* — Solution: [Restore Bipartisan Global Democracy & Dissident Support](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)

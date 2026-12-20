@@ -336,24 +336,24 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (32)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (2)
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md)
 
 - [**\$100,000 H-1B Fee & Healthcare Visa Chaos (Global Nurse Force v. Trump)**](../by_topic/immigration-and-border-abuses/h1b-100000-fee-and-healthcare-visa-chaos-global-nurse-force.md) *(Term 2 (2025–Present))* — Solution: [Establish Fair, Statutory Skilled & Healthcare Visa Pathways](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Ending DAPA & Sweeping Restrictions on Legal Visas**](../by_topic/immigration-and-border-abuses/ending-dapa-and-restricting-legal-visas.md) *(Term 1 (2017–2021))* — Solution: [Modernize Fair & Predictable Legal Immigration Pathways](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (1)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Dismantling the Federal Mediation & Conciliation Service (FMCS)**](../by_topic/doge-and-civil-service-purges/dismantling-fmcs-federal-labor-mediation-service.md) *(Term 2 (2025–Present))* — Solution: [Restore Neutral Federal Labor Mediation & Protect Collective Bargaining](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (15)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Gutting OFCCP Equal-Pay Enforcement & Shrinking DOL Women's Workforce Oversight**](../by_topic/labor-unions-and-consumer-protection/gutting-ofccp-equal-pay-and-womens-bureau-capacity.md) *(Term 2 (2025–Present))* — Solution: [Restore Contractor Equal-Pay Audits & Pay Transparency](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/4.%20Pay%20inequality.md)
 - [**Attempting to Shut Down Job Corps Youth-Training Centers Nationwide**](../by_topic/labor-unions-and-consumer-protection/attempting-to-shut-down-job-corps-nationwide.md) *(Term 2 (2025–Present))* — Solution: [Protect Job Corps & Invest in Free Youth Trades Training](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
@@ -371,17 +371,17 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Delaying and Weakening OSHA Beryllium and Silica Protections**](../by_topic/labor-unions-and-consumer-protection/delaying-osha-beryllium-and-silica-protections.md) *(Term 1 (2017–2021))* — Solution: [Enforce Strict Toxic-Dust & Workplace Safety Standards](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/4.%20PTO,%20Safety.md)
 - [**Repealing the Fair Pay and Safe Workplaces Anti-Wage-Theft Rule**](../by_topic/labor-unions-and-consumer-protection/repealing-fair-pay-and-safe-workplaces-rule.md) *(Term 1 (2017–2021))* — Solution: [Bar Labor-Law Violators from Receiving Federal Contracts](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/4.%20PTO,%20Safety.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (2)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Revoking LBJ's 1965 Civil-Rights Order (EO 11246) & Purging Federal DEI**](../by_topic/civil-rights-women-and-lgbtq/repealing-1965-equal-employment-order-and-dismantling-dei.md) *(Term 2 (2025–Present))* — Solution: [Restore Equal-Opportunity Contracting & Anti-Discrimination Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 - [**Broadening Religious Exemptions for Federal Contractors to Discriminate**](../by_topic/civil-rights-women-and-lgbtq/religious-exemption-rule-contractor-lgbtq-bias.md) *(Term 1 (2017–2021))* — Solution: [Prohibit Taxpayer-Funded Discrimination by Federal Contractors](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (2)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Suppressing Federal Climate, Health & Labor Datasets and Advisory Boards**](../by_topic/press-freedom-and-censorship/suppressing-federal-science-data-and-advisory-boards.md) *(Term 2 (2025–Present))* — Solution: [Legally Protect Federal Statistics & Scientific Advisory Boards](../../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 - [**Repealing Net Neutrality & Threatening Independent Federal Economic Statistics**](../by_topic/press-freedom-and-censorship/repealing-net-neutrality-and-suppressing-economic-data.md) *(Both Terms)* — Solution: [Restore Net Neutrality & Statutory Independence of Federal Data Agencies](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (9)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Other Corporate & Industrial Sectors Enforcement Cases (10 Companies)**](../by_topic/corporate-enforcement-drops/sector-other-corporate-cases.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 - [**Dropped Retail, Media & Consumer Products Enforcement Cases (11 Companies)**](../by_topic/corporate-enforcement-drops/sector-retail-media-and-consumer-products.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

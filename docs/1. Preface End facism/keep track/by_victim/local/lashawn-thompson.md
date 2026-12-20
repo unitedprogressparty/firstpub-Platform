@@ -1,7 +1,7 @@
 ---
-title: "Lashawn Thompson (2022)"
-sidebar_label: "Lashawn Thompson (2022-09-13)"
-sidebar_position: 6
+title: "Lashawn Thompson"
+sidebar_label: "Lashawn Thompson"
+sidebar_position: 9
 ---
 
 # Lashawn Thompson
@@ -41,4 +41,4 @@ Graphic cell photos forced nationwide outrage, leadership resignations, and a \$
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Lashawn%20Thompson)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Lashawn%20Thompson)

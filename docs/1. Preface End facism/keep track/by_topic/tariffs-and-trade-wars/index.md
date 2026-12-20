@@ -1,10 +1,10 @@
 ---
-title: "Tariffs, Trade Wars & Price Spikes (24 Individual Harms)"
+title: "Tariffs, Trade Wars & Price Spikes"
 sidebar_label: "Tariffs, Trade Wars & Price Spikes Overview"
 sidebar_position: 0
 ---
 
-# Tariffs, Trade Wars & Price Spikes (24 Documented Harms)
+# Tariffs, Trade Wars & Price Spikes
 
 Every individual tariff wave, trade war escalation, retaliatory farm crisis, and executive trade-authority abuse across both terms.
 

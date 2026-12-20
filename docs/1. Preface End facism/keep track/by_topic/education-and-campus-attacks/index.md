@@ -1,10 +1,10 @@
 ---
-title: "Dismantling Public Education & Campus Coercion (27 Individual Harms)"
+title: "Dismantling Public Education & Campus Coercion"
 sidebar_label: "Dismantling Public Education & Campus Coercion Overview"
 sidebar_position: 0
 ---
 
-# Dismantling Public Education & Campus Coercion (27 Documented Harms)
+# Dismantling Public Education & Campus Coercion
 
 Executive actions to abolish the Department of Education, privatize schools via vouchers, punish student borrowers, freeze university research, and police campus speech.
 

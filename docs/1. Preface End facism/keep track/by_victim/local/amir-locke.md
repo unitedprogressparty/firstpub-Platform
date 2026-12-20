@@ -1,7 +1,7 @@
 ---
-title: "Amir Locke (2022)"
-sidebar_label: "Amir Locke (2022-02-02)"
-sidebar_position: 9
+title: "Amir Locke"
+sidebar_label: "Amir Locke"
+sidebar_position: 12
 ---
 
 # Amir Locke
@@ -41,4 +41,4 @@ Prosecutors declined to charge Hanneman despite clear bodycam video showing Lock
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Amir%20Locke)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Amir%20Locke)

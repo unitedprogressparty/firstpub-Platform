@@ -1,6 +1,6 @@
 ---
-title: "Senior Airman Roger Fortson (2024)"
-sidebar_label: "Senior Airman Roger Fortson (2024-05-03)"
+title: "Senior Airman Roger Fortson"
+sidebar_label: "Senior Airman Roger Fortson"
 sidebar_position: 4
 ---
 
@@ -41,4 +41,4 @@ Bodycam footage completely dismantled initial claims that Fortson posed a threat
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Senior%20Airman%20Roger%20Fortson)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Senior%20Airman%20Roger%20Fortson)

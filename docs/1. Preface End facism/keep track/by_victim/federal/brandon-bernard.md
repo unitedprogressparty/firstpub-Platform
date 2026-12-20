@@ -1,7 +1,7 @@
 ---
-title: "Brandon Bernard (2020)"
-sidebar_label: "Brandon Bernard (2020-12-10)"
-sidebar_position: 11
+title: "Brandon Bernard"
+sidebar_label: "Brandon Bernard"
+sidebar_position: 18
 ---
 
 # Brandon Bernard
@@ -41,10 +41,10 @@ Five of the nine surviving jurors from his trial and the former federal prosecut
 
 ---
 
-## Verified Database Records (1 Matched)
+## Verified Database Records
 
 - **`2020-12-10` — Federal Execution #9 of 2020–2021 Spree: Brandon Bernard (USP Terre Haute)**: Executed during lame-duck transition for an offense at age 18 despite pleas from five trial jurors and a former federal prosecutor.
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Brandon%20Bernard)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Brandon%20Bernard)

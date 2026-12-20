@@ -393,11 +393,11 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (176)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (27)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**EO 14439: Gagging Federal Contractors From Answering Congressional Subpoenas**](../by_topic/corruption-and-self-dealing/eo-14439-gagging-federal-contractors-congressional-subpoenas-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore Congressional Subpoena Power & Oversight](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)
 - [**2026 Pay-to-Play Pardon Wave: Vázquez Garced, Velutini, George Santos & 77 Fake Electors**](../by_topic/corruption-and-self-dealing/pardon-wanda-vazquez-garced-velutini-and-2026-donor-clemency-wave.md) *(Term 2 (2025–Present))* — Solution: [Reform Presidential Pardon Power & Ban Self-Pardons](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
@@ -427,7 +427,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Pardoning Right-Wing Commentator Dinesh D'Souza**](../by_topic/corruption-and-self-dealing/pardon-term1-dinesh-dsouza.md) *(Term 1 (2017–2021))* — Solution: [Enforce Campaign Finance & Straw-Donor Laws](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
 - [**Pardoning Sheriff Joe Arpaio for Defying a Federal Court**](../by_topic/corruption-and-self-dealing/pardon-term1-joe-arpaio.md) *(Term 1 (2017–2021))* — Solution: [Protect Judicial Contempt Authority & Rule of Law](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
 
-### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md) (22)
+### [Election Subversion, Jan. 6 & Voting Attacks](../by_topic/election-subversion-and-jan-6/index.md)
 
 - [**DOJ's Largest-Ever Partisan Midterm Election-Monitor Push & Leo Terrell Abuses**](../by_topic/election-subversion-and-jan-6/doj-largest-ever-partisan-midterm-election-monitors-2026.md) *(Term 2 (2025–Present))* — Solution: [Protect Nonpartisan Election Administration](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
 - [**Firing Election Assistance Commission & Unlawful DHS SAVE Voter-Purge Database**](../by_topic/election-subversion-and-jan-6/firing-election-assistance-commission-and-dhs-save-voter-purge-2026.md) *(Term 2 (2025–Present))* — Solution: [Outlaw Mass Voter Purges & Restore EAC Independence](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
@@ -452,7 +452,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Roger Stone Coordinating With WikiLeaks on Stolen Emails**](../by_topic/election-subversion-and-jan-6/roger-stone-wikileaks-coordination.md) *(Term 1 (2017–2021))* — Solution: [Defend Election Integrity Against Foreign Cyber Sabotage](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
 - [**2016 Trump Tower Russia Meeting & Air Force One Cover-Up**](../by_topic/election-subversion-and-jan-6/trump-tower-june-2016-russia-meeting.md) *(Term 1 (2017–2021))* — Solution: [Enforce Bans on Foreign Election Assistance](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
 
-### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md) (20)
+### [Immigration, Family Separation & ICE/CBP Abuses](../by_topic/immigration-and-border-abuses/index.md)
 
 - [**ICE Shock Gloves, Detention Hunger Strikes & Re-Arresting Immigrants After Release**](../by_topic/immigration-and-border-abuses/ice-shock-gloves-hunger-strikes-and-rearrests-after-release-2026.md) *(Term 2 (2025–Present))* — Solution: [Abolish Abusive ICE Operations & Prosecute Current Leadership](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 - [**Defunding 'Sanctuary' Cities & Warehouse Mega-Center Battles**](../by_topic/immigration-and-border-abuses/cutting-grants-to-sanctuary-cities-and-social-circle-pushback.md) *(Term 2 (2025–Present))* — Solution: [End Unlawful Grant Coercion & Give Communities Veto Over Mega-Camps](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/8.%20Federal%20Supremacy%20and%20Civil%20War%20Prevention%20Protocol.md)
@@ -475,18 +475,18 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Stripping Domestic & Gang Violence Asylum (Matter of A-B-)**](../by_topic/immigration-and-border-abuses/matter-of-a-b-domestic-gang-violence-asylum.md) *(Term 1 (2017–2021))* — Solution: [Restore Asylum Eligibility for Domestic & Gender-Based Violence](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/2.%20Gender-Based%20Violence%20and%20Abuse.md)
 - [**Muslim Travel Ban (EO 13769 & EO 13780)**](../by_topic/immigration-and-border-abuses/muslim-travel-ban-eo-13769.md) *(Term 1 (2017–2021))* — Solution: [NO BAN Act Codification & Non-Discriminatory Legal Pathways](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (4)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Defying the Presidential Records Act Until Forced to Comply by Federal Court**](../by_topic/doge-and-civil-service-purges/court-orders-white-house-presidential-records-act-compliance-2026.md) *(Term 2 (2025–Present))* — Solution: [Enforce Criminal Penalties for Destroying Public Records](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 - [**Purging Librarian of Congress Carla Hayden & Copyright Register Shira Perlmutter**](../by_topic/doge-and-civil-service-purges/firing-librarian-of-congress-carla-hayden-and-shira-perlmutter.md) *(Term 2 (2025–Present))* — Solution: [Shield Legislative-Branch Cultural & Copyright Officers from White House Firing](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)
 - [**Firing U.S. Archivist Colleen Shogan at the National Archives**](../by_topic/doge-and-civil-service-purges/firing-national-archives-archivist-colleen-shogan.md) *(Term 2 (2025–Present))* — Solution: [Protect NARA Independence & Enforce Presidential Records Act Preservation](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [**Ruling by Unlawful Acting Officials (Wolf, Cuccinelli, Pendley)**](../by_topic/doge-and-civil-service-purges/unlawful-acting-officials-wolf-cuccinelli-whitaker.md) *(Term 1 (2017–2021))* — Solution: [Enforce Senate Confirmation & Tighten Vacancies Act](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 
-### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (1)
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md)
 
 - [**Unlawful Executive Tariff Overreach Challenged in Court of International Trade**](../by_topic/tariffs-and-trade-wars/court-of-international-trade-tariff-overreach.md) *(Term 2 (2025–Present))* — Solution: [Reclaim Congressional Constitutional Authority Over Tariffs & Taxes](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)
 
-### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md) (41)
+### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md)
 
 - [**EO 14443: 'National Compact to Defeat Violent Crime' Coercing State Policing**](../by_topic/weaponized-doj-and-rule-of-law/eo-14443-federal-crime-compact-coercing-states-2026.md) *(Term 2 (2025–Present))* — Solution: [Demilitarize Policing & Restore Local Justice Autonomy](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
 - [**EO 14441: Rewriting the DOJ Order of Succession to Lock In Loyalists**](../by_topic/weaponized-doj-and-rule-of-law/eo-14441-doj-order-of-succession-loyalist-lock-in-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore Senate-Confirmed DOJ Independence](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md)
@@ -530,28 +530,28 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Firing FBI Deputy Director Andrew McCabe Hours Before Pension**](../by_topic/weaponized-doj-and-rule-of-law/firing-andrew-mccabe-before-pension.md) *(Term 1 (2017–2021))* — Solution: [End Politicized Retaliation Against Career Law Enforcement](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 - [**Firing SDNY U.S. Attorney Preet Bharara After Promising Independence**](../by_topic/weaponized-doj-and-rule-of-law/firing-us-attorney-preet-bharara.md) *(Term 1 (2017–2021))* — Solution: [Protect U.S. Attorney Independence From White House Calls](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 
-### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md) (3)
+### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md)
 
 - [**Preventable Post-Dobbs Maternal Fatalities Under State Abortion Bans**](../by_topic/healthcare-covid-and-public-health/preventable-post-dobbs-maternal-fatalities.md) *(Term 2 (2025–Present))* — Solution: [Codify National Abortion Rights & Enforce Emergency Care Protections](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/1.%20Body%20autonomy%20abortion.md)
 - [**Sabotaging the Affordable Care Act & Pushing Junk Health Plans**](../by_topic/healthcare-covid-and-public-health/aca-sabotage-and-junk-insurance-plans.md) *(Both Terms)* — Solution: [Keep Private/Public Insurance Robust + Build Free Federal Hospitals Alongside](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
 - [**Backing Texas v. Azar Lawsuit to Kill Pre-Existing Condition Protections**](../by_topic/healthcare-covid-and-public-health/backing-texas-v-azar-preexisting-conditions.md) *(Term 1 (2017–2021))* — Solution: [Guarantee Universal Healthcare & Pre-Existing Condition Rights](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (2)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Suing States (New York, Vermont) Over Climate Superfund Polluter-Pays Laws**](../by_topic/climate-epa-and-public-lands/doj-lawsuits-against-ny-vt-climate-superfund-laws.md) *(Term 2 (2025–Present))* — Solution: [Defend State Polluter-Pays Laws & Carbon Pricing](../../../4.%20Domestic%20Agenda/3.%20Environmental/2.%20Carbon%20Tax.md)
 - [**Clawing Back \$20 Billion in EPA Greenhouse Gas Reduction Fund Awards**](../by_topic/climate-epa-and-public-lands/clawing-back-20b-epa-greenhouse-gas-reduction-fund.md) *(Term 2 (2025–Present))* — Solution: [Protect Green Bank Funding & Local Clean-Energy Financing](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Weakening Corporate Merger Scrutiny & Antitrust Enforcement**](../by_topic/labor-unions-and-consumer-protection/weakening-ftc-doj-merger-and-antitrust-enforcement.md) *(Term 2 (2025–Present))* — Solution: [Strengthen Antitrust Enforcement & Break Up Monopolies](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
 
-### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (3)
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md)
 
 - [**Freezing Billions in Harvard, Columbia & University Research Grants for Political Control**](../by_topic/education-and-campus-attacks/extorting-universities-via-billions-in-research-grant-freezes.md) *(Term 2 (2025–Present))* — Solution: [Protect Academic Freedom & Merit-Based Federal Science Grants](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/1.%20Tuition%20Free%20College.md)
 - [**Rescinding Federal School-Discipline Racial-Equity Guidance**](../by_topic/education-and-campus-attacks/rescinding-school-discipline-racial-equity-guidance.md) *(Term 1 (2017–2021))* — Solution: [Restore Equitable School Discipline & Supportive Counseling](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 - [**Rescinding Title IX Guidance Protecting Transgender Students**](../by_topic/education-and-campus-attacks/rescinding-transgender-student-title-ix-guidance.md) *(Term 1 (2017–2021))* — Solution: [Enact Explicit Federal Protections for LGBTQ+ Students](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (16)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Rescinding EMTALA Emergency-Room Abortion Guidance & Gutting Clinic Protection**](../by_topic/civil-rights-women-and-lgbtq/rescinding-emtala-emergency-abortion-guidance-and-face-act.md) *(Term 2 (2025–Present))* — Solution: [Enforce Nationwide EMTALA Care, Protect Clinics & Guarantee Mifepristone Access](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/1.%20Body%20autonomy%20abortion.md)
 - [**Flipping DOJ's Civil Rights Division to Target State Anti-Discrimination Laws**](../by_topic/civil-rights-women-and-lgbtq/doj-reversal-attacking-state-civil-rights-laws.md) *(Term 2 (2025–Present))* — Solution: [Restore Disparate-Impact Enforcement & State Civil Rights](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
@@ -570,16 +570,16 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**DOJ Supreme Court Brief Arguing Employers Can Fire LGBTQ+ Workers**](../by_topic/civil-rights-women-and-lgbtq/doj-bostock-brief-backing-firing-lgbtq-workers.md) *(Term 1 (2017–2021))* — Solution: [Codify the Equality Act Across Employment, Housing & Credit](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
 - [**Term 1 Rollback of DOJ Policing Oversight and Consent Decrees**](../by_topic/civil-rights-women-and-lgbtq/rolling-back-doj-policing-oversight-term-1.md) *(Term 1 (2017–2021))* — Solution: [Restore DOJ Pattern-or-Practice Probes & Binding Consent Decrees](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
 
-### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md) (2)
+### [Press Freedom Attacks, Censorship & Cultural Purges](../by_topic/press-freedom-and-censorship/index.md)
 
 - [**Secretly Seizing Journalists' Phone Records & Ending DOJ Press-Shield Policy**](../by_topic/press-freedom-and-censorship/secretly-subpoenaing-journalists-phone-and-email-records.md) *(Both Terms)* — Solution: [Enact the Federal PRESS Act Shielding Journalists & Confidential Sources](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
 - [**Reviving DOJ Leak Subpoenas Against Investigative Journalists**](../by_topic/press-freedom-and-censorship/leak-subpoenas-and-journalist-record-seizures.md) *(Term 2 (2025–Present))* — Solution: [Codify a Federal Reporter's Shield Law & Whistleblower Protection](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md)
 
-### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (1)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
 - [**Operation Southern Spear: Unilateral Lethal Boat Strikes in the Caribbean & Eastern Pacific**](../by_topic/foreign-policy-nato-and-wars/operation-southern-spear-caribbean-pacific-boat-strikes.md) *(Term 2 (2025–Present))* — Solution: [End Unauthorized Lethal Strikes & Enforce Maritime Due Process](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (33)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Retail, Media & Consumer Products Enforcement Cases (11 Companies)**](../by_topic/corporate-enforcement-drops/sector-retail-media-and-consumer-products.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 - [**Dropped Auto, Freight & Transportation Enforcement Cases (12 Companies)**](../by_topic/corporate-enforcement-drops/sector-auto-and-transportation.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

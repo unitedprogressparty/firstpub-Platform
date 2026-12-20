@@ -332,20 +332,20 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (17)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Rick Perry Steering Ukraine Gas Board Seats to Texas Donors**](../by_topic/corruption-and-self-dealing/rick-perry-ukraine-gas-cronyism.md) *(Term 1 (2017–2021))* — Solution: [Enforce Foreign Lobbying & Energy-Sector Ethics Rules](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (2)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Reckless Firings at FAA Aviation Safety, NOAA Weather & NNSA Nuclear Security**](../by_topic/doge-and-civil-service-purges/purging-faa-noaa-and-nuclear-safety-staff.md) *(Term 2 (2025–Present))* — Solution: [Protect Public-Safety Scientific Agencies From Political Purges](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (13)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Invoking War Powers for Domestic Oil & 32M-Acre Deep-Sea Mining Off American Samoa**](../by_topic/climate-epa-and-public-lands/war-powers-domestic-petroleum-and-deep-sea-mining-american-samoa-2026.md) *(Term 2 (2025–Present))* — Solution: [Ban Destructive Deep-Sea Mining & Abuse of War Powers](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md)
 - [**Using DOE Section 202(c) Emergency Orders to Force Aging Coal Plants Open**](../by_topic/climate-epa-and-public-lands/doe-202c-orders-forcing-coal-plants-open.md) *(Term 2 (2025–Present))* — Solution: [Modernize the Grid & Retire Aging Coal With Clean Storage](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/supergrid.md)
@@ -361,6 +361,6 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Repealing the Clean Power Plan & Biden Power-Plant Carbon Standards**](../by_topic/climate-epa-and-public-lands/repealing-clean-power-plan-and-power-plant-carbon-rules.md) *(Both Terms)* — Solution: [Restore Clean Air Act Carbon Caps & Zero-Carbon Grid Mandate](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md)
 - [**Opening the Arctic National Wildlife Refuge & Public Lands to Drilling**](../by_topic/climate-epa-and-public-lands/opening-anwr-and-public-lands-to-fossil-fuel-drilling.md) *(Both Terms)* — Solution: [End New Fossil-Fuel Leasing on Public Lands & Waters](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md)
 
-### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md) (1)
+### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
 - [**Unauthorized Caracas Raid Capturing Maduro & Claiming 65B Barrels of Venezuelan Oil**](../by_topic/foreign-policy-nato-and-wars/unauthorized-caracas-raid-capturing-maduro-and-venezuelan-oil-seizure-2026.md) *(Term 2 (2025–Present))* — Solution: [Ban Regime-Change Raids & Resource-Extraction Imperialism](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/3.%20Preventing%20Future%20Wars.md)

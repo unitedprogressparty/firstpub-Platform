@@ -7,6 +7,15 @@ sidebar_label: "David Sacks"
 
 > **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: White House / OMB](../../1.%20Preface%20End%20facism/keep%20track/by_agency/White_House_EOP.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=David%20Sacks%20%28AI%20%26%20Crypto%20Czar%20/%20Tech%20Orbit%29)
 
+<div style={{display: "flex", alignItems: "center", gap: "1rem", margin: "0.75rem 0 1.25rem"}}>
+  <img src="/img/officials/david-sacks.jpg" alt="Portrait of David Sacks" width="130" style={{width: "130px", height: "160px", objectFit: "cover", objectPosition: "top", borderRadius: "8px", border: "1px solid var(--ifm-color-emphasis-300)", flexShrink: 0}} />
+  <div>
+    <div style={{fontSize: "1.05rem", fontWeight: 700}}>David Sacks</div>
+    <div style={{opacity: 0.85, fontSize: "0.92rem"}}>AI &amp; Crypto Czar / Tech Orbit · Unofficial — Presidential Orbit / External Enabler</div>
+    <div style={{opacity: 0.7, fontSize: "0.8rem", marginTop: "0.25rem"}}>Portrait via Wikimedia / Wikipedia public record.</div>
+  </div>
+</div>
+
 | Profile Field | Verified Record |
 | :--- | :--- |
 | **Name** | **David Sacks** |

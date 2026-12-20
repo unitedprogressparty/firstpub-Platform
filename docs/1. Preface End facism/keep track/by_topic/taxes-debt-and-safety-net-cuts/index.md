@@ -1,10 +1,10 @@
 ---
-title: "Billionaire Tax Giveaways, Debt & Safety-Net Cuts (31 Individual Harms)"
+title: "Billionaire Tax Giveaways, Debt & Safety-Net Cuts"
 sidebar_label: "Billionaire Tax Giveaways, Debt & Safety-Net Cuts Overview"
 sidebar_position: 0
 ---
 
-# Billionaire Tax Giveaways, Debt & Safety-Net Cuts (31 Documented Harms)
+# Billionaire Tax Giveaways, Debt & Safety-Net Cuts
 
 Regressive tax cuts for billionaires and monopolies, trillions in deficit spending, and direct attacks on Medicaid, SNAP, Social Security, housing aid, and IRS enforcement.
 

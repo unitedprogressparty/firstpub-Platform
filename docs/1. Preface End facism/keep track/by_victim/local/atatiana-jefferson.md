@@ -1,7 +1,7 @@
 ---
-title: "Atatiana Jefferson (2019)"
-sidebar_label: "Atatiana Jefferson (2019-10-12)"
-sidebar_position: 16
+title: "Atatiana Jefferson"
+sidebar_label: "Atatiana Jefferson"
+sidebar_position: 20
 ---
 
 # Atatiana Jefferson
@@ -41,4 +41,4 @@ Dean resigned before he could be fired, was arrested for murder, and in December
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Atatiana%20Jefferson)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Atatiana%20Jefferson)

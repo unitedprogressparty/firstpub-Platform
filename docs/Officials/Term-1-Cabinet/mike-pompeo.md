@@ -7,6 +7,15 @@ sidebar_label: "Mike Pompeo"
 
 > **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: State Dept.](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DOS.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=Mike%20Pompeo%20%28Secretary%20of%20State%20/%20CIA%20Director%2C%20Term%201%29)
 
+<div style={{display: "flex", alignItems: "center", gap: "1rem", margin: "0.75rem 0 1.25rem"}}>
+  <img src="/img/officials/mike-pompeo.jpg" alt="Portrait of Mike Pompeo" width="130" style={{width: "130px", height: "160px", objectFit: "cover", objectPosition: "top", borderRadius: "8px", border: "1px solid var(--ifm-color-emphasis-300)", flexShrink: 0}} />
+  <div>
+    <div style={{fontSize: "1.05rem", fontWeight: 700}}>Mike Pompeo</div>
+    <div style={{opacity: 0.85, fontSize: "0.92rem"}}>Secretary of State / CIA Director, Term 1 · Official (Federal Officeholder)</div>
+    <div style={{opacity: 0.7, fontSize: "0.8rem", marginTop: "0.25rem"}}>Portrait via Wikimedia / Wikipedia public record.</div>
+  </div>
+</div>
+
 | Profile Field | Verified Record |
 | :--- | :--- |
 | **Name** | **Mike Pompeo** |

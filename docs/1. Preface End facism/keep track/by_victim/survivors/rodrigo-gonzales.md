@@ -1,6 +1,6 @@
 ---
-title: "Rodrigo Gonzales (2026)"
-sidebar_label: "Rodrigo Gonzales (2026-10-19)"
+title: "Rodrigo Gonzales"
+sidebar_label: "Rodrigo Gonzales"
 sidebar_position: 2
 ---
 
@@ -41,10 +41,10 @@ The viral footage became a defining symbol of DHS's unconstitutional street raid
 
 ---
 
-## Verified Database Records (1 Matched)
+## Verified Database Records
 
 - **`2026-10-19` — TAT #4145: ICE agents broke the arm of a US citizen in Long Beach, CA. A video shows Rodrigo Gonzales handcuffed and face down in a...**: ICE agents broke the arm of a US citizen in Long Beach, CA. A video shows Rodrigo Gonzales handcuffed and face down in a gutter, with Immigration and Customs Enforcement (ICE) officers kneeling on his back.
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Rodrigo%20Gonzales)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Rodrigo%20Gonzales)

@@ -1,10 +1,10 @@
 ---
-title: "Press Freedom Attacks, Censorship & Cultural Purges (30 Individual Harms)"
+title: "Press Freedom Attacks, Censorship & Cultural Purges"
 sidebar_label: "Press Freedom Attacks, Censorship & Cultural Purges Overview"
 sidebar_position: 0
 ---
 
-# Press Freedom Attacks, Censorship & Cultural Purges (30 Documented Harms)
+# Press Freedom Attacks, Censorship & Cultural Purges
 
 Retaliation against journalists, defunding public and international broadcasters, FCC license threats, federal data erasure, and ideological takeovers of cultural and scientific institutions.
 

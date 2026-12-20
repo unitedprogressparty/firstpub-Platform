@@ -1,7 +1,7 @@
 ---
-title: "Philando Castile (2016)"
-sidebar_label: "Philando Castile (2016-07-06)"
-sidebar_position: 20
+title: "Philando Castile"
+sidebar_label: "Philando Castile"
+sidebar_position: 28
 ---
 
 # Philando Castile
@@ -41,4 +41,4 @@ Despite devastating dashcam and livestream footage, a jury acquitted Yanez in Ju
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Philando%20Castile)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Philando%20Castile)

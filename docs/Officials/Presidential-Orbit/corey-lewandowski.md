@@ -1,11 +1,20 @@
 ---
-title: "Corey Lewandowski — Unofficial DHS Advisor"
+title: "Corey Lewandowski — Campaign, DHS Unofficial Advisor"
 sidebar_label: "Corey Lewandowski"
 ---
 
 # Corey Lewandowski
 
 > **Accountability Navigation:** [Officials & Presidential Orbit Index](../index.md) · [Master Cabinet & Agencies Ledger](../../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Primary Jurisdiction: DHS](../../1.%20Preface%20End%20facism/keep%20track/by_agency/DHS.md) · [Two-Term Timeline](../../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Live Explorer Filter](https://unitedprogressparty.com/explorer/?official=Corey%20Lewandowski%20%28Campaign%20%26%20DHS%20Unofficial%20Advisor%29)
+
+<div style={{display: "flex", alignItems: "center", gap: "1rem", margin: "0.75rem 0 1.25rem"}}>
+  <img src="/img/officials/corey-lewandowski.jpg" alt="Portrait of Corey Lewandowski" width="130" style={{width: "130px", height: "160px", objectFit: "cover", objectPosition: "top", borderRadius: "8px", border: "1px solid var(--ifm-color-emphasis-300)", flexShrink: 0}} />
+  <div>
+    <div style={{fontSize: "1.05rem", fontWeight: 700}}>Corey Lewandowski</div>
+    <div style={{opacity: 0.85, fontSize: "0.92rem"}}>Campaign &amp; DHS Unofficial Advisor · Unofficial — Presidential Orbit / External Enabler</div>
+    <div style={{opacity: 0.7, fontSize: "0.8rem", marginTop: "0.25rem"}}>Portrait via Wikimedia / Wikipedia public record.</div>
+  </div>
+</div>
 
 | Profile Field | Verified Record |
 | :--- | :--- |

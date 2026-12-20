@@ -1,7 +1,7 @@
 ---
-title: "Sandra Bland (2015)"
-sidebar_label: "Sandra Bland (2015-07-13)"
-sidebar_position: 22
+title: "Sandra Bland"
+sidebar_label: "Sandra Bland"
+sidebar_position: 32
 ---
 
 # Sandra Bland
@@ -41,4 +41,4 @@ Investigations uncovered edited dashcam footage, missed jail cell-check logs, an
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Sandra%20Bland)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Sandra%20Bland)

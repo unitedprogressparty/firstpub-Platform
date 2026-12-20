@@ -1,6 +1,6 @@
 ---
-title: "Olivia Kim Quinn (2026)"
-sidebar_label: "Olivia Kim Quinn (2026-12-08)"
+title: "Olivia Kim Quinn"
+sidebar_label: "Olivia Kim Quinn"
 sidebar_position: 2
 ---
 
@@ -41,4 +41,4 @@ Local authorities opened a homicide investigation amid heightened public scrutin
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Olivia%20Kim%20Quinn)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Olivia%20Kim%20Quinn)

@@ -1,7 +1,7 @@
 ---
-title: "Officer Brian Sicknick (2021)"
-sidebar_label: "Officer Brian Sicknick (2021-01-07)"
-sidebar_position: 10
+title: "Officer Brian Sicknick"
+sidebar_label: "Officer Brian Sicknick"
+sidebar_position: 17
 ---
 
 # Officer Brian Sicknick
@@ -41,4 +41,4 @@ Julian Khater pleaded guilty to assaulting Sicknick and other officers with chem
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Officer%20Brian%20Sicknick)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Officer%20Brian%20Sicknick)

@@ -1,10 +1,10 @@
 ---
-title: "Election Subversion, Jan. 6 & Voting Attacks (38 Individual Harms)"
+title: "Election Subversion, Jan. 6 & Voting Attacks"
 sidebar_label: "Election Subversion, Jan. 6 & Voting Attacks Overview"
 sidebar_position: 0
 ---
 
-# Election Subversion, Jan. 6 & Voting Attacks (38 Documented Harms)
+# Election Subversion, Jan. 6 & Voting Attacks
 
 Every individual effort to overturn the 2020 election, incite and pardon the January 6 attack, purge election security, and restrict voting access.
 

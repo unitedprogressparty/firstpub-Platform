@@ -1,7 +1,7 @@
 ---
-title: "Eric Garner (2014)"
-sidebar_label: "Eric Garner (2014-07-17)"
-sidebar_position: 27
+title: "Eric Garner"
+sidebar_label: "Eric Garner"
+sidebar_position: 38
 ---
 
 # Eric Garner
@@ -41,4 +41,4 @@ A Staten Island grand jury refused to indict Pantaleo. In July 2019—one day be
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Eric%20Garner)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Eric%20Garner)

@@ -1,7 +1,7 @@
 ---
-title: "Duncan Lemp (2020)"
-sidebar_label: "Duncan Lemp (2020-03-12)"
-sidebar_position: 14
+title: "Duncan Lemp"
+sidebar_label: "Duncan Lemp"
+sidebar_position: 18
 ---
 
 # Duncan Lemp
@@ -41,4 +41,4 @@ Zero officers were charged, and local police kept key bodycam footage hidden fro
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Duncan%20Lemp)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Duncan%20Lemp)

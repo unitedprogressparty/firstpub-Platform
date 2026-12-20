@@ -1,7 +1,7 @@
 ---
-title: "Freddie Gray (2015)"
-sidebar_label: "Freddie Gray (2015-04-19)"
-sidebar_position: 23
+title: "Freddie Gray"
+sidebar_label: "Freddie Gray"
+sidebar_position: 33
 ---
 
 # Freddie Gray
@@ -41,4 +41,4 @@ All six officers escaped criminal conviction (three acquitted, three charges dro
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Freddie%20Gray)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Freddie%20Gray)

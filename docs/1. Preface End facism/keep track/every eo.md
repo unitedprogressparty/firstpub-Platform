@@ -1,9 +1,9 @@
 ---
-title: "Master Index of Executive Orders (2017–2021, 2025–Present)"
-sidebar_label: "All 513 Executive Orders"
+title: "Master Index of Executive Orders"
+sidebar_label: "All Executive Orders"
 ---
 
-# Master Index of All 513 Trump Executive Orders (Terms 1–2)
+# Master Index of All Trump Executive Orders
 
 Complete official Federal Register ledger of **220 First-Term Executive Orders (`EO 13765–EO 13984`, 2017–2021)** and **293 Second-Term Executive Orders (`EO 14147–EO 14439`, 2025–Present)**, including **42 embedded deep-dive legal & fiscal audits (`★`)** and **195 linked federal court dockets**.
 

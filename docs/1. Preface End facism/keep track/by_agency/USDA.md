@@ -350,51 +350,51 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (18)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md) (1)
+### [Corruption, Bribery & Self-Dealing](../by_topic/corruption-and-self-dealing/index.md)
 
 - [**Unlawful Midnight Firing of 17 Independent Inspectors General**](../by_topic/corruption-and-self-dealing/midnight-purge-of-17-inspectors-general.md) *(Term 2 (2025–Present))* — Solution: [Ironclad Statutory Independence & For-Cause Tenure for IGs](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 
-### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md) (3)
+### [DOGE, Civil Service Purges & Impoundments](../by_topic/doge-and-civil-service-purges/index.md)
 
 - [**Forcing U.S. Forest Service Headquarters Relocation to Purge Career Experts**](../by_topic/doge-and-civil-service-purges/forest-service-headquarters-relocation-purge-2026.md) *(Term 2 (2025–Present))* — Solution: [Reverse Political Relocations & Rebuild Forest Service Staff](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
 - [**Mass Illegal Firing of 25,000+ Probationary Federal Employees**](../by_topic/doge-and-civil-service-purges/mass-firing-probationary-federal-workers.md) *(Term 2 (2025–Present))* — Solution: [Reinstate Illegally Fired Civil Servants With Back Pay](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md)
 - [**Relocating USDA Research Agencies to Force Scientist Resignations**](../by_topic/doge-and-civil-service-purges/usda-ers-nifa-kansas-city-relocation.md) *(Term 1 (2017–2021))* — Solution: [Protect Federal Scientific Agencies From Forced Relocations](../../../Agencies/DOGE_OPM_GSA.md)
 
-### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md) (2)
+### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md)
 
 - [**Threatening 200% Tariffs on French & European Wine and Spirits**](../by_topic/tariffs-and-trade-wars/eu-and-french-wine-200-percent-tariff-threat.md) *(Term 2 (2025–Present))* — Solution: [Rebuild Predictable Allied Trade Rules & End Escalatory Tariff Wars](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md)
 - [**Retaliatory Farm Export Collapse & \$28 Billion Taxpayer Bailouts**](../by_topic/tariffs-and-trade-wars/term1-farm-retaliation-and-28-billion-bailouts.md) *(Term 1 (2017–2021))* — Solution: [Stable Family-Farm Parity & Predictable Export Trade Policy](../../../4.%20Domestic%20Agenda/1.%20Economic/4.%20Food%20Insecurity/1.%20Agricultural%20Subsidies.md)
 
-### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md) (4)
+### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
 
 - [**Ordering Accelerated Clear-Cut Logging Across National Forests (EO 14225)**](../by_topic/climate-epa-and-public-lands/eo-14225-accelerated-national-forest-logging.md) *(Term 2 (2025–Present))* — Solution: [Protect Old-Growth Forests & Science-Based Wildfire Management](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
 - [**Mass Firings Across the National Park Service & U.S. Forest Service**](../by_topic/climate-epa-and-public-lands/gutting-national-park-service-and-forest-service-staff.md) *(Term 2 (2025–Present))* — Solution: [Fully Staff Public Lands, Rangers & Federal Wildfire Corps](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md)
 - [**Opening the Arctic National Wildlife Refuge & Public Lands to Drilling**](../by_topic/climate-epa-and-public-lands/opening-anwr-and-public-lands-to-fossil-fuel-drilling.md) *(Both Terms)* — Solution: [End New Fossil-Fuel Leasing on Public Lands & Waters](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md)
 - [**Stripping Roadless Protections from the Tongass National Forest**](../by_topic/climate-epa-and-public-lands/stripping-tongass-national-forest-roadless-rule.md) *(Term 1 (2017–2021))* — Solution: [Permanently Protect Old-Growth Forests & Carbon Sinks](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md)
 
-### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md) (3)
+### [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](../by_topic/taxes-debt-and-safety-net-cuts/index.md)
 
 - [**Slashing SNAP Food Assistance for Low-Income Families & Seniors**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-snap-food-assistance-for-working-families.md) *(Both Terms)* — Solution: [Universal Basic Income & Fully Funded Nutrition Security](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/2.%20Establish%20Ubi.md)
 - [**2025 'One Big Beautiful Bill' Extending Billionaire Cuts via Safety-Net Austerity**](../by_topic/taxes-debt-and-safety-net-cuts/2025-reconciliation-tax-and-austerity-bill.md) *(Term 2 (2025–Present))* — Solution: [Balanced Progressive Federal Budget Taxing Concentrated Wealth](../../../Federal%20budget.md)
 - [**Cutting SNAP Food-Aid Waivers for Struggling Unemployed Adults**](../by_topic/taxes-debt-and-safety-net-cuts/cutting-snap-work-waiver-flexibility-2019.md) *(Term 1 (2017–2021))* — Solution: [Strengthen SNAP Food Assistance & Remove Punitive Barriers](../../../4.%20Domestic%20Agenda/1.%20Economic/4.%20Food%20Insecurity/1.%20Agricultural%20Subsidies.md)
 
-### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md) (1)
+### [Union Busting, Worker Harm & Consumer Rip-Offs](../by_topic/labor-unions-and-consumer-protection/index.md)
 
 - [**Gutting OSHA Inspections, Injury Reporting & Extreme-Heat Protections**](../by_topic/labor-unions-and-consumer-protection/gutting-osha-workplace-and-heat-safety-enforcement.md) *(Both Terms)* — Solution: [Triple OSHA Enforcement, Binding Heat Standards & Paid Leave](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/4.%20PTO,%20Safety.md)
 
-### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (1)
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md)
 
 - [**Freezing Head Start Preschool Funding & Slashing Local School-Meal Grants**](../by_topic/education-and-campus-attacks/cutting-head-start-and-free-school-meal-programs.md) *(Term 2 (2025–Present))* — Solution: [Universal Free Public Childcare, Pre-K & Free School Meals](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/2.%20Universal%20School.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (2)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Court Blocks USDA Secretary Brooke Rollins From Proselytizing Federal Workers**](../by_topic/civil-rights-women-and-lgbtq/usda-secretary-rollins-proselytizing-federal-workers-2026.md) *(Term 2 (2025–Present))* — Solution: [Enforce Separation of Church & State in Federal Workplaces](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
 - [**Eliminating Minority Business Development Agency & Slashing USDA Civil Rights**](../by_topic/civil-rights-women-and-lgbtq/canceling-minority-business-and-black-farmer-relief.md) *(Term 2 (2025–Present))* — Solution: [Close the Racial Wealth Gap & Enforce Equitable Economic Access](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (1)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Food, Beverage & Agribusiness Enforcement Cases (11 Companies)**](../by_topic/corporate-enforcement-drops/sector-food-and-agribusiness.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

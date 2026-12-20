@@ -1,7 +1,7 @@
 ---
-title: "Jacob Blake (2020)"
-sidebar_label: "Jacob Blake (2020-08-23)"
-sidebar_position: 3
+title: "Jacob Blake"
+sidebar_label: "Jacob Blake"
+sidebar_position: 5
 ---
 
 # Jacob Blake
@@ -41,4 +41,4 @@ Both local prosecutors and the DOJ declined to charge Sheskey, who returned to f
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Jacob%20Blake)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Jacob%20Blake)

@@ -361,11 +361,11 @@ Cross-referenced with [Solicitor General Judicial Reversal Strategy](../transiti
 
 ---
 
-## Individual Harms Tracked by Topic (33)
+## Individual Harms Tracked by Topic
 
 Every individual harm page involving this agency, grouped by topic and paired with our solution. See the full [By Topic catalog](../by_topic/index.md).
 
-### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md) (24)
+### [Dismantling Public Education & Campus Coercion](../by_topic/education-and-campus-attacks/index.md)
 
 - [**NSF Impounds \$1.4B in Science Grants & Chills Foreign Student Enrollment**](../by_topic/education-and-campus-attacks/nsf-impounding-1-4-billion-federal-research-grants-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore Full NSF Science Funding & Global Research Talent](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 - [**Closing Regional ED Civil-Rights Offices & Weakening Special-Education Monitoring**](../by_topic/education-and-campus-attacks/dismantling-ed-regional-civil-rights-and-idea-monitoring.md) *(Term 2 (2025–Present))* — Solution: [Restore OCR Field Offices & Enforce Special-Education Rights](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
@@ -392,7 +392,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Gutting Education Department Systemic Civil-Rights Probes**](../by_topic/education-and-campus-attacks/gutting-ed-ocr-systemic-civil-rights-probes.md) *(Term 1 (2017–2021))* — Solution: [Fully Staff & Restore Systemic Civil-Rights Enforcement](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
 - [**Rescinding Title IX Guidance Protecting Transgender Students**](../by_topic/education-and-campus-attacks/rescinding-transgender-student-title-ix-guidance.md) *(Term 1 (2017–2021))* — Solution: [Enact Explicit Federal Protections for LGBTQ+ Students](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md)
 
-### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md) (5)
+### [Civil Rights Rollbacks, Abortion & Anti-LGBTQ+ Attacks](../by_topic/civil-rights-women-and-lgbtq/index.md)
 
 - [**Gutting Federal Disability-Rights Enforcement & Special-Education Oversight**](../by_topic/civil-rights-women-and-lgbtq/weakening-ada-disability-rights-and-special-ed-oversight.md) *(Term 2 (2025–Present))* — Solution: [Fully Fund IDEA, Community Living & Enforce Strict ADA Accessibility](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
 - [**Removing Racial, Gender & LGBTQ+ Demographic Data from Federal Surveys**](../by_topic/civil-rights-women-and-lgbtq/removing-demographic-and-lgbtq-data-from-federal-surveys.md) *(Term 2 (2025–Present))* — Solution: [Mandate Transparent, Inclusive Federal Demographic Data](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
@@ -400,7 +400,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 - [**Undermining Indigenous Treaties, Sacred Sites & Tribal Sovereignty**](../by_topic/civil-rights-women-and-lgbtq/undermining-indigenous-treaties-and-tribal-sovereignty.md) *(Both Terms)* — Solution: [Honor All Tribal Treaties, Sacred Lands & Fully Fund Tribal Services](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md)
 - [**Rolling Back Title IX Protections for Assault Survivors & LGBTQ+ Students**](../by_topic/civil-rights-women-and-lgbtq/gutting-title-ix-campus-sexual-assault-and-lgbtq-protections.md) *(Both Terms)* — Solution: [Pass the Equality Act & Restore Full Title IX Survivor & LGBTQ+ Safeguards](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/2.%20Gender-Based%20Violence%20and%20Abuse.md)
 
-### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md) (4)
+### [Corporate Enforcement Drops & Donor Leniency](../by_topic/corporate-enforcement-drops/index.md)
 
 - [**Dropped Other Corporate & Industrial Sectors Enforcement Cases (10 Companies)**](../by_topic/corporate-enforcement-drops/sector-other-corporate-cases.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)
 - [**Dropped Retail, Media & Consumer Products Enforcement Cases (11 Companies)**](../by_topic/corporate-enforcement-drops/sector-retail-media-and-consumer-products.md) *(Term 2 (2025–Present))* — Solution: [Re-Open Quashed Corporate Investigations & Bar Donor Leniency](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md)

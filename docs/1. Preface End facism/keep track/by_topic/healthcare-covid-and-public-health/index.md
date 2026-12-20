@@ -1,10 +1,10 @@
 ---
-title: "Healthcare, COVID-19 & Public Health Sabotage (37 Individual Harms)"
+title: "Healthcare, COVID-19 & Public Health Sabotage"
 sidebar_label: "Healthcare, COVID-19 & Public Health Sabotage Overview"
 sidebar_position: 0
 ---
 
-# Healthcare, COVID-19 & Public Health Sabotage (37 Documented Harms)
+# Healthcare, COVID-19 & Public Health Sabotage
 
 Individual failures during COVID-19, attacks on the ACA and Medicaid, RFK Jr.'s vaccine/NIH/CDC dismantling, and reproductive-care rollbacks.
 

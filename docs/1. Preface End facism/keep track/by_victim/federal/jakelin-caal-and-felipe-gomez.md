@@ -1,7 +1,7 @@
 ---
-title: "Jakelin Caal Maquín & Felipe Gómez Alonzo (2018)"
-sidebar_label: "Jakelin Caal Maquín & Felipe Gómez Alonzo (2018-12-24)"
-sidebar_position: 12
+title: "Jakelin Caal Maquín & Felipe Gómez Alonzo"
+sidebar_label: "Jakelin Caal Maquín & Felipe Gómez Alonzo"
+sidebar_position: 20
 ---
 
 # Jakelin Caal Maquín & Felipe Gómez Alonzo
@@ -41,10 +41,10 @@ Before late 2018, a child had not died in Border Patrol custody in a decade. Int
 
 ---
 
-## Verified Database Records (1 Matched)
+## Verified Database Records
 
 - **`2018-12-08` — Seven Migrant Children Die in or Immediately Following CBP/Border Custody (2018–2019)**: After a decade with zero child deaths in Border Patrol custody, at least seven children—Mariee Juárez (1), Darlyn Cristabel Cordova-Valle (10), Jakelin Caal Maquin (7), Felipe Gómez Alonzo (8), Juan de León Gutiérrez (16), Wilmer Josué Ramírez Vásquez (2),...
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Jakelin%20Caal%20Maqu%C3%ADn%20%26%20Felipe%20G%C3%B3mez%20Alonzo)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Jakelin%20Caal%20Maqu%C3%ADn%20%26%20Felipe%20G%C3%B3mez%20Alonzo)

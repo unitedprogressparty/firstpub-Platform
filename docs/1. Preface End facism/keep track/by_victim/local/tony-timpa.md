@@ -1,7 +1,7 @@
 ---
-title: "Tony Timpa (2016)"
-sidebar_label: "Tony Timpa (2016-08-10)"
-sidebar_position: 19
+title: "Tony Timpa"
+sidebar_label: "Tony Timpa"
+sidebar_position: 27
 ---
 
 # Tony Timpa
@@ -41,4 +41,4 @@ Criminal charges against all officers were dropped, and qualified immunity initi
 
 ---
 
-> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic (649 Harms)](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Tony%20Timpa)
+> **Explore More:** [All Victims (By Victim)](../index.md) · [Keep Track Hub](../../index.md) · [By Topic](../../by_topic/index.md) · [Search Live Explorer](https://unitedprogressparty.com/explorer/?q=Tony%20Timpa)
