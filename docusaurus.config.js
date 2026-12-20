@@ -72,14 +72,8 @@ const config = {
         title: 'United Progress Party',
         items: [
           {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: 'Platform',
-          },
-          {
             type: 'dropdown',
-            label: 'Manifesto',
+            label: 'Vision',
             position: 'left',
             items: [
               {
@@ -92,17 +86,75 @@ const config = {
               },
               {
                 to: '/docs/Vision For Progress',
-                label: 'Vision',
+                label: 'Vision for Progress',
               },
               {
-                to: '/docs/Preface End facism/How to win',
-                label: 'How to Win',
+                to: '/docs/Existential threats to us quality of life and global hegemony',
+                label: 'Existential Threats',
+              },
+              {
+                to: '/docs/SEE Comparison To Other Parties',
+                label: 'Comparison to Other Parties',
               },
             ],
           },
           {
             type: 'dropdown',
-            label: 'Government',
+            label: 'End Fascism',
+            position: 'left',
+            items: [
+              {
+                to: '/docs/Preface End facism',
+                label: 'Overview',
+              },
+              {
+                to: '/docs/Preface End facism/Post mortem analysis',
+                label: '2024 Post-Mortem',
+              },
+              {
+                to: '/docs/Preface End facism/How to win',
+                label: 'How to Win',
+              },
+              {
+                to: '/docs/Preface End facism/Top Urgent Priorities Based on Election Sweep',
+                label: 'Top Urgent Priorities',
+              },
+              {
+                to: '/docs/Preface End facism/Reeducation',
+                label: 'Civic Reeducation',
+              },
+              {
+                to: '/docs/Preface End facism/Peaceful Resistance Guide',
+                label: 'Peaceful Resistance Guide',
+              },
+            ],
+          },
+          {
+            type: 'dropdown',
+            label: 'Policy Agenda',
+            position: 'left',
+            items: [
+              {
+                to: '/docs/Domestic Agenda',
+                label: 'Domestic Agenda',
+              },
+              {
+                to: '/docs/Foreign Policy',
+                label: 'Foreign Policy',
+              },
+              {
+                to: '/docs/Federal budget',
+                label: 'Federal Budget',
+              },
+              {
+                to: '/docs/Endorsements/State By State',
+                label: 'By State',
+              },
+            ],
+          },
+          {
+            type: 'dropdown',
+            label: 'By Department',
             position: 'left',
             items: [
               {
@@ -117,10 +169,6 @@ const config = {
                 to: '/docs/Branches',
                 label: 'Implementation Matrix',
               },
-              {
-                to: '/docs/Endorsements/State By State',
-                label: 'By State',
-              },
             ],
           },
           {
@@ -131,10 +179,6 @@ const config = {
               {
                 to: '/docs/Preface End facism/keep track',
                 label: 'Keep Track Hub',
-              },
-              {
-                href: 'https://unitedprogressparty.com/explorer/',
-                label: 'Live Damage Explorer',
               },
               {
                 to: '/docs/Preface End facism/keep track/by_topic',
@@ -167,8 +211,43 @@ const config = {
             ],
           },
           {
-            href: 'https://github.com/unitedprogressparty/firstpub-Platform',
-            label: 'GitHub',
+            type: 'dropdown',
+            label: 'Party Business',
+            position: 'left',
+            items: [
+              {
+                to: '/docs/Party Business',
+                label: 'Overview',
+              },
+              {
+                to: '/docs/Party Business/Bylaws',
+                label: 'Bylaws',
+              },
+              {
+                to: '/docs/Party Business/Compliance',
+                label: 'Compliance',
+              },
+              {
+                to: '/docs/Party Business/Party budget',
+                label: 'Party Budget',
+              },
+              {
+                to: '/docs/Party Business/Money',
+                label: 'Party Finance',
+              },
+              {
+                to: '/docs/Party Business/Intelligence',
+                label: 'Polling & Voter Research',
+              },
+              {
+                to: '/docs/Lit Summery',
+                label: 'Research Library',
+              },
+            ],
+          },
+          {
+            href: 'https://unitedprogressparty.com/explorer/',
+            label: 'Live Explorer',
             position: 'right',
           },
         ],
