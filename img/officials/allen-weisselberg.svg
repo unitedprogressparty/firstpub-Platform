@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="300" viewBox="0 0 240 300" role="img" aria-label="Monogram card for Allen Weisselberg">
+  <rect width="240" height="300" fill="#102b3a"/>
+  <rect x="0" y="0" width="240" height="8" fill="#1d6576"/>
+  <circle cx="120" cy="108" r="54" fill="#1d6576" stroke="#8eb8c4" stroke-width="2"/>
+  <text x="120" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#f4f1e8">AW</text>
+  <text x="120" y="198" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#f4f1e8">Allen Weisselberg</text>
+  <text x="120" y="228" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cfe1e7">Trump Organization CFO /</text><text x="120" y="244" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#cfe1e7">Criminal Fraud Orbit</text>
+</svg>
