@@ -2,6 +2,14 @@
 title: "Vision For Progress"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/vision/vision-opener.jpg"
+spread_alt: "Apollo 8 Earthrise showing blue-and-white Earth rising above the barren lunar horizon in deep space"
+spread_kicker: "Vision for Progress"
+spread_caption: "One shared world hanging in the dark—every economic, social, and civic choice starts from protecting what lives on it."
+spread_credit: "NASA/Bill Anders"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg"
 ---
 
 # Vision For Progress

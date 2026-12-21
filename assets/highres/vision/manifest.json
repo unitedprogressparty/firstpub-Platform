@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "vision-opener",
+    "commons_file": "File:NASA Earthrise AS08-14-2383 Apollo 8 1968-12-24.jpg",
+    "orig_width": 4158,
+    "orig_height": 4166,
+    "orig_bytes": 3011861,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 55768,
+    "artist": "NASA/Bill Anders",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg"
+  },
+  {
+    "slug": "vision-economic",
+    "commons_file": "File:Waxlake 2014298 lrg.jpg",
+    "orig_width": 2400,
+    "orig_height": 2400,
+    "orig_bytes": 2883776,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 248385,
+    "artist": "NASA Earth Observatory",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Waxlake_2014298_lrg.jpg"
+  },
+  {
+    "slug": "vision-social",
+    "commons_file": "File:Double Rainbow over Mid-City New Orleans, 2018.jpg",
+    "orig_width": 2268,
+    "orig_height": 2268,
+    "orig_bytes": 2284852,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 271541,
+    "artist": "Bart Everson",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Double_Rainbow_over_Mid-City_New_Orleans,_2018.jpg"
+  },
+  {
+    "slug": "vision-environmental",
+    "commons_file": "File:Sunrise from ISS 5.jpg",
+    "orig_width": 4477,
+    "orig_height": 2703,
+    "orig_bytes": 3866530,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 52151,
+    "artist": "ESA/Alexander Gerst",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sunrise_from_ISS_5.jpg"
+  },
+  {
+    "slug": "vision-political-philosophy",
+    "commons_file": "File:Iowa State Capitol Rotunda.jpg",
+    "orig_width": 2311,
+    "orig_height": 3264,
+    "orig_bytes": 2243224,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 369732,
+    "artist": "Crazy Fred ET",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iowa_State_Capitol_Rotunda.jpg"
+  },
+  {
+    "slug": "vision-personal-notes",
+    "commons_file": "File:Webb's First Deep Field.jpg",
+    "orig_width": 4537,
+    "orig_height": 4630,
+    "orig_bytes": 17227787,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 124781,
+    "artist": "NASA, ESA, CSA, and STScI",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg"
+  }
+]

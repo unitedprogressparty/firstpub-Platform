@@ -2,6 +2,14 @@
 title: "Personal Notes on Political Philosophy"
 sidebar_label: "Personal Philosophical Notes"
 sidebar_position: 6
+hide_table_of_contents: true
+spread_image: "/img/vision/vision-personal-notes.jpg"
+spread_alt: "James Webb Space Telescope deep-field photograph of galaxy cluster SMACS 0723 showing gravitational-lensing arcs and thousands of distant galaxies"
+spread_kicker: "Personal Philosophical Notes"
+spread_caption: "Warped Einstein rings across billions of light-years—a reminder of topological limits, emergent complexity, and how small human dogma really is."
+spread_credit: "NASA, ESA, CSA, and STScI"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg"
 ---
 
 # Personal Notes on Political Philosophy
