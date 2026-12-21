@@ -38,75 +38,75 @@ DISPLAY_SIZE = (900, 1350)
 ASSETS: List[Dict[str, str]] = [
     {
         "slug": "healthcare-opener",
-        "commons_file": "File:National Synchrotron Light Source II interior overview.jpg",
+        "commons_file": "File:New Da Vinci Xi.jpg",
     },
     {
         "slug": "universal-access-opener",
-        "commons_file": "File:Australian Bragg Centre for Proton Therapy and Research in Adelaide (028A1260).jpg",
+        "commons_file": "File:Atrium of Barts, St Bartholomew's Hospital, City of London, England.jpg",
     },
     {
         "slug": "public-option",
-        "commons_file": "File:Cristal de vitamina C con luz polarizada formando un molino.jpg",
+        "commons_file": "File:Innenansicht-Kommissionierautomat.jpg",
     },
     {
         "slug": "free-national-healthcare",
-        "commons_file": "File:Center for Brain Health gf 422.jpg",
+        "commons_file": "File:Calvary Adelaide Hospital exterior at night.jpg",
     },
     {
         "slug": "dental-care",
-        "commons_file": "File:Bismuth crystal macro.jpg",
+        "commons_file": "File:Orthopantomogram showing mesio angular impaction of third molars.jpg",
     },
     {
         "slug": "disease",
-        "commons_file": "File:Fluorescence microscopy of the oral cancer cells.jpg",
+        "commons_file": "File:Scanning electron micrograph of a human H9 T cell infected with HIV virus particles.jpg",
     },
     {
         "slug": "life-extension",
-        "commons_file": "File:Microtubule binding domain fused with GFP-tag reveals microtubule network of HeLa cell line.jpg",
-    },
-    {
-        "slug": "behavioral-health-opener",
-        "commons_file": "File:Corte cerebro pez cebra visto con microscopio confocal.jpg",
-    },
-    {
-        "slug": "universal-mental-healthcare",
-        "commons_file": "File:Corte longitudinal cerebro pez cebra.jpg",
-    },
-    {
-        "slug": "mental-health-crisis-response",
-        "commons_file": "File:A Deep Breath.png",
-    },
-    {
-        "slug": "treatment-in-prisons",
-        "commons_file": "File:Alcatraz Windows - Flickr - Corey Leopold.jpg",
-    },
-    {
-        "slug": "economic-security-ubi",
-        "commons_file": "File:Aurora Borealis over Vancouver BC.jpg",
-    },
-    {
-        "slug": "addiction-treatment",
-        "commons_file": "File:Crystals of vitamin B6.jpg",
-    },
-    {
-        "slug": "school-based-mental-health",
-        "commons_file": "File:Light inside Sagrada Família.jpg",
-    },
-    {
-        "slug": "long-term-care",
-        "commons_file": "File:Bioluminescence of Omphalotus olearius from Lausanne, Switzerland.png",
-    },
-    {
-        "slug": "wotc-recovery",
-        "commons_file": "File:Welding Sparks (3843951412).jpg",
-    },
-    {
-        "slug": "behavioral-health-er",
         "commons_file": "File:Mitotic LLC-PK1 cells, fluorescence microscopy (23700644352).jpg",
     },
     {
+        "slug": "behavioral-health-opener",
+        "commons_file": "File:GFP Neurons.png",
+    },
+    {
+        "slug": "universal-mental-healthcare",
+        "commons_file": "File:-teamlab -舞动光影 (35421050024).jpg",
+    },
+    {
+        "slug": "mental-health-crisis-response",
+        "commons_file": "File:Port and lighthouse overnight storm with lightning in Port-la-Nouvelle.jpg",
+    },
+    {
+        "slug": "treatment-in-prisons",
+        "commons_file": "File:Eastern State Penitentiary - Cell blocks 1.jpg",
+    },
+    {
+        "slug": "economic-security-ubi",
+        "commons_file": "File:New Croton Dam NY1.jpg",
+    },
+    {
+        "slug": "addiction-treatment",
+        "commons_file": "File:Sunrise with crepuscular rays through mountains (Oct 1, 2006).jpg",
+    },
+    {
+        "slug": "school-based-mental-health",
+        "commons_file": "File:Buw hol.jpg",
+    },
+    {
+        "slug": "long-term-care",
+        "commons_file": "File:Mitchell Park Horticultural Conservatory at night.jpg",
+    },
+    {
+        "slug": "wotc-recovery",
+        "commons_file": "File:LASER CUTTING MACHINE AT PTM SHOP.jpg",
+    },
+    {
+        "slug": "behavioral-health-er",
+        "commons_file": "File:JHACH Exterior Night.jpg",
+    },
+    {
         "slug": "refocus-dea-fda",
-        "commons_file": "File:Crystals of vitamin C.jpg",
+        "commons_file": "File:Fluorescence rainbow.JPG",
     },
 ]
 
@@ -202,7 +202,7 @@ def main() -> None:
             raw = _download_bytes(orig_url)
             highres_path.write_bytes(raw)
             logger.info(f"Downloaded high-res {slug}.jpg ({len(raw):,} bytes)")
-            time.sleep(0.25)
+            time.sleep(0.5)
 
         with Image.open(highres_path) as im:
             im = ImageOps.exif_transpose(im)

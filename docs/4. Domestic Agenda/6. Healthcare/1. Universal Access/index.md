@@ -4,12 +4,12 @@ sidebar_label: "Overview"
 sidebar_position: 0
 hide_table_of_contents: true
 spread_image: "/img/agenda/healthcare/universal-access-opener.jpg"
-spread_alt: "Curved glass facade of the Australian Bragg Centre for Proton Therapy and Research"
+spread_alt: "Soaring glass-and-steel atrium inside St Bartholomew's Hospital bathed in daylight"
 spread_kicker: "Healthcare · Universal Access"
-spread_caption: "Modern public medical centers bring cutting-edge cancer and specialty care within everyone's reach."
-spread_credit: "Yu Chu Chin"
+spread_caption: "Open, sunlit civic hospitals built to serve every resident without financial barriers."
+spread_credit: "Acabashi"
 spread_license: "CC BY-SA 4.0"
-spread_source_url: "https://commons.wikimedia.org/wiki/File:Australian_Bragg_Centre_for_Proton_Therapy_and_Research_in_Adelaide_(028A1260).jpg"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Atrium_of_Barts,_St_Bartholomew%27s_Hospital,_City_of_London,_England.jpg"
 ---
 
 # Universal Access

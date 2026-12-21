@@ -4,12 +4,12 @@ sidebar_label: "Overview"
 sidebar_position: 0
 hide_table_of_contents: true
 spread_image: "/img/agenda/healthcare/healthcare-opener.jpg"
-spread_alt: "Interior overview of the National Synchrotron Light Source II biomedical beamline facility"
-spread_kicker: "Policy Agenda · Healthcare"
-spread_caption: "World-class public medical science and universal care belong to every American."
-spread_credit: "Henrysz"
-spread_license: "CC BY 4.0"
-spread_source_url: "https://commons.wikimedia.org/wiki/File:National_Synchrotron_Light_Source_II_interior_overview.jpg"
+spread_alt: "Multi-arm Da Vinci Xi surgical robot in a modern operating suite"
+spread_kicker: "Domestic Agenda · Healthcare"
+spread_caption: "World-class modern medicine should be a universal public right, not a private luxury."
+spread_credit: "Alvarogarciamd"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:New_Da_Vinci_Xi.jpg"
 ---
 
 # Healthcare

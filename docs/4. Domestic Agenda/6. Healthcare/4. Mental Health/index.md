@@ -4,12 +4,12 @@ sidebar_label: "Overview"
 sidebar_position: 0
 hide_table_of_contents: true
 spread_image: "/img/agenda/healthcare/behavioral-health-opener.jpg"
-spread_alt: "Confocal fluorescence microscopy of a zebrafish brain in neon cyan and amber"
+spread_alt: "Fluorescence microscopy of a glowing cyan neural network of living brain neurons on black"
 spread_kicker: "Healthcare · Behavioral Health"
-spread_caption: "Modern neuroscience treats the mind as living biology worthy of real universal medicine."
-spread_credit: "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla"
+spread_caption: "Treating mental health and addiction with the same science, urgency, and funding as physical care."
+spread_credit: "ManuelSchottdorf"
 spread_license: "CC BY-SA 4.0"
-spread_source_url: "https://commons.wikimedia.org/wiki/File:Corte_cerebro_pez_cebra_visto_con_microscopio_confocal.jpg"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:GFP_Neurons.png"
 ---
 
 # Behavioral Health
