@@ -8,6 +8,12 @@ title: "DOGE, Office of Personnel Management (OPM), GSA"
 
 > **Navigation:** [Platform Implementation Matrix](../Branches/index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](./2.%20Independent%20Agencies.md) · [Congress](../Branches/Congress_Legislative_Mandate.md) · [Judiciary](../Branches/Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 
+### Individual Standalone Agency Mandates
+
+Each public-administration and ethics agency in this group now has its own dedicated, forward-facing governing mandate page:
+
+- [OPM](./intelligence-ethics-civil-service/OPM.md) · [GSA](./intelligence-ethics-civil-service/GSA.md) · [OGE](./intelligence-ethics-civil-service/OGE.md) · [MSPB](./intelligence-ethics-civil-service/MSPB.md) · [OSC](./intelligence-ethics-civil-service/OSC.md) · [ACUS](./intelligence-ethics-civil-service/ACUS.md) · [FRTIB](./intelligence-ethics-civil-service/FRTIB.md) · [NCPC](./intelligence-ethics-civil-service/NCPC.md)
+
 ## Positive Platform Mandate & Policy Proposals
 
 The Office of Personnel Management (OPM), General Services Administration (GSA), and Office of Government Ethics (OGE) run the backbone of federal public administration: civil-service hiring, federal buildings and procurement, and executive ethics rules. Politicized purges and weak conflict-of-interest enforcement turn public agencies into patronage shops.

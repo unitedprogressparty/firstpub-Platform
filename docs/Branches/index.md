@@ -43,6 +43,8 @@ Every positive policy proposal across [Big Changes](../2.%20Big%20Changes.md), [
 | [**U.S. Congress — Legislative & Structural Reform Mandate**](./Congress_Legislative_Mandate.md) | Legislative Branch | **6** | 49 | Ending the Senate filibuster, expanding the House & ending gerrymandering, rebalancing the Senate (2 base + population district seats), banning congressional stock trading & lobbying revolving doors, restoring secret legislative ballots to break donor coercion, DC & Territorial Statehood, and enacting core platform statutes. |
 | [**Federal Judiciary & Interstate Compacts Mandate**](./Judiciary_and_State_Compacts.md) | Judicial & State Compacts | **3** | 4 | Expanding the Supreme Court to as many seats as needed to dilute the partisan majority (no fewer than 24, up to 45+), 18-year term limits & lower-court rotation, independent Judicial Ethics Board with subpoena power, Narrowing Presidential Immunity, U.S. Sentencing Commission Title 18 reform, the National Popular Vote Compact, and Blue-State Mutual-Defense Shield Compacts. |
 
+> **Standalone Agency Mandates:** Browse dedicated, forward-facing governing mandate pages for all **65 active independent agencies** in the [Independent Agencies Directory](../Agencies/2.%20Independent%20Agencies.md) and the **4 legislative-branch agencies** — [GAO](./legislative-agencies/GAO.md), [CBO](./legislative-agencies/CBO.md), [Library of Congress & Copyright Office](./legislative-agencies/LOC.md), and [CRS](./legislative-agencies/CRS.md).
+
 ---
 
 ## 2. Complete Policy-to-Agency Assignment Ledger (166 Core Planks)

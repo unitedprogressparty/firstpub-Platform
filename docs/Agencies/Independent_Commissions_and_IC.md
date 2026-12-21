@@ -8,6 +8,15 @@ title: "Independent Commissions, Labor Boards, SSA, Intelligence"
 
 > **Navigation:** [Platform Implementation Matrix](../Branches/index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](./2.%20Independent%20Agencies.md) · [Congress](../Branches/Congress_Legislative_Mandate.md) · [Judiciary](../Branches/Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 
+### Individual Standalone Agency Mandates
+
+Each institution in this group now has its own dedicated, forward-facing governing mandate page:
+
+- **Labor, Safety & Retirement:** [SSA](./labor-safety/SSA.md) · [NLRB](./labor-safety/NLRB.md) · [EEOC](./labor-safety/EEOC.md) · [FLRA](./labor-safety/FLRA.md) · [FMCS](./labor-safety/FMCS.md) · [NMB](./labor-safety/NMB.md) · [PBGC](./labor-safety/PBGC.md) · [RRB](./labor-safety/RRB.md) · [CPSC](./labor-safety/CPSC.md) · [NTSB](./labor-safety/NTSB.md) · [OSHRC](./labor-safety/OSHRC.md) · [FMSHRC](./labor-safety/FMSHRC.md)
+- **Infrastructure, Energy & Comms:** [FCC](./infrastructure-energy/FCC.md) · [FERC](./infrastructure-energy/FERC.md) · [NRC](./infrastructure-energy/NRC.md) · [DNFSB](./infrastructure-energy/DNFSB.md) · [USPS](./infrastructure-energy/USPS.md) · [PRC](./infrastructure-energy/PRC.md) · [Amtrak](./infrastructure-energy/Amtrak.md) · [TVA](./infrastructure-energy/TVA.md) · [FMC](./infrastructure-energy/FMC.md) · [STB](./infrastructure-energy/STB.md) · [CSB](./infrastructure-energy/CSB.md)
+- **Intelligence, Elections & Rights:** [CIA](./intelligence-ethics-civil-service/CIA.md) · [ODNI](./intelligence-ethics-civil-service/ODNI.md) · [FEC](./intelligence-ethics-civil-service/FEC.md) · [EAC](./intelligence-ethics-civil-service/EAC.md) · [USCCR](./intelligence-ethics-civil-service/USCCR.md) · [SSS](./intelligence-ethics-civil-service/SSS.md)
+- **Science, Culture, Archives & Service:** [NASA](./science-culture-civic/NASA.md) · [NSF](./science-culture-civic/NSF.md) · [NARA](./science-culture-civic/NARA.md) · [NEA](./science-culture-civic/NEA.md) · [NEH](./science-culture-civic/NEH.md) · [IMLS](./science-culture-civic/IMLS.md) · [AmeriCorps](./science-culture-civic/AmeriCorps.md) · [Peace Corps](./science-culture-civic/Peace_Corps.md) · [USAGM](./science-culture-civic/USAGM.md)
+
 ## Positive Platform Mandate & Policy Proposals
 
 America's independent commissions and science agencies—NLRB, SSA, FEC, EEOC, NASA, and NSF—protect the democratic floor of work, retirement, elections, civil rights, and discovery. Starving their budgets or deadlocking their boards paralyzes workers' rights and opens the floodgates to dark money.

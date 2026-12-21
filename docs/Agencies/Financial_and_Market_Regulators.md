@@ -8,6 +8,13 @@ title: "Independent Financial Watchdogs (CFPB, SEC, FTC, Fed)"
 
 > **Navigation:** [Platform Implementation Matrix](../Branches/index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](./2.%20Independent%20Agencies.md) · [Congress](../Branches/Congress_Legislative_Mandate.md) · [Judiciary](../Branches/Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 
+### Individual Standalone Agency Mandates
+
+Each regulator in this group now has its own dedicated, forward-facing governing mandate page:
+
+- [Federal Reserve System (The Fed)](./financial/Fed.md) · [SEC](./financial/SEC.md) · [FTC](./financial/FTC.md) · [CFPB](./financial/CFPB.md) · [FDIC](./financial/FDIC.md)
+- [CFTC](./financial/CFTC.md) · [NCUA](./financial/NCUA.md) · [FHFA](./financial/FHFA.md) · [Farm Credit Administration (FCA)](./financial/FCA.md) · [Small Business Administration (SBA)](./financial/SBA.md)
+
 ## Positive Platform Mandate & Policy Proposals
 
 The Federal Reserve, FTC, SEC, and CFPB referee money, credit, antitrust, and consumer protection. Decades of deregulation tolerated wave after wave of corporate consolidation, junk fees, Wall Street self-dealing, surveillance-ad data harvesting, and Fed rate hikes that deliberately spiked unemployment to cool wages.
