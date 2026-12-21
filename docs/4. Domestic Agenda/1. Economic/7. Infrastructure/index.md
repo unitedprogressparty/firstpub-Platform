@@ -2,6 +2,14 @@
 title: "Infrastructure"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/economic/infrastructure-opener.jpg"
+spread_alt: "Aerial nighttime view of a multi-tier highway interchange glowing with golden light trails"
+spread_kicker: "Economic Policy · Infrastructure"
+spread_caption: "Rebuilding the physical arteries that move people, goods, water, and clean energy nationwide."
+spread_credit: "aotaro from Yokohama, Japan"
+spread_license: "CC BY 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Highway_interchange_at_night_(35517755855).jpg"
 ---
 
 # Infrastructure

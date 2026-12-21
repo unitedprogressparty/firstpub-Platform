@@ -1,5 +1,13 @@
 ---
 title: "supergrid"
+hide_table_of_contents: true
+spread_image: "/img/agenda/economic/supergrid.jpg"
+spread_alt: "High-voltage steel transmission towers marching into a vivid pink and gold sunset horizon"
+spread_kicker: "Infrastructure · Supergrid"
+spread_caption: "A high-voltage national supergrid moving cheap renewable power reliably coast to coast."
+spread_credit: "Matthew T Rader"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Transmission_towers_and_lines_at_sunset_in_East_Texas.jpg"
 ---
 
 # Supergrid

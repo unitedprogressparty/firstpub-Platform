@@ -2,6 +2,14 @@
 title: "Food Insecurity"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/economic/food-insecurity-opener.jpg"
+spread_alt: "Golden wheat field backlit by a glowing sunset on the horizon"
+spread_kicker: "Economic Policy · Food Security"
+spread_caption: "No one in a nation of agricultural abundance should ever face hunger."
+spread_credit: "Dreamy Pixel"
+spread_license: "CC BY 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Sunset-over-the-wheat-field-featured.jpg"
 ---
 
 # Food Insecurity

@@ -2,6 +2,14 @@
 title: "Housing Affordability"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/economic/housing-opener.jpg"
+spread_alt: "Sunlit aerial cityscape of Barcelona's walkable Eixample and Gràcia neighborhood blocks"
+spread_kicker: "Economic Policy · Housing"
+spread_caption: "Abundant supply plus high-quality public competition makes livable neighborhoods affordable."
+spread_credit: "Ilkka Simomaa"
+spread_license: "CC BY 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Barcelona_Eixample_%26_Gr%C3%A0cia_cityscape_from_Montju%C3%AFc_2026-08-14.jpg"
 ---
 
 # Housing Affordability

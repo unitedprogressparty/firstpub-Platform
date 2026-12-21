@@ -2,6 +2,14 @@
 title: "Economic Policy"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/economic/economic-opener.jpg"
+spread_alt: "Earth's cities glowing from orbit at night with illuminated coastal corridors"
+spread_kicker: "Domestic Agenda · Economic Policy"
+spread_caption: "An economy built for broad circulation, shared prosperity, and real national capacity."
+spread_credit: "NASA Earth Observatory"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:City_Lights_of_Asia_and_Middle_East_2016.png"
 ---
 
 # Economic Policy
