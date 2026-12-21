@@ -2,6 +2,14 @@
 title: "International Economic Policy"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy/fp-economic-opener.jpg"
+spread_alt: "Container vessels transiting the Miraflores Locks of the Panama Canal flanked by tropical hills"
+spread_kicker: "International Economic Policy"
+spread_caption: "Trade corridors work best when they serve workers, clean supply chains, and fair rules—not corporate monopolies."
+spread_credit: "User:Stan Shebs"
+spread_license: "CC BY-SA 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Panama_Canal_Miraflores_Locks.jpg"
 ---
 
 # International Economic Policy

@@ -2,6 +2,14 @@
 title: "Foreign Policy"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy/fp-opener.jpg"
+spread_alt: "Emerald aurora glowing above golden night-time city lights viewed from the International Space Station"
+spread_kicker: "Foreign Policy"
+spread_caption: "One connected world beneath a thin glowing sky—diplomacy begins where borders fade from orbit."
+spread_credit: "NASA"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Image_of_aurora_at_night_from_the_ISS_04.jpg"
 ---
 
 # Foreign Policy

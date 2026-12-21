@@ -2,6 +2,14 @@
 title: "Global Issues"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy/fp-social-opener.jpg"
+spread_alt: "Crisp Suomi NPP satellite portrait of Earth glowing against deep black space"
+spread_kicker: "Global Social & Climate Issues"
+spread_caption: "Every climate, health, migration, and equity challenge crosses every line drawn on a map."
+spread_credit: "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg"
 ---
 
 # Global Issues

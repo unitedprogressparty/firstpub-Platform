@@ -2,6 +2,14 @@
 title: "Global Political Issues"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy/fp-political-opener.jpg"
+spread_alt: "Wide view inside the curved golden walls of the United Nations General Assembly hall"
+spread_kicker: "Global Political Issues"
+spread_caption: "Shared diplomatic institutions remain the alternative to a world ruled solely by brute force."
+spread_credit: "Yuryi Abramochkin / Юрий Абрамочкин"
+spread_license: "CC BY-SA 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:RIAN_archive_828797_Mikhail_Gorbachev_addressing_UN_General_Assembly_session.jpg"
 ---
 
 # Global Political Issues

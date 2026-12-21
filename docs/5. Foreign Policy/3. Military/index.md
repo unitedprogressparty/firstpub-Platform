@@ -2,6 +2,14 @@
 title: "Defense"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy/fp-military-opener.jpg"
+spread_alt: "U.S. Navy destroyer cutting cleanly through open water beneath a crimson twilight horizon"
+spread_kicker: "Defense"
+spread_caption: "Disciplined deterrence and readiness, never endless wars of choice or corporate theater."
+spread_credit: "Navy Petty Officer 3rd Class James Vazquez"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:USS_John_S_McCain_South_China_Sea_1.JPG"
 ---
 
 # Defense
