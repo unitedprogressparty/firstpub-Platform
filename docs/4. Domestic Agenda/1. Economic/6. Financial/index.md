@@ -27,3 +27,4 @@ Section overview and linked documents for **Financial Regulation & Debt**.
 - [Home, Auto, and Climate Insurance Reform](./7.%20Home%20and%20Auto%20Insurance%20Crisis.md)
 - [Curbing Private Equity Extraction](./8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)
 - [Crypto, Banking Regulation, and Postal Banking](./9.%20Crypto,%20Banking%20and%20Postal%20Banking.md)
+- [Closing Corporate and Billionaire Tax Loopholes](./10.%20Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes.md)
