@@ -1,6 +1,14 @@
 ---
 title: "The Wonders We Have Made"
 sidebar_label: "The Wonders We Have Made"
+hide_table_of_contents: true
+spread_image: "/img/wonders/wonders-opener.jpg"
+spread_alt: "Crimson tower of the Golden Gate Bridge rising out of pink-violet Pacific fog before the lit San Francisco skyline"
+spread_kicker: "The Wonders We Have Made"
+spread_caption: "The abundance working hands built is already standing right outside the door."
+spread_credit: "Jay Huang from Pleasanton, USA"
+spread_license: "CC BY 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_in_fog_(27434964666).jpg"
 ---
 
 # Amidst the Wonders We Have Made

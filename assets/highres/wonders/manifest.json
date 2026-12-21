@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "wonders-opener",
+    "commons_file": "File:Golden Gate Bridge in fog (27434964666).jpg",
+    "orig_width": 1920,
+    "orig_height": 2880,
+    "orig_bytes": 3295685,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 115040,
+    "artist": "Jay Huang from Pleasanton, USA",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_in_fog_(27434964666).jpg"
+  },
+  {
+    "slug": "wonders-already-here",
+    "commons_file": "File:Artemis I Prelaunch (KSC 20220901 Artemis 1 at Night Jnl 1).jpeg",
+    "orig_width": 5217,
+    "orig_height": 7825,
+    "orig_bytes": 28239792,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 118597,
+    "artist": "NASA Marshall Space Flight Center / NASA/Jared Lyons",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_I_Prelaunch_(KSC_20220901_Artemis_1_at_Night_Jnl_1).jpeg"
+  },
+  {
+    "slug": "normal-week-good-life",
+    "commons_file": "File:Bethesda Terrace & Fountain November 2020 05.jpg",
+    "orig_width": 4160,
+    "orig_height": 3120,
+    "orig_bytes": 4837564,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 243689,
+    "artist": "Jay Dobkin",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bethesda_Terrace_%26_Fountain_November_2020_05.jpg"
+  },
+  {
+    "slug": "building-public-cathedrals",
+    "commons_file": "File:Washington Union Station (2024)-L1005552.jpg",
+    "orig_width": 2400,
+    "orig_height": 1714,
+    "orig_bytes": 970943,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 234834,
+    "artist": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Washington_Union_Station_(2024)-L1005552.jpg"
+  },
+  {
+    "slug": "art-play-discovery",
+    "commons_file": "File:Pillars of Creation (NIRCam Image).jpg",
+    "orig_width": 8423,
+    "orig_height": 14589,
+    "orig_bytes": 24431455,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 375354,
+    "artist": "SCIENCE: NASA, ESA, CSA, STScI; IMAGE PROCESSING: Joseph DePasquale (STScI), Anton M. Koekemoer (...",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pillars_of_Creation_(NIRCam_Image).jpg"
+  },
+  {
+    "slug": "nothing-rotten-permanent",
+    "commons_file": "File:A lovely sunrise at Monument Valley (26859469413).jpg",
+    "orig_width": 6000,
+    "orig_height": 4000,
+    "orig_bytes": 6802999,
+    "display_width": 900,
+    "display_height": 1350,
+    "display_bytes": 69558,
+    "artist": "m01229 from USA",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_lovely_sunrise_at_Monument_Valley_(26859469413).jpg"
+  }
+]
