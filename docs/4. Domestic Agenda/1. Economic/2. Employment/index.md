@@ -22,3 +22,4 @@ Section overview and linked documents for **Employment & Labor**.
 - [Jobs Programs](./1.%20Jobs%20Programs.md)
 - [Job Training](./2.%20Job%20Training.md)
 - [Reduce Protectionism](./3.%20Reduce%20Protectionism.md)
+- [Childcare, Universal Pre-K, and Paid Family Leave](./5.%20Care%20Economy%20and%20Paid%20Family%20Leave.md)

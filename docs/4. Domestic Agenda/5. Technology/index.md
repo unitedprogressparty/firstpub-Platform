@@ -25,3 +25,5 @@ Section overview and linked documents for **Technology & Innovation**.
 - [Space](./5.%20Space.md)
 - [Genetic Engineering](./6.%20Genetic%20Engineering.md)
 - [Enforcement](./7.%20Enforcement.md)
+- [Social Media, Youth Protection, and Predatory Gambling](./8.%20Social%20Media,%20Youth,%20and%20Gambling%20Addiction.md)
+- [Domestic Surveillance, Dragnet Hardware, and the Fourth Amendment](./9.%20Domestic%20Surveillance%20and%20Fourth%20Amendment.md)

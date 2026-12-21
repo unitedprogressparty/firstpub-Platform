@@ -23,3 +23,7 @@ Section overview and linked documents for **Financial Regulation & Debt**.
 - [Social Security](./3.%20Social%20Security.md)
 - [Inflation](./4.%20Inflation.md)
 - [Federal reserve](./5.%20Federal%20reserve.md)
+- [Consumer Protection, Right to Repair, and Monopoly Breakups](./6.%20Consumer%20Protection%20and%20Antitrust.md)
+- [Home, Auto, and Climate Insurance Reform](./7.%20Home%20and%20Auto%20Insurance%20Crisis.md)
+- [Curbing Private Equity Extraction](./8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)
+- [Crypto, Banking Regulation, and Postal Banking](./9.%20Crypto,%20Banking%20and%20Postal%20Banking.md)

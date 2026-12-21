@@ -21,3 +21,6 @@ Section overview and linked documents for **Social Policy**.
 - [Tax-Exempt Organizations](./7.%20Tax%20Exempt%20Organizations.md)
 - [Marajuana](./9.%20Marajuana.md)
 - [Animal Rights](./10.%20Animal%20Rights.md)
+- [Veterans Affairs and Military Families](./12.%20Veterans%20and%20Military%20Families.md)
+- [Local Journalism, Public Media, and Public Libraries](./13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md)
+- [National Service, Public Spaces, and Civic Renewal](./14.%20National%20Service%20and%20Civic%20Renewal.md)

@@ -26,3 +26,4 @@ Section overview and linked documents for **Economic Policy**.
 - **[Financial Regulation & Debt](./6.%20Financial/index.md)**
 - **[Infrastructure](./7.%20Infrastructure/index.md)**
 - [Regional, SEE by state](./8.%20Regional,%20SEE%20by%20state.md)
+- [Domestic Manufacturing and Small Business](./9.%20Domestic%20Manufacturing%20and%20Small%20Business.md)

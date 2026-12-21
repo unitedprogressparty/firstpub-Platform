@@ -21,3 +21,4 @@ Section overview and linked documents for **Universal Access**.
 - [Public Option](./1.%20Public%20Option.md)
 - [Free National Healthcare](./2.%20Free%20National%20Healthcare.md)
 - [Dental Care Free To All](./3.%20Dental%20Care%20Free%20To%20All.md)
+- [Prescription Drug Pricing, PBM Reform, and Public Generic Pharma](./4.%20Prescription%20Drug%20Pricing%20and%20Public%20Pharma.md)

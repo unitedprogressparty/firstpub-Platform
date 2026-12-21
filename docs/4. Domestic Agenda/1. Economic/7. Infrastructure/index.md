@@ -21,3 +21,6 @@ Section overview and linked documents for **Infrastructure**.
 - [Transportation](./1.%20Transportation.md)
 - [No public money for public stadiums](./2.%20No%20public%20money%20for%20public%20stadiums.md)
 - [Supergrid](./supergrid.md)
+- [Universal Fiber Broadband and Net Neutrality](./3.%20Broadband%20and%20Net%20Neutrality.md)
+- [Data Centers, Compute Infrastructure, and Ratepayer Protection](./4.%20Data%20Centers%20and%20Ratepayer%20Protection.md)
+- [State Capacity and Clean Infrastructure Permitting (Abundance)](./5.%20State%20Capacity%20and%20Clean%20Permitting.md)

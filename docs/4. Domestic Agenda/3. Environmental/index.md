@@ -25,3 +25,4 @@ Section overview and linked documents for **Environmental Policy**.
 - [Biodiversity](./5.%20Biodiversity.md)
 - [Natural Disasters](./6.%20Natural%20Disasters.md)
 - [Research](./7.%20Research.md)
+- [Clean Water Infrastructure, PFAS Elimination, and Public Water Rights](./8.%20Water%20Infrastructure%20and%20PFAS.md)
