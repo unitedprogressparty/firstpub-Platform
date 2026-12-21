@@ -2,6 +2,14 @@
 title: "Criminal Justice Reform"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/social/criminal-justice-opener.jpg"
+spread_alt: "United States Supreme Court marble facade illuminated cleanly at dusk"
+spread_kicker: "Social Policy · Justice Reform"
+spread_caption: "Equal justice under law—fair sentencing, humane prisons, and accountable public officials."
+spread_credit: "Joe Ravi"
+spread_license: "CC BY-SA 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
 ---
 
 # Criminal Justice Reform

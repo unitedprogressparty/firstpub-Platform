@@ -49,7 +49,7 @@ ASSETS: List[Dict[str, Any]] = [
     {"slug": "job-training", "commons_file": "File:Folklore Furnace.jpg", "centering": (0.85, 0.5)},
     {"slug": "reduce-protectionism", "commons_file": "File:Vallarpadam Container terminal at night IMG 20260505 191934770.jpg"},
     {"slug": "worker-protections-opener", "commons_file": "File:Ironwork detail of the Iron Bridge - geograph.org.uk - 8402797.jpg"},
-    {"slug": "unions", "commons_file": "File:Cross section of Shimotsui-Seto Bridge suspension cable.jpg"},
+    {"slug": "unions", "commons_file": "File:Display of Golden Gate Bridge cable cross-section, May 2006.jpg"},
     {"slug": "minimum-wage", "commons_file": "File:Storm Surge at Newhaven Lighthouse, East Sussex, UK.jpg"},
     {"slug": "child-protections", "commons_file": "File:Plantings behind Palm House, Kew Gardens.jpg"},
     {"slug": "pto-safety", "commons_file": "File:Lake Sylvester during the sunrise, Kahurangi, New Zealand.jpg"},
@@ -80,6 +80,16 @@ ASSETS: List[Dict[str, Any]] = [
     {"slug": "no-public-stadiums", "commons_file": "File:Allianz arena at night Richard Bartz.jpg", "centering": (0.28, 0.5)},
     {"slug": "supergrid", "commons_file": "File:Transmission towers and lines at sunset in East Texas.jpg", "centering": (0.22, 0.5)},
     {"slug": "regional-disparities", "commons_file": "File:North America night.jpg"},
+    {"slug": "care-economy", "commons_file": "File:Playground 2958.jpg"},
+    {"slug": "tax-loopholes", "commons_file": "File:Bank safe Lisbon October 2014-1a.jpg"},
+    {"slug": "consumer-antitrust", "commons_file": "File:ΜA791KC die.jpg"},
+    {"slug": "insurance-crisis", "commons_file": "File:Cyclone Catarina from the ISS on March 26 2004.JPG"},
+    {"slug": "private-equity", "commons_file": "File:New York Stock Exchange August 2017 04.jpg"},
+    {"slug": "crypto-postal-banking", "commons_file": "File:PO boxes at the historic Chico Post Office (2024)-L1005460.jpg"},
+    {"slug": "broadband", "commons_file": "File:Red optical fibers.jpg"},
+    {"slug": "data-centers", "commons_file": "File:Virginia Tech - data center.jpg"},
+    {"slug": "state-capacity", "commons_file": "File:Hoover Dam, Nevada (Arizona-Nevada, USA) -- 2012 -- 6125.jpg"},
+    {"slug": "domestic-manufacturing", "commons_file": "File:Wafer 20110212.jpg"},
 ]
 
 RETRY_BACKOFFS = (3.0, 6.0, 12.0)

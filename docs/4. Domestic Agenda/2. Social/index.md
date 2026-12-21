@@ -2,6 +2,14 @@
 title: "Social Policy"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/social/social-opener.jpg"
+spread_alt: "Statue of Liberty rising cleanly against crisp blue harbor sky"
+spread_kicker: "Domestic Agenda · Social Policy"
+spread_caption: "Equal rights, constitutional freedom, public education, and humane justice for every person."
+spread_credit: "William Warby"
+spread_license: "CC BY 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY.jpg"
 ---
 
 # Social Policy

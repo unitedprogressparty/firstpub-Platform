@@ -2,6 +2,14 @@
 title: "Combating Gender-Based Violence"
 sidebar_label: "Gender-Based Violence (v2)"
 sidebar_position: 3
+hide_table_of_contents: true
+spread_image: "/img/agenda/social/gender-based-violence-v2.jpg"
+spread_alt: "Chicago Harbor Lighthouse silhouetted against vivid purple and gold twilight sky"
+spread_kicker: "Women's Rights · Survivor Refuge"
+spread_caption: "Safe shelters, rapid legal protection, and community-wide prevention for survivors."
+spread_credit: "Lance Monotone"
+spread_license: "CC BY-SA 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Chicago_Harbor_Lighthouse_(222274019).jpeg"
 ---
 
 # Progressive Policy Platform to Combat Gender-Based Violence (2025)

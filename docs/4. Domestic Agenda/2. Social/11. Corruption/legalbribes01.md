@@ -1,5 +1,13 @@
 ---
 title: "Legalbribes01"
+hide_table_of_contents: true
+spread_image: "/img/agenda/social/legal-bribes.jpg"
+spread_alt: "Leaning vertical stack of gleaming gold coins against stark white"
+spread_kicker: "Anti-Corruption · Dark Money"
+spread_caption: "Ending legalized bribery disguised as campaign donations, lobbying gigs, and speaking fees."
+spread_credit: "Maura Teague"
+spread_license: "CC BY 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:This_is_a_stack_of_gold_coins.jpg"
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->

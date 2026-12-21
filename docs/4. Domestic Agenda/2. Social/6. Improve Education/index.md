@@ -2,6 +2,14 @@
 title: "Improve Education"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/social/education-opener.jpg"
+spread_alt: "Grand sunlit Rose Main Reading Room inside the New York Public Library"
+spread_kicker: "Social Policy · Education"
+spread_caption: "World-class, tuition-free public education from Pre-K through trade school and university."
+spread_credit: "Diliff"
+spread_license: "CC BY 2.5"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:NYC_Public_Library_Research_Room_Jan_2006-1-_3.jpg"
 ---
 
 # Improve Education

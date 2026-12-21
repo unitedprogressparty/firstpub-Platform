@@ -1,5 +1,13 @@
 ---
 title: "falling performance, prepare for the future"
+hide_table_of_contents: true
+spread_image: "/img/agenda/social/falling-performance.jpg"
+spread_alt: "Planetarium star projector glowing violet and blue beneath a starry dome"
+spread_kicker: "Education · Future Readiness"
+spread_caption: "Modern STEM, critical thinking, and civic literacy preparing every student for tomorrow."
+spread_credit: "TMMCommunications"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Manitoba_Museum_Planetarium.jpg"
 ---
 
 # Addressing Falling Performance, Preparing for the Future

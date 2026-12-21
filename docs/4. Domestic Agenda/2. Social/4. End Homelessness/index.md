@@ -2,6 +2,14 @@
 title: "End Homelessness"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/social/end-homelessness.jpg"
+spread_alt: "Warm sunlit row of Victorian Painted Ladies homes overlooking San Francisco skyline"
+spread_kicker: "Social Policy · Housing First"
+spread_caption: "Ending homelessness through permanent public housing and care—never criminalizing poverty."
+spread_credit: "King of Hearts"
+spread_license: "CC BY-SA 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg"
 ---
 
 # End Homelessness
