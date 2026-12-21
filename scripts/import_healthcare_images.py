@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import high-resolution Healthcare photos from Wikimedia Commons
+"""Import high-resolution, vivid sci-fi / grand real Healthcare photos from Wikimedia Commons
 and generate crisp web-optimized portrait display versions (900x1350).
 
 Outputs:
@@ -10,6 +10,7 @@ Outputs:
 
 from __future__ import annotations
 
+import html
 import json
 import logging
 import re
@@ -37,75 +38,75 @@ DISPLAY_SIZE = (900, 1350)
 ASSETS: List[Dict[str, str]] = [
     {
         "slug": "healthcare-opener",
-        "commons_file": "File:Bellevue_atrium.jpg",
+        "commons_file": "File:National Synchrotron Light Source II interior overview.jpg",
     },
     {
         "slug": "universal-access-opener",
-        "commons_file": "File:NIH Clinical Center South Entrance.jpg",
+        "commons_file": "File:Australian Bragg Centre for Proton Therapy and Research in Adelaide (028A1260).jpg",
     },
     {
         "slug": "public-option",
-        "commons_file": "File:Ochsner Medical Center, Main Campus complex, exterior, riverwards side, January 2023 - 01.jpg",
+        "commons_file": "File:Cristal de vitamina C con luz polarizada formando un molino.jpg",
     },
     {
         "slug": "free-national-healthcare",
-        "commons_file": "File:Corridor on the second level - NÄL hospital 3.jpg",
+        "commons_file": "File:Center for Brain Health gf 422.jpg",
     },
     {
         "slug": "dental-care",
-        "commons_file": "File:A dental chair in a dentist clinic in North Carolina, United States.jpg",
+        "commons_file": "File:Bismuth crystal macro.jpg",
     },
     {
         "slug": "disease",
-        "commons_file": "File:BSC with microscope.jpg",
+        "commons_file": "File:Fluorescence microscopy of the oral cancer cells.jpg",
     },
     {
         "slug": "life-extension",
-        "commons_file": "File:Harvard Medical School Center for Bioethics Exterior, 2022.jpg",
+        "commons_file": "File:Microtubule binding domain fused with GFP-tag reveals microtubule network of HeLa cell line.jpg",
     },
     {
         "slug": "behavioral-health-opener",
-        "commons_file": "File:Park bench in Opal A. Daniels Neighborhood Park.jpg",
+        "commons_file": "File:Corte cerebro pez cebra visto con microscopio confocal.jpg",
     },
     {
         "slug": "universal-mental-healthcare",
-        "commons_file": "File:A typical examination room and exam table in a doctor's office. 01.jpg",
+        "commons_file": "File:Corte longitudinal cerebro pez cebra.jpg",
     },
     {
         "slug": "mental-health-crisis-response",
-        "commons_file": "File:COVID-19 emergency ambulance.jpg",
+        "commons_file": "File:A Deep Breath.png",
     },
     {
         "slug": "treatment-in-prisons",
-        "commons_file": "File:Interior of Cellblock Housing Death Row - Eastern State Penitentiary - Philadelphia - Pennsylvania.jpg",
+        "commons_file": "File:Alcatraz Windows - Flickr - Corey Leopold.jpg",
     },
     {
         "slug": "economic-security-ubi",
-        "commons_file": "File:Isham Park bench 1.jpg",
+        "commons_file": "File:Aurora Borealis over Vancouver BC.jpg",
     },
     {
         "slug": "addiction-treatment",
-        "commons_file": "File:Hospital Pharmacy.JPG",
+        "commons_file": "File:Crystals of vitamin B6.jpg",
     },
     {
         "slug": "school-based-mental-health",
-        "commons_file": "File:Madison High School Library 05.jpg",
+        "commons_file": "File:Light inside Sagrada Família.jpg",
     },
     {
         "slug": "long-term-care",
-        "commons_file": "File:Ashfield Nursing Home, Ashfield, Wetherby (25th August 2022).jpg",
+        "commons_file": "File:Bioluminescence of Omphalotus olearius from Lausanne, Switzerland.png",
     },
     {
         "slug": "wotc-recovery",
-        "commons_file": "File:PalmercarpenterA.jpg",
+        "commons_file": "File:Welding Sparks (3843951412).jpg",
     },
     {
         "slug": "behavioral-health-er",
-        "commons_file": "File:FEMA_-_18213_-_Photograph_by_Robert_Kaufmann_taken_on_10-25-2005_in_Louisiana.jpg",
+        "commons_file": "File:Mitotic LLC-PK1 cells, fluorescence microscopy (23700644352).jpg",
     },
     {
         "slug": "refocus-dea-fda",
-        "commons_file": "File:US Navy 030819-N-9593R-078 A Navy hospital corpsman unwraps medication to replenish one of the hundreds of bins in the pharmacy at the National Naval Medical Center in Bethesda, Maryland.jpg",
+        "commons_file": "File:Crystals of vitamin C.jpg",
     },
 ]
 
@@ -113,7 +114,7 @@ ASSETS: List[Dict[str, str]] = [
 def _strip_html(val: str) -> str:
     if not val:
         return ""
-    text = re.sub(r"<[^>]+>", " ", val)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", val))
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -151,6 +152,14 @@ def main() -> None:
     HIGHRES_DIR.mkdir(parents=True, exist_ok=True)
     DISPLAY_DIR.mkdir(parents=True, exist_ok=True)
 
+    prev_by_slug: Dict[str, str] = {}
+    if MANIFEST_PATH.exists():
+        try:
+            for prev in json.loads(MANIFEST_PATH.read_text(encoding="utf-8")):
+                prev_by_slug[prev["slug"]] = prev.get("commons_file", "")
+        except Exception:
+            pass
+
     manifest: List[Dict[str, Any]] = []
 
     for item in ASSETS:
@@ -181,13 +190,19 @@ def main() -> None:
         highres_path = HIGHRES_DIR / f"{slug}.jpg"
         display_path = DISPLAY_DIR / f"{slug}.jpg"
 
-        if not (highres_path.exists() and highres_path.stat().st_size > 100_000):
+        if (
+            prev_by_slug.get(slug) == commons_file
+            and highres_path.exists()
+            and highres_path.stat().st_size > 100_000
+            and display_path.exists()
+            and display_path.stat().st_size > 20_000
+        ):
+            logger.info(f"Keeping verified {slug}.jpg")
+        else:
             raw = _download_bytes(orig_url)
             highres_path.write_bytes(raw)
             logger.info(f"Downloaded high-res {slug}.jpg ({len(raw):,} bytes)")
-            time.sleep(0.35)
-        else:
-            logger.info(f"Reusing existing high-res {slug}.jpg ({highres_path.stat().st_size:,} bytes)")
+            time.sleep(0.25)
 
         with Image.open(highres_path) as im:
             im = ImageOps.exif_transpose(im)

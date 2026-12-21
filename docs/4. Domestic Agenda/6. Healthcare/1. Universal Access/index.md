@@ -4,12 +4,12 @@ sidebar_label: "Overview"
 sidebar_position: 0
 hide_table_of_contents: true
 spread_image: "/img/agenda/healthcare/universal-access-opener.jpg"
-spread_alt: "South entrance of the NIH Clinical Center in Bethesda, Maryland"
+spread_alt: "Curved glass facade of the Australian Bragg Centre for Proton Therapy and Research"
 spread_kicker: "Healthcare · Universal Access"
-spread_caption: "Public medical infrastructure ensures no American is bankrupted by getting sick."
-spread_credit: "Masm2016"
+spread_caption: "Modern public medical centers bring cutting-edge cancer and specialty care within everyone's reach."
+spread_credit: "Yu Chu Chin"
 spread_license: "CC BY-SA 4.0"
-spread_source_url: "https://commons.wikimedia.org/wiki/File:NIH_Clinical_Center_South_Entrance.jpg"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Australian_Bragg_Centre_for_Proton_Therapy_and_Research_in_Adelaide_(028A1260).jpg"
 ---
 
 # Universal Access
