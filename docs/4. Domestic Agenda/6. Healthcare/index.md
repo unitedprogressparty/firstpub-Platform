@@ -2,6 +2,14 @@
 title: "Healthcare"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/agenda/healthcare/healthcare-opener.jpg"
+spread_alt: "Sunlit atrium of Bellevue Hospital in New York City"
+spread_kicker: "Policy Agenda · Healthcare"
+spread_caption: "Healthcare is a guaranteed human right—built around public hospitals and universal care."
+spread_credit: "Beyond My Ken"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Bellevue_atrium.jpg"
 ---
 
 # Healthcare
