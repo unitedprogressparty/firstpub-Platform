@@ -46,4 +46,8 @@ These notes outline foundational personal models and philosophical concepts rega
 
 ---
 
+* ** 4. QM
+
+* I do agree with out finest measurents and most accuruatre predictions, but find the standard model to be facially slightly self conflicting, invention of new fields convient and aether like. gavity is probbaly ermergent. dm might be a misunderstanding or low minuium observation of gravity. vonnumen machine proves alone in galazy. strong belif in extreme limits to human understanding, even with our uniserval computer brain and machines. no tool will help an ant understand heliocentricity. even though ants can display ermergent cleverness without understading. 
+
 > **Related Platform Sections:** [Political Philosophy & Rights](./11.%20Political%20Philosophy.md)
