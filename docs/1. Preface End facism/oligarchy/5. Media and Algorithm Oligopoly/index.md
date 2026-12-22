@@ -23,9 +23,9 @@ The remedy is structural, never censorial: **break up concentrated ownership, en
 
 ## Documented Sub-Sections
 
-1. [Broadcast, Cable & Local News Consolidation](./1.%20Broadcast,%20Cable%20and%20Local%20News%20Consolidation.md) — Nexstar, Sinclair's "must-run" scripts and FCC record fine, the major broadcast/cable conglomerates (Comcast/NBCUniversal and the Versant spin-off, Disney/ABC, Paramount Skydance/CBS, Warner Bros. Discovery/CNN, Fox), and hedge-fund newspaper stripping (Alden Global Capital, Gannett) driving county-level news deserts.
-2. [Billionaire-Owned Newspapers & Media Capture](./2.%20Billionaire-Owned%20Newspapers%20and%20Media%20Capture.md) — Documented intersections between owners' federal-contract and regulatory exposure and newsroom editorial decisions across *The Washington Post*, *Los Angeles Times*, *Time*, News Corp/Fox Corp, and X.
-3. [Social Platforms, Algorithmic Outrage & Attention Extraction](./3.%20Social%20Platforms,%20Algorithmic%20Outrage%20and%20Attention%20Extraction.md) — Meta, Alphabet/YouTube, TikTok/ByteDance, and X; ad-surveillance revenue dominance, outrage-amplification incentives, local-ad siphoning, and UPP's non-censorship structural remedies.
+- [Broadcast, Cable & Local News Consolidation](./1.%20Broadcast,%20Cable%20and%20Local%20News%20Consolidation.md) — Nexstar, Sinclair's "must-run" scripts and FCC record fine, the major broadcast/cable conglomerates (Comcast/NBCUniversal and the Versant spin-off, Disney/ABC, Paramount Skydance/CBS, Warner Bros. Discovery/CNN, Fox), and hedge-fund newspaper stripping (Alden Global Capital, Gannett) driving county-level news deserts.
+- [Billionaire-Owned Newspapers & Media Capture](./2.%20Billionaire-Owned%20Newspapers%20and%20Media%20Capture.md) — Documented intersections between owners' federal-contract and regulatory exposure and newsroom editorial decisions across *The Washington Post*, *Los Angeles Times*, *Time*, News Corp/Fox Corp, and X.
+- [Social Platforms, Algorithmic Outrage & Attention Extraction](./3.%20Social%20Platforms,%20Algorithmic%20Outrage%20and%20Attention%20Extraction.md) — Meta, Alphabet/YouTube, TikTok/ByteDance, and X; ad-surveillance revenue dominance, outrage-amplification incentives, local-ad siphoning, and UPP's non-censorship structural remedies.
 
 ## Platform Remedies (Zero Censorship)
 

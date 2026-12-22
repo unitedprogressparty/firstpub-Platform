@@ -12,12 +12,12 @@ Isolated policy crises—housing prices, medical bankruptcies, rigged primaries,
 
 ## Six Categories
 
-1. [**Top 50 Billionaires & Dynastic Families**](./1.%20Billionaires%20and%20Dynasties/index.md) — Wealth hoarding, tax-avoidance mechanics, corporate extraction, and political interference across tech, finance, inherited dynasties, fossil fuels, media, and real estate.
-2. [**Worst 50 Big Corporations & Monopolies**](./2.%20Worst%2050%20Corporations%20and%20Monopolies/index.md) — Documented offenses against workers, consumers, and ecosystems, plus four-firm sector cartels and the biggest corporate tax dodgers and subsidy queens.
-3. [**Top 25 Private Equity & Asset Managers**](./3.%20Private%20Equity%20and%20Asset%20Managers/index.md) — Corporate landlords, hospital and nursing-home stripping, leveraged-buyout retail looting, and Big Three index-fund common ownership.
-4. [**Dark Money, Think Tanks & Lobbying Machines**](./4.%20Dark%20Money,%20Think%20Tanks%20and%20Lobbying/index.md) — The pipeline connecting tax-exempt think tanks, 501(c)(4) dark money, model-bill mills, judicial-capture networks, trade lobbies, and mega-PAC primary buying.
-5. [**Media & Algorithm Oligopoly**](./5.%20Media%20and%20Algorithm%20Oligopoly/index.md) — Broadcast/local-TV consolidation, hedge-fund newspaper stripping, billionaire-owned dailies, and attention-extraction algorithms—addressed through ownership and transparency reform, never government speech censorship.
-6. [**Police Unions & Carceral Profiteers**](./6.%20Police%20Unions%20and%20Carceral%20Profiteers/index.md) — Police unions obstructing misconduct accountability (distinct from private-sector worker unions), private-prison/detention contractors, and prison telecom, commissary, and bail profiteers.
+- [**Billionaires & Dynastic Families**](./1.%20Billionaires%20and%20Dynasties/index.md) — Wealth hoarding, tax-avoidance mechanics, corporate extraction, and political interference across tech, finance, inherited dynasties, fossil fuels, media, and real estate.
+- [**Worst Big Corporations & Monopolies**](./2.%20Worst%2050%20Corporations%20and%20Monopolies/index.md) — Documented offenses against workers, consumers, and ecosystems, plus four-firm sector cartels and the biggest corporate tax dodgers and subsidy queens.
+- [**Private Equity & Asset Managers**](./3.%20Private%20Equity%20and%20Asset%20Managers/index.md) — Corporate landlords, hospital and nursing-home stripping, leveraged-buyout retail looting, and Big Three index-fund common ownership.
+- [**Dark Money, Think Tanks & Lobbying Machines**](./4.%20Dark%20Money,%20Think%20Tanks%20and%20Lobbying/index.md) — The pipeline connecting tax-exempt think tanks, 501(c)(4) dark money, model-bill mills, judicial-capture networks, trade lobbies, and mega-PAC primary buying.
+- [**Media & Algorithm Oligopoly**](./5.%20Media%20and%20Algorithm%20Oligopoly/index.md) — Broadcast/local-TV consolidation, hedge-fund newspaper stripping, billionaire-owned dailies, and attention-extraction algorithms—addressed through ownership and transparency reform, never government speech censorship.
+- [**Police Unions & Carceral Profiteers**](./6.%20Police%20Unions%20and%20Carceral%20Profiteers/index.md) — Police unions obstructing misconduct accountability (distinct from private-sector worker unions), private-prison/detention contractors, and prison telecom, commissary, and bail profiteers.
 
 ## Core Platform Remedies
 

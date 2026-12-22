@@ -23,7 +23,7 @@ Across both Trump administrations (`2016–2021` and `2024–Present`), our [**K
 - [**By Official & Presidential Orbit (125 Dossiers)**](../Officials/index.md) — Cabinet officials, White House enablers, and outside orbit actors ([Cabinet & Agency Roster](./keep%20track/cabniet.md)).
 - [**By Date (Chronological Timeline)**](./keep%20track/chronological_timeline/index.md) — Month-by-month, day-by-day record from `2016–2021` and `2024–Present`.
 - [**By Solution & Reversal Blueprint**](./keep%20track/by_solution/index.md) — Every documented harm paired directly with its UPP policy solution and Five-Tier Reversal mechanism, plus the [**Live Public Damage Explorer**](https://unitedprogressparty.com/explorer/).
-- [**Oligarchy & Corporate Power (6 Categories)**](./oligarchy/index.md) — Top 50 billionaires & dynastic families, worst 50 corporations & monopolies, sector cartels, corporate tax dodgers, top 25 private-equity extractors, dark-money & judicial-capture networks, the media & algorithm oligopoly, and police unions & carceral profiteers.
+- [**Oligarchy & Corporate Power**](./oligarchy/index.md) — Billionaires & dynastic families, worst corporations & monopolies, sector cartels, corporate tax dodgers, private-equity extractors, dark-money & judicial-capture networks, the media & algorithm oligopoly, and police unions & carceral profiteers.
 
 ---
 
