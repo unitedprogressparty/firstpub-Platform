@@ -2,6 +2,14 @@
 title: "Worst Big Corporations & Monopolies"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/oligarchy/olig-corps-opener.jpg"
+spread_alt: "Soaring black-glass Solow Building rising steeply upward over Manhattan streets"
+spread_kicker: "Worst Corporations & Monopolies"
+spread_caption: "Market power concentrated enough to raise prices, crush wages, pollute freely, and write its own penalties."
+spread_credit: "Sir MemeGod"
+spread_license: "CC BY 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Solow_Building_2024.jpg"
 ---
 
 # Worst Big Corporations & Monopolies

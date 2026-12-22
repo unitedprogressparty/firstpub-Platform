@@ -2,6 +2,14 @@
 title: "Dark Money, Think Tanks & Lobbying"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/oligarchy/olig-dark-money-opener.jpg"
+spread_alt: "Stark nocturnal symmetry of illuminated marble columns at the Lincoln Memorial"
+spread_kicker: "Dark Money & Lobbying"
+spread_caption: "Untraceable 501(c)(4) cash flowing quietly from billionaires through think tanks into statutes and courts."
+spread_credit: "APK"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_columns_night.jpg"
 ---
 
 # Dark Money, Think Tanks & Lobbying

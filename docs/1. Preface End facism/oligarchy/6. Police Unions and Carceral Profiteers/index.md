@@ -2,6 +2,14 @@
 title: "Police Unions & Carceral Profiteers"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/oligarchy/olig-police-carceral-opener.jpg"
+spread_alt: "Silhouetted prison watchtower and perimeter fence against an amber-violet dusk sky"
+spread_kicker: "Police Unions & Carceral Profit"
+spread_caption: "Armed state actors bargaining away misconduct rules alongside private firms profiting from human cages."
+spread_credit: "Wikimedia Commons contributor"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:A_watchtower_at_the_famous_Guantanamo_Bay_prison_camp,_at_dusk,_January_2011_-a.jpg"
 ---
 
 # Police Unions & Carceral Profiteers

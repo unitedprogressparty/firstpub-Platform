@@ -2,6 +2,14 @@
 title: "Oligarchy & Corporate Power"
 sidebar_label: "Oligarchy & Corporate Power"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/oligarchy/olig-opener.jpg"
+spread_alt: "Paul Strand's iconic 1915 photograph of tiny pedestrians walking beneath the dark granite facade of Wall Street"
+spread_kicker: "Oligarchy & Corporate Power"
+spread_caption: "When a tiny ownership class towers over public life, every policy fight starts rigged at the foundation."
+spread_credit: "Paul Strand"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Wall_Street_by_Paul_Strand,_1915.jpg"
 ---
 
 # Oligarchy & Corporate Power

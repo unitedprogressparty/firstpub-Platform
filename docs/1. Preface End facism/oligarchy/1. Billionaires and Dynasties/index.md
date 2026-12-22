@@ -2,6 +2,14 @@
 title: "Billionaires & Dynastic Families"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/oligarchy/olig-billionaires-opener.jpg"
+spread_alt: "Illuminated luxury superyacht anchored against dark midnight water off the Lipari Islands"
+spread_kicker: "Billionaires & Dynasties"
+spread_caption: "Dynastic fortunes compounded through tax avoidance and turned directly into political leverage."
+spread_credit: "Nicolas Völcker"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Luxury_yacht,_Lipari_Islands,_midnight,_2015-08-14.JPG"
 ---
 
 # Billionaires & Dynastic Families

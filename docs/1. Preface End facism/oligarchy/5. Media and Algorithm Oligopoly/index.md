@@ -2,6 +2,14 @@
 title: "Media & Algorithm Oligopoly"
 sidebar_label: "Media & Algorithm Oligopoly"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/oligarchy/olig-media-opener.jpg"
+spread_alt: "Tall steel broadcast transmission tower silhouetted against a vivid purple twilight sky"
+spread_kicker: "Media & Algorithm Oligopoly"
+spread_caption: "Who owns the pipes shapes what voters hear—solved by ownership limits and transparency, never speech censorship."
+spread_credit: "Corey Coyle"
+spread_license: "CC BY 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:WMTV_Broadcast_Tower_-_panoramio.jpg"
 ---
 
 # Media & Algorithm Oligopoly

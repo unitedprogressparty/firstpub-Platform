@@ -2,6 +2,14 @@
 title: "Private Equity & Asset Managers"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/oligarchy/olig-pe-opener.jpg"
+spread_alt: "Sleek Lower Manhattan financial towers rising behind cracked river ice in crisp winter light"
+spread_kicker: "Private Equity & Asset Managers"
+spread_caption: "Financial engineering that buys essential assets with borrowed money and leaves communities with the wreckage."
+spread_credit: "King of Hearts"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Battery_Park_City_New_York_January_2018_002.jpg"
 ---
 
 # Private Equity & Asset Managers
