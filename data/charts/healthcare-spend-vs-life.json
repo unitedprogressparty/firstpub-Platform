@@ -1,0 +1,121 @@
+{
+  "id": "healthcare-spend-vs-life",
+  "type": "scatter-outlier",
+  "kicker": "Healthcare · Global Outlier",
+  "title": "The U.S. spends $12,099 per person for 79.3 years of life — trailing every peer democracy",
+  "subtitle": "Health expenditure per capita (USD, PPP-adjusted) vs. life expectancy at birth (2023); peer median: $6,006 & 83.3 yrs",
+  "source": "Our World in Data (WHO Global Health Expenditure & UN WPP)",
+  "sourceUrl": "https://ourworldindata.org/grapher/life-expectancy-vs-health-expenditure",
+  "updated": "2026-12-22",
+  "xLabel": "Health spending per capita (USD, PPP)",
+  "yLabel": "Life expectancy (years)",
+  "medianX": 6006,
+  "medianY": 83.3,
+  "points": [
+    {
+      "label": "Australia",
+      "x": 6075,
+      "y": 83.9,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Canada",
+      "x": 6146,
+      "y": 82.6,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Denmark",
+      "x": 5827,
+      "y": 81.9,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "France",
+      "x": 5937,
+      "y": 83.3,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Germany",
+      "x": 7231,
+      "y": 81.4,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Italy",
+      "x": 4047,
+      "y": 83.7,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Japan",
+      "x": 4960,
+      "y": 84.7,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Netherlands",
+      "x": 6294,
+      "y": 82.2,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Norway",
+      "x": 7540,
+      "y": 83.3,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "South Korea",
+      "x": 4044,
+      "y": 84.3,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Spain",
+      "x": 3903,
+      "y": 83.7,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Sweden",
+      "x": 6184,
+      "y": 83.3,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Switzerland",
+      "x": 7919,
+      "y": 84.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "United Kingdom",
+      "x": 5313,
+      "y": 81.3,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "United States",
+      "x": 12099,
+      "y": 79.3,
+      "year": 2023,
+      "highlight": true
+    }
+  ]
+}
