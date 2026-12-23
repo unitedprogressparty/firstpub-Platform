@@ -12,10 +12,14 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Early_voting_line_October_27,_2020,_Indianapolis,_IN.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Department of Justice (DOJ)**](../../Departments/DOJ.md) (*Civil Rights Division & CISA/EAC Election Security*) · **Partners:** [U.S. Congress (House & Senate)](../../Branches/Congress_Legislative_Mandate.md) · [DHS (USCIS, FEMA, CISA)](../../Departments/DHS.md)  
 > **Execution Mechanism:** Federal Anti-Purge Standards, Nonpartisan Election Certification & Paper-Ballot Audits · [Full Platform Implementation Matrix](../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="voter-turnout-peers" />
 
 > **See also:** [Civil Rights & Voting Rights Advancement](../2.%20Social/1.%20Rights/2.%20Voting%20rights.md) for federal preclearance, the John Lewis Voting Rights Advancement Act, and anti-discrimination enforcement.
 

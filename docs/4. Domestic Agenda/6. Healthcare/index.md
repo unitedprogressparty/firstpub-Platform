@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:New_Da_Vinci_Xi.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Healthcare
 
 Section overview and linked documents for **Healthcare**.
+
+<UppChart id="healthcare-spend-vs-life" />
 
 ## Contents
 

@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:GFP_Neurons.png"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Behavioral Health
 
 Section overview and linked documents for **Mental Health & Addiction Treatment**.
+
+<UppChart id="us-overdose-crisis" />
 
 ## Contents
 

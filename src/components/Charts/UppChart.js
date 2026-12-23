@@ -9,8 +9,23 @@ const PH = H - M.top - M.bottom;
 
 function formatY(val, fmt) {
   if (fmt === 'percent') return `${val.toFixed(1)}%`;
+  if (fmt === 'percent-int') return `${Math.round(val)}%`;
   if (fmt === 'currency') return `$${Math.round(val).toLocaleString()}`;
-  return `${Math.round(val)}`;
+  if (fmt === 'currency-usd-b') {
+    return val >= 1000
+      ? `$${(val / 1000).toFixed(2)}T`
+      : `$${Math.round(val).toLocaleString()}B`;
+  }
+  if (fmt === 'currency-usd-t') return `$${val.toFixed(1)}T`;
+  if (fmt === 'decimal') return `${val.toFixed(2)}`;
+  if (fmt === 'decimal1') return `${val.toFixed(1)}`;
+  if (fmt === 'temp-c') return `${val >= 0 ? '+' : ''}${val.toFixed(2)}°C`;
+  if (fmt === 'tons') return `${val.toFixed(1)} t`;
+  if (fmt === 'cents-kwh') return `$${val.toFixed(3)}/kWh`;
+  if (fmt === 'millions') return `${val.toFixed(1)}M`;
+  if (fmt === 'per-100k') return `${Math.round(val).toLocaleString()}`;
+  if (fmt === 'hours') return `${Math.round(val).toLocaleString()} hrs`;
+  return `${Math.round(val).toLocaleString()}`;
 }
 
 function niceTicks(minVal, maxVal, count = 5) {
@@ -34,13 +49,14 @@ function niceTicks(minVal, maxVal, count = 5) {
 
 function resolveLabelCollisions(items, minGap = 16) {
   const sorted = [...items].sort((a, b) => a.y - b.y);
-  for (let i = 1; i < sorted.length; i++) {
-    if (sorted[i].y - sorted[i - 1].y < minGap) {
+  const minY = M.top + 10;
+  const maxY = M.top + PH;
+  for (let i = 0; i < sorted.length; i++) {
+    if (sorted[i].y < minY) sorted[i].y = minY;
+    if (i > 0 && sorted[i].y - sorted[i - 1].y < minGap) {
       sorted[i].y = sorted[i - 1].y + minGap;
     }
   }
-  // Keep inside plot bottom bound
-  const maxY = M.top + PH;
   for (let i = sorted.length - 1; i >= 0; i--) {
     if (sorted[i].y > maxY) {
       sorted[i].y = maxY;
@@ -49,12 +65,38 @@ function resolveLabelCollisions(items, minGap = 16) {
       }
     }
   }
+  for (let i = 0; i < sorted.length; i++) {
+    if (sorted[i].y < minY) sorted[i].y = minY;
+  }
   return sorted;
 }
 
+function slugHeader(text, fallback) {
+  if (!text) return fallback;
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '_')
+    .replace(/^_+|_+$/g, '') || fallback;
+}
+
 function buildCsv(chart) {
+  if (chart.type === 'horizontal-bar') {
+    const header = ['label', 'value', 'year', 'note'];
+    const rows = chart.bars.map((b) => [
+      `"${String(b.label || '').replace(/"/g, '""')}"`,
+      b.value,
+      b.year ?? '',
+      `"${String(b.note || '').replace(/"/g, '""')}"`,
+    ]);
+    return [header.join(','), ...rows.map((r) => r.join(','))].join('\n');
+  }
   if (chart.type === 'scatter-outlier') {
-    const header = ['country', 'year', 'health_spend_per_capita_usd_ppp', 'life_expectancy_years'];
+    const header = [
+      'country',
+      'year',
+      slugHeader(chart.xLabel, 'x_value'),
+      slugHeader(chart.yLabel, 'y_value'),
+    ];
     const rows = chart.points.map((p) => [
       `"${p.label.replace(/"/g, '""')}"`,
       p.year,
@@ -79,14 +121,23 @@ function LineChartSvg({chart}) {
   const [hoverIdx, setHoverIdx] = useState(null);
   const svgRef = useRef(null);
 
-  const {xMin, xMax, yInfo, xs, xScale, yScale, endLabels, areaPath} = useMemo(() => {
+  const {xMin, xMax, yInfo, xs, xScale, yScale, endLabels, areaPath, singleAreaPath} = useMemo(() => {
     const allPts = chart.series.flatMap((s) => s.data);
     const xsUniq = Array.from(new Set(allPts.map((d) => d.x))).sort((a, b) => a - b);
     const x0 = xsUniq[0];
     const x1 = xsUniq[xsUniq.length - 1];
     const ys = allPts.map((d) => d.y);
-    const rawMin = chart.yFormat === 'percent' ? 0 : Math.min(...ys) * 0.94;
-    const rawMax = Math.max(...ys) * 1.06;
+    const ysMin = Math.min(...ys);
+    const ysMax = Math.max(...ys);
+    const rawMin =
+      chart.minY != null
+        ? chart.minY
+        : chart.yFormat === 'percent'
+          ? 0
+          : ysMin < 0
+            ? ysMin * 1.08
+            : ysMin * 0.94;
+    const rawMax = ysMax <= 0 ? 0.1 : ysMax * 1.06;
     const yi = niceTicks(rawMin, rawMax, 5);
     const sx = (v) => M.left + ((v - x0) / (x1 - x0 || 1)) * PW;
     const sy = (v) => M.top + PH - ((v - yi.min) / (yi.max - yi.min || 1)) * PH;
@@ -102,7 +153,7 @@ function LineChartSvg({chart}) {
         y: sy(last.y),
       };
     });
-    const labels = resolveLabelCollisions(rawLabels, 20);
+    const labels = resolveLabelCollisions(rawLabels, 22);
 
     let gapD = '';
     if (chart.type === 'divergence-area' && chart.series.length >= 2) {
@@ -119,16 +170,39 @@ function LineChartSvg({chart}) {
       }
     }
 
-    return {xMin: x0, xMax: x1, yInfo: yi, xs: xsUniq, xScale: sx, yScale: sy, endLabels: labels, areaPath: gapD};
+    let singleD = '';
+    if (chart.type === 'single-area' && chart.series.length >= 1 && chart.series[0].data.length > 1) {
+      const pts = chart.series[0].data;
+      const baseVal = chart.zeroLine ? 0 : yi.min;
+      const baseY = sy(baseVal).toFixed(1);
+      const fwd = pts.map((d, i) => `${i === 0 ? 'M' : 'L'}${sx(d.x).toFixed(1)},${sy(d.y).toFixed(1)}`).join(' ');
+      singleD = `${fwd} L${sx(pts[pts.length - 1].x).toFixed(1)},${baseY} L${sx(pts[0].x).toFixed(1)},${baseY} Z`;
+    }
+
+    return {
+      xMin: x0,
+      xMax: x1,
+      yInfo: yi,
+      xs: xsUniq,
+      xScale: sx,
+      yScale: sy,
+      endLabels: labels,
+      areaPath: gapD,
+      singleAreaPath: singleD,
+    };
   }, [chart]);
 
   const xTicks = useMemo(() => {
-    const start = Math.ceil(xMin / 5) * 5;
     const span = xMax - xMin;
-    const step = span > 50 ? 10 : span > 20 ? 5 : 4;
+    const step = span > 90 ? 20 : span > 50 ? 10 : span > 20 ? 5 : span > 10 ? 2 : 1;
+    const start = Math.ceil(xMin / step) * step;
     const ticks = [];
     for (let v = start; v <= xMax; v += step) ticks.push(v);
-    if (ticks[ticks.length - 1] < Math.floor(xMax) - 2) ticks.push(Math.floor(xMax));
+    const lastT = ticks[ticks.length - 1];
+    const maxFloor = Math.floor(xMax);
+    if (lastT === undefined || maxFloor - lastT >= Math.max(2, step * 0.45)) {
+      ticks.push(maxFloor);
+    }
     return ticks;
   }, [xMin, xMax]);
 
@@ -191,8 +265,22 @@ function LineChartSvg({chart}) {
           </g>
         ))}
 
-        {/* Shaded extraction/affordability gap */}
+        {/* Shaded extraction/affordability gap or single area */}
         {areaPath && <path d={areaPath} className={styles.gapArea} />}
+        {singleAreaPath && (
+          <path d={singleAreaPath} fill={chart.series[0].color} fillOpacity={0.14} />
+        )}
+
+        {/* Zero reference line when crossing zero */}
+        {chart.zeroLine && yInfo.min < 0 && yInfo.max > 0 && (
+          <line
+            x1={M.left}
+            x2={M.left + PW}
+            y1={yScale(0)}
+            y2={yScale(0)}
+            className={styles.axisLine}
+          />
+        )}
 
         {/* X axis ticks */}
         <line x1={M.left} x2={M.left + PW} y1={M.top + PH} y2={M.top + PH} className={styles.axisLine} />
@@ -422,6 +510,151 @@ function ScatterChartSvg({chart}) {
   );
 }
 
+function HorizontalBarChartSvg({chart}) {
+  const [hovered, setHovered] = useState(null);
+  const rowH = 28;
+  const BM = {top: 22, right: 86, bottom: 38, left: 168};
+  const BH = Math.max(260, BM.top + BM.bottom + chart.bars.length * rowH);
+  const BPW = W - BM.left - BM.right;
+  const BPH = BH - BM.top - BM.bottom;
+
+  const {xInfo, sx} = useMemo(() => {
+    const vals = chart.bars.map((b) => b.value);
+    const refVal = chart.referenceLine?.value || 0;
+    const maxVal = Math.max(...vals, refVal, 1);
+    const xi = niceTicks(0, maxVal * 1.08, 4);
+    return {
+      xInfo: xi,
+      sx: (v) => BM.left + (v / (xi.max || 1)) * BPW,
+    };
+  }, [chart, BPW]);
+
+  const refX = chart.referenceLine ? sx(chart.referenceLine.value) : null;
+  const stepY = BPH / Math.max(chart.bars.length, 1);
+  const barH = Math.min(18, Math.max(12, stepY * 0.68));
+
+  return (
+    <div className={styles.svgWrap}>
+      <svg
+        viewBox={`0 0 ${W} ${BH}`}
+        className={styles.svg}
+        role="img"
+        aria-label={chart.title}
+      >
+        {/* Vertical gridlines */}
+        {xInfo.ticks.map((t) => (
+          <g key={t}>
+            <line
+              x1={sx(t)}
+              x2={sx(t)}
+              y1={BM.top}
+              y2={BM.top + BPH}
+              className={styles.gridLine}
+            />
+            <text
+              x={sx(t)}
+              y={BM.top + BPH + 20}
+              textAnchor="middle"
+              className={styles.tickText}
+            >
+              {formatY(t, chart.yFormat)}
+            </text>
+          </g>
+        ))}
+
+        {/* Baseline */}
+        <line
+          x1={BM.left}
+          x2={BM.left}
+          y1={BM.top}
+          y2={BM.top + BPH}
+          className={styles.axisLine}
+        />
+
+        {/* Reference line */}
+        {chart.referenceLine && refX !== null && (
+          <g>
+            <line
+              x1={refX}
+              x2={refX}
+              y1={BM.top - 4}
+              y2={BM.top + BPH}
+              className={styles.annotLine}
+            />
+            <text
+              x={refX + 4}
+              y={BM.top - 8}
+              className={styles.annotText}
+            >
+              {chart.referenceLine.label}
+            </text>
+          </g>
+        )}
+
+        {/* Bars */}
+        {chart.bars.map((b, idx) => {
+          const cy = BM.top + idx * stepY + stepY / 2;
+          const by = cy - barH / 2;
+          const bw = Math.max(1.5, sx(b.value) - BM.left);
+          const isHov = hovered?.label === b.label;
+          const fill = b.color || (b.highlight ? '#b84a39' : '#1d6576');
+          return (
+            <g
+              key={b.label}
+              onMouseEnter={() => setHovered(b)}
+              onMouseLeave={() => setHovered(null)}
+              style={{cursor: 'pointer'}}
+            >
+              <text
+                x={BM.left - 10}
+                y={cy + 4}
+                textAnchor="end"
+                className={b.highlight ? styles.barLabelHighlight : styles.barLabel}
+              >
+                {b.label}
+              </text>
+              <rect
+                x={BM.left}
+                y={by}
+                width={bw}
+                height={barH}
+                rx="3"
+                fill={fill}
+                opacity={hovered && !isHov ? 0.68 : 1}
+              />
+              <text
+                x={BM.left + bw + 7}
+                y={cy + 4}
+                className={b.highlight ? styles.barLabelHighlight : styles.endValue}
+              >
+                {formatY(b.value, chart.yFormat)}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+
+      {hovered && (
+        <div className={styles.tooltip} style={{right: '14px', top: '10px'}}>
+          <div className={styles.tooltipDate}>
+            {hovered.label}
+            {hovered.year ? ` (${hovered.year})` : ''}
+          </div>
+          <div className={styles.tooltipRow}>
+            <span>Value:</span>
+            <strong>{formatY(hovered.value, chart.yFormat)}</strong>
+          </div>
+          {hovered.note && (
+            <div style={{fontSize: '0.72rem', opacity: 0.85, marginTop: '0.2rem'}}>
+              {hovered.note}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function UppChart({id}) {
   const [chart, setChart] = useState(null);
   const [error, setError] = useState('');
@@ -473,6 +706,8 @@ export default function UppChart({id}) {
 
       {chart.type === 'scatter-outlier' ? (
         <ScatterChartSvg chart={chart} />
+      ) : chart.type === 'horizontal-bar' ? (
+        <HorizontalBarChartSvg chart={chart} />
       ) : (
         <LineChartSvg chart={chart} />
       )}

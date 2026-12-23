@@ -12,9 +12,15 @@ spread_license: "CC BY-SA 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Hoh_Rainforest_-_Olympic_National_Park_-_Washington_State_(9780457805)_(2).jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Environmental Policy
 
 Section overview and linked documents for **Environmental Policy**.
+
+<UppChart id="global-temperature-anomaly" />
+
+<UppChart id="clean-energy-cost-drop" />
 
 ## Contents
 

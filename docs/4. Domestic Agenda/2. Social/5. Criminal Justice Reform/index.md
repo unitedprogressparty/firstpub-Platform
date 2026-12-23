@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 3.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Criminal Justice Reform
 
 Section overview and linked documents for **Criminal Justice Reform**.
+
+<UppChart id="incarceration-rate-peers" />
 
 ## Contents
 

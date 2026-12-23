@@ -12,9 +12,13 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:City_Lights_of_Asia_and_Middle_East_2016.png"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Economic Policy
 
 Section overview and linked documents for **Economic Policy**.
+
+<UppChart id="family-essentials-inflation" />
 
 ## Contents
 

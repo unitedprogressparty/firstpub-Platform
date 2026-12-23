@@ -12,9 +12,13 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:USS_John_S_McCain_South_China_Sea_1.JPG"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Defense
 
 Section overview and linked documents for **Military & Defense**.
+
+<UppChart id="military-spending-global" />
 
 ## Contents
 

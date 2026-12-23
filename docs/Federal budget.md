@@ -10,10 +10,20 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Executive Office of the President (White House, OMB, OSTP, NSC)**](./Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) · **Partners:** [Treasury / IRS](./Departments/Treasury.md) · [Defense (DoD & Army Corps)](./Departments/DoD.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./Departments/HHS.md) · [Education (ED)](./Departments/ED.md) · [Veterans Affairs (VA)](./Departments/VA.md) · [U.S. Congress (House & Senate)](./Branches/Congress_Legislative_Mandate.md)  
 > **Execution Mechanism:** Annual President's Budget & Congressional Budget Resolution · [Full Platform Implementation Matrix](./Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+## The Federal Budget in Data
+
+<UppChart id="federal-outlays-breakdown" />
+
+<UppChart id="national-debt-gdp" />
+
+<UppChart id="military-spending-global" />
 
 1. Total Federal Spending  
    1. Mandatory Spending  

@@ -10,12 +10,16 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Transmission_towers_and_lines_at_sunset_in_East_Texas.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Supergrid
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Department of Energy (DOE)**](../../../Departments/DOE.md) (*Grid Deployment Office (GDO) & Federal Energy Regulatory Commission (FERC)*) · **Partners:** [Interior (BLM, BIA, USFWS, NPS)](../../../Departments/DOI.md) · [Transportation (DOT)](../../../Departments/DOT.md) · [National Labs / NCAR / CPB](../../../Agencies/8.%20Federally%20Funded%20Research%20and%20Development%20Centers%20%28FFRDCs%29.md)  
 > **Execution Mechanism:** FERC Interregional Transmission Siting Authority & Direct Federal Grid Financing · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="us-electricity-mix" />
 
 ## Philosophy and Vision
 

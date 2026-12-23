@@ -12,9 +12,15 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Contrasts_of_Rio_de_Janeiro_-_Rocinha,_Ipanema,_and_Mountains_at_Sunrise.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Income Inequality
 
 Section overview and linked documents for **Income Inequality**.
+
+<UppChart id="wealth-share-top-vs-bottom" />
+
+<UppChart id="inequality-gini-peers" />
 
 ## Contents
 

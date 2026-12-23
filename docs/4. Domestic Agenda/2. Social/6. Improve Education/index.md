@@ -12,9 +12,13 @@ spread_license: "CC BY 2.5"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:NYC_Public_Library_Research_Room_Jan_2006-1-_3.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Improve Education
 
 Section overview and linked documents for **Improve Education**.
+
+<UppChart id="college-tuition-vs-cpi" />
 
 ## Contents
 

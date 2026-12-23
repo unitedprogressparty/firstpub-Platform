@@ -12,9 +12,13 @@ spread_license: "CC BY 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Summit_supercomputer_(44552259580).jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Technology
 
 Section overview and linked documents for **Technology & Innovation**.
+
+<UppChart id="rd-spending-peers" />
 
 ## Contents
 

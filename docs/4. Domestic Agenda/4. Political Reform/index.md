@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Constitution.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Political Reform
 
 Section overview and linked documents for **Political Reform**.
+
+<UppChart id="voter-turnout-peers" />
 
 ## Contents
 

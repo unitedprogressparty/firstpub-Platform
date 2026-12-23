@@ -12,9 +12,13 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Image_of_aurora_at_night_from_the_ISS_04.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Foreign Policy
 
 Section overview and linked documents for **Foreign Policy**.
+
+<UppChart id="military-spending-global" />
 
 ## Contents
 

@@ -1,0 +1,89 @@
+{
+  "id": "inequality-gini-peers",
+  "type": "horizontal-bar",
+  "kicker": "Inequality · Peer Democracies",
+  "title": "The U.S. has the widest income inequality (41.8 Gini) among peer democracies",
+  "subtitle": "World Bank Gini index (0 = perfect equality, 100 = max inequality), latest available year per country; peer median: 31.8",
+  "source": "World Bank (SI.POV.GINI)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI",
+  "updated": "2026-12-22",
+  "yFormat": "decimal1",
+  "referenceLine": {
+    "value": 31.8,
+    "label": "Peer median: 31.8"
+  },
+  "bars": [
+    {
+      "label": "United States",
+      "value": 41.8,
+      "highlight": true,
+      "year": 2024
+    },
+    {
+      "label": "Australia",
+      "value": 33.8,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Germany",
+      "value": 33.7,
+      "highlight": false,
+      "year": 2022
+    },
+    {
+      "label": "South Korea",
+      "value": 32.9,
+      "highlight": false,
+      "year": 2021
+    },
+    {
+      "label": "United Kingdom",
+      "value": 32.4,
+      "highlight": false,
+      "year": 2021
+    },
+    {
+      "label": "Japan",
+      "value": 32.3,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "France",
+      "value": 31.8,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Canada",
+      "value": 31.5,
+      "highlight": false,
+      "year": 2022
+    },
+    {
+      "label": "Denmark",
+      "value": 29.9,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Sweden",
+      "value": 29.3,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Norway",
+      "value": 26.5,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Netherlands",
+      "value": 25.7,
+      "highlight": false,
+      "year": 2021
+    }
+  ]
+}

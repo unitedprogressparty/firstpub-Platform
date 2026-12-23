@@ -12,9 +12,13 @@ spread_license: "CC BY 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Barcelona_Eixample_%26_Gr%C3%A0cia_cityscape_from_Montju%C3%AFc_2026-08-14.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Housing Affordability
 
 Housing works best when we unleash abundant supply *and* enter the market ourselves as a direct, high-quality public competitor. We like the free market—we intend to build aggressively inside it, remove arbitrary bottlenecks, strip away hidden speculator subsidies, and protect existing tenants from price gouging without chilling a single unit of new private construction.
+
+<UppChart id="housing-vs-wages" />
 
 ## Six-Pillar Housing Architecture
 

@@ -12,9 +12,13 @@ spread_license: "CC BY 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Sunset-over-the-wheat-field-featured.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Food Insecurity
 
 Section overview and linked documents for **Food Insecurity**.
+
+<UppChart id="food-prices-vs-cpi" />
 
 ## Contents
 

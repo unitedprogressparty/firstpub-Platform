@@ -1,0 +1,95 @@
+{
+  "id": "co2-per-capita-peers",
+  "type": "horizontal-bar",
+  "kicker": "Climate & Carbon Tax · Per-Capita Emissions",
+  "title": "Each American emits 14.5 metric tons of CO₂ yearly — vs. 6.7 tons peer median",
+  "subtitle": "Annual territorial CO₂ emissions from fossil fuels & industry per person (tonnes) (latest year per country, U.S. 2025)",
+  "source": "Our World in Data (Global Carbon Budget)",
+  "sourceUrl": "https://ourworldindata.org/co2-emissions",
+  "updated": "2026-12-22",
+  "yFormat": "tons",
+  "referenceLine": {
+    "value": 6.7,
+    "label": "Peer median: 6.7 t"
+  },
+  "bars": [
+    {
+      "label": "United States",
+      "value": 14.5,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Australia",
+      "value": 14.0,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Canada",
+      "value": 13.6,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "South Korea",
+      "value": 11.2,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "China",
+      "value": 8.8,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Japan",
+      "value": 7.8,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Germany",
+      "value": 6.8,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Norway",
+      "value": 6.5,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Netherlands",
+      "value": 6.3,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United Kingdom",
+      "value": 4.6,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Denmark",
+      "value": 4.1,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "France",
+      "value": 3.8,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Sweden",
+      "value": 3.8,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

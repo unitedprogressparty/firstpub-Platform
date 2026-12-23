@@ -1,0 +1,89 @@
+{
+  "id": "working-hours-peers",
+  "type": "horizontal-bar",
+  "kicker": "Work & Leisure · Annual Hours",
+  "title": "American workers log 1,789 hours a year — 302 more than the peer median",
+  "subtitle": "Average annual hours worked per employed person (latest year per country, U.S. 2023)",
+  "source": "Our World in Data (Penn World Table / Huberman & Minns)",
+  "sourceUrl": "https://ourworldindata.org/working-hours",
+  "updated": "2026-12-22",
+  "yFormat": "hours",
+  "referenceLine": {
+    "value": 1487.0,
+    "label": "Peer median: 1,487 hrs"
+  },
+  "bars": [
+    {
+      "label": "South Korea",
+      "value": 1910.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "United States",
+      "value": 1789.0,
+      "highlight": true,
+      "year": 2023
+    },
+    {
+      "label": "Canada",
+      "value": 1731.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Japan",
+      "value": 1654.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Australia",
+      "value": 1611.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "United Kingdom",
+      "value": 1523.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "France",
+      "value": 1487.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Netherlands",
+      "value": 1439.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Sweden",
+      "value": 1432.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Norway",
+      "value": 1412.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Denmark",
+      "value": 1380.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Germany",
+      "value": 1335.0,
+      "highlight": false,
+      "year": 2023
+    }
+  ]
+}

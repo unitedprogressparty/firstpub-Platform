@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 3.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # End Homelessness
 
 Ending homelessness requires coordinated Housing-First intervention spanning mental healthcare, addiction treatment, public housing construction, living-wage employment, and decriminalization.
+
+<UppChart id="relative-poverty-peers" />
 
 ## Connected Platform Initiatives
 

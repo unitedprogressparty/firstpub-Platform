@@ -12,7 +12,11 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:A_watchtower_at_the_famous_Guantanamo_Bay_prison_camp,_at_dusk,_January_2011_-a.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Police Unions & Carceral Profiteers
+
+<UppChart id="incarceration-rate-peers" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Unions](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) · [Overhaul Police](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) · [End Mass Incarceration](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md) · [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md)
 
