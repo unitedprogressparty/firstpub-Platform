@@ -3,7 +3,11 @@ title: "Consumer Financial Protection Bureau (CFPB)"
 sidebar_label: "CFPB"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Consumer Financial Protection Bureau (CFPB)
+
+<UppChart id="auto-insurance-surge" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

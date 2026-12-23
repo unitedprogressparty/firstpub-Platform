@@ -3,7 +3,11 @@ title: "Office of Special Counsel (OSC)"
 sidebar_label: "OSC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Office of Special Counsel (OSC)
+
+<UppChart id="political-corruption-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

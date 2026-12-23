@@ -12,7 +12,11 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Wall_Street_by_Paul_Strand,_1915.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Oligarchy & Corporate Power
+
+<UppChart id="wealth-share-top-vs-bottom" />
 
 > **Navigation:** [End Fascism](../index.md) · [The Issues Aren't the Problem](../8.%20The%20issues%20aren_t%20the%20problem.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

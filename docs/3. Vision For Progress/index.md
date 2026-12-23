@@ -12,9 +12,13 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Vision For Progress
 
 Section overview and linked documents for **Vision For Progress**.
+
+<UppChart id="global-life-expectancy-rise" />
 
 ## Contents
 

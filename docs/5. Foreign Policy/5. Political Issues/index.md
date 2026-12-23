@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 3.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:RIAN_archive_828797_Mikhail_Gorbachev_addressing_UN_General_Assembly_session.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Global Political Issues
 
 Section overview and linked documents for **Global Political Issues**.
+
+<UppChart id="global-democracy-trend" />
 
 ## Contents
 

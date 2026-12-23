@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Atrium_of_Barts,_St_Bartholomew%27s_Hospital,_City_of_London,_England.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Universal Access
 
 Section overview and linked documents for **Universal Access**.
+
+<UppChart id="healthcare-spend-vs-life" />
 
 ## Contents
 

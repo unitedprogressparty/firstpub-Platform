@@ -2,7 +2,11 @@
 title: "U.S. Agency for International Development (USAID)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. Agency for International Development (USAID)
+
+<UppChart id="foreign-aid-peers" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**48 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**U.S. Agency for International Development (USAID) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/USAID.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=USAID)
 

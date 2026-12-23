@@ -3,7 +3,11 @@ title: "Institute of Museum and Library Services (IMLS)"
 sidebar_label: "IMLS"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Institute of Museum and Library Services (IMLS)
+
+<UppChart id="global-literacy-rise" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

@@ -10,10 +10,14 @@ spread_license: "CC BY 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:This_is_a_stack_of_gold_coins.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Labor Boards, Social Security, FEC, Science & Space Agencies**](../../../Agencies/Independent_Commissions_and_IC.md) (*Federal Election Commission (FEC) & Office of Government Ethics (OGE)*) · **Partners:** [OPM / GSA / OGE](../../../Agencies/DOGE_OPM_GSA.md) · [DOJ (Civil Rights, BOP, DEA, ATF)](../../../Departments/DOJ.md) · [U.S. Congress (House & Senate)](../../../Branches/Congress_Legislative_Mandate.md)  
 > **Execution Mechanism:** Zero-Tolerance Official Gift/Travel Ban, Real-Time Lobbyist Disclosure & Super-PAC Abolition · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="political-corruption-peers" />
 
 **Title: An Analysis of ‘Legal Bribes’ and Loopholes in the Political Arena**
 

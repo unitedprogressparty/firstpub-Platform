@@ -3,7 +3,11 @@ title: "U.S. International Trade Commission (USITC)"
 sidebar_label: "USITC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. International Trade Commission (USITC)
+
+<UppChart id="tariff-rates-history" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

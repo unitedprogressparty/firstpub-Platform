@@ -3,7 +3,11 @@ title: "U.S. Commission on Civil Rights (USCCR)"
 sidebar_label: "USCCR"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. Commission on Civil Rights (USCCR)
+
+<UppChart id="inequality-gini-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

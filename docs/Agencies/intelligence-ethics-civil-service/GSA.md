@@ -3,7 +3,11 @@ title: "General Services Administration (GSA)"
 sidebar_label: "GSA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # General Services Administration (GSA)
+
+<UppChart id="federal-outlays-breakdown" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

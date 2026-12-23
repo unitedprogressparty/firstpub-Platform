@@ -12,9 +12,13 @@ spread_license: "CC BY 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Highway_interchange_at_night_(35517755855).jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Infrastructure
 
 Section overview and linked documents for **Infrastructure**.
+
+<UppChart id="ghg-by-sector-us" />
 
 ## Contents
 

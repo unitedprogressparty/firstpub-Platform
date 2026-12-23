@@ -2,7 +2,11 @@
 title: "Department of the Treasury"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Department of the Treasury
+
+<UppChart id="federal-revenue-sources" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**191 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of the Treasury — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/Treasury.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=TREASURY)
 

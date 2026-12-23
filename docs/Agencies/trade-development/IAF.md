@@ -3,7 +3,11 @@ title: "Inter-American Foundation (IAF)"
 sidebar_label: "IAF"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Inter-American Foundation (IAF)
+
+<UppChart id="foreign-aid-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

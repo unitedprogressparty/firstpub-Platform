@@ -2,10 +2,14 @@
 title: "Index"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of Western Hemisphere Affairs (WHA)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
 > **Regional Coordination:** 18. South America · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="countries/region-south-america" />
 
 **South America: Strategic U.S. Foreign Policy Analysis**
 

@@ -1,0 +1,53 @@
+{
+  "id": "countries/region-caribbean",
+  "type": "horizontal-bar",
+  "kicker": "Caribbean · Regional Snapshot",
+  "title": "Caribbean: Electoral democracy across 6 tracked states (median 0.76)",
+  "subtitle": "V-Dem Electoral Democracy Index (0–1 scale; teal ≥ global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-22",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Jamaica",
+      "value": 0.81,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Barbados",
+      "value": 0.8,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Trinidad and Tobago",
+      "value": 0.79,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Dominican Republic",
+      "value": 0.73,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Haiti",
+      "value": 0.24,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Cuba",
+      "value": 0.18,
+      "highlight": true,
+      "year": 2025
+    }
+  ]
+}

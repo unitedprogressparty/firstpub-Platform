@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Ironwork_detail_of_the_Iron_Bridge_-_geograph.org.uk_-_8402797.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Worker Protections
 
 Section overview and linked documents for **Worker Protections**.
+
+<UppChart id="real-minimum-wage-erosion" />
 
 ## Contents
 

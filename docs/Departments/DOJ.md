@@ -2,7 +2,11 @@
 title: "Department of Justice (DOJ)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Department of Justice (DOJ)
+
+<UppChart id="incarceration-rate-peers" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,215 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Justice (DOJ) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOJ)
 

@@ -3,7 +3,11 @@ title: "Federal Mine Safety and Health Review Commission (FMSHRC)"
 sidebar_label: "FMSHRC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Federal Mine Safety and Health Review Commission (FMSHRC)
+
+<UppChart id="co2-by-fuel-global" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

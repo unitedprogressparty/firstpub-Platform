@@ -12,6 +12,8 @@ spread_license: "CC BY 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Intrepid_Potash_evaporation_pond,_Moab.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Sustainable Extraction
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -20,6 +22,8 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Intrepid_Potash_evap
 <!-- IMPLEMENTATION_BANNER_END -->
 
 Section overview and linked documents for **Sustainable Extraction**.
+
+<UppChart id="co2-by-fuel-global" />
 
 ## Contents
 

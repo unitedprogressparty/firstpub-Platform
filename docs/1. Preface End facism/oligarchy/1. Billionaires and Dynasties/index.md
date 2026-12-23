@@ -12,7 +12,11 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Luxury_yacht,_Lipari_Islands,_midnight,_2015-08-14.JPG"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Billionaires & Dynastic Families
+
+<UppChart id="wealth-share-top-vs-bottom" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Progressive Tax Code](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) · [Closing Tax Loopholes](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/10.%20Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes.md)
 

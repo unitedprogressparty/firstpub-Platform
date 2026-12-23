@@ -12,9 +12,13 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Global Issues
 
 Section overview and linked documents for **Global Social & Climate Issues**.
+
+<UppChart id="global-life-expectancy-rise" />
 
 ## Contents
 

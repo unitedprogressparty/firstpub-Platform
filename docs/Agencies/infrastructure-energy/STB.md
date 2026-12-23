@@ -3,7 +3,11 @@ title: "Surface Transportation Board (STB)"
 sidebar_label: "STB"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Surface Transportation Board (STB)
+
+<UppChart id="trade-openness-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

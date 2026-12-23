@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 3.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Tower_and_cables_of_the_Golden_Gate_bridge_in_San_Francisco_64.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Labor
 
 Section overview and linked documents for **Employment & Labor**.
+
+<UppChart id="unemployment-rate-peers" />
 
 ## Contents
 

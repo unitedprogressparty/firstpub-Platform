@@ -3,7 +3,11 @@ title: "Merit Systems Protection Board (MSPB)"
 sidebar_label: "MSPB"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Merit Systems Protection Board (MSPB)
+
+<UppChart id="political-corruption-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

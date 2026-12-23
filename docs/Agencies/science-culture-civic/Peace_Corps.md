@@ -3,7 +3,11 @@ title: "Peace Corps"
 sidebar_label: "Peace Corps"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Peace Corps
+
+<UppChart id="foreign-aid-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

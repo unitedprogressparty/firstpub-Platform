@@ -2,10 +2,14 @@
 title: "Index"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of Near Eastern Affairs (NEA)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
 > **Regional Coordination:** 14. Middle East · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="countries/region-middle-east" />
 
 **Middle East: Strategic U.S. Foreign Policy Analysis**
 

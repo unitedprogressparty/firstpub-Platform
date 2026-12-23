@@ -2,10 +2,14 @@
 title: "Index"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of European and Eurasian Affairs (EUR)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
 > **Regional Coordination:** 6. Western Europe · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="countries/region-western-europe" />
 
 **Western Europe: Strategic U.S. Foreign Policy Analysis**
 

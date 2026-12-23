@@ -3,7 +3,11 @@ title: "National Endowment for the Arts (NEA)"
 sidebar_label: "NEA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # National Endowment for the Arts (NEA)
+
+<UppChart id="global-literacy-rise" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

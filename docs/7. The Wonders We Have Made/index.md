@@ -11,7 +11,11 @@ spread_license: "CC BY 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_in_fog_(27434964666).jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Amidst the Wonders We Have Made
+
+<UppChart id="global-literacy-rise" />
 
 > *"Yet we stand outcast and starving 'midst the wonders we have made."*  
 > — Ralph Chaplin, *Solidarity Forever*

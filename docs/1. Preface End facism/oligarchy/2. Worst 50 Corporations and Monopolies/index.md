@@ -12,7 +12,11 @@ spread_license: "CC BY 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Solow_Building_2024.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Worst Big Corporations & Monopolies
+
+<UppChart id="productivity-vs-pay" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Consumer Protection & Antitrust](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md) · [Surplus Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
 

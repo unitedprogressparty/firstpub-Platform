@@ -3,7 +3,11 @@ title: "Federal Mediation and Conciliation Service (FMCS)"
 sidebar_label: "FMCS"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Federal Mediation and Conciliation Service (FMCS)
+
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

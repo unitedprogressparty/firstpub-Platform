@@ -3,7 +3,11 @@ title: "Federal Labor Relations Authority (FLRA)"
 sidebar_label: "FLRA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Federal Labor Relations Authority (FLRA)
+
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

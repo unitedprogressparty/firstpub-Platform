@@ -3,7 +3,11 @@ title: "U.S. Election Assistance Commission (EAC)"
 sidebar_label: "EAC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. Election Assistance Commission (EAC)
+
+<UppChart id="voter-turnout-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

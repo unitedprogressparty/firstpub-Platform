@@ -12,12 +12,16 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Independence_Hall_at_Night.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # End Fascism
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Executive Office of the President (White House, OMB, OSTP, NSC)**](../Departments/White_House_EOP.md) (*White House Counsel & OMB Office of Information and Regulatory Affairs (OIRA)*) · **Partners:** [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) · [DHS (USCIS, FEMA, CISA)](../Departments/DHS.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](../Departments/HHS.md) · [EPA](../Agencies/EPA.md) · [OPM / GSA / OGE](../Agencies/DOGE_OPM_GSA.md)  
 > **Execution Mechanism:** Day-1 Omnibus Rescission Executive Orders & APA Rulemakings · [Full Platform Implementation Matrix](../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="liberal-democracy-us-peers" />
 
 <!-- UNDO_NAV_START -->
 > **Full Canonical Executive Order Ledger:** Every Executive Order critiqued below links directly to its canonical dossier and embedded legal/fiscal audit. For all **513 first- and second-term orders (`EO 13765–EO 14439`)**, see the [Executive Orders Overview](./Executive%20Orders/index.md), the [Complete 513-Order Master Index](./keep%20track/every%20eo.md), and the [Day-One Omnibus Revocation Orders](./keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md).

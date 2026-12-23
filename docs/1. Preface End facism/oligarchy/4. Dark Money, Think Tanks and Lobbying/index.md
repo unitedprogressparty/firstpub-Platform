@@ -12,7 +12,11 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_columns_night.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Dark Money, Think Tanks & Lobbying
+
+<UppChart id="political-corruption-peers" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Corruption in Government](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) · [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) · [Judicial Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) · [Campaign Finance](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
 

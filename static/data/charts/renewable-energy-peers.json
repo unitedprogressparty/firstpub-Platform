@@ -1,0 +1,95 @@
+{
+  "id": "renewable-energy-peers",
+  "type": "horizontal-bar",
+  "kicker": "Energy Transition · Renewable Share",
+  "title": "Renewables supply 7.2% of U.S. primary energy vs. 12.4% peer median",
+  "subtitle": "Share of primary energy consumption from renewable sources (hydro, solar, wind, bio & geothermal) (latest year per country; U.S. 2025)",
+  "source": "Our World in Data (Energy Institute Statistical Review)",
+  "sourceUrl": "https://ourworldindata.org/renewable-energy",
+  "updated": "2026-12-22",
+  "yFormat": "percent",
+  "referenceLine": {
+    "value": 12.4,
+    "label": "Peer median: 12.4%"
+  },
+  "bars": [
+    {
+      "label": "Norway",
+      "value": 53.1,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Denmark",
+      "value": 33.9,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Sweden",
+      "value": 32.3,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Germany",
+      "value": 15.2,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United Kingdom",
+      "value": 14.9,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Canada",
+      "value": 14.3,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Netherlands",
+      "value": 10.6,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "China",
+      "value": 9.2,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "France",
+      "value": 8.2,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Japan",
+      "value": 8.1,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Australia",
+      "value": 7.9,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United States",
+      "value": 7.2,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "South Korea",
+      "value": 3.2,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

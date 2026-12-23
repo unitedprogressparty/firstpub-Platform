@@ -3,7 +3,11 @@ title: "National Labor Relations Board (NLRB)"
 sidebar_label: "NLRB"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # National Labor Relations Board (NLRB)
+
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

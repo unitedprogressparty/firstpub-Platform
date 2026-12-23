@@ -3,7 +3,11 @@ title: "National Credit Union Administration (NCUA)"
 sidebar_label: "NCUA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # National Credit Union Administration (NCUA)
+
+<UppChart id="us-lending-interest-rates" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

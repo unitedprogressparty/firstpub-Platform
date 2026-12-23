@@ -2,7 +2,11 @@
 title: "Department of Homeland Security (DHS)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Department of Homeland Security (DHS)
+
+<UppChart id="global-refugees-trend" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,909 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Homeland Security (DHS) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DHS.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DHS)
 

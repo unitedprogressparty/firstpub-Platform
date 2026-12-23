@@ -3,7 +3,11 @@ title: "Congressional Budget Office (CBO)"
 sidebar_label: "CBO"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Congressional Budget Office (CBO)
+
+<UppChart id="national-debt-gdp" />
 
 > **Navigation:** [U.S. Congress Mandate](../Congress_Legislative_Mandate.md) · [Platform Implementation Matrix](../index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 

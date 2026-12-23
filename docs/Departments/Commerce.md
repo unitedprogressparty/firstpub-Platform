@@ -2,7 +2,11 @@
 title: "Department of Commerce (DOC)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Department of Commerce (DOC)
+
+<UppChart id="trade-openness-peers" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**111 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Commerce (DOC) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/Commerce.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=COMMERCE)
 

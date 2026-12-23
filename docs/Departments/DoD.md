@@ -2,7 +2,11 @@
 title: "Department of Defense (DoD)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Department of Defense (DoD)
+
+<UppChart id="military-spending-global" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,099 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Defense (DoD) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DoD.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOD)
 

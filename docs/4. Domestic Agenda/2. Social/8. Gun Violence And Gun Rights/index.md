@@ -12,9 +12,13 @@ spread_license: "CC0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Concord_Minute_Man_of_1775_SAAM-1991.193_1.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Gun Rights
 
 Section overview and linked documents for **Gun Violence & Gun Rights**.
+
+<UppChart id="homicide-rate-peers" />
 
 ## Contents
 

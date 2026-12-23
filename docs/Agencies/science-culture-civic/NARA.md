@@ -3,7 +3,11 @@ title: "National Archives and Records Administration (NARA)"
 sidebar_label: "NARA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # National Archives and Records Administration (NARA)
+
+<UppChart id="press-freedom-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

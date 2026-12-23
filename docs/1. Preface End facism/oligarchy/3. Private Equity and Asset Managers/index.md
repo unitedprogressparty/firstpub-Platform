@@ -12,7 +12,11 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Battery_Park_City_New_York_January_2018_002.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Private Equity & Asset Managers
+
+<UppChart id="wealth-share-top-vs-bottom" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Curbing Private Equity Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)
 

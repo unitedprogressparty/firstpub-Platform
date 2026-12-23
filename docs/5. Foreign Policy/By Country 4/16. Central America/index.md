@@ -2,12 +2,16 @@
 title: "Index"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Central America: Strategic U.S. Foreign Policy Analysis
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of Western Hemisphere Affairs (WHA)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
 > **Regional Coordination:** 16. Central America · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="countries/region-central-america" />
 
 ---
 

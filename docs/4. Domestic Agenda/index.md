@@ -12,9 +12,13 @@ spread_license: "CC BY 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Sunrise_at_the_United_States_Capitol_(50668065918).jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Domestic Agenda
 
 Section overview and linked documents for **Domestic Agenda**.
+
+<UppChart id="family-essentials-inflation" />
 
 ## Contents
 

@@ -3,7 +3,11 @@ title: "AmeriCorps (Corporation for National and Community Service)"
 sidebar_label: "AmeriCorps"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # AmeriCorps (Corporation for National and Community Service)
+
+<UppChart id="voter-turnout-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

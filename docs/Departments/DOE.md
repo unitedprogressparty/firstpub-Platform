@@ -2,7 +2,11 @@
 title: "Department of Energy (DOE)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Department of Energy (DOE)
+
+<UppChart id="us-electricity-mix" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**119 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Energy (DOE) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOE.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=ENERGY)
 

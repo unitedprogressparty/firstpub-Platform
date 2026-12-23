@@ -23,6 +23,10 @@ function formatY(val, fmt) {
   if (fmt === 'tons') return `${val.toFixed(1)} t`;
   if (fmt === 'cents-kwh') return `$${val.toFixed(3)}/kWh`;
   if (fmt === 'millions') return `${val.toFixed(1)}M`;
+  if (fmt === 'billions') return `$${val >= 100 ? Math.round(val).toLocaleString() : val.toFixed(1)}B`;
+  if (fmt === 'm-tonnes') return `${val >= 100 ? Math.round(val).toLocaleString() : val.toFixed(1)} Mt`;
+  if (fmt === 'b-tonnes') return `${val.toFixed(1)} Gt`;
+  if (fmt === 'score') return `${val.toFixed(2)}`;
   if (fmt === 'per-100k') return `${Math.round(val).toLocaleString()}`;
   if (fmt === 'hours') return `${Math.round(val).toLocaleString()} hrs`;
   return `${Math.round(val).toLocaleString()}`;
@@ -684,7 +688,7 @@ export default function UppChart({id}) {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `${chart.id}.csv`;
+    a.download = `${chart.id.replace(/\//g, '-')}.csv`;
     a.click();
     URL.revokeObjectURL(url);
   };

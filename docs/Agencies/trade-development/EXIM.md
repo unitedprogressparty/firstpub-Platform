@@ -3,7 +3,11 @@ title: "Export-Import Bank of the United States (EXIM)"
 sidebar_label: "EXIM Bank"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Export-Import Bank of the United States (EXIM)
+
+<UppChart id="trade-openness-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

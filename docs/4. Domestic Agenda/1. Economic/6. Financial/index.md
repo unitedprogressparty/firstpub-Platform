@@ -12,9 +12,13 @@ spread_license: "CC0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Prism_flat_rainbow_(cropped).jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Finance
 
 Section overview and linked documents for **Financial Regulation & Debt**.
+
+<UppChart id="national-debt-gdp" />
 
 ## Contents
 

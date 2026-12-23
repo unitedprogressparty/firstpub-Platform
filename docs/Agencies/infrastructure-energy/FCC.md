@@ -3,7 +3,11 @@ title: "Federal Communications Commission (FCC)"
 sidebar_label: "FCC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Federal Communications Commission (FCC)
+
+<UppChart id="broadband-penetration-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

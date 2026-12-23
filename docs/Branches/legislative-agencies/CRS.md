@@ -3,7 +3,11 @@ title: "Congressional Research Service (CRS)"
 sidebar_label: "CRS"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Congressional Research Service (CRS)
+
+<UppChart id="rd-spending-peers" />
 
 > **Navigation:** [U.S. Congress Mandate](../Congress_Legislative_Mandate.md) · [Platform Implementation Matrix](../index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 

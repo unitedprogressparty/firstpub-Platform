@@ -3,7 +3,11 @@ title: "Commodity Futures Trading Commission (CFTC)"
 sidebar_label: "CFTC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Commodity Futures Trading Commission (CFTC)
+
+<UppChart id="co2-by-fuel-global" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

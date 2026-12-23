@@ -3,7 +3,11 @@ title: "Small Business Administration (SBA)"
 sidebar_label: "SBA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Small Business Administration (SBA)
+
+<UppChart id="manufacturing-employment" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

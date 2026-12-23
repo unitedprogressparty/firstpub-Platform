@@ -3,7 +3,11 @@ title: "Defense Nuclear Facilities Safety Board (DNFSB)"
 sidebar_label: "DNFSB"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Defense Nuclear Facilities Safety Board (DNFSB)
+
+<UppChart id="nuclear-warheads-history" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

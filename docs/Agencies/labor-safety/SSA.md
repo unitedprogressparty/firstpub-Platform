@@ -3,7 +3,11 @@ title: "Social Security Administration (SSA)"
 sidebar_label: "SSA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Social Security Administration (SSA)
+
+<UppChart id="aging-population-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

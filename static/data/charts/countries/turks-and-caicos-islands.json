@@ -1,0 +1,177 @@
+{
+  "id": "countries/turks-and-caicos-islands",
+  "type": "multi-line",
+  "kicker": "Turks and Caicos Islands · Economic Output",
+  "title": "Turks and Caicos Islands's GDP per capita is $33,391 (2024) — above the world average ($21,393)",
+  "subtitle": "GDP per capita (PPP, constant international $) vs. world average (2007–2024)",
+  "source": "Our World in Data (World Bank)",
+  "sourceUrl": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank",
+  "updated": "2026-12-22",
+  "yFormat": "currency",
+  "yLabel": "USD (PPP)",
+  "minY": 0,
+  "series": [
+    {
+      "id": "country",
+      "label": "Turks and Caicos I",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2007,
+          "y": 21879
+        },
+        {
+          "x": 2008,
+          "y": 22689
+        },
+        {
+          "x": 2009,
+          "y": 17512
+        },
+        {
+          "x": 2010,
+          "y": 17000
+        },
+        {
+          "x": 2011,
+          "y": 17147
+        },
+        {
+          "x": 2012,
+          "y": 16025
+        },
+        {
+          "x": 2013,
+          "y": 15462
+        },
+        {
+          "x": 2014,
+          "y": 16139
+        },
+        {
+          "x": 2015,
+          "y": 17202
+        },
+        {
+          "x": 2016,
+          "y": 17626
+        },
+        {
+          "x": 2017,
+          "y": 29540
+        },
+        {
+          "x": 2018,
+          "y": 30286
+        },
+        {
+          "x": 2019,
+          "y": 30611
+        },
+        {
+          "x": 2020,
+          "y": 19703
+        },
+        {
+          "x": 2021,
+          "y": 25056
+        },
+        {
+          "x": 2022,
+          "y": 28210
+        },
+        {
+          "x": 2023,
+          "y": 31839
+        },
+        {
+          "x": 2024,
+          "y": 33391
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World avg",
+      "color": "#5b7c8a",
+      "data": [
+        {
+          "x": 2007,
+          "y": 15520
+        },
+        {
+          "x": 2008,
+          "y": 15756
+        },
+        {
+          "x": 2009,
+          "y": 15457
+        },
+        {
+          "x": 2010,
+          "y": 16051
+        },
+        {
+          "x": 2011,
+          "y": 16479
+        },
+        {
+          "x": 2012,
+          "y": 16785
+        },
+        {
+          "x": 2013,
+          "y": 17122
+        },
+        {
+          "x": 2014,
+          "y": 17503
+        },
+        {
+          "x": 2015,
+          "y": 17871
+        },
+        {
+          "x": 2016,
+          "y": 18234
+        },
+        {
+          "x": 2017,
+          "y": 18715
+        },
+        {
+          "x": 2018,
+          "y": 19189
+        },
+        {
+          "x": 2019,
+          "y": 19551
+        },
+        {
+          "x": 2020,
+          "y": 18812
+        },
+        {
+          "x": 2021,
+          "y": 19876
+        },
+        {
+          "x": 2022,
+          "y": 20422
+        },
+        {
+          "x": 2023,
+          "y": 20895
+        },
+        {
+          "x": 2024,
+          "y": 21393
+        },
+        {
+          "x": 2025,
+          "y": 21914
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,11 @@ title: "Central Intelligence Agency (CIA)"
 sidebar_label: "CIA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Central Intelligence Agency (CIA)
+
+<UppChart id="global-democracy-trend" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

@@ -12,9 +12,13 @@ spread_license: "CC BY 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Social Policy
 
 Section overview and linked documents for **Social Policy**.
+
+<UppChart id="relative-poverty-peers" />
 
 ## Contents
 

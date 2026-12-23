@@ -3,7 +3,11 @@ title: "Occupational Safety and Health Review Commission (OSHRC)"
 sidebar_label: "OSHRC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Occupational Safety and Health Review Commission (OSHRC)
+
+<UppChart id="working-hours-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

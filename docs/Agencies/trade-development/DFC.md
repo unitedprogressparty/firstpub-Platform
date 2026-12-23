@@ -3,7 +3,11 @@ title: "U.S. International Development Finance Corporation (DFC)"
 sidebar_label: "DFC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. International Development Finance Corporation (DFC)
+
+<UppChart id="foreign-aid-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

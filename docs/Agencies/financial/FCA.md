@@ -3,7 +3,11 @@ title: "Farm Credit Administration (FCA)"
 sidebar_label: "FCA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Farm Credit Administration (FCA)
+
+<UppChart id="food-prices-vs-cpi" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

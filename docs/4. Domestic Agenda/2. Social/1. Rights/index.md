@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_memorial_during_Allt_ljus_p%C3%A5_Uppsala_2008-11-15.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Civil Rights
 
 Section overview and linked documents for **Civil & Constitutional Rights**.
+
+<UppChart id="liberal-democracy-us-peers" />
 
 ## Contents
 

@@ -3,7 +3,11 @@ title: "Government Accountability Office (GAO)"
 sidebar_label: "GAO"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Government Accountability Office (GAO)
+
+<UppChart id="federal-outlays-breakdown" />
 
 > **Navigation:** [U.S. Congress Mandate](../Congress_Legislative_Mandate.md) · [Platform Implementation Matrix](../index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 

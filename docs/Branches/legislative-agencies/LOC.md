@@ -3,7 +3,11 @@ title: "Library of Congress & U.S. Copyright Office (LOC)"
 sidebar_label: "LOC & Copyright"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Library of Congress & U.S. Copyright Office (LOC)
+
+<UppChart id="global-literacy-rise" />
 
 > **Navigation:** [U.S. Congress Mandate](../Congress_Legislative_Mandate.md) · [Platform Implementation Matrix](../index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 

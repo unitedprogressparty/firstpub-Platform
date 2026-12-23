@@ -3,7 +3,11 @@ title: "National Transportation Safety Board (NTSB)"
 sidebar_label: "NTSB"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # National Transportation Safety Board (NTSB)
+
+<UppChart id="electric-car-sales-boom" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

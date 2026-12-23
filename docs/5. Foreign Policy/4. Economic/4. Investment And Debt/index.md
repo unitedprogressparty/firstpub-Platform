@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Millau_Viaduct_(2724132217).jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Global Debt
 
 Section overview and linked documents for **Investment & Debt**.
+
+<UppChart id="national-debt-gdp" />
 
 ## Contents
 

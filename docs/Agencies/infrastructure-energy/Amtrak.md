@@ -3,7 +3,11 @@ title: "Amtrak (National Railroad Passenger Corporation)"
 sidebar_label: "Amtrak"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Amtrak (National Railroad Passenger Corporation)
+
+<UppChart id="electric-car-sales-boom" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

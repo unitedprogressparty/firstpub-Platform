@@ -12,12 +12,16 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Personal Notes on Political Philosophy
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Executive Office of the President (White House, OMB, OSTP, NSC)**](../Departments/White_House_EOP.md) (*OIRA & Office of Science and Technology Policy (OSTP)*) · **Partners:** [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) · [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md)  
 > **Execution Mechanism:** OIRA Regulatory Restraint Standard & Cognitive Liberty Directive · [Full Platform Implementation Matrix](../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="free-expression-peers" />
 
 These notes outline foundational personal models and philosophical concepts regarding systemic limits, problem solving, cognition, and the nature of regulation.
 

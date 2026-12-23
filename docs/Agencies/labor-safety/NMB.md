@@ -3,7 +3,11 @@ title: "National Mediation Board (NMB)"
 sidebar_label: "NMB"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # National Mediation Board (NMB)
+
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

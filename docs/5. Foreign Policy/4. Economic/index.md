@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 3.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Panama_Canal_Miraflores_Locks.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # International Economic Policy
 
 Section overview and linked documents for **International Economic Policy**.
+
+<UppChart id="trade-openness-peers" />
 
 ## Contents
 

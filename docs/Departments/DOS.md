@@ -2,7 +2,11 @@
 title: "Department of State (DOS)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Department of State (DOS)
+
+<UppChart id="foreign-aid-peers" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**296 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of State (DOS) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOS.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=STATE)
 

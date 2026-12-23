@@ -4,9 +4,13 @@ sidebar_label: "Overview"
 sidebar_position: 0
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Country-by-Country Foreign Policy
 
 Comprehensive bilateral policy dossiers organized across 19 global regions, coordinated through the [Department of State](../../Departments/DOS.md), [USAID](../../Agencies/USAID.md), [Department of Commerce](../../Departments/Commerce.md), and [Department of Defense](../../Departments/DoD.md).
+
+<UppChart id="global-democracy-trend" />
 
 ## Regions Covered
 

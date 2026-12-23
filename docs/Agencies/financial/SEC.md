@@ -3,7 +3,11 @@ title: "Securities and Exchange Commission (SEC)"
 sidebar_label: "SEC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Securities and Exchange Commission (SEC)
+
+<UppChart id="wealth-share-top-vs-bottom" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

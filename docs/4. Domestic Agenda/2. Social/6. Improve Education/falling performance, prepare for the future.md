@@ -10,12 +10,16 @@ spread_license: "CC BY-SA 4.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Manitoba_Museum_Planetarium.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Addressing Falling Performance, Preparing for the Future
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Department of Education (ED)**](../../../Departments/ED.md) (*Institute of Education Sciences (IES) & OESE*) · **Partners:** [NLRB / SSA / FEC / NASA / NSF / EEOC](../../../Agencies/Independent_Commissions_and_IC.md) · [DOL (OSHA, WHD, ETA)](../../../Departments/DOL.md)  
 > **Execution Mechanism:** Evidence-Based Literacy/Math Tutoring Surge, Civics/Media/AI Fluency & Teacher Pay · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppChart id="schooling-years-progress" />
 
 ## Philosophy and Vision
 

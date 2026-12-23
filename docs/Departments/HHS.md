@@ -2,7 +2,11 @@
 title: "Department of Health and Human Services (HHS)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Department of Health and Human Services (HHS)
+
+<UppChart id="healthcare-spend-vs-life" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,079 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Health and Human Services (HHS) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/HHS.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=HHS)
 

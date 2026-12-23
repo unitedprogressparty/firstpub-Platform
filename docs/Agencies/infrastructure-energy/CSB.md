@@ -3,7 +3,11 @@ title: "U.S. Chemical Safety and Hazard Investigation Board (CSB)"
 sidebar_label: "CSB"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. Chemical Safety and Hazard Investigation Board (CSB)
+
+<UppChart id="ghg-by-sector-us" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

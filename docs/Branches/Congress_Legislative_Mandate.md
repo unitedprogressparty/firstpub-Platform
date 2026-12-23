@@ -4,7 +4,11 @@ sidebar_label: "Congressional Mandate"
 sidebar_position: 2
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. Congress — Legislative Reform Mandate
+
+<UppChart id="women-parliament-peers" />
 
 > **Navigation:** [Platform Implementation Matrix](./index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Judiciary & State Compacts](./Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 

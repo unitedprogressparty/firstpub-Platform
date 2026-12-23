@@ -3,7 +3,11 @@ title: "U.S. Postal Service (USPS)"
 sidebar_label: "USPS"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. Postal Service (USPS)
+
+<UppChart id="family-essentials-inflation" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

@@ -12,9 +12,13 @@ spread_license: "Public domain"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Equal_Suffrage_League_of_Richmond,_Va.,_February_1915.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Women's Rights
 
 Section overview and linked documents for **Women's Rights**.
+
+<UppChart id="women-parliament-peers" />
 
 ## Contents
 

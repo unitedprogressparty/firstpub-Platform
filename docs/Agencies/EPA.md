@@ -2,7 +2,11 @@
 title: "Environmental Protection Agency (EPA)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Environmental Protection Agency (EPA)
+
+<UppChart id="ghg-by-sector-us" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**442 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Environmental Protection Agency (EPA) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/EPA.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=EPA)
 

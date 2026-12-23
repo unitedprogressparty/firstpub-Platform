@@ -3,7 +3,11 @@ title: "Federal Energy Regulatory Commission (FERC)"
 sidebar_label: "FERC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Federal Energy Regulatory Commission (FERC)
+
+<UppChart id="us-electricity-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

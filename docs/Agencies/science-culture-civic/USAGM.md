@@ -3,7 +3,11 @@ title: "U.S. Agency for Global Media (USAGM)"
 sidebar_label: "USAGM"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # U.S. Agency for Global Media (USAGM)
+
+<UppChart id="press-freedom-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

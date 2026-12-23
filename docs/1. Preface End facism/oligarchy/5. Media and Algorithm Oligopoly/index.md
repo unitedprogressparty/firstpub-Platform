@@ -12,7 +12,11 @@ spread_license: "CC BY 3.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:WMTV_Broadcast_Tower_-_panoramio.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Media & Algorithm Oligopoly
+
+<UppChart id="press-freedom-peers" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Local Journalism, Public Media & Libraries](../../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md) · [Combating Misinformation Without Censorship](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)
 

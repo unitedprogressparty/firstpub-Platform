@@ -2,7 +2,11 @@
 title: "Executive Office of the President (White House, OMB)"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Executive Office of the President (White House, OMB)
+
+<UppChart id="federal-outlays-breakdown" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**4,001 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Executive Office of the President (White House & OMB) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/White_House_EOP.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE)
 

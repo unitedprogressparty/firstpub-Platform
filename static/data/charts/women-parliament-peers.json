@@ -1,0 +1,89 @@
+{
+  "id": "women-parliament-peers",
+  "type": "horizontal-bar",
+  "kicker": "Representation · Women in Office",
+  "title": "Women hold 28.9% of U.S. House seats — trailing the peer median (40.2%)",
+  "subtitle": "Share of seats held by women in the lower or single national legislative chamber (latest year per country; U.S. 2025)",
+  "source": "Our World in Data (V-Dem / IPU)",
+  "sourceUrl": "https://ourworldindata.org/grapher/share-of-women-in-parliament",
+  "updated": "2026-12-22",
+  "yFormat": "percent",
+  "referenceLine": {
+    "value": 40.2,
+    "label": "Peer median: 40.2%"
+  },
+  "bars": [
+    {
+      "label": "Australia",
+      "value": 46.0,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Sweden",
+      "value": 45.0,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Denmark",
+      "value": 43.6,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Netherlands",
+      "value": 42.7,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United Kingdom",
+      "value": 40.5,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Norway",
+      "value": 40.2,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "France",
+      "value": 36.2,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Germany",
+      "value": 32.4,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Canada",
+      "value": 30.3,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United States",
+      "value": 28.9,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "South Korea",
+      "value": 20.3,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Japan",
+      "value": 15.7,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

@@ -3,7 +3,11 @@ title: "National Aeronautics and Space Administration (NASA)"
 sidebar_label: "NASA"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # National Aeronautics and Space Administration (NASA)
+
+<UppChart id="space-launches-history" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

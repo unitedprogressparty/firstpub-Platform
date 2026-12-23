@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 3.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Anti-Corruption
 
 Section overview and linked documents for **Anti-Corruption**.
+
+<UppChart id="political-corruption-peers" />
 
 ## Contents
 

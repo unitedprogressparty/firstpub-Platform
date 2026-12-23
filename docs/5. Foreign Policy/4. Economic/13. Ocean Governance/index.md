@@ -12,9 +12,13 @@ spread_license: "CC BY-SA 3.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Kelp_forest_at_Strawberry_Rocks_PC013138.jpg"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Ocean Governance
 
 Section overview and linked documents for **Ocean Governance**.
+
+<UppChart id="plastic-waste-peers" />
 
 ## Contents
 

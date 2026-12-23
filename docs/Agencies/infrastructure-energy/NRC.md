@@ -3,7 +3,11 @@ title: "Nuclear Regulatory Commission (NRC)"
 sidebar_label: "NRC"
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Nuclear Regulatory Commission (NRC)
+
+<UppChart id="us-electricity-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
