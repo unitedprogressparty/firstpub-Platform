@@ -1,0 +1,83 @@
+{
+  "id": "military-spending-global",
+  "type": "horizontal-bar",
+  "kicker": "Defense Spending · Global Comparison",
+  "title": "The U.S. spends $954B on defense — nearly matching the next 9 countries combined ($1,118B)",
+  "subtitle": "Annual military expenditure in billions of current USD, latest available year (2025 for U.S.)",
+  "source": "World Bank / SIPRI (MS.MIL.XPND.CD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/MS.MIL.XPND.CD",
+  "updated": "2026-12-22",
+  "yFormat": "currency-usd-b",
+  "bars": [
+    {
+      "label": "United States",
+      "value": 954.4,
+      "highlight": true,
+      "year": 2025,
+      "note": "Ratio vs next 9 combined: 0.85×"
+    },
+    {
+      "label": "China",
+      "value": 335.5,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    },
+    {
+      "label": "Russia",
+      "value": 190.4,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    },
+    {
+      "label": "Germany",
+      "value": 113.6,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    },
+    {
+      "label": "India",
+      "value": 92.1,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    },
+    {
+      "label": "United Kingdom",
+      "value": 89.0,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    },
+    {
+      "label": "Ukraine",
+      "value": 84.1,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    },
+    {
+      "label": "Saudi Arabia",
+      "value": 83.2,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    },
+    {
+      "label": "France",
+      "value": 68.0,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    },
+    {
+      "label": "Japan",
+      "value": 62.2,
+      "highlight": false,
+      "year": 2025,
+      "note": null
+    }
+  ]
+}

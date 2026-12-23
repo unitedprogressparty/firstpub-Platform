@@ -1,0 +1,122 @@
+{
+  "id": "food-prices-vs-cpi",
+  "type": "multi-line",
+  "kicker": "Food Security · Grocery Prices",
+  "title": "Grocery prices rose 29% since 2015 alongside 36% overall inflation",
+  "subtitle": "Indexed to 2015 = 100, BLS food at home CPI vs. all items CPI (2015–2025)",
+  "source": "U.S. Bureau of Labor Statistics (CUUR0000SAF11, CUUR0000SA0)",
+  "sourceUrl": "https://data.bls.gov/timeseries/CUUR0000SAF11",
+  "updated": "2026-12-22",
+  "yFormat": "index",
+  "yLabel": "Index (2015 = 100)",
+  "series": [
+    {
+      "id": "food",
+      "label": "Food at home",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 100.0
+        },
+        {
+          "x": 2016,
+          "y": 98.7
+        },
+        {
+          "x": 2017,
+          "y": 98.5
+        },
+        {
+          "x": 2018,
+          "y": 98.9
+        },
+        {
+          "x": 2019,
+          "y": 99.8
+        },
+        {
+          "x": 2020,
+          "y": 103.3
+        },
+        {
+          "x": 2021,
+          "y": 106.9
+        },
+        {
+          "x": 2022,
+          "y": 119.1
+        },
+        {
+          "x": 2023,
+          "y": 125.0
+        },
+        {
+          "x": 2024,
+          "y": 126.5
+        },
+        {
+          "x": 2025,
+          "y": 129.3
+        }
+      ]
+    },
+    {
+      "id": "cpi",
+      "label": "Overall CPI",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2015,
+          "y": 100.0
+        },
+        {
+          "x": 2016,
+          "y": 101.3
+        },
+        {
+          "x": 2017,
+          "y": 103.4
+        },
+        {
+          "x": 2018,
+          "y": 105.9
+        },
+        {
+          "x": 2019,
+          "y": 107.9
+        },
+        {
+          "x": 2020,
+          "y": 109.2
+        },
+        {
+          "x": 2021,
+          "y": 114.3
+        },
+        {
+          "x": 2022,
+          "y": 123.5
+        },
+        {
+          "x": 2023,
+          "y": 128.6
+        },
+        {
+          "x": 2024,
+          "y": 132.3
+        },
+        {
+          "x": 2025,
+          "y": 135.8
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "x": 2020,
+      "label": "2020 shock"
+    }
+  ]
+}

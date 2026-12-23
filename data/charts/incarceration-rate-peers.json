@@ -1,0 +1,89 @@
+{
+  "id": "incarceration-rate-peers",
+  "type": "horizontal-bar",
+  "kicker": "Criminal Justice · Mass Incarceration",
+  "title": "The U.S. incarcerates 542 per 100,000 people — 6.0× the peer democracy median",
+  "subtitle": "Total prison population per 100,000 residents (latest year per country, U.S. 2023)",
+  "source": "Our World in Data (World Prison Brief)",
+  "sourceUrl": "https://ourworldindata.org/grapher/prison-population-rate",
+  "updated": "2026-12-22",
+  "yFormat": "per-100k",
+  "referenceLine": {
+    "value": 90.0,
+    "label": "Peer median: 90"
+  },
+  "bars": [
+    {
+      "label": "United States",
+      "value": 542.0,
+      "highlight": true,
+      "year": 2023
+    },
+    {
+      "label": "Australia",
+      "value": 170.0,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United Kingdom",
+      "value": 139.0,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "France",
+      "value": 126.0,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "South Korea",
+      "value": 115.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Sweden",
+      "value": 92.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Canada",
+      "value": 90.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Germany",
+      "value": 71.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Denmark",
+      "value": 69.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Netherlands",
+      "value": 64.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Norway",
+      "value": 54.0,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Japan",
+      "value": 33.0,
+      "highlight": false,
+      "year": 2024
+    }
+  ]
+}

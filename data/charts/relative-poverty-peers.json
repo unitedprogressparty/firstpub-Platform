@@ -1,0 +1,89 @@
+{
+  "id": "relative-poverty-peers",
+  "type": "horizontal-bar",
+  "kicker": "Poverty & Safety Net · Peer Democracies",
+  "title": "18.9% of Americans live in relative poverty — vs. 11.3% across peer democracies",
+  "subtitle": "Share of population living below 50% of median household income (latest year per country, U.S. 2024)",
+  "source": "Our World in Data (LIS / OECD)",
+  "sourceUrl": "https://ourworldindata.org/grapher/relative-poverty-share-of-people-below-50-of-the-median",
+  "updated": "2026-12-22",
+  "yFormat": "percent",
+  "referenceLine": {
+    "value": 11.3,
+    "label": "Peer median: 11.3%"
+  },
+  "bars": [
+    {
+      "label": "United States",
+      "value": 18.9,
+      "highlight": true,
+      "year": 2024
+    },
+    {
+      "label": "Japan",
+      "value": 13.4,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "South Korea",
+      "value": 12.6,
+      "highlight": false,
+      "year": 2021
+    },
+    {
+      "label": "Germany",
+      "value": 12.5,
+      "highlight": false,
+      "year": 2022
+    },
+    {
+      "label": "France",
+      "value": 11.9,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "United Kingdom",
+      "value": 11.7,
+      "highlight": false,
+      "year": 2021
+    },
+    {
+      "label": "Australia",
+      "value": 11.3,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Sweden",
+      "value": 11.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Canada",
+      "value": 10.9,
+      "highlight": false,
+      "year": 2022
+    },
+    {
+      "label": "Netherlands",
+      "value": 7.9,
+      "highlight": false,
+      "year": 2021
+    },
+    {
+      "label": "Norway",
+      "value": 7.6,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Denmark",
+      "value": 6.6,
+      "highlight": false,
+      "year": 2023
+    }
+  ]
+}

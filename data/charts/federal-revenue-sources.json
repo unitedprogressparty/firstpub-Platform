@@ -1,0 +1,69 @@
+{
+  "id": "federal-revenue-sources",
+  "type": "horizontal-bar",
+  "kicker": "Federal Revenue · FY2026",
+  "title": "Income & payroll taxes supply 86% of federal revenue; corporate & estate taxes just 7.8%",
+  "subtitle": "U.S. federal budget receipts by source, FY2026 (billions of USD; total: $5.40T)",
+  "source": "U.S. Treasury Fiscal Data (Monthly Treasury Statement, Table 9)",
+  "sourceUrl": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+  "updated": "2026-12-22",
+  "yFormat": "currency-usd-b",
+  "bars": [
+    {
+      "label": "Individual Income Tax",
+      "value": 2845.5,
+      "highlight": false,
+      "color": "#102b3a",
+      "year": 2026,
+      "note": "52.7% of total · Wage & personal income taxes"
+    },
+    {
+      "label": "Payroll / Social Ins.",
+      "value": 1811.8,
+      "highlight": false,
+      "color": "#1d6576",
+      "year": 2026,
+      "note": "33.5% of total · Social Security, Medicare & UI payroll taxes"
+    },
+    {
+      "label": "Corporate Income Tax",
+      "value": 381.4,
+      "highlight": true,
+      "color": "#b84a39",
+      "year": 2026,
+      "note": "7.1% of total · Corporate profits tax"
+    },
+    {
+      "label": "Customs Duties",
+      "value": 173.2,
+      "highlight": false,
+      "color": "#5b7c8a",
+      "year": 2026,
+      "note": "3.2% of total · Import tariffs"
+    },
+    {
+      "label": "Excise Taxes",
+      "value": 106.0,
+      "highlight": false,
+      "color": "#5b7c8a",
+      "year": 2026,
+      "note": "2.0% of total · Fuel, tobacco, air travel & other excise"
+    },
+    {
+      "label": "Misc. Receipts",
+      "value": 46.7,
+      "highlight": false,
+      "color": "#5b7c8a",
+      "year": 2026,
+      "note": "0.9% of total · Federal Reserve earnings & fees"
+    },
+    {
+      "label": "Estate & Gift Taxes",
+      "value": 38.7,
+      "highlight": true,
+      "color": "#c78d2f",
+      "year": 2026,
+      "note": "0.7% of total · Wealth transfer taxes"
+    }
+  ]
+}

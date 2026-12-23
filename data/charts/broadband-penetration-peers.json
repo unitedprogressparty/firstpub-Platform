@@ -1,0 +1,89 @@
+{
+  "id": "broadband-penetration-peers",
+  "type": "horizontal-bar",
+  "kicker": "Infrastructure · Broadband Access",
+  "title": "U.S. fixed broadband adoption (38.9 per 100) trails the peer median (43.0)",
+  "subtitle": "Fixed broadband subscriptions per 100 inhabitants (latest year per country, U.S. 2024)",
+  "source": "Our World in Data (ITU / World Bank)",
+  "sourceUrl": "https://ourworldindata.org/grapher/fixed-broadband-subscriptions-per-100-people",
+  "updated": "2026-12-22",
+  "yFormat": "decimal1",
+  "referenceLine": {
+    "value": 43.0,
+    "label": "Peer median: 43.0"
+  },
+  "bars": [
+    {
+      "label": "France",
+      "value": 48.9,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "South Korea",
+      "value": 47.8,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Germany",
+      "value": 45.6,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Norway",
+      "value": 45.2,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Denmark",
+      "value": 43.4,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Netherlands",
+      "value": 43.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Canada",
+      "value": 42.5,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "United Kingdom",
+      "value": 42.2,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Sweden",
+      "value": 40.6,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "United States",
+      "value": 38.9,
+      "highlight": true,
+      "year": 2024
+    },
+    {
+      "label": "Japan",
+      "value": 38.6,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Australia",
+      "value": 36.5,
+      "highlight": false,
+      "year": 2024
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "maternal-mortality-peers",
+  "type": "horizontal-bar",
+  "kicker": "Healthcare Outcomes · Maternal Health",
+  "title": "U.S. maternal mortality (21.1 per 100k births) is 4.7× the peer median (4.5)",
+  "subtitle": "Maternal deaths per 100,000 live births (latest year per country, U.S. 2020)",
+  "source": "Our World in Data (WHO / UN Maternal Mortality Estimation)",
+  "sourceUrl": "https://ourworldindata.org/maternal-mortality",
+  "updated": "2026-12-22",
+  "yFormat": "decimal1",
+  "referenceLine": {
+    "value": 4.5,
+    "label": "Peer median: 4.5"
+  },
+  "bars": [
+    {
+      "label": "United States",
+      "value": 21.1,
+      "highlight": true,
+      "year": 2020
+    },
+    {
+      "label": "Canada",
+      "value": 11.0,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "United Kingdom",
+      "value": 9.8,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "South Korea",
+      "value": 8.1,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "France",
+      "value": 7.9,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Denmark",
+      "value": 4.7,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Sweden",
+      "value": 4.5,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Germany",
+      "value": 4.4,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Japan",
+      "value": 4.3,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Netherlands",
+      "value": 4.3,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Australia",
+      "value": 2.9,
+      "highlight": false,
+      "year": 2020
+    },
+    {
+      "label": "Norway",
+      "value": 1.7,
+      "highlight": false,
+      "year": 2020
+    }
+  ]
+}
