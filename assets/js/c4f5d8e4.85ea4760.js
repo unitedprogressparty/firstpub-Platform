@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[52634],{29179:(e,s,t)=>{t.r(s),t.d(s,{default:()=>a});t(96540);var u=t(56347),n=t(29030),r=t(74848);function a(){return(0,r.jsx)(u.rd,{to:(0,n.Ay)("/docs/Big Changes")})}}}]);
