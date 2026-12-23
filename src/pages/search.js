@@ -5,13 +5,17 @@ import {useLocation, useHistory} from '@docusaurus/router';
 
 const FILTERS = [
   'All',
-  'By Topic',
-  'By Victim',
+  'Vision',
   'Policy Agenda',
   'By Department',
+  'Oligarchy',
+  'End Fascism',
   'Keep Track',
+  'By Topic',
+  'By Victim',
   'Executive Orders',
   'Officials',
+  'Research Library',
   'Party Business',
 ];
 

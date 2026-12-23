@@ -1,6 +1,7 @@
 ---
 title: "Cabinet, Agencies & Leadership Accountability Index"
 sidebar_label: "Cabinet, Agencies, Officials"
+slug: "cabinet"
 ---
 
 # Cabinet, Independent Agencies, Named Leadership Accountability Index

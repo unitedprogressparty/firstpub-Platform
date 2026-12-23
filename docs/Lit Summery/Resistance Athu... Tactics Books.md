@@ -1,6 +1,7 @@
 ---
 title: "Resistance & Anti-Authoritarianism Books (Extended Notes)"
 sidebar_label: "Resistance Books (Extended Notes)"
+slug: "resistance-authoritarian-tactics-books"
 ---
 
 ## <u>RULES FOR RADICALS</u>

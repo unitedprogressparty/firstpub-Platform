@@ -14,6 +14,12 @@ The Department of Veterans Affairs operates the nation's largest integrated publ
 
 UPP **preserves, fully staffs, and expands public VA medical centers** while giving every veteran seamless freedom to use both dedicated VA specialists and the new universal Free National Healthcare system without red tape or billing traps. VA pairs zero-copay dental, physical, and behavioral healthcare—including breakthrough PTSD, trauma, and suicide-prevention therapies—with Housing-First social housing allocations to end veteran homelessness permanently and guarantee every earned benefit.
 
+### Lead Policy Proposals Assigned to Veterans Affairs (VA) (1 Plank)
+
+| Platform Proposal | Executing Bureau / Office | Implementation Mechanism | Policy Summary |
+| :--- | :--- | :--- | :--- |
+| [**Veterans and Military Families**](../4.%20Domestic%20Agenda/2.%20Social/12.%20Veterans%20and%20Military%20Families.md) | Veterans Health Administration (VHA) & VBA | Mandatory VHA Expansion, Zero-Copay Mental/Dental Care & Earned Benefits Guarantee *(with [Defense (DoD & Army Corps)](./DoD.md), [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md), [HUD](./HUD.md))* | Preserve and expand public VA hospitals, guarantee seamless care access, end veteran homelessness, and honor every earned benefit without privatization. |
+
 ### Supporting & Interagency Policy Mandates (9 Planks)
 
 | Platform Proposal | Lead Institution | Role of Veterans Affairs (VA) |

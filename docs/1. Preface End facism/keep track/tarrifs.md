@@ -1,6 +1,7 @@
 ---
 title: "Tariffs & Trade Wars — Topic Accountability & Solution"
 sidebar_label: "Tariffs & Trade Wars"
+slug: "tariffs"
 ---
 
 # Topic Dossier: Tariffs & Trade Wars

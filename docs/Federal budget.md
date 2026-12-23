@@ -1,5 +1,13 @@
 ---
 title: "Federal Budget"
+hide_table_of_contents: true
+spread_image: "/img/core/core-federal-budget.jpg"
+spread_alt: "Albert Gallatin statue standing before the marble colonnade of the U.S. Treasury Building"
+spread_kicker: "Federal Budget"
+spread_caption: "Progressive revenue, zero regressive taxes, and honest long-horizon public investment."
+spread_credit: "Sealy j"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg"
 ---
 
 <!-- IMPLEMENTATION_BANNER_START -->

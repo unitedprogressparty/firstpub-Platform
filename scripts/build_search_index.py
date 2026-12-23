@@ -34,7 +34,7 @@ def parse_frontmatter(text: str) -> tuple[dict[str, str], str]:
     return meta, text[match.end() :]
 
 
-def compute_url(rel_path: Path) -> str:
+def compute_url(rel_path: Path, meta: dict[str, str] | None = None) -> str:
     parts = [strip_num_prefix(p) for p in rel_path.parts]
     stem = parts[-1]
     if stem.lower().endswith(".mdx"):
@@ -44,6 +44,12 @@ def compute_url(rel_path: Path) -> str:
     parts[-1] = stem
     if parts[-1].lower() == "index":
         parts = parts[:-1]
+    slug = (meta or {}).get("slug", "").strip()
+    if slug:
+        if slug.startswith("/"):
+            return "/docs" + quote(slug.rstrip("/") or "/", safe="/")
+        parent = parts[:-1] if stem.lower() != "index" else parts
+        return "/docs/" + "/".join(quote(p, safe="") for p in parent) + ("/" if parent else "") + quote(slug.strip("/"), safe="/")
     if not parts:
         return "/docs"
     return "/docs/" + "/".join(quote(p, safe="") for p in parts)
@@ -84,6 +90,8 @@ def classify_section(rel_posix: str) -> str:
         return "By Department"
     if "domestic agenda/" in low or "foreign policy/" in low or "federal budget" in low or "endorsements/" in low:
         return "Policy Agenda"
+    if "oligarchy/" in low:
+        return "Oligarchy"
     if "preface end facism/" in low:
         return "End Fascism"
     return "Vision"
@@ -146,7 +154,7 @@ def main() -> None:
         if meta.get("draft", "").lower() == "true":
             continue
         title = extract_title(meta, body, rel)
-        url = compute_url(rel)
+        url = compute_url(rel, meta)
         section = classify_section(rel_posix)
         excerpt = clean_excerpt(body, limit=180)
         entry: dict[str, str] = {"t": title, "u": url, "s": section}

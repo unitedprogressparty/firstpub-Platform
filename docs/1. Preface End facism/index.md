@@ -2,6 +2,14 @@
 title: "End Fascism"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/core/core-end-fascism.jpg"
+spread_alt: "Illuminated red-brick facade and bell tower of Independence Hall in Philadelphia at night"
+spread_kicker: "End Fascism"
+spread_caption: "Constitutional defense backed by primary-source tracking, structural reform, and peaceful civic power."
+spread_credit: "Abhiram Juvvadi"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Independence_Hall_at_Night.jpg"
 ---
 
 # End Fascism

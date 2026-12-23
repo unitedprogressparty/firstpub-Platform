@@ -21,7 +21,7 @@ const config = {
   projectName: 'firstpub-Platform',
 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  onBrokenMarkdownLinks: 'throw',
 
   i18n: {
     defaultLocale: 'en',
@@ -35,8 +35,6 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          editUrl:
-            'https://github.com/unitedprogressparty/firstpub-Platform/tree/main/',
           async sidebarItemsGenerator({defaultSidebarItemsGenerator, ...args}) {
             const items = await defaultSidebarItemsGenerator(args);
             function stripLinkedIndexChildren(list) {
@@ -67,7 +65,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/docusaurus-social-card.jpg',
+      image: 'img/upp-social-card.jpg',
       navbar: {
         title: 'United Progress Party',
         items: [
@@ -124,6 +122,18 @@ const config = {
                 label: 'Civic Reeducation',
               },
               {
+                to: '/docs/Preface End facism/oligarchy',
+                label: 'Oligarchy & Corporate Power',
+              },
+              {
+                to: '/docs/Preface End facism/The issues aren_t the problem',
+                label: "The Issues Aren't the Problem",
+              },
+              {
+                to: '/docs/Preface End facism/why-is-fascism-bad',
+                label: 'Why Is Fascism Bad',
+              },
+              {
                 to: '/docs/Preface End facism/Peaceful Resistance Guide',
                 label: 'Peaceful Resistance Guide',
               },
@@ -172,6 +182,10 @@ const config = {
               {
                 to: '/docs/Branches/Congress_Legislative_Mandate',
                 label: 'U.S. Congress',
+              },
+              {
+                to: '/docs/Branches/legislative-agencies/GAO',
+                label: 'Legislative Agencies (GAO, CBO, LOC)',
               },
               {
                 to: '/docs/Branches/Judiciary_and_State_Compacts',
@@ -290,6 +304,14 @@ const config = {
               {
                 label: 'How to Win',
                 to: '/docs/Preface End facism/How to win',
+              },
+              {
+                label: 'Oligarchy & Corporate Power',
+                to: '/docs/Preface End facism/oligarchy',
+              },
+              {
+                label: 'Keep Track',
+                to: '/docs/Preface End facism/keep track',
               },
             ],
           },
