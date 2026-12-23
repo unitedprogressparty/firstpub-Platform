@@ -1,0 +1,101 @@
+{
+  "id": "plastic-waste-peers",
+  "type": "horizontal-bar",
+  "kicker": "Waste Management · Plastic Pollution",
+  "title": "The U.S. generated 37.8 million tonnes of plastic waste (2010) — far above peers",
+  "subtitle": "Total annual plastic waste generation (million metric tonnes; latest dataset year) (latest year per country; U.S. 2010)",
+  "source": "Our World in Data (Jambeck et al.)",
+  "sourceUrl": "https://ourworldindata.org/grapher/plastic-waste-generation-total",
+  "updated": "2026-12-22",
+  "yFormat": "m-tonnes",
+  "referenceLine": {
+    "value": 2.6,
+    "label": "Peer median: 2.6 Mt"
+  },
+  "bars": [
+    {
+      "label": "China",
+      "value": 59.1,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "United States",
+      "value": 37.8,
+      "highlight": true,
+      "year": 2010
+    },
+    {
+      "label": "Germany",
+      "value": 14.5,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "Japan",
+      "value": 8.0,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "United Kingdom",
+      "value": 4.9,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "France",
+      "value": 4.6,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "India",
+      "value": 4.5,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "Netherlands",
+      "value": 2.6,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "South Korea",
+      "value": 2.0,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "Canada",
+      "value": 1.2,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "Australia",
+      "value": 0.9,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "Norway",
+      "value": 0.5,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "Sweden",
+      "value": 0.2,
+      "highlight": false,
+      "year": 2010
+    },
+    {
+      "label": "Denmark",
+      "value": 0.1,
+      "highlight": false,
+      "year": 2010
+    }
+  ]
+}

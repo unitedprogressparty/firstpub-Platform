@@ -1,0 +1,165 @@
+{
+  "id": "countries/sint-maarten",
+  "type": "multi-line",
+  "kicker": "Sint Maarten · Economic Output",
+  "title": "Sint Maarten's GDP per capita is $48,273 (2025) — above the world average ($21,914)",
+  "subtitle": "GDP per capita (PPP, constant international $) vs. world average (2009–2025)",
+  "source": "Our World in Data (World Bank)",
+  "sourceUrl": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank",
+  "updated": "2026-12-22",
+  "yFormat": "currency",
+  "yLabel": "USD (PPP)",
+  "minY": 0,
+  "series": [
+    {
+      "id": "country",
+      "label": "Sint Maarten (Dutc",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2009,
+          "y": 50981
+        },
+        {
+          "x": 2010,
+          "y": 52141
+        },
+        {
+          "x": 2011,
+          "y": 53786
+        },
+        {
+          "x": 2012,
+          "y": 53357
+        },
+        {
+          "x": 2013,
+          "y": 52801
+        },
+        {
+          "x": 2014,
+          "y": 52439
+        },
+        {
+          "x": 2015,
+          "y": 51376
+        },
+        {
+          "x": 2016,
+          "y": 50818
+        },
+        {
+          "x": 2017,
+          "y": 46088
+        },
+        {
+          "x": 2018,
+          "y": 42154
+        },
+        {
+          "x": 2019,
+          "y": 45997
+        },
+        {
+          "x": 2020,
+          "y": 39266
+        },
+        {
+          "x": 2021,
+          "y": 40507
+        },
+        {
+          "x": 2022,
+          "y": 45516
+        },
+        {
+          "x": 2023,
+          "y": 46571
+        },
+        {
+          "x": 2024,
+          "y": 47303
+        },
+        {
+          "x": 2025,
+          "y": 48273
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World avg",
+      "color": "#5b7c8a",
+      "data": [
+        {
+          "x": 2009,
+          "y": 15457
+        },
+        {
+          "x": 2010,
+          "y": 16051
+        },
+        {
+          "x": 2011,
+          "y": 16479
+        },
+        {
+          "x": 2012,
+          "y": 16785
+        },
+        {
+          "x": 2013,
+          "y": 17122
+        },
+        {
+          "x": 2014,
+          "y": 17503
+        },
+        {
+          "x": 2015,
+          "y": 17871
+        },
+        {
+          "x": 2016,
+          "y": 18234
+        },
+        {
+          "x": 2017,
+          "y": 18715
+        },
+        {
+          "x": 2018,
+          "y": 19189
+        },
+        {
+          "x": 2019,
+          "y": 19551
+        },
+        {
+          "x": 2020,
+          "y": 18812
+        },
+        {
+          "x": 2021,
+          "y": 19876
+        },
+        {
+          "x": 2022,
+          "y": 20422
+        },
+        {
+          "x": 2023,
+          "y": 20895
+        },
+        {
+          "x": 2024,
+          "y": 21393
+        },
+        {
+          "x": 2025,
+          "y": 21914
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "free-expression-peers",
+  "type": "horizontal-bar",
+  "kicker": "Cognitive Liberty · Free Expression",
+  "title": "U.S. free expression score (0.73) vs. peer median (0.92; higher = freer)",
+  "subtitle": "V-Dem Freedom of Expression & Alternative Sources of Information Index (0–1 scale, higher = freer) (latest year per country; U.S. 2025)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/freedom-of-expression-index",
+  "updated": "2026-12-22",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.92,
+    "label": "Peer median: 0.92"
+  },
+  "bars": [
+    {
+      "label": "Denmark",
+      "value": 0.98,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "France",
+      "value": 0.96,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Norway",
+      "value": 0.95,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Sweden",
+      "value": 0.95,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Canada",
+      "value": 0.93,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "South Korea",
+      "value": 0.93,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Australia",
+      "value": 0.92,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Germany",
+      "value": 0.91,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Netherlands",
+      "value": 0.91,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Japan",
+      "value": 0.85,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United Kingdom",
+      "value": 0.83,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United States",
+      "value": 0.73,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Russia",
+      "value": 0.08,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "China",
+      "value": 0.04,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

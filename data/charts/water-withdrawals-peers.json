@@ -1,0 +1,89 @@
+{
+  "id": "water-withdrawals-peers",
+  "type": "horizontal-bar",
+  "kicker": "Water Policy · Consumption",
+  "title": "U.S. water withdrawals (1,294 m³/person) are 3.2× the peer median (407)",
+  "subtitle": "Annual freshwater withdrawals per capita (cubic meters per person per year) (latest year per country; U.S. 2023)",
+  "source": "Our World in Data (FAO AQUASTAT)",
+  "sourceUrl": "https://ourworldindata.org/grapher/water-withdrawals-per-capita",
+  "updated": "2026-12-22",
+  "yFormat": "number",
+  "referenceLine": {
+    "value": 407.0,
+    "label": "Peer median: 407"
+  },
+  "bars": [
+    {
+      "label": "United States",
+      "value": 1294.0,
+      "highlight": true,
+      "year": 2023
+    },
+    {
+      "label": "Canada",
+      "value": 918.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Australia",
+      "value": 634.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Japan",
+      "value": 619.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "South Korea",
+      "value": 523.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Norway",
+      "value": 487.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Netherlands",
+      "value": 407.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "France",
+      "value": 354.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Germany",
+      "value": 271.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Sweden",
+      "value": 196.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Denmark",
+      "value": 166.0,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "United Kingdom",
+      "value": 123.0,
+      "highlight": false,
+      "year": 2023
+    }
+  ]
+}

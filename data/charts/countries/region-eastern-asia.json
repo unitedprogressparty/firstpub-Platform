@@ -1,0 +1,53 @@
+{
+  "id": "countries/region-eastern-asia",
+  "type": "horizontal-bar",
+  "kicker": "Eastern Asia · Regional Snapshot",
+  "title": "Eastern Asia: Electoral democracy across 6 tracked states (median 0.67)",
+  "subtitle": "V-Dem Electoral Democracy Index (0–1 scale; teal ≥ global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-22",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Japan",
+      "value": 0.82,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "South Korea",
+      "value": 0.82,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Taiwan",
+      "value": 0.8,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Mongolia",
+      "value": 0.54,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "North Korea",
+      "value": 0.08,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "China",
+      "value": 0.07,
+      "highlight": true,
+      "year": 2025
+    }
+  ]
+}

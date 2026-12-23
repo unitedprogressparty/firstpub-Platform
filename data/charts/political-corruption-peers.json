@@ -1,0 +1,89 @@
+{
+  "id": "political-corruption-peers",
+  "type": "horizontal-bar",
+  "kicker": "Anti-Corruption · Public Integrity",
+  "title": "U.S. corruption score (65/100) lags peer democracies (median 75/100)",
+  "subtitle": "Transparency International Corruption Perceptions Index (0 = most corrupt, 100 = cleanest) (latest year per country; U.S. 2024)",
+  "source": "Our World in Data (Transparency International)",
+  "sourceUrl": "https://ourworldindata.org/grapher/corruption-perception-index",
+  "updated": "2026-12-22",
+  "yFormat": "number",
+  "referenceLine": {
+    "value": 75.0,
+    "label": "Peer median: 75"
+  },
+  "bars": [
+    {
+      "label": "Denmark",
+      "value": 90.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Norway",
+      "value": 81.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Sweden",
+      "value": 80.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Netherlands",
+      "value": 78.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Australia",
+      "value": 77.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Canada",
+      "value": 75.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Germany",
+      "value": 75.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Japan",
+      "value": 71.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "United Kingdom",
+      "value": 71.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "France",
+      "value": 67.0,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "United States",
+      "value": 65.0,
+      "highlight": true,
+      "year": 2024
+    },
+    {
+      "label": "South Korea",
+      "value": 64.0,
+      "highlight": false,
+      "year": 2024
+    }
+  ]
+}

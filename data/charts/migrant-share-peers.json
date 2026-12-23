@@ -1,0 +1,89 @@
+{
+  "id": "migrant-share-peers",
+  "type": "horizontal-bar",
+  "kicker": "Immigration · Foreign-Born Share",
+  "title": "Foreign-born residents make up 15.2% of the U.S. — close to the peer median (17.1%)",
+  "subtitle": "Share of population born in another country (latest year per country; U.S. 2024)",
+  "source": "Our World in Data (UN DESA)",
+  "sourceUrl": "https://ourworldindata.org/grapher/migrant-stock-share",
+  "updated": "2026-12-22",
+  "yFormat": "percent",
+  "referenceLine": {
+    "value": 17.1,
+    "label": "Peer median: 17.1%"
+  },
+  "bars": [
+    {
+      "label": "Australia",
+      "value": 30.4,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Canada",
+      "value": 22.2,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Sweden",
+      "value": 21.4,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Germany",
+      "value": 19.8,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Norway",
+      "value": 18.2,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "United Kingdom",
+      "value": 17.1,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Netherlands",
+      "value": 16.2,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "United States",
+      "value": 15.2,
+      "highlight": true,
+      "year": 2024
+    },
+    {
+      "label": "Denmark",
+      "value": 14.2,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "France",
+      "value": 13.8,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "South Korea",
+      "value": 3.5,
+      "highlight": false,
+      "year": 2024
+    },
+    {
+      "label": "Japan",
+      "value": 2.8,
+      "highlight": false,
+      "year": 2024
+    }
+  ]
+}

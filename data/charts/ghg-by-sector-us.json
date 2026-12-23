@@ -1,0 +1,73 @@
+{
+  "id": "ghg-by-sector-us",
+  "type": "horizontal-bar",
+  "kicker": "U.S. Emissions · By Sector (2023)",
+  "title": "Electricity & heat (1,748 Mt) and Transport (1,728 Mt) lead U.S. emissions",
+  "subtitle": "U.S. greenhouse gas emissions by economic sector (million tonnes CO₂-equivalent, 2023)",
+  "source": "Our World in Data (Climate Watch / Jones et al.)",
+  "sourceUrl": "https://ourworldindata.org/grapher/ghg-emissions-by-sector",
+  "updated": "2026-12-22",
+  "yFormat": "m-tonnes",
+  "bars": [
+    {
+      "label": "Electricity & heat",
+      "value": 1748.3,
+      "highlight": true,
+      "year": 2023
+    },
+    {
+      "label": "Transport",
+      "value": 1728.4,
+      "highlight": true,
+      "year": 2023
+    },
+    {
+      "label": "Fugitive emissions",
+      "value": 525.1,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Buildings",
+      "value": 521.8,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Manufacturing & constr.",
+      "value": 444.1,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Agriculture",
+      "value": 366.8,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Industry",
+      "value": 234.2,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Waste",
+      "value": 165.4,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Aviation & shipping",
+      "value": 125.8,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Other fuel combustion",
+      "value": 36.9,
+      "highlight": false,
+      "year": 2023
+    }
+  ]
+}

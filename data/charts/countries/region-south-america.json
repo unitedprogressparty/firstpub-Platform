@@ -1,0 +1,89 @@
+{
+  "id": "countries/region-south-america",
+  "type": "horizontal-bar",
+  "kicker": "South America · Regional Snapshot",
+  "title": "South America: Electoral democracy across 12 tracked states (median 0.68)",
+  "subtitle": "V-Dem Electoral Democracy Index (0–1 scale; teal ≥ global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-22",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Uruguay",
+      "value": 0.86,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Chile",
+      "value": 0.84,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Suriname",
+      "value": 0.78,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Brazil",
+      "value": 0.78,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Argentina",
+      "value": 0.69,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Colombia",
+      "value": 0.68,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Peru",
+      "value": 0.67,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Ecuador",
+      "value": 0.61,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Bolivia",
+      "value": 0.6,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Paraguay",
+      "value": 0.58,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Guyana",
+      "value": 0.52,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Venezuela",
+      "value": 0.18,
+      "highlight": true,
+      "year": 2025
+    }
+  ]
+}

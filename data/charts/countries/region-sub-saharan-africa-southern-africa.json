@@ -1,0 +1,47 @@
+{
+  "id": "countries/region-sub-saharan-africa-southern-africa",
+  "type": "horizontal-bar",
+  "kicker": "Sub-Saharan Africa Southern Africa · Regional Snapshot",
+  "title": "Sub-Saharan Africa Southern Africa: Electoral democracy across 5 tracked states (median 0.66)",
+  "subtitle": "V-Dem Electoral Democracy Index (0–1 scale; teal ≥ global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-22",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "South Africa",
+      "value": 0.74,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Botswana",
+      "value": 0.67,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Lesotho",
+      "value": 0.66,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Namibia",
+      "value": 0.63,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Eswatini (Swaziland)",
+      "value": 0.13,
+      "highlight": true,
+      "year": 2025
+    }
+  ]
+}

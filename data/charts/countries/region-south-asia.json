@@ -1,0 +1,59 @@
+{
+  "id": "countries/region-south-asia",
+  "type": "horizontal-bar",
+  "kicker": "South Asia · Regional Snapshot",
+  "title": "South Asia: Electoral democracy across 7 tracked states (median 0.38)",
+  "subtitle": "V-Dem Electoral Democracy Index (0–1 scale; teal ≥ global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-22",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Nepal",
+      "value": 0.66,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Bhutan",
+      "value": 0.57,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Maldives",
+      "value": 0.56,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "India",
+      "value": 0.38,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Pakistan",
+      "value": 0.3,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Bangladesh",
+      "value": 0.2,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Afghanistan",
+      "value": 0.07,
+      "highlight": true,
+      "year": 2025
+    }
+  ]
+}

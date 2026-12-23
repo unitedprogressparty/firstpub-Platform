@@ -1,0 +1,89 @@
+{
+  "id": "foreign-aid-peers",
+  "type": "horizontal-bar",
+  "kicker": "Development Aid · Soft Power",
+  "title": "U.S. foreign aid (0.11% of GNI) trails the peer median (0.44%)",
+  "subtitle": "Official development assistance (ODA) given as % of gross national income (latest year per country; U.S. 2025)",
+  "source": "Our World in Data (OECD DAC)",
+  "sourceUrl": "https://ourworldindata.org/grapher/foreign-aid-given-as-a-share-of-national-income",
+  "updated": "2026-12-22",
+  "yFormat": "decimal",
+  "referenceLine": {
+    "value": 0.44,
+    "label": "Peer median: 0.44%"
+  },
+  "bars": [
+    {
+      "label": "Norway",
+      "value": 1.03,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Sweden",
+      "value": 0.84,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Denmark",
+      "value": 0.72,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Netherlands",
+      "value": 0.58,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Germany",
+      "value": 0.58,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United Kingdom",
+      "value": 0.44,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "France",
+      "value": 0.42,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Japan",
+      "value": 0.35,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Canada",
+      "value": 0.32,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "South Korea",
+      "value": 0.2,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Australia",
+      "value": 0.19,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United States",
+      "value": 0.11,
+      "highlight": true,
+      "year": 2025
+    }
+  ]
+}

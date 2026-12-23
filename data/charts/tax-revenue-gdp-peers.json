@@ -1,0 +1,89 @@
+{
+  "id": "tax-revenue-gdp-peers",
+  "type": "horizontal-bar",
+  "kicker": "Tax Capacity · Peer Democracies",
+  "title": "Total U.S. taxes (24.8% of GDP) are well below the peer democracy median (37.5%)",
+  "subtitle": "Total government tax revenue including social contributions (% of GDP) (latest year per country; U.S. 2023)",
+  "source": "Our World in Data (UNU-WIDER GRD)",
+  "sourceUrl": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider",
+  "updated": "2026-12-22",
+  "yFormat": "percent",
+  "referenceLine": {
+    "value": 37.5,
+    "label": "Peer median: 37.5%"
+  },
+  "bars": [
+    {
+      "label": "France",
+      "value": 43.8,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Denmark",
+      "value": 43.4,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Norway",
+      "value": 41.4,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Sweden",
+      "value": 41.4,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Netherlands",
+      "value": 38.5,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Germany",
+      "value": 37.5,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "United Kingdom",
+      "value": 34.9,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Japan",
+      "value": 34.9,
+      "highlight": false,
+      "year": 2022
+    },
+    {
+      "label": "Canada",
+      "value": 34.8,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "Australia",
+      "value": 30.4,
+      "highlight": false,
+      "year": 2022
+    },
+    {
+      "label": "South Korea",
+      "value": 26.9,
+      "highlight": false,
+      "year": 2023
+    },
+    {
+      "label": "United States",
+      "value": 24.8,
+      "highlight": true,
+      "year": 2023
+    }
+  ]
+}

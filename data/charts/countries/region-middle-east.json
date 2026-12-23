@@ -1,0 +1,101 @@
+{
+  "id": "countries/region-middle-east",
+  "type": "horizontal-bar",
+  "kicker": "Middle East · Regional Snapshot",
+  "title": "Middle East: Electoral democracy across 14 tracked states (median 0.29)",
+  "subtitle": "V-Dem Electoral Democracy Index (0–1 scale; teal ≥ global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-22",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Cyprus",
+      "value": 0.77,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Israel",
+      "value": 0.69,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Armenia",
+      "value": 0.61,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Lebanon",
+      "value": 0.42,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Georgia",
+      "value": 0.4,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Iraq",
+      "value": 0.37,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Turkey",
+      "value": 0.29,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Jordan",
+      "value": 0.28,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Oman",
+      "value": 0.17,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Azerbaijan",
+      "value": 0.17,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Iran",
+      "value": 0.16,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Kuwait",
+      "value": 0.14,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Bahrain",
+      "value": 0.14,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Syria",
+      "value": 0.13,
+      "highlight": true,
+      "year": 2025
+    }
+  ]
+}

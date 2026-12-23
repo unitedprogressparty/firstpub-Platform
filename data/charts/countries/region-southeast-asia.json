@@ -1,0 +1,77 @@
+{
+  "id": "countries/region-southeast-asia",
+  "type": "horizontal-bar",
+  "kicker": "Southeast Asia · Regional Snapshot",
+  "title": "Southeast Asia: Electoral democracy across 10 tracked states (median 0.41)",
+  "subtitle": "V-Dem Electoral Democracy Index (0–1 scale; teal ≥ global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-22",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Timor-Leste (East Timo",
+      "value": 0.74,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Malaysia",
+      "value": 0.5,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Indonesia",
+      "value": 0.46,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Singapore",
+      "value": 0.43,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Thailand",
+      "value": 0.42,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Philippines",
+      "value": 0.39,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Cambodia",
+      "value": 0.18,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Vietnam",
+      "value": 0.15,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Laos",
+      "value": 0.14,
+      "highlight": true,
+      "year": 2025
+    },
+    {
+      "label": "Myanmar (Burma)",
+      "value": 0.08,
+      "highlight": true,
+      "year": 2025
+    }
+  ]
+}
