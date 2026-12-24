@@ -106,6 +106,44 @@
   stroke: #11222c;
 }
 
+[data-theme='dark'] .mapWrap :global(.upp-map-cd-dem) {
+  fill: #3b82c4;
+  stroke: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-cd-rep) {
+  fill: #d46256;
+  stroke: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-cd-ind) {
+  fill: #9683c4;
+  stroke: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-neighbor-state) {
+  fill: #1b2d37;
+  stroke: #324a57;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-state-outline) {
+  stroke: #0e1c24;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-cd-num) {
+  fill: #ffffff;
+  stroke: rgba(17, 34, 44, 0.72);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-legend-bg) {
+  fill: rgba(17, 34, 44, 0.88);
+  stroke: rgba(142, 184, 196, 0.3);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-legend-text) {
+  fill: #eef4f6;
+}
+
 [data-theme='dark'] .mapWrap :global(.upp-map-cap-ring) {
   fill: #161b1e;
 }

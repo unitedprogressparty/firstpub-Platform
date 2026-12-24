@@ -12,6 +12,8 @@ function parseSvgMeta(svgText) {
     title: readAttr('title'),
     subtitle: readAttr('subtitle'),
     projection: readAttr('projection') || 'Lambert Azimuthal Equal-Area',
+    source: readAttr('source') || 'Natural Earth (public domain)',
+    sourceUrl: readAttr('source-url') || 'https://www.naturalearthdata.com/',
   };
 }
 
@@ -66,11 +68,11 @@ export default function UppMap({id}) {
         <span>
           Source:{' '}
           <a
-            href="https://www.naturalearthdata.com/"
+            href={meta.sourceUrl}
             target="_blank"
             rel="noreferrer"
           >
-            Natural Earth (public domain)
+            {meta.source}
           </a>
           {meta.projection ? ` · ${meta.projection}` : ''}
         </span>
