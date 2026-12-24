@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-south-america.jpg"
+spread_alt: "Cuernos del Paine in Torres del Paine National Park (South America)"
+spread_kicker: "South America"
+spread_caption: "Regional foreign policy priorities and democratic alignment across South America."
+spread_credit: "Pedro Szekely from Los Angeles, USA"
+spread_license: "CC BY-SA 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

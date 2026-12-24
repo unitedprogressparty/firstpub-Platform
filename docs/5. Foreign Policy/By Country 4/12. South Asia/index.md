@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-south-asia.jpg"
+spread_alt: "Pokhara at dawn (South Asia)"
+spread_kicker: "South Asia"
+spread_caption: "Regional foreign policy priorities and democratic alignment across South Asia."
+spread_credit: "Prasan Shrestha"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Pokhara_at_dawn.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

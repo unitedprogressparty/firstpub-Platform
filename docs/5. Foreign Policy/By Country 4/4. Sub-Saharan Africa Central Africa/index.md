@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-central-africa.jpg"
+spread_alt: "Mist-covered volcanic highlands and lush forest in Central Africa"
+spread_kicker: "Central Africa"
+spread_caption: "Regional foreign policy priorities and democratic alignment across Central Africa."
+spread_credit: "Rafał Kozubek"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Mutinda_pool_Rwenzori.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

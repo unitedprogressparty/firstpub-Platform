@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-southeast-asia.jpg"
+spread_alt: "A picture of an island in Ha Long Bay with a boat in the center"
+spread_kicker: "Southeast Asia"
+spread_caption: "Regional foreign policy priorities and democratic alignment across Southeast Asia."
+spread_credit: "Poom Pengcharoen"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:An_island_in_Ha_Long_Bay,_Vietnam.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

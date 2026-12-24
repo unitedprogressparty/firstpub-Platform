@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-eastern-asia.jpg"
+spread_alt: "1 tianzishan wulingyuan zhangjiajie 2012 (Eastern Asia)"
+spread_kicker: "Eastern Asia"
+spread_caption: "Regional foreign policy priorities and democratic alignment across Eastern Asia."
+spread_credit: "chensiyuan"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-middle-east.jpg"
+spread_alt: "Camels in front of the tombs, Petra, Jordan (Middle East)"
+spread_kicker: "Middle East"
+spread_caption: "Regional foreign policy priorities and democratic alignment across the Middle East."
+spread_credit: "Diego Delso"
+spread_license: "CC BY-SA 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Camels_in_front_of_the_tombs,_Petra,_Jordan.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

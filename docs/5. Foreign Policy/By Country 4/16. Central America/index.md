@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-central-america.jpg"
+spread_alt: "The volcanic Lake Atitlan at sunrise, as the fishermen begin their day"
+spread_kicker: "Central America"
+spread_caption: "Regional foreign policy priorities and democratic alignment across Central America."
+spread_credit: "CIA Factbook"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Lake_Atitlan_at_sunrise.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

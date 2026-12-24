@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-caribbean.jpg"
+spread_alt: "Sunset in Grace Bay, Turks and Caicos Islands (Caribbean)"
+spread_kicker: "Caribbean"
+spread_caption: "Regional foreign policy priorities and democratic alignment across the Caribbean."
+spread_credit: "Jason Boldero"
+spread_license: "CC BY 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Sunset_in_Grace_Bay,_Turks_and_Caicos_Islands.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

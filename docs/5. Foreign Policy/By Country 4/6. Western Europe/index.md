@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-western-europe.jpg"
+spread_alt: "Lauterbrunnen-valley (Western Europe)"
+spread_kicker: "Western Europe"
+spread_caption: "Regional foreign policy priorities and democratic alignment across Western Europe."
+spread_credit: "Keith Halstead"
+spread_license: "CC BY-SA 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Lauterbrunnen-valley.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

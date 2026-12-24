@@ -1,5 +1,13 @@
 ---
 title: "Index"
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/region-central-asia.jpg"
+spread_alt: "Pik Pobedy and Vazha-Pshavela Peak at sunset from South Engilchek Base Camp, Central Tian Shan, Kyrgyzstan (Central Asia)"
+spread_kicker: "Central Asia"
+spread_caption: "Regional foreign policy priorities and democratic alignment across Central Asia."
+spread_credit: "Maryliflower"
+spread_license: "CC BY-SA 4.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp,_Central_Tian_Shan,_Kyrgyzstan.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

@@ -2,6 +2,14 @@
 title: "Country-by-Country Foreign Policy"
 sidebar_label: "Overview"
 sidebar_position: 0
+hide_table_of_contents: true
+spread_image: "/img/foreign-policy-countries/bc-index.jpg"
+spread_alt: "Full sunlit view of Earth showing Europe, Africa, and the Atlantic from space"
+spread_kicker: "Country-by-Country Policy"
+spread_caption: "Tailored democratic diplomacy, trade, and security posture across every nation and region."
+spread_credit: "NASA"
+spread_license: "Public domain"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Africa_and_Europe_from_a_Million_Miles_Away.png"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
