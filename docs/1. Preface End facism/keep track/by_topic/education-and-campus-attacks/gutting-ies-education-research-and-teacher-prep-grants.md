@@ -20,7 +20,7 @@ DOGE terminated nearly \$900 million in Institute of Education Sciences contract
 | :--- | :--- |
 | **By Department & Agency** | [Department of Education (ED)](../../by_agency/ED.md) · [DOGE, OPM & GSA](../../by_agency/DOGE_OPM_GSA.md) |
 | **By Date (Timeline)** | [**2025-02-17**](../../chronological_timeline/2025-02.md#d-2025-02-17) · [**2025-02-10**](../../chronological_timeline/2025-02.md#d-2025-02-10) |
-| **By Solution (UPP Policy)** | [**Invest in Evidence-Based Instruction & Fully Funded Teacher Pipelines**](../../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/falling%20performance,%20prepare%20for%20the%20future.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Invest in Evidence-Based Instruction & Fully Funded Teacher Pipelines**](../../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/7.%20Falling%20Performance.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 2 — Rescind Dismantling Orders & Restore ED Funding** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Education (ED) Mandate](../../../../Departments/ED.md) · [DOGE, OPM & GSA Mandate](../../../../Agencies/DOGE_OPM_GSA.md) |
 | **Key Officials Involved** | [Elon Musk](../../../../Officials/Term-2-Cabinet/elon-musk.md) · [Linda McMahon](../../../../Officials/Term-2-Cabinet/linda-mcmahon.md) |

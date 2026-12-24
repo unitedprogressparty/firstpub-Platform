@@ -818,7 +818,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Declaring a Fake 'Energy Emergency' for Coal Bailouts & LNG Exports**](../by_topic/climate-epa-and-public-lands/fast-tracking-lng-exports-and-coal-bailouts.md) — *Phase Out Coal & Pair Clean Renewables With Safe Modern Nuclear*
 - [**Weakening NRC Nuclear-Safety Independence & FERC Transmission Planning**](../by_topic/climate-epa-and-public-lands/weakening-nrc-independence-and-ferc-grid-planning.md) — *Restore Independent Nuclear Oversight & Clean Grid Planning*
 
-### [supergrid](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/supergrid.md) (2)
+### [National HVDC Supergrid](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/supergrid.md) (2)
 
 - [**Illegally Freezing & Repealing IRA Clean-Energy & Grid Grants**](../by_topic/climate-epa-and-public-lands/freezing-and-repealing-ira-clean-energy-investments.md) — *Build the National Clean Supergrid & Public Clean-Energy Investment*
 - [**Using DOE Section 202(c) Emergency Orders to Force Aging Coal Plants Open**](../by_topic/climate-epa-and-public-lands/doe-202c-orders-forcing-coal-plants-open.md) — *Modernize the Grid & Retire Aging Coal With Clean Storage*
@@ -843,7 +843,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 
 - [**Opening the Arctic National Wildlife Refuge & Public Lands to Drilling**](../by_topic/climate-epa-and-public-lands/opening-anwr-and-public-lands-to-fossil-fuel-drilling.md) — *End New Fossil-Fuel Leasing on Public Lands & Waters*
 
-### [Long-Term Mental Healthcare Reform](../../../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/7.%20Long%20Term%20Care,.md) (1)
+### [Long-Term Mental Healthcare Reform](../../../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/7.%20Long%20Term%20Care.md) (1)
 
 - [**Rolling Back Minimum Safe Staffing Standards for Elder Nursing Homes**](../by_topic/healthcare-covid-and-public-health/repealing-nursing-home-safe-staffing-standards.md) — *Enforce Strict Safe Staffing Ratios & Public Long-Term Care Standards*
 
@@ -855,6 +855,6 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 
 - [**Pushing Federal Tax-Credit & Public-Fund Vouchers for Private & Religious Schools**](../by_topic/education-and-campus-attacks/diverting-public-school-money-to-private-religious-vouchers.md) — *Ban All Public Dollars & Tax-Credit Vouchers for Private Schools*
 
-### [falling performance, prepare for the future](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/falling%20performance,%20prepare%20for%20the%20future.md) (1)
+### [Addressing Falling Performance & Future Readiness](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/7.%20Falling%20Performance.md) (1)
 
 - [**Canceling \$900M in Education Research & \$600M in Teacher-Training Grants**](../by_topic/education-and-campus-attacks/gutting-ies-education-research-and-teacher-prep-grants.md) — *Invest in Evidence-Based Instruction & Fully Funded Teacher Pipelines*

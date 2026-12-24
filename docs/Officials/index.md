@@ -7,7 +7,7 @@ sidebar_label: "Officials Index"
 
 Individual public biographies, statutory roles, external watchdog investigations (**POGO**, **American Oversight**, **CREW**), federal litigation dockets, and cross-referenced accountability ledgers for **125 named individuals** across both Trump administrations (**44 Term-2 officials**, **55 Term-1 officials**, and **26 unofficial Presidential Orbit / Project 2025 / Shadow Enabler figures**), linked to **12,269 canonical events**.
 
-> **Accountability Navigation:** [Accountability by Department & Agency](../1.%20Preface%20End%20facism/keep%20track/by_agency/index.md) · [Cabinet & Agencies Ledger](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) · [Two-Term Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/) · Separate UPP Agenda ([Executive Departments](../Departments/index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md))
+> **Accountability Navigation:** [Accountability by Department & Agency](../1.%20Preface%20End%20facism/keep%20track/by_agency/index.md) · [Cabinet & Agencies Summary Ledger](../1.%20Preface%20End%20facism/keep%20track/cabniet.md) (*agency-first table; this page is the people-first directory*) · [Two-Term Chronological Timeline](../1.%20Preface%20End%20facism/keep%20track/chronological_timeline/index.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/) · Separate UPP Agenda ([Executive Departments](../Departments/index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md))
 
 ---
 

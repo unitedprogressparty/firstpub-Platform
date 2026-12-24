@@ -20,7 +20,7 @@ Weakened fines against abusive nursing homes in Term 1 and moved in Term 2 to ab
 | :--- | :--- |
 | **By Department & Agency** | [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) |
 | **By Date (Timeline)** | [**2025-04-07**](../../chronological_timeline/2025-04.md#d-2025-04-07) · [**2019-07-16**](../../chronological_timeline/2019-07.md#d-2019-07-16) |
-| **By Solution (UPP Policy)** | [**Enforce Strict Safe Staffing Ratios & Public Long-Term Care Standards**](../../../../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/7.%20Long%20Term%20Care,.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Enforce Strict Safe Staffing Ratios & Public Long-Term Care Standards**](../../../../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/7.%20Long%20Term%20Care.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 2/4 — Public Health Rebuilding & Universal Care** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) |
 | **Key Officials Involved** | [Seema Verma](../../../../Officials/Term-1-Cabinet/seema-verma.md) · [Mehmet Oz](../../../../Officials/Term-2-Cabinet/mehmet-oz.md) · [Robert F. Kennedy Jr.](../../../../Officials/Term-2-Cabinet/robert-f-kennedy-jr.md) |

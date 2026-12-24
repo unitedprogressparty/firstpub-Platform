@@ -1,5 +1,9 @@
 {
   "label": "North America",
   "position": 15,
-  "collapsed": true
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "Foreign Policy/By Country 4/North America/index"
+  }
 }

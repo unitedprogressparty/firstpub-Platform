@@ -36,4 +36,4 @@ Established by the 1974 amendments to the Federal Election Campaign Act (FECA), 
 - [Campaign Finance](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
 - [Legal Bribery and Pay-to-Play](../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md)
 - [Corruption in Government](../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
-- [Voting Rights (Political Reform)](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/voting%20rights.md)
+- [Voting Rights (Political Reform)](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/6.%20Electoral%20Systems%20and%20Ballot%20Access.md)

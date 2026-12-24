@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Central Asia"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-central-asia.jpg"
 spread_alt: "Pik Pobedy and Vazha-Pshavela Peak at sunset from South Engilchek Base Camp, Central Tian Shan, Kyrgyzstan (Central Asia)"

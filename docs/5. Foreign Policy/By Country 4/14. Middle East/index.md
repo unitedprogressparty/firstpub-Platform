@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Middle East"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-middle-east.jpg"
 spread_alt: "Camels in front of the tombs, Petra, Jordan (Middle East)"

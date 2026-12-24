@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Eastern Asia"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-eastern-asia.jpg"
 spread_alt: "1 tianzishan wulingyuan zhangjiajie 2012 (Eastern Asia)"

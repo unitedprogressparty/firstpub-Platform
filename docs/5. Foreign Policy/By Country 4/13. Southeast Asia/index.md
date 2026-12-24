@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Southeast Asia"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-southeast-asia.jpg"
 spread_alt: "A picture of an island in Ha Long Bay with a boat in the center"

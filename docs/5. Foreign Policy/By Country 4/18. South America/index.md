@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "South America"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-south-america.jpg"
 spread_alt: "Cuernos del Paine in Torres del Paine National Park (South America)"

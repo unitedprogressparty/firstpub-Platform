@@ -1,5 +1,7 @@
 ---
-title: "Legalbribes01"
+title: "Legal Bribes & Lobbying Loopholes"
+sidebar_label: "Legal Bribes"
+sidebar_position: 3
 hide_table_of_contents: true
 spread_image: "/img/agenda/social/legal-bribes.jpg"
 spread_alt: "Leaning vertical stack of gleaming gold coins against stark white"
@@ -18,6 +20,8 @@ import UppChart from '@site/src/components/Charts/UppChart';
 <!-- IMPLEMENTATION_BANNER_END -->
 
 <UppChart id="political-corruption-peers" />
+
+> **See also:** [Campaign Finance Reform](../../4.%20Political%20Reform/7.%20Campaign%20Finance.md) for UPP's legislative platform (small-donor matching, FEC restructuring, and constitutional amendment). This page analyzes the broader mechanisms of "legal bribery."
 
 **Title: An Analysis of ‘Legal Bribes’ and Loopholes in the Political Arena**
 

@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Central America"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-central-america.jpg"
 spread_alt: "The volcanic Lake Atitlan at sunrise, as the fishermen begin their day"

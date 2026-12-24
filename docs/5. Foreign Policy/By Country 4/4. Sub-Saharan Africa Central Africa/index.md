@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Central Africa"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-central-africa.jpg"
 spread_alt: "Kigali skyline (Central Africa)"

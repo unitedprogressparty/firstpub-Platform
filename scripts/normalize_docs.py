@@ -66,7 +66,7 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "sidebar_label": "Independent Audit, Research Bodies",
         "sidebar_position": 7,
     },
-    "4. Domestic Agenda/1. Economic/4. Food Insecurity/4. SeeSoil..md": {
+    "4. Domestic Agenda/1. Economic/4. Food Insecurity/4. Soil Health.md": {
         "title": "Regenerative Soil Health",
         "sidebar_label": "Regenerative Soil Health",
         "sidebar_position": 4,
@@ -123,7 +123,7 @@ TITLE_OVERRIDES: Dict[str, Dict[str, object]] = {
         "sidebar_label": "Economic Security (UBI)",
         "sidebar_position": 4,
     },
-    "4. Domestic Agenda/4. Political Reform/voting rights.md": {
+    "4. Domestic Agenda/4. Political Reform/6. Electoral Systems and Ballot Access.md": {
         "title": "Voting Rights",
         "sidebar_label": "Voting Rights",
         "sidebar_position": 6,

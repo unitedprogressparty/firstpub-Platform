@@ -1,5 +1,7 @@
 ---
-title: "supergrid"
+title: "National HVDC Supergrid"
+sidebar_label: "National Supergrid"
+sidebar_position: 6
 hide_table_of_contents: true
 spread_image: "/img/agenda/economic/supergrid.jpg"
 spread_alt: "High-voltage steel transmission towers marching into a vivid pink and gold sunset horizon"

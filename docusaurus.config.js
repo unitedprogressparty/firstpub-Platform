@@ -237,6 +237,11 @@ const config = {
             ],
           },
           {
+            to: '/docs/Lit Summery',
+            label: 'Research Library',
+            position: 'left',
+          },
+          {
             type: 'dropdown',
             label: 'Party Business',
             position: 'left',
@@ -264,10 +269,6 @@ const config = {
               {
                 to: '/docs/Party Business/Intelligence',
                 label: 'Polling & Voter Research',
-              },
-              {
-                to: '/docs/Lit Summery',
-                label: 'Research Library',
               },
             ],
           },

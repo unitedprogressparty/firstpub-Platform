@@ -35,5 +35,5 @@ First established by the Civil Rights Act of 1957 and reauthorized as a bipartis
 
 - [Civil Rights: Race, Religion, Ethnicity, Gender, Orientation, Ableness](../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
 - [Voting Rights (Social Rights)](../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
-- [Voting Rights (Political Reform)](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/voting%20rights.md)
+- [Voting Rights (Political Reform)](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/6.%20Electoral%20Systems%20and%20Ballot%20Access.md)
 - [Democracy And Human Rights](../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)

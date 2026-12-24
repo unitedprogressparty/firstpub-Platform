@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "West Africa"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-western-africa.jpg"
 spread_alt: "Dakar skyline da gorè (Western Africa)"

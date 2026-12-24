@@ -1,5 +1,9 @@
 {
   "label": "Southern Europe",
   "position": 9,
-  "collapsed": true
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "Foreign Policy/By Country 4/Southern Europe/index"
+  }
 }

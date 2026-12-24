@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Western Europe"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-western-europe.jpg"
 spread_alt: "Lauterbrunnen-valley (Western Europe)"

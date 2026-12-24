@@ -1,7 +1,7 @@
 ---
 title: "Personal Notes on Political Philosophy"
 sidebar_label: "Personal Philosophical Notes"
-sidebar_position: 6
+sidebar_position: 5
 hide_table_of_contents: true
 spread_image: "/img/vision/vision-personal-notes.jpg"
 spread_alt: "James Webb Space Telescope deep-field photograph of galaxy cluster SMACS 0723 showing gravitational-lensing arcs and thousands of distant galaxies"
@@ -58,10 +58,10 @@ These notes outline foundational personal models and philosophical concepts rega
 
 ---
 
-* ** 4. QM
+## 4. Physics, Limits of Understanding, and STEM Access
 
-* I do agree with out finest measurents and most accuruatre predictions, but find the standard model to be facially slightly self conflicting, invention of new fields convient and aether like. gavity is probbaly ermergent. dm might be a misunderstanding or low minuium observation of gravity. vonnumen machine proves alone in galazy. strong belif in extreme limits to human understanding, even with our uniserval computer brain and machines. no tool will help an ant understand heliocentricity. even though ants can display ermergent cleverness without understading. non realism meaurements might not discribe the real world, or there may not be one but mesasurements. bigger acelerators need jsutification.  
-
-storngly oppsed to gatekeeping in stem education
+* **Foundational Physics:** The Standard Model delivers our sharpest measurements and predictions, though it reads as slightly self-conflicting—inventing new fields can feel convenient and aether-like. Gravity is likely emergent, dark matter may reflect a misunderstanding or low-acceleration limit of gravity, quantum non-realism suggests measurements may not map to a single underlying reality, and larger accelerators need clear justification.
+* **Limits of Human Understanding:** The absence of Von Neumann probes suggests we are likely alone in the galaxy. Even with general-purpose brains and machines, human comprehension has hard limits—no tool makes an ant grasp heliocentrism, despite emergent cleverness.
+* **STEM Education:** Strongly opposed to gatekeeping in STEM education.
 
 > **Related Platform Sections:** [Political Philosophy & Rights](./11.%20Political%20Philosophy.md)

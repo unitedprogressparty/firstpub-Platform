@@ -1,5 +1,9 @@
 {
   "label": "Sub-Saharan Africa Eastern Africa",
   "position": 3,
-  "collapsed": true
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "Foreign Policy/By Country 4/Sub-Saharan Africa Eastern Africa/index"
+  }
 }

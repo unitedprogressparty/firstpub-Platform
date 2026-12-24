@@ -58,7 +58,7 @@ MAPPING: List[Tuple[str, List[str]]] = [
     ("4. Domestic Agenda/3. Environmental/6. Natural Disasters.md", ["global-temperature-anomaly"]),
     ("4. Domestic Agenda/3. Environmental/7. Research.md", ["clean-energy-cost-drop"]),
     ("4. Domestic Agenda/4. Political Reform/index.md", ["voter-turnout-peers"]),
-    ("4. Domestic Agenda/4. Political Reform/voting rights.md", ["voter-turnout-peers"]),
+    ("4. Domestic Agenda/4. Political Reform/6. Electoral Systems and Ballot Access.md", ["voter-turnout-peers"]),
     ("4. Domestic Agenda/5. Technology/index.md", ["rd-spending-peers"]),
     ("4. Domestic Agenda/5. Technology/1. Encourage Innovation.md", ["rd-spending-peers"]),
     ("4. Domestic Agenda/6. Healthcare/index.md", ["healthcare-spend-vs-life"]),

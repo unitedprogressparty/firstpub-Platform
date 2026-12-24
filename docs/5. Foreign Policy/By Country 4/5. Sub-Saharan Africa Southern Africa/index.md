@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Southern Africa"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-southern-africa.jpg"
 spread_alt: "Heading South to Nelson Mandela Bridge (5440093400) (Southern Africa)"

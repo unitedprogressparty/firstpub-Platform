@@ -1,5 +1,9 @@
 {
   "label": "Oceania",
   "position": 19,
-  "collapsed": true
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "Foreign Policy/By Country 4/Oceania/index"
+  }
 }

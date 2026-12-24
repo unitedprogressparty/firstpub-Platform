@@ -27,5 +27,5 @@ Section overview and linked documents for **Improve Education**.
 - [Vouchers](./3.%20Vouchers.md)
 - [Homeschool and Vouchers](./4.%20Homeschool%20and%20Vouchers.md)
 - [Reduce Administrative Bloat](./5.%20Reduce%20Administrative%20Bloat.md)
-- [Falling Performance, Prepare For The Future](./falling%20performance,%20prepare%20for%20the%20future.md)
+- [Falling Performance, Prepare For The Future](./7.%20Falling%20Performance.md)
 - [Student Debt Cancellation and Ending Predatory Colleges](./6.%20Student%20Debt%20Cancellation.md)

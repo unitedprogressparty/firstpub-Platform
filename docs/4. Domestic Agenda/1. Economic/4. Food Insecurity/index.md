@@ -25,4 +25,4 @@ Section overview and linked documents for **Food Insecurity**.
 - [Agricultural Subsidies](./1.%20Agricultural%20Subsidies.md)
 - [Encourage Advancements](./2.%20Encourage%20Advancements.md)
 - [Sustainable Farming](./3.%20Sustainable%20Farming.md)
-- [SeeSoil.](./4.%20SeeSoil..md)
+- [SeeSoil.](./4.%20Soil%20Health.md)

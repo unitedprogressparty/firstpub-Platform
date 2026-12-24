@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "Caribbean"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-caribbean.jpg"
 spread_alt: "Sunset in Grace Bay, Turks and Caicos Islands (Caribbean)"

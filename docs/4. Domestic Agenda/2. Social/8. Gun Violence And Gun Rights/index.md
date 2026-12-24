@@ -23,4 +23,4 @@ Section overview and linked documents for **Gun Violence & Gun Rights**.
 ## Contents
 
 - [Nationwide gun laws](./1.%20Nationwide%20gun%20laws.md)
-- [Violence, mass sho](./2.%20Violence,%20mass%20sho.md)
+- [Violence, mass sho](./2.%20Violence%20and%20Mass%20Shootings.md)

@@ -1,5 +1,6 @@
 ---
-title: "Index"
+title: "South Asia"
+sidebar_label: "Overview"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-south-asia.jpg"
 spread_alt: "Pokhara at dawn (South Asia)"

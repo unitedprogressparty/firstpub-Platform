@@ -1,10 +1,10 @@
 ---
-title: "DOGE, Office of Personnel Management (OPM), GSA"
+title: "OPM, GSA & OGE — Public Administration"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
 
-# DOGE, Office of Personnel Management (OPM), GSA
+# OPM, GSA & OGE — Public Administration
 
 <UppChart id="political-corruption-peers" />
 
