@@ -27,15 +27,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Current Relationship Description, including recent events
 
-The relationship between the United States and the Middle East has been complex and multifaceted, evolving through a series of geopolitical shifts, conflicts, and partnerships. Recently, the normalization of relations between Israel and several Arab nations, including the United Arab Emirates and Bahrain, has marked a significant shift in the region's dynamics. The U.S. continues to play a critical role in mediating these relationships and addressing ongoing conflicts, notably in Syria and Yemen. Additionally, the withdrawal of U.S. troops from Afghanistan has raised questions about the future of American influence in the region and has prompted a recalibration of U.S. foreign policy priorities.
+The relationship between the United States and the Middle East has been complex and multifaceted, evolving through a series of geopolitical shifts, conflicts, and partnerships. While the normalization of relations between Israel and several Arab nations under the 2020 Abraham Accords reshaped regional dynamics, the post-October 2023 Gaza war, the December 2024 fall of Syria's Assad regime, and direct U.S./Israel–Iran military escalations in 2025–2026 have severely tested existing alliances. The U.S. continues to play a critical role in mediating ceasefires, managing the fragile post-Assad transition in Syria, protecting Red Sea shipping from Houthi attacks, and recalibrating its security footprint amid shifting regional alignments.
 
 ### **Crises**:
 
 The Middle East is currently facing multiple crises, including the fragile post-Assad transition in Syria and protracted conflict in Yemen, which have resulted in severe humanitarian crises and regional instability. In Syria, following the December 2024 collapse of the Assad regime after more than a decade of civil war, competing transitional authorities, Kurdish-led forces, regional neighbors, and ISIS remnants leave stability and minority protections precarious—complicating U.S. diplomatic efforts. Similarly, the conflict in Yemen has devolved into a humanitarian disaster, exacerbated by years of regional intervention and Houthi attacks. This conflict has sparked widespread famine and displacement, drawing attention from international humanitarian organizations and the U.S. government.
 
-In addition to these conflicts, the Middle East is also grappling with the rise of extremism and terrorism, particularly from groups like ISIS and Al-Qaeda. The threat of terrorism continues to pose challenges to regional security and U.S. interests, necessitating ongoing counterterrorism efforts and intelligence-sharing with local partners. Furthermore, tensions between Iran and its regional adversaries, including Israel and Saudi Arabia, have created an environment of uncertainty and potential conflict, raising the stakes for diplomatic engagement and conflict resolution.
+In addition to these conflicts, the Middle East is also grappling with the rise of extremism and terrorism, particularly from groups like ISIS and Al-Qaeda. The threat of terrorism continues to pose challenges to regional security and U.S. interests, necessitating ongoing counterterrorism efforts and intelligence-sharing with local partners. Furthermore, although Saudi Arabia and Iran pursued a China-brokered diplomatic détente in 2023, direct U.S./Israel–Iran strikes in 2025–2026 and the unresolved Gaza conflict have created an environment of acute volatility and wider escalation risks, raising the stakes for diplomatic engagement and conflict resolution.
 
-Looking ahead, the Middle East faces significant risks, including the potential for renewed violence in Syria and Yemen, the destabilizing effects of economic downturns exacerbated by the COVID-19 pandemic, and the evolving geopolitical landscape as nations like Russia and China increase their influence in the region. The U.S. must navigate these challenges carefully, balancing its strategic interests with the need for humanitarian assistance and diplomatic engagement.
+Looking ahead, the Middle East faces significant risks, including the potential for renewed violence in Syria, Gaza, Lebanon, and Yemen, the destabilizing effects of inflation, debt stress, and conflict-driven economic shocks, and the evolving geopolitical landscape as nations like Russia and China increase their influence in the region. The U.S. must navigate these challenges carefully, balancing its strategic interests with the need for humanitarian assistance and diplomatic engagement.
 
 **Frank Narrative** 
 
@@ -86,7 +86,7 @@ The Middle East is rich in strategic resources, particularly oil and gas. Ensuri
 **Security & Defense:**
 
 **Shared Security Concerns or Threats:**
-The Middle East faces significant security threats, including terrorism, regional insurgencies, and state-sponsored aggression. The U.S. has worked closely with regional partners to combat these threats, including intelligence-sharing and joint military operations. Ongoing conflicts in Syria and Yemen, coupled with the rise of extremist groups, pose challenges to regional stability and U.S. interests.
+The Middle East faces significant security threats, including terrorism, regional insurgencies, and state-sponsored aggression. The U.S. has worked closely with regional partners to combat these threats, including intelligence-sharing and joint military operations. Syria's fragile post-Assad transition, protracted conflict in Yemen, and wider regional escalation, coupled with the rise of extremist groups, pose challenges to regional stability and U.S. interests.
 
 **Military Cooperation, Alliances, or Conflicts:**
 The U.S. has established military alliances with key partners in the region, including Saudi Arabia and Israel, providing military assistance and conducting joint training exercises. These partnerships are critical for enhancing regional security and countering common threats. Future collaboration may focus on addressing emerging security challenges, such as cyber threats and non-state actors.
@@ -125,7 +125,7 @@ The U.S. can explore new trade agreements with Middle Eastern countries, particu
 **Security and Geopolitical Tensions:**
 
 **Regional Conflicts or Alliances Affecting Bilateral Relations:**
-Ongoing conflicts in Syria and Yemen, as well as tensions with Iran, pose significant challenges for U.S.-Middle East relations. The U.S. must engage diplomatically to address these conflicts and promote stability, while also considering the interests of regional partners.
+Syria's fragile post-Assad transition, protracted conflict in Yemen, and the 2025–2026 U.S./Israel–Iran escalation pose significant challenges for U.S.-Middle East relations. The U.S. must engage diplomatically to address these conflicts and promote stability, while also considering the interests of regional partners.
 
 **Terrorism, Cybersecurity, and Military Escalation Risks:**
 The threat of terrorism and cyberattacks remains a significant concern for both the U.S. and Middle Eastern nations. Strengthening counterterrorism cooperation and addressing emerging security risks is essential for safeguarding regional stability.
@@ -169,7 +169,7 @@ The U.S. aims to strengthen alliances, promote democratic values, and enhance co
 Expanding trade and investment opportunities, encouraging sustainable development, and promoting technological cooperation are key economic strategies for enhancing U.S.-Middle East relations. These efforts can stimulate growth and foster mutual benefit.
 
 **Public Health and Pandemic Preparedness:**
-The U.S. must assess the public health systems in the Middle East, particularly in light of recent pandemic responses. Opportunities for collaboration in global health security, vaccine distribution, and research partnerships can enhance regional resilience. The U.S. seeks cooperation in these areas to build a more robust public health infrastructure.
+The U.S. must assess the public health systems in the Middle East, particularly those strained by protracted conflict, displacement, and lessons from past global health emergencies. Opportunities for collaboration in global health security, medical supply resilience, and research partnerships can enhance regional resilience. The U.S. seeks cooperation in these areas to build a more robust public health infrastructure.
 
 **Migration, Refugees, and Border Management:**
 The U.S. needs to evaluate migration trends and refugee flows in the Middle East, particularly in light of humanitarian crises in Syria and Yemen. Addressing these dynamics through humanitarian assistance and security-oriented responses is crucial for promoting regional stability.

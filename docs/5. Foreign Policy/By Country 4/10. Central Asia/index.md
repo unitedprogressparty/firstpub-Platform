@@ -26,13 +26,13 @@ import UppChart from '@site/src/components/Charts/UppChart';
 ### Preface
 
 Current Relationship Description, including recent events
-The United States' relationship with Central Asia has evolved significantly since the dissolution of the Soviet Union in 1991. This region comprises five countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan. In recent years, the U.S. has sought to enhance its engagement with these countries to counterbalance increasing Russian and Chinese influence. Recent events, such as the U.S. withdrawal from Afghanistan, have further underscored the strategic importance of Central Asia as a geopolitical pivot point. The Biden administration's focus on promoting democracy and human rights aligns with Central Asian countries' growing need for economic diversification and stability in the face of internal and external pressures.
+The United States' relationship with Central Asia has evolved significantly since the dissolution of the Soviet Union in 1991. This region comprises five countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan. In recent years, the U.S. has sought to deepen its engagement to counterbalance Russian and Chinese influence and unlock alternative trade and energy routes. The **C5+1 diplomatic platform** has matured into a durable, bipartisan U.S. framework—elevated by the **November 2025 White House C5+1 Presidential Summit**—prioritizing **critical minerals supply chains**, **Trans-Caspian "Middle Corridor" connectivity**, energy diversification, and regional stability. Balancing those commercial priorities with governance, human rights, and the restoration of targeted **USAID/development ties after 2025 funding cuts** defines the current agenda.
 
 ### **Crises**:
 
-Central Asia currently faces several crises that threaten the stability of the region. The region has witnessed increasing political unrest, particularly in countries like Kyrgyzstan and Kazakhstan, where protests against government policies have erupted. Additionally, the economic fallout from the COVID-19 pandemic has heightened social tensions, leading to increased demands for economic reform and better governance. The region also grapples with the legacy of authoritarian governance, which stifles dissent and limits civil liberties, contributing to unrest.
+Central Asia currently faces several crises and structural pressures that test regional stability. While the landmark **March 2025 Kyrgyzstan–Tajikistan border agreement** and **Khujand Declaration** with Uzbekistan eased decades of frontier tensions, countries continue to grapple with **inflation, cost-of-living pressures**, youth unemployment, and heavy reliance on labor remittances. The region also contends with entrenched authoritarian governance, which restricts dissent and independent media, leaving public grievances simmering beneath the surface.
 
-The Taliban's resurgence in Afghanistan has raised concerns about the spillover effects into Central Asia, with fears that extremist groups may exploit the situation to gain a foothold in the region. The potential for cross-border violence and the influx of refugees pose significant challenges for Central Asian governments, heightening the urgency for regional cooperation and security measures. Furthermore, climate change exacerbates existing vulnerabilities, including water scarcity and food insecurity, which can lead to further instability and conflict in the region.
+The Taliban's rule in Afghanistan continues to raise concerns about spillover threats, narcotics trafficking, and extremist networks targeting Central Asia's borders. Meanwhile, Western **sanctions-evasion scrutiny**—over dual-use goods and energy transiting through Central Asian jurisdictions to Russia—has created acute diplomatic and compliance friction. Furthermore, **climate change** is intensifying water scarcity, glacier melt, and energy bottlenecks across the Aral Sea basin and Syr Darya/Amu Darya watersheds, risking renewed tensions over shared water and hydropower.
 
 Looking ahead, the geopolitical landscape in Central Asia is likely to remain volatile, with potential for rising tensions between major powers, including Russia and China, as they vie for influence over the region. The U.S. must navigate these complexities while supporting Central Asian nations in their efforts to build resilient democracies and economies. Failure to address these crises could lead to a more fragmented and unstable region, complicating U.S. interests in Central Asia.
 
@@ -52,7 +52,7 @@ As the geopolitical landscape evolves, Central Asian countries recognize the imp
 
 **Country Profile:**
 
-Central Asia is characterized by a diverse geography that includes vast steppes, deserts, and mountain ranges. The region has a combined population of approximately 70 million people and is rich in natural resources, including oil, gas, and minerals. Economically, the countries in Central Asia have varying GDPs, with Kazakhstan having the highest GDP per capita, while Tajikistan remains one of the poorest. Quality of life indicators vary significantly, with urban areas often experiencing better conditions than rural regions. In terms of freedom index scores, many Central Asian nations rank low, reflecting authoritarian governance and limited political freedoms.
+Central Asia is characterized by a diverse geography that includes vast steppes, deserts, and mountain ranges. The region has a combined population of **over 80 million people** (2026 estimates) and is rich in natural resources, including oil, gas, uranium, and **critical minerals**. Economically, the five states vary sharply, with Kazakhstan leading in nominal GDP and per capita income while Tajikistan remains one of the lowest-income economies in Eurasia. Quality of life indicators differ significantly between urban centers and rural regions. In terms of Freedom House scores, all five nations remain rated **“Not Free”** or heavily constrained, reflecting authoritarian governance and limited political freedoms.
 
 **Importance to National/Global Interests:**
 
@@ -80,7 +80,7 @@ The U.S. has engaged in various partnerships with Central Asian nations, particu
 Central Asia has significant trade relationships with neighboring countries, particularly Russia and China. The region exports natural resources, including oil and gas, while importing machinery and consumer goods. The U.S. has sought to expand its trade ties with Central Asia, focusing on sectors such as energy, agriculture, and technology.
 
 **Strategic Resources and Economic Partnerships:**  
-Central Asia's energy resources are critical for global markets, particularly as countries seek to diversify their energy supplies. The U.S. has an interest in promoting energy security in the region through investments in infrastructure and alternative energy projects. Additionally, partnerships in agriculture and technology can help support economic diversification efforts.
+Central Asia's oil, gas, uranium, and **critical mineral** reserves are vital for global supply-chain diversification away from Russian and Chinese dominance. The U.S. has an interest in expanding **Trans-Caspian "Middle Corridor"** transit infrastructure, energy diversification, and mineral-processing partnerships through the **C5+1 Critical Minerals Dialogue**, alongside investments in agriculture, renewable energy, and digital trade.
 
 **Security & Defense:**
 
@@ -116,7 +116,7 @@ The U.S. has established various agreements with Central Asian nations, includin
 **Economic & Trade Concerns:**
 
 **Trade Imbalances, Sanctions, or Market Access Issues:**  
-Central Asian countries face challenges related to trade imbalances and limited access to global markets. The U.S. can assist in addressing these issues by promoting fair trade practices and supporting infrastructure development.
+Central Asian countries face challenges related to trade imbalances, limited non-Russian/Chinese export routes, and **Western secondary-sanctions scrutiny** over re-exports of dual-use goods to Russia. Expanding the **Middle Corridor** and addressing compliance, infrastructure, and bureaucratic hurdles are essential to broader U.S. and EU market access.
 
 **Opportunities for New Trade Agreements or Partnerships:**  
 The U.S. can explore new trade agreements that focus on sectors such as technology, renewable energy, and agriculture, fostering economic growth and diversification in Central Asia.
@@ -161,7 +161,7 @@ Central Asian countries can assist the U.S. in achieving its regional goals by e
 Central Asian countries require U.S. support to address domestic challenges, including economic diversification, governance reforms, and climate change adaptation. By providing technological assistance, investment, and expertise, the U.S. can help these nations build resilient economies and strengthen democratic institutions.
 
 Concrete Policy Proposal:  
-The U.S. should develop a comprehensive strategy that outlines specific goals and initiatives for engagement with Central Asia. This strategy should prioritize security cooperation, economic partnerships, and support for democratic governance.
+The U.S. should build on the **bipartisan C5+1 framework** (including the November 2025 White House summit) with a balanced strategy combining **Middle Corridor** connectivity, **critical minerals** co-development, sanctions-compliance partnerships, security cooperation, and **restoring targeted USAID and development assistance** after 2025 funding cuts to sustain governance, water-resilience, and civil-society ties.
 
 **Diplomatic Objectives:**
 
@@ -172,7 +172,7 @@ Strengthening alliances with Central Asian nations while managing relationships 
 Expanding trade and investment opportunities in sectors such as energy, technology, and agriculture will benefit both the U.S. and Central Asian countries. Encouraging sustainable development practices will help promote long-term economic stability.
 
 **Public Health and Pandemic Preparedness:**  
-Central Asian countries have faced challenges in their public health systems, particularly during the COVID-19 pandemic. The U.S. can assist in strengthening healthcare infrastructure, improving access to vaccines, and collaborating on research initiatives to enhance pandemic preparedness. This cooperative approach can foster goodwill and improve health outcomes in the region.
+Central Asian health systems face chronic underfunding, workforce shortages, and rising noncommunicable-disease burdens alongside cross-border infectious-disease risks. Restoring targeted U.S. development and public-health partnerships—helping strengthen healthcare infrastructure, disease surveillance, and research collaboration—can foster goodwill, resilience, and improved health outcomes across the region.
 
 **Migration, Refugees, and Border Management:**  
 Central Asia has experienced significant migration trends, with many individuals seeking better opportunities abroad. The U.S. should explore humanitarian responses to support refugees and migrants, promoting policies that respect human rights and enhance regional stability. Collaboration in border management can also help address security concerns related to migration.

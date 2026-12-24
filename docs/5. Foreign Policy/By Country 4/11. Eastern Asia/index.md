@@ -25,13 +25,13 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 ### Preface
 
-The United States has maintained a complex yet strategically significant relationship with Eastern Asia, particularly with countries such as China, Japan, South Korea, and Taiwan. Recent events, particularly concerning China's assertive policies in the South China Sea and its growing influence in regional trade, have prompted the U.S. to reassess its diplomatic and military strategies in the region. The U.S. aims to promote a free and open Indo-Pacific, emphasizing the importance of alliances with Japan and South Korea, while simultaneously navigating its competitive relationship with China. Additionally, the North Korean nuclear threat remains a pressing issue, influencing U.S. foreign policy and military presence in the region.
+The United States has maintained a complex yet strategically significant relationship with Eastern Asia, particularly with countries such as China, Japan, South Korea, and Taiwan. Recent developments—from China's intensifying pressure in the South China Sea and Taiwan Strait and the 2025–2026 U.S.–China tariff, AI, and semiconductor rivalry to North Korea's deepening military alignment with Russia—have pushed the U.S. to continually update its diplomatic and military strategies in the region. The U.S. aims to promote a free and open Indo-Pacific, reinforcing alliances with Japan and South Korea while managing strategic competition with China. Additionally, the expanding North Korean nuclear arsenal remains a pressing issue shaping U.S. foreign policy and military presence in the region.
 
 ### **Crises**:
 
-Eastern Asia is currently facing several crises that impact regional stability. The ongoing tensions between China and Taiwan are at the forefront, with China intensifying military maneuvers near Taiwan, raising fears of a potential invasion. This situation is compounded by the U.S.'s commitment to support Taiwan, leading to heightened military readiness in the region. Furthermore, North Korea continues its provocative missile testing, defying United Nations sanctions and increasing tensions with South Korea and Japan. The humanitarian situation in North Korea remains dire, with widespread food shortages and human rights abuses exacerbating the regional crisis.
+Eastern Asia is currently facing several crises that impact regional stability. Tensions between China and Taiwan remain at the forefront, with China sustaining frequent military drills and gray-zone pressure around Taiwan, raising fears of coercion or potential escalation. This situation is compounded by U.S. defense support for Taiwan and heightened military readiness across the Western Pacific. Furthermore, North Korea continues its ballistic missile and nuclear expansion, defying United Nations sanctions while deepening military ties with Russia under their 2024 mutual defense treaty, including sending munitions and troops to support Russia's war in Ukraine. The humanitarian situation in North Korea remains dire, with chronic food insecurity and severe human rights abuses exacerbating the regional crisis.
 
-In addition to these military and political crises, Eastern Asia is grappling with economic challenges stemming from the COVID-19 pandemic. Supply chain disruptions have affected trade relations, while inflation and labor shortages pose risks to economic recovery. These challenges have led to increased calls for economic diversification within the region, as countries seek to reduce dependence on China as a manufacturing hub. The recent global energy crisis, driven by geopolitical tensions and climate change, has also impacted energy security in Eastern Asia, necessitating cooperation on renewable energy initiatives.
+In addition to these military and political crises, Eastern Asia is grappling with structural economic headwinds, including China's property-sector downturn and deflationary pressures, steep 2025–2026 tariff and export-control disputes over semiconductors, AI, and rare-earth minerals, and rapid demographic aging across Japan, South Korea, and China. These pressures have accelerated efforts to diversify supply chains and reduce concentrated dependence on China as a single manufacturing hub. Energy security and grid reliability also remain top concerns amid rising power demand for AI infrastructure and clean-energy transitions, driving deeper regional cooperation on renewables, nuclear power, and critical minerals.
 
 Anticipated future crises could arise from internal conflicts within countries in the region. For instance, the potential for civil unrest in Hong Kong and Taiwan could lead to increased repression by China, causing international backlash. Additionally, the ongoing territorial disputes in the South China Sea may escalate into armed confrontations, drawing in U.S. military forces and complicating diplomatic relations. The risk of cyberattacks and disinformation campaigns from state and non-state actors remains a continuous threat, further complicating the security landscape in Eastern Asia.
 
@@ -51,7 +51,7 @@ Ultimately, the future of U.S.-Eastern Asia relations hinges on the ability of b
 
 **Country Profile:**
 
-Eastern Asia encompasses a diverse range of countries, including China, Japan, South Korea, Taiwan, Mongolia, and the Democratic People's Republic of Korea (North Korea). This region is characterized by varying political systems, economic structures, and cultural landscapes. China, the largest country in the region, has a population exceeding 1.4 billion, with a GDP of approximately $17 trillion, making it the second-largest economy globally. Japan follows with a population of around 126 million and a GDP of approximately $5 trillion, while South Korea has a population of about 52 million and a GDP of $1.6 trillion. The region generally exhibits a high quality of life, though significant disparities exist, especially between North Korea and its neighbors.
+Eastern Asia encompasses a diverse range of countries, including China, Japan, South Korea, Taiwan, Mongolia, and the Democratic People's Republic of Korea (North Korea). This region is characterized by varying political systems, economic structures, and cultural landscapes. China, the largest country in the region, has a population of roughly 1.4 billion and a nominal GDP of approximately $18.5–19 trillion, making it the second-largest economy globally. Japan follows with a population of around 123–124 million and a nominal GDP of approximately $4.2 trillion (the world's fourth-largest economy), while South Korea has a population of about 51.7 million and a GDP of roughly $1.7–1.8 trillion. The region generally exhibits a high quality of life, though significant disparities exist, especially between North Korea and its neighbors.
 
 **Importance to National/Global Interests:**
 
@@ -68,7 +68,7 @@ The political landscape in Eastern Asia varies widely, with countries exhibiting
 - 1945: End of World War II; U.S. military presence established in Japan and South Korea.
 - 1979: Normalization of diplomatic relations between the U.S. and China.
 - 1994: U.S.-North Korea Framework Agreement to address nuclear proliferation.
-- 2016: U.S. and South Korea deploy THAAD missile defense system, raising tensions with China.
+- 2023–2026: U.S.-Japan-ROK trilateral cooperation deepens; North Korea signs a mutual defense treaty with Russia (2024) and deploys troops and munitions to Ukraine; leadership transitions bring President Lai Ching-te (Taiwan, 2024), President Lee Jae-myung (South Korea, 2025), and Prime Minister Sanae Takaichi (Japan, 2025).
 
 **Previous Agreements, Conflicts, or Partnerships:**
 
@@ -82,7 +82,7 @@ The U.S. has engaged in various treaties and partnerships in Eastern Asia, inclu
 
 **Trade Relationships:**
 
-The U.S. maintains a significant trade relationship with Eastern Asian countries, with China being its largest trading partner. In 2022, U.S. exports to China amounted to over $150 billion, while imports exceeded $500 billion. Japan and South Korea also represent critical trade partners, with the U.S. exporting approximately $75 billion to Japan and $45 billion to South Korea in 2022. However, the trade balance remains a concern, with the U.S. seeking to reduce its trade deficit in the region.
+The U.S. maintains a significant trade relationship with Eastern Asian countries, with China remaining a major trading partner despite ongoing diversification. U.S.-China bilateral goods trade has contracted from earlier peaks amid successive tariff waves and supply-chain rerouting, though imbalances remain substantial. Japan and South Korea also represent critical trade and investment partners, with major bilateral flows in autos, semiconductors, machinery, energy, and services. However, persistent trade deficits and 2025–2026 tariff negotiations have elevated market access and industrial resilience as central priorities.
 
 **Strategic Resources and Economic Partnerships:**
 
@@ -120,7 +120,7 @@ Human rights abuses in North Korea and China's repression of dissent in Hong Kon
 
 **Government Stability and Policy Continuity:**
 
-Internal political dynamics in Eastern Asia can lead to instability, as seen in Hong Kong protests and tensions between Taiwan and China. The U.S. must remain vigilant in monitoring these developments, supporting democratic movements, and promoting dialogue to ensure stability.
+Internal political dynamics in Eastern Asia can test governance and policy continuity—as demonstrated by South Korea's December 2024 martial-law crisis and subsequent 2025 democratic transition to President Lee Jae-myung, Japan's post-2024 LDP coalition shifts leading to Prime Minister Sanae Takaichi's 2026 mandate, tightened CCP control in Hong Kong, and persistent cross-strait pressure on Taiwan. The U.S. must monitor these developments closely, supporting democratic institutions and promoting dialogue to ensure stability.
 
 **Shared Agreements, Treaties, and International Organizations:**
 
@@ -137,7 +137,7 @@ The U.S. is involved in several agreements and organizations with Eastern Asian 
 
 **Trade Imbalances, Sanctions, or Market Access Issues:**
 
-Trade imbalances remain a significant concern, particularly with China. The U.S. has imposed tariffs on Chinese goods to address unfair trade practices, leading to ongoing tensions. The U.S. must work towards resolving these issues while fostering open markets for Eastern Asian nations.
+Trade imbalances remain a significant concern, particularly with China. Escalating 2025–2026 U.S. tariffs, semiconductor and AI export controls, and Chinese retaliatory restrictions on rare-earth and critical minerals have reshaped bilateral commerce and triggered periodic negotiations and temporary truces. The U.S. must balance strategic economic security with stable, predictable terms for allied economies across Eastern Asia.
 
 **Opportunities for New Trade Agreements or Partnerships:**
 
@@ -200,8 +200,8 @@ The U.S. must focus on strengthening alliances with Japan and South Korea while 
 
 Expanding mutually beneficial trade and investment opportunities through new trade agreements and partnerships will enhance economic cooperation and stimulate growth in the region. The U.S. should prioritize technology sharing and renewable energy investments to address economic and environmental challenges.
 
-**Public Health and Pandemic Preparedness:**  
-The COVID-19 pandemic exposed vulnerabilities in public health systems across Eastern Asia. The U.S. should collaborate with Eastern Asian countries to strengthen health infrastructure, promote vaccine distribution, and enhance global health security. By providing technical assistance and resources, the U.S. can help build resilient health systems that better respond to future pandemics.
+**Public Health and Biosecurity Preparedness:**  
+Lessons from recent global health emergencies underscored vulnerabilities in public health surveillance and medical supply chains across Eastern Asia. The U.S. should collaborate with Eastern Asian countries to strengthen health infrastructure, diversify pharmaceutical and medical-supply chains, and enhance early-warning biosecurity cooperation. By providing technical assistance and joint research funding, the U.S. can help build resilient health systems capable of responding swiftly to future outbreaks.
 
 **Migration, Refugees, and Border Management:**  
 Migration trends and refugee flows in Eastern Asia necessitate a humanitarian approach. The U.S. should work with Eastern Asian nations to address refugee needs, promote safe migration pathways, and enhance border management. By fostering regional cooperation on migration issues, the U.S. can contribute to stability and humanitarian efforts.
@@ -217,7 +217,7 @@ The U.S. must advocate for labor rights, gender equality, and social justice iss
 
 **Tariff Report:**
 
-The U.S. currently imposes tariffs on a range of goods imported from China as part of a broader strategy to address trade imbalances and unfair practices. These tariffs impact various sectors, including technology and agriculture, and have led to retaliatory measures from China. Continued dialogue and negotiations are necessary to resolve trade disputes and promote fair trade practices.
+The U.S. has imposed sweeping tariffs on Chinese imports—expanding well beyond earlier Section 301 duties during the 2025–2026 trade confrontation—alongside reciprocal and sector-specific tariff pressures affecting allies such as Japan and South Korea. These measures impact technology, autos, agriculture, and critical minerals, prompting Chinese retaliatory duties and export-licensing controls. Negotiated truces and durable, rules-based bilateral frameworks remain essential to curb volatility and protect allied supply chains.
 
 **Immigration to USA Report:**
 

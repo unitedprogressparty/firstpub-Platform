@@ -31,9 +31,9 @@ The relationship between the United States and South Asian countries, particular
 
 ### **Crises**:
 
-The South Asian region is currently facing multiple crises, including ongoing tensions between India and Pakistan, domestic unrest in Sri Lanka, and the humanitarian situation in Afghanistan following the Taliban's return to power. The India-Pakistan conflict remains a flashpoint, with border skirmishes and diplomatic strains complicating efforts for peace. In Sri Lanka, the economic collapse has led to widespread protests and political instability, posing risks of further violence and regional spillover effects. Meanwhile, Afghanistan's humanitarian crisis, exacerbated by political isolation and economic challenges, threatens to destabilize the region and increase the risk of terrorism.
+The South Asian region is currently facing multiple crises, including renewed tensions between India and Pakistan following their May 2025 military clash (Operation Sindoor) and fragile ceasefire, severe humanitarian hardship in Afghanistan after 2025 international aid cuts, and major political transitions in Bangladesh and Nepal. In Bangladesh, the August 2024 uprising ousted Sheikh Hasina and ushered in an interim administration under Muhammad Yunus before the February 2026 election brought Tarique Rahman and the BNP to power. In Nepal, youth-led Gen Z anti-corruption protests in September 2025 triggered the March 2026 election of Prime Minister Balendra "Balen" Shah. Meanwhile, Sri Lanka has been gradually stabilizing from its 2022 economic collapse under IMF reforms, while Afghanistan's Taliban rule, severe restrictions on women and girls, and border clashes with Pakistan threaten regional stability.
 
-The COVID-19 pandemic has also highlighted the vulnerabilities within South Asian healthcare systems, with inequities in vaccine distribution and healthcare access. This has raised concerns about public health preparedness, not only for the nations involved but also for regional partners like the U.S. that are engaged in global health initiatives. The potential for increased refugee flows from Afghanistan and other conflict zones adds another layer of complexity to the humanitarian landscape.
+Public health systems across South Asia also continue to face structural gaps in rural healthcare access, climate-linked disease burdens, and supply-chain vulnerabilities for essential medicines. Addressing these gaps alongside mass displacement—including Rohingya refugees in Bangladesh and Afghan returnees forced back from Pakistan and Iran—adds further complexity to the humanitarian landscape.
 
 Looking ahead, the region is likely to confront additional crises, including the potential resurgence of extremist groups in Afghanistan and the impact of climate change on food and water security. The geopolitical landscape is shifting, with China's Belt and Road Initiative making inroads in the region, presenting both challenges and opportunities for U.S. engagement. The need for effective diplomacy and collaborative frameworks to address these challenges cannot be overstated.
 
@@ -55,7 +55,7 @@ Lastly, addressing climate change and environmental challenges in South Asia is 
 
 **Country Profile:**
 
-South Asia encompasses several countries, including India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, and the Maldives. The region is characterized by diverse geography, ranging from the Himalayan mountains to coastal plains. Politically, most countries have a mix of democratic and authoritarian governance, with varying degrees of political stability. The population of South Asia exceeds 1.8 billion, making it one of the most densely populated regions globally. Economic indicators reveal significant disparities, with India being the largest economy in the region, followed by Pakistan and Bangladesh. Quality of life metrics, such as the Human Development Index (HDI), vary widely, with countries like Sri Lanka performing better than others like Afghanistan.
+South Asia encompasses several countries, including India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, and the Maldives. The region is characterized by diverse geography, ranging from the Himalayan mountains to coastal plains. Politically, most countries have a mix of democratic and authoritarian governance, with varying degrees of political stability. The population of South Asia now exceeds 2 billion, making it the most densely populated region globally. Economic indicators reveal significant disparities, with India as the region's dominant economy (~$4 trillion nominal GDP, rapidly expanding manufacturing and clean energy), followed by Bangladesh and Pakistan. Quality of life metrics, such as the Human Development Index (HDI), vary widely, with countries like Sri Lanka, Bhutan, and the Maldives performing better than Afghanistan.
 
 **Importance to National/Global Interests:**
 
@@ -63,7 +63,7 @@ South Asia's strategic location is pivotal for global trade routes and energy se
 
 **Democracy Score:**
 
-The political landscape in South Asia is marked by a mix of democratic and authoritarian regimes. In India, the ruling Bharatiya Janata Party (BJP) has faced criticism for its handling of democratic freedoms and minority rights. In Pakistan, political instability and military influence continue to shape governance, while Bangladesh has experienced challenges related to political repression and human rights abuses. Overall, the region's democracy scores vary, with significant obstacles to democratic governance and rule of law.
+The political landscape in South Asia is marked by democratic resilience alongside recurring institutional strain. In India, Prime Minister Narendra Modi's third term heading a BJP-led NDA coalition (since June 2024) has drawn continued debate over press freedom and minority rights. In Pakistan, heavy military influence shapes governance under Prime Minister Shehbaz Sharif's coalition, while Bangladesh transitioned from Sheikh Hasina's ouster in 2024 through an interim government to an elected BNP government under Prime Minister Tarique Rahman in February 2026. Nepal likewise experienced a generational shift in March 2026 following youth-led anti-corruption protests. Overall, the region's democracy scores vary widely, from resilient electoral democracies to Taliban-ruled Afghanistan.
 
 **Historical Context:**
 
@@ -80,7 +80,7 @@ The political landscape in South Asia is marked by a mix of democratic and autho
 **Economic Interests:**
 
 - **Trade Relationships:**  
-  The U.S. has significant trade relationships with South Asian countries, particularly India, which has emerged as a key trading partner. In 2021, U.S.-India bilateral trade reached approximately $146 billion, with both nations seeking to enhance economic ties through trade agreements. However, trade relations with Pakistan remain limited due to ongoing tensions and trade barriers.
+  The U.S. has significant trade relationships with South Asian countries, particularly India, which has emerged as a major trading and manufacturing partner. U.S.-India bilateral goods and services trade has grown substantially past $200 billion, though 2025–2026 brought sharp tariff friction before negotiators reached an interim bilateral framework reducing maximum penalties and exempting pharmaceuticals and key electronics. Trade relations with Pakistan remain more modest, while Bangladesh remains a major apparel exporter facing U.S. tariff pressures.
 
 - **Strategic Resources and Economic Partnerships:**  
   South Asia is rich in strategic resources, including textiles, minerals, and agricultural products. The U.S. has a vested interest in ensuring stable supply chains and access to these resources. Through initiatives such as the U.S.-India Strategic Energy Partnership, the U.S. aims to collaborate on energy security and sustainable development.
@@ -111,7 +111,7 @@ The political landscape in South Asia is marked by a mix of democratic and autho
   Human rights abuses and challenges to democratic governance are pervasive in South Asia. The U.S. must address these issues diplomatically while promoting reforms that strengthen the rule of law. Continued engagement with civil society organizations can help uplift marginalized voices and foster democratic practices.
 
 - **Government Stability and Policy Continuity:**  
-  Political instability in countries like Sri Lanka and Pakistan poses risks to governance and policy continuity. The U.S. should support democratic institutions and promote political dialogue to enhance stability.
+  Political transitions and fiscal crises across South Asia—including ongoing institutional tensions in Pakistan, sovereign debt pressures in the Maldives, and post-uprising transitions in Bangladesh and Nepal—test governance and policy continuity. The U.S. should support democratic institutions, transparent debt management, and inclusive political dialogue to enhance stability.
 
 - **Current Agreements, Treaties, and Organizations:**  
   The U.S. is currently engaged in various agreements with South Asian countries, including the U.S.-India Defense Technology and Trade Initiative (DTTI) and the U.S.-Pakistan Security Assistance Agreement. These partnerships focus on defense cooperation, trade, and counterterrorism efforts.
@@ -174,8 +174,8 @@ Strengthening alliances with South Asian countries and managing adversarial rela
 
 Expanding mutually beneficial trade and investment opportunities while encouraging sustainable development and technological cooperation. The U.S. should identify sectors ripe for investment, such as renewable energy and technology.
 
-**Public Health and Pandemic Preparedness:**  
-The U.S. should assess South Asia's public health systems and collaborate on pandemic preparedness initiatives. This includes supporting vaccine distribution and healthcare infrastructure to ensure resilience against future health crises.
+**Public Health and Biosecurity Preparedness:**  
+The U.S. should assess South Asia's public health systems and collaborate on disease-surveillance, maternal health, and biosecurity preparedness initiatives. This includes supporting resilient pharmaceutical supply chains and rural healthcare infrastructure to withstand future health shocks.
 
 **Migration, Refugees, and Border Management:**  
 The U.S. should evaluate migration trends and refugee flows from South Asia, particularly from Afghanistan. Collaborative humanitarian responses and support for refugee integration programs will be essential in addressing these challenges.

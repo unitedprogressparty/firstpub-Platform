@@ -29,7 +29,7 @@ Southeast Asia is a dynamic region that plays a crucial role in global geopoliti
 
 ### Crises:
 
-The Southeast Asia region currently faces multiple crises, including territorial disputes in the South China Sea, the ongoing impacts of climate change, and rising tensions due to military assertiveness from China. These crises have the potential to destabilize the region, affecting trade routes and security. Countries like Myanmar are grappling with internal conflict and humanitarian crises following the military coup in 2021, leading to widespread violence and displacement. The situation has been exacerbated by the COVID-19 pandemic, which has strained public health systems and economies throughout the region.
+The Southeast Asia region currently faces multiple crises, including territorial disputes in the South China Sea, the ongoing impacts of climate change, and rising tensions due to military assertiveness from China. These crises have the potential to destabilize the region, affecting trade routes and security. Countries like Myanmar remain mired in a widening civil war and humanitarian crisis following the military coup in 2021, leading to widespread violence and millions displaced, while border clashes between Thailand and Cambodia in 2025 exposed lingering territorial flashpoints despite a fragile ceasefire framework. Meanwhile, strained public health systems across lower-income economies still face structural gaps compounded by U.S. foreign aid reductions and the U.S. withdrawal from the World Health Organization in January 2026.
 
 Moreover, the threat of terrorism remains a significant concern in Southeast Asia, with groups like Abu Sayyaf and the resurgence of Islamic State affiliates posing risks to stability in nations such as the Philippines and Indonesia. The region also anticipates future crises related to resource scarcity and environmental degradation, which could lead to increased competition over water and arable land, further exacerbating tensions among nations.
 
@@ -43,7 +43,7 @@ Southeast Asia is strategically important for the United States due to its geopo
 
 In terms of counterterrorism, Southeast Asian nations have been valuable partners in the fight against extremist groups. Countries like Indonesia and Malaysia have implemented counter-radicalization programs and shared intelligence with the U.S. to combat terrorism. The U.S. would like to see these nations continue to enhance their capabilities while also addressing underlying social issues that contribute to radicalization. Cooperation in this area is essential for regional stability and aligns with U.S. interests in preventing the spread of extremism.
 
-The U.S. also seeks to support Southeast Asian countries in their economic development and resilience against external pressures. Many nations in the region are grappling with the economic impacts of the pandemic, and U.S. assistance can help in recovery efforts. Furthermore, the U.S. can encourage sustainable practices and diversification of economies to reduce dependence on single industries, particularly in countries rich in natural resources. In return, Southeast Asian nations expect U.S. investment, trade partnerships, and technological assistance to facilitate their growth.
+The U.S. also seeks to support Southeast Asian countries in their economic development and resilience against external pressures. Many nations in the region are navigating global supply-chain shifts, high debt burdens in smaller economies, and friction from 2025–2026 U.S. reciprocal and Section 301 tariff actions, and constructive U.S. engagement can help reinforce long-term economic stability. Furthermore, the U.S. can encourage sustainable practices and diversification of economies to reduce dependence on single industries, particularly in countries rich in natural resources. In return, Southeast Asian nations expect predictable U.S. investment, trade partnerships, and technological assistance to facilitate their growth.
 
 Looking ahead, the U.S. must navigate the complexities of Southeast Asia's political landscape, which includes authoritarian regimes and fluctuating public sentiment toward the U.S. Strengthening democratic governance and human rights will be essential for fostering stable partnerships. By promoting reforms and addressing governance issues, the U.S. can build long-lasting relationships that contribute to regional peace and security, while also aligning with its values of democracy and human rights.
 
@@ -53,7 +53,7 @@ Looking ahead, the U.S. must navigate the complexities of Southeast Asia's polit
 
 **Country Profile:**
 
-Southeast Asia consists of eleven countries, including Indonesia, Thailand, Vietnam, the Philippines, and Malaysia, among others. The region has a population of over 650 million people, rich cultural diversity, and varying political systems. The GDP of Southeast Asia is projected to reach $3 trillion by 2025, making it one of the fastest-growing economic regions in the world. However, the quality of life and freedom index scores vary widely across the region, with some countries exhibiting high levels of human development while others face significant challenges in governance and human rights.
+Southeast Asia consists of eleven countries, including Indonesia, Thailand, Vietnam, the Philippines, Malaysia, and—following its full admission as ASEAN's 11th member in October 2025—Timor-Leste, among others. The region has a population of roughly 700 million people, rich cultural diversity, and varying political systems. The combined nominal GDP of the eleven ASEAN nations reached roughly $4.27 trillion in 2025 and is projected around $4.51 trillion in 2026, making it one of the fastest-growing economic regions in the world and collectively the world's fourth-largest economy. However, the quality of life and freedom index scores vary widely across the region, with some countries exhibiting high levels of human development while others face significant challenges in governance and human rights.
 
 **Importance to National/Global Interests:**
 
@@ -81,7 +81,7 @@ The U.S. has established numerous partnerships in Southeast Asia, including secu
 
 **Trade Relationships:**
 
-Southeast Asia is a crucial trading partner for the U.S., with a total trade value of over $300 billion annually. The region is a significant source of imports, including electronics, textiles, and agricultural products. Major trade partnerships include those with countries like Vietnam, Malaysia, and Singapore. U.S. investments in Southeast Asia have also increased, focusing on technology, infrastructure, and renewable energy sectors.
+Southeast Asia is a crucial trading partner for the U.S., with total two-way goods and services trade between the U.S. and ASEAN reaching roughly $686 billion in 2025 (including a U.S. goods trade deficit of about $327 billion). The region is a significant source of imports, including electronics, textiles, and agricultural products. Major trade partnerships include those with countries like Vietnam, Singapore, Thailand, Malaysia, and Indonesia. U.S. investments in Southeast Asia have also increased, focusing on technology, semiconductors, infrastructure, and renewable energy sectors.
 
 **Strategic Resources and Economic Partnerships:**
 
@@ -159,7 +159,7 @@ Southeast Asia exhibits diverse societal values, with varying attitudes toward d
 
 **Impact of Climate Change on Both Nations:**
 
-Climate change poses significant challenges for Southeast Asia, including rising sea levels, natural disasters, and resource scarcity. The U.S. must collaborate with Southeast Asian nations to address these challenges and promote sustainable practices.
+Climate change poses significant challenges for Southeast Asia, including rising sea levels, natural disasters, and resource scarcity. Rebuilding credible U.S. climate cooperation—following the U.S. withdrawal from the Paris Agreement that took effect in January 2026—will be important to collaborating with Southeast Asian nations on these challenges and promoting sustainable practices.
 
 **Opportunities for Joint Climate Initiatives and Renewable Energy Projects:**
 
@@ -195,7 +195,7 @@ Expanding mutually beneficial trade and investment opportunities will be crucial
 
 **Public Health and Pandemic Preparedness:**
 
-Southeast Asia's public health system has faced significant challenges during the COVID-19 pandemic. The U.S. seeks to collaborate on global health security, vaccine distribution, and research partnerships to strengthen health systems in the region. Cooperation can be achieved through funding, technical assistance, and sharing best practices.
+Southeast Asia's public health systems face ongoing gaps in capacity, workforce resilience, and disease surveillance—risks heightened by U.S. foreign-aid reductions, the dismantling of USAID overseas operations, and the U.S. withdrawal from the World Health Organization effective January 2026. The U.S. should restore collaboration on global health security, vaccine supply chains, and research partnerships to strengthen health systems in the region. Cooperation can be achieved through sustained funding, technical assistance, and sharing best practices.
 
 **Migration, Refugees, and Border Management:**
 
@@ -207,7 +207,7 @@ The U.S. should prioritize efforts to combat corruption and promote transparency
 
 **Regional Multilateral Engagement and International Institutions:**
 
-Southeast Asia's role in regional organizations provides opportunities for multilateral cooperation. The U.S. should actively engage with ASEAN and other institutions to address shared challenges and promote regional stability through collaborative initiatives.
+Southeast Asia's role in regional organizations provides opportunities for multilateral cooperation. The U.S. should actively engage with the expanded eleven-member ASEAN—which Malaysia chaired in 2025 and the Philippines chairs in 2026—and other institutions to address shared challenges and promote regional stability through collaborative initiatives.
 
 **Human Rights and Social Justice Beyond Governance:**
 
@@ -215,7 +215,7 @@ The U.S. must advocate for labor rights, gender equality, and social justice iss
 
 **Tariff Report:**
 
-Tariffs on goods traded between the U.S. and Southeast Asia vary by country, with the U.S. imposing tariffs on certain imports to protect domestic industries. Analyzing tariff structures and engaging in negotiations for trade agreements will be essential for fostering economic cooperation.
+Tariffs on goods traded between the U.S. and Southeast Asia have shifted sharply amid 2025–2026 U.S. reciprocal tariff policies, bilateral Agreements on Reciprocal Trade (ARTs) with partners including Cambodia, Malaysia, Thailand, Indonesia, and Vietnam, and proposed Section 301 excess-capacity tariffs announced in late 2026 (including proposed rates around 18%–35% across several regional economies following the February 2026 Supreme Court ruling against emergency tariffs). Analyzing these tariff structures and pursuing durable, rules-based trade negotiations will be essential for fostering economic cooperation.
 
 **Immigration to USA Report:**
 
