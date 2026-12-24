@@ -1,0 +1,55 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Climate & Disasters · Guam",
+  "title": "Federal Disaster Declarations by Hazard in Guam",
+  "subtitle": "24 unique FEMA declarations since 1980 (top hazard types)",
+  "yFormat": "integer",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "bars": [
+    {
+      "label": "Typhoon",
+      "value": 13,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Tropical Storm",
+      "value": 3,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Biological",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Severe Storm",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Other",
+      "value": 1,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Hurricane",
+      "value": 1,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Fire",
+      "value": 1,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/guam-disasters",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,66 @@
+{
+  "type": "single-area",
+  "kicker": "Climate & Disasters · Northern Mariana Islands",
+  "title": "Federal Disaster Declarations in Northern Mariana Islands (1980–2026)",
+  "subtitle": "Unique FEMA declarations grouped by 5-year period",
+  "yFormat": "integer",
+  "yLabel": "Declarations",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "series": [
+    {
+      "id": "fema",
+      "label": "Northern Mariana Islands",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 0,
+          "y": 1,
+          "label": "1980–1984"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "label": "1985–1989"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "label": "1990–1994"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "label": "1995–1999"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "label": "2000–2004"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "label": "2005–2009"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "label": "2015–2019"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "label": "2020–2024"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "label": "2025–26"
+        }
+      ]
+    }
+  ],
+  "id": "states/northern-mariana-islands-disaster-trend",
+  "updated": "2026-12-23"
+}

@@ -16,7 +16,8 @@ function parseSvgMeta(svgText) {
 }
 
 export default function UppMap({id}) {
-  const svgUrl = useBaseUrl(`/maps/countries/${id}.svg`);
+  const svgPath = id.includes('/') ? `/maps/${id}.svg` : `/maps/countries/${id}.svg`;
+  const svgUrl = useBaseUrl(svgPath);
   const [svgMarkup, setSvgMarkup] = useState('');
   const [meta, setMeta] = useState(null);
   const [error, setError] = useState('');
@@ -76,7 +77,7 @@ export default function UppMap({id}) {
         <a
           className={styles.downloadBtn}
           href={svgUrl}
-          download={`${id}.svg`}
+          download={`${id.replace(/\//g, '-')}.svg`}
         >
           Download SVG
         </a>

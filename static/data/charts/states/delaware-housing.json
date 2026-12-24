@@ -1,0 +1,179 @@
+{
+  "type": "line-gap",
+  "kicker": "Housing Affordability · Delaware",
+  "title": "Delaware Home Prices vs. U.S. Average",
+  "subtitle": "FHFA House Price Index indexed to 2015 = 100 (+88% in Delaware through 2026)",
+  "yFormat": "decimal1",
+  "yLabel": "Index (2015 = 100)",
+  "zeroLine": false,
+  "source": "Federal Housing Finance Agency (FHFA)",
+  "sourceUrl": "https://www.fhfa.gov/data/hpi/datasets",
+  "series": [
+    {
+      "id": "state",
+      "label": "Delaware",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2012,
+          "y": 93.5,
+          "label": "2012"
+        },
+        {
+          "x": 2013,
+          "y": 97.0,
+          "label": "2013"
+        },
+        {
+          "x": 2014,
+          "y": 97.2,
+          "label": "2014"
+        },
+        {
+          "x": 2015,
+          "y": 100.0,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 102.7,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 104.5,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 110.0,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 113.6,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 121.3,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 139.6,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 157.3,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 165.3,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 178.2,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 184.7,
+          "label": "2025"
+        },
+        {
+          "x": 2026,
+          "y": 188.2,
+          "label": "2026"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "label": "U.S. Avg",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2012,
+          "y": 84.9,
+          "label": "2012"
+        },
+        {
+          "x": 2013,
+          "y": 90.8,
+          "label": "2013"
+        },
+        {
+          "x": 2014,
+          "y": 95.1,
+          "label": "2014"
+        },
+        {
+          "x": 2015,
+          "y": 100.0,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 105.5,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 112.0,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 118.7,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 124.7,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 134.4,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 156.6,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 177.3,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 185.3,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 195.0,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 200.7,
+          "label": "2025"
+        },
+        {
+          "x": 2026,
+          "y": 204.6,
+          "label": "2026"
+        }
+      ]
+    }
+  ],
+  "id": "states/delaware-housing",
+  "updated": "2026-12-23"
+}

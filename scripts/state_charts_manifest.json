@@ -1,0 +1,284 @@
+{
+  "alabama": {
+    "sec3": "states/alabama-wages",
+    "sec4": "states/alabama-overdoses",
+    "sec5": "states/alabama-disasters"
+  },
+  "alaska": {
+    "sec3": "states/alaska-unemployment",
+    "sec4": "states/alaska-overdoses",
+    "sec5": "states/alaska-power-mix"
+  },
+  "arizona": {
+    "sec3": "states/arizona-housing",
+    "sec4": "states/arizona-overdoses",
+    "sec5": "states/arizona-clean-power"
+  },
+  "arkansas": {
+    "sec3": "states/arkansas-wages",
+    "sec4": "states/arkansas-mental-health",
+    "sec5": "states/arkansas-disasters"
+  },
+  "california": {
+    "sec3": "states/california-housing",
+    "sec4": "states/california-overdoses",
+    "sec5": "states/california-power-mix"
+  },
+  "colorado": {
+    "sec3": "states/colorado-housing",
+    "sec4": "states/colorado-mental-health",
+    "sec5": "states/colorado-power-mix"
+  },
+  "connecticut": {
+    "sec3": "states/connecticut-housing",
+    "sec4": "states/connecticut-overdoses",
+    "sec5": "states/connecticut-power-mix"
+  },
+  "delaware": {
+    "sec3": "states/delaware-housing",
+    "sec4": "states/delaware-overdoses",
+    "sec5": "states/delaware-power-mix"
+  },
+  "district-of-columbia": {
+    "sec3": "states/district-of-columbia-housing",
+    "sec4": "states/district-of-columbia-overdoses",
+    "sec5": "states/district-of-columbia-clean-power"
+  },
+  "florida": {
+    "sec3": "states/florida-housing",
+    "sec4": "states/florida-overdoses",
+    "sec5": "states/florida-disasters"
+  },
+  "georgia": {
+    "sec3": "states/georgia-housing",
+    "sec4": "states/georgia-overdoses",
+    "sec5": "states/georgia-power-mix"
+  },
+  "hawaii": {
+    "sec3": "states/hawaii-housing",
+    "sec4": "states/hawaii-mental-health",
+    "sec5": "states/hawaii-power-mix"
+  },
+  "idaho": {
+    "sec3": "states/idaho-housing",
+    "sec4": "states/idaho-overdoses",
+    "sec5": "states/idaho-power-mix"
+  },
+  "illinois": {
+    "sec3": "states/illinois-wages",
+    "sec4": "states/illinois-mental-health",
+    "sec5": "states/illinois-power-mix"
+  },
+  "indiana": {
+    "sec3": "states/indiana-wages",
+    "sec4": "states/indiana-overdoses",
+    "sec5": "states/indiana-power-mix"
+  },
+  "iowa": {
+    "sec3": "states/iowa-wages",
+    "sec4": "states/iowa-mental-health",
+    "sec5": "states/iowa-power-mix"
+  },
+  "kansas": {
+    "sec3": "states/kansas-wages",
+    "sec4": "states/kansas-overdoses",
+    "sec5": "states/kansas-power-mix"
+  },
+  "kentucky": {
+    "sec3": "states/kentucky-wages",
+    "sec4": "states/kentucky-overdoses",
+    "sec5": "states/kentucky-power-mix"
+  },
+  "louisiana": {
+    "sec3": "states/louisiana-unemployment",
+    "sec4": "states/louisiana-overdoses",
+    "sec5": "states/louisiana-disasters"
+  },
+  "maine": {
+    "sec3": "states/maine-housing",
+    "sec4": "states/maine-overdoses",
+    "sec5": "states/maine-power-mix"
+  },
+  "maryland": {
+    "sec3": "states/maryland-housing",
+    "sec4": "states/maryland-overdoses",
+    "sec5": "states/maryland-clean-power"
+  },
+  "massachusetts": {
+    "sec3": "states/massachusetts-housing",
+    "sec4": "states/massachusetts-overdoses",
+    "sec5": "states/massachusetts-power-mix"
+  },
+  "michigan": {
+    "sec3": "states/michigan-unemployment",
+    "sec4": "states/michigan-overdoses",
+    "sec5": "states/michigan-power-mix"
+  },
+  "minnesota": {
+    "sec3": "states/minnesota-wages",
+    "sec4": "states/minnesota-mental-health",
+    "sec5": "states/minnesota-power-mix"
+  },
+  "mississippi": {
+    "sec3": "states/mississippi-wages",
+    "sec4": "states/mississippi-overdoses",
+    "sec5": "states/mississippi-disasters"
+  },
+  "missouri": {
+    "sec3": "states/missouri-wages",
+    "sec4": "states/missouri-overdoses",
+    "sec5": "states/missouri-power-mix"
+  },
+  "montana": {
+    "sec3": "states/montana-housing",
+    "sec4": "states/montana-mental-health",
+    "sec5": "states/montana-power-mix"
+  },
+  "nebraska": {
+    "sec3": "states/nebraska-wages",
+    "sec4": "states/nebraska-overdoses",
+    "sec5": "states/nebraska-power-mix"
+  },
+  "nevada": {
+    "sec3": "states/nevada-unemployment",
+    "sec4": "states/nevada-overdoses",
+    "sec5": "states/nevada-clean-power"
+  },
+  "new-hampshire": {
+    "sec3": "states/new-hampshire-housing",
+    "sec4": "states/new-hampshire-mental-health",
+    "sec5": "states/new-hampshire-power-mix"
+  },
+  "new-jersey": {
+    "sec3": "states/new-jersey-housing",
+    "sec4": "states/new-jersey-overdoses",
+    "sec5": "states/new-jersey-power-mix"
+  },
+  "new-mexico": {
+    "sec3": "states/new-mexico-unemployment",
+    "sec4": "states/new-mexico-overdoses",
+    "sec5": "states/new-mexico-clean-power"
+  },
+  "new-york": {
+    "sec3": "states/new-york-housing",
+    "sec4": "states/new-york-overdoses",
+    "sec5": "states/new-york-power-mix"
+  },
+  "north-carolina": {
+    "sec3": "states/north-carolina-housing",
+    "sec4": "states/north-carolina-overdoses",
+    "sec5": "states/north-carolina-disasters"
+  },
+  "north-dakota": {
+    "sec3": "states/north-dakota-wages",
+    "sec4": "states/north-dakota-mental-health",
+    "sec5": "states/north-dakota-power-mix"
+  },
+  "ohio": {
+    "sec3": "states/ohio-wages",
+    "sec4": "states/ohio-overdoses",
+    "sec5": "states/ohio-power-mix"
+  },
+  "oklahoma": {
+    "sec3": "states/oklahoma-wages",
+    "sec4": "states/oklahoma-overdoses",
+    "sec5": "states/oklahoma-disasters"
+  },
+  "oregon": {
+    "sec3": "states/oregon-housing",
+    "sec4": "states/oregon-mental-health",
+    "sec5": "states/oregon-power-mix"
+  },
+  "pennsylvania": {
+    "sec3": "states/pennsylvania-wages",
+    "sec4": "states/pennsylvania-overdoses",
+    "sec5": "states/pennsylvania-power-mix"
+  },
+  "rhode-island": {
+    "sec3": "states/rhode-island-housing",
+    "sec4": "states/rhode-island-overdoses",
+    "sec5": "states/rhode-island-power-mix"
+  },
+  "south-carolina": {
+    "sec3": "states/south-carolina-housing",
+    "sec4": "states/south-carolina-overdoses",
+    "sec5": "states/south-carolina-disasters"
+  },
+  "south-dakota": {
+    "sec3": "states/south-dakota-wages",
+    "sec4": "states/south-dakota-overdoses",
+    "sec5": "states/south-dakota-power-mix"
+  },
+  "tennessee": {
+    "sec3": "states/tennessee-housing",
+    "sec4": "states/tennessee-overdoses",
+    "sec5": "states/tennessee-power-mix"
+  },
+  "texas": {
+    "sec3": "states/texas-wages",
+    "sec4": "states/texas-overdoses",
+    "sec5": "states/texas-power-mix"
+  },
+  "utah": {
+    "sec3": "states/utah-housing",
+    "sec4": "states/utah-overdoses",
+    "sec5": "states/utah-clean-power"
+  },
+  "vermont": {
+    "sec3": "states/vermont-housing",
+    "sec4": "states/vermont-mental-health",
+    "sec5": "states/vermont-power-mix"
+  },
+  "virginia": {
+    "sec3": "states/virginia-housing",
+    "sec4": "states/virginia-mental-health",
+    "sec5": "states/virginia-power-mix"
+  },
+  "washington": {
+    "sec3": "states/washington-housing",
+    "sec4": "states/washington-overdoses",
+    "sec5": "states/washington-power-mix"
+  },
+  "west-virginia": {
+    "sec3": "states/west-virginia-wages",
+    "sec4": "states/west-virginia-overdoses",
+    "sec5": "states/west-virginia-power-mix"
+  },
+  "wisconsin": {
+    "sec3": "states/wisconsin-wages",
+    "sec4": "states/wisconsin-overdoses",
+    "sec5": "states/wisconsin-power-mix"
+  },
+  "wyoming": {
+    "sec3": "states/wyoming-wages",
+    "sec4": "states/wyoming-overdoses",
+    "sec5": "states/wyoming-power-mix"
+  },
+  "puerto-rico": {
+    "sec3": "states/puerto-rico-unemployment",
+    "sec4": "states/puerto-rico-overdoses",
+    "sec5": "states/puerto-rico-power-mix"
+  },
+  "guam": {
+    "sec3": "states/guam-disaster-trend",
+    "sec4": "states/guam-uninsured",
+    "sec5": "states/guam-disasters"
+  },
+  "u-s-virgin-islands": {
+    "sec3": "states/u-s-virgin-islands-disaster-trend",
+    "sec4": "states/u-s-virgin-islands-uninsured",
+    "sec5": "states/u-s-virgin-islands-disasters"
+  },
+  "northern-mariana-islands": {
+    "sec3": "states/northern-mariana-islands-disaster-trend",
+    "sec5": "states/northern-mariana-islands-disasters"
+  },
+  "american-samoa": {
+    "sec3": "states/american-samoa-disaster-trend",
+    "sec5": "states/american-samoa-disasters"
+  },
+  "usa-overview": {
+    "sec_intro_1": "states/usa-accountability-events",
+    "sec_intro_2": "states/usa-housing-vs-wages"
+  }
+}

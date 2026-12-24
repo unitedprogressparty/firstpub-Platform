@@ -1,0 +1,55 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Climate & Disasters · Mississippi",
+  "title": "Federal Disaster Declarations by Hazard in Mississippi",
+  "subtitle": "81 unique FEMA declarations since 1980 (top hazard types)",
+  "yFormat": "integer",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "bars": [
+    {
+      "label": "Severe Storm",
+      "value": 39,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Hurricane",
+      "value": 21,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Tornado",
+      "value": 7,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Flood",
+      "value": 6,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Winter Storm",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Severe Ice Storm",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Biological",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/mississippi-disasters",
+  "updated": "2026-12-23"
+}

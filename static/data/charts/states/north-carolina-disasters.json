@@ -1,0 +1,55 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Climate & Disasters · North Carolina",
+  "title": "Federal Disaster Declarations by Hazard in North Carolina",
+  "subtitle": "71 unique FEMA declarations since 1980 (top hazard types)",
+  "yFormat": "integer",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "bars": [
+    {
+      "label": "Hurricane",
+      "value": 30,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Fire",
+      "value": 10,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Severe Storm",
+      "value": 10,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Tropical Storm",
+      "value": 4,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Flood",
+      "value": 3,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Severe Ice Storm",
+      "value": 3,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Snowstorm",
+      "value": 3,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/north-carolina-disasters",
+  "updated": "2026-12-23"
+}

@@ -1,0 +1,373 @@
+{
+  "type": "scatter-outlier",
+  "kicker": "Affordability Squeeze · 50 States & D.C.",
+  "title": "Home Price Surge vs. Average Hourly Wages by State",
+  "subtitle": "FHFA home price growth since 2015 (%) compared with BLS private-sector average hourly earnings ($/hr)",
+  "xLabel": "Avg Hourly Wage ($/hr)",
+  "yLabel": "Home Price Growth Since 2015 (%)",
+  "xFormat": "currency",
+  "yFormat": "percent-int",
+  "source": "FHFA House Price Index & U.S. BLS",
+  "sourceUrl": "https://www.fhfa.gov/data/hpi/datasets",
+  "points": [
+    {
+      "label": "Alabama",
+      "year": 2026,
+      "x": 30.13,
+      "y": 99.3,
+      "highlight": false
+    },
+    {
+      "label": "Alaska",
+      "year": 2026,
+      "x": 36.58,
+      "y": 67.5,
+      "highlight": false
+    },
+    {
+      "label": "Arizona",
+      "year": 2026,
+      "x": 33.19,
+      "y": 128.7,
+      "highlight": false
+    },
+    {
+      "label": "Arkansas",
+      "year": 2026,
+      "x": 28.64,
+      "y": 92.2,
+      "highlight": false
+    },
+    {
+      "label": "California",
+      "year": 2026,
+      "x": 39.52,
+      "y": 87.2,
+      "highlight": true
+    },
+    {
+      "label": "Colorado",
+      "year": 2026,
+      "x": 38.15,
+      "y": 99.8,
+      "highlight": false
+    },
+    {
+      "label": "Connecticut",
+      "year": 2026,
+      "x": 37.84,
+      "y": 99.1,
+      "highlight": false
+    },
+    {
+      "label": "Delaware",
+      "year": 2026,
+      "x": 31.72,
+      "y": 88.2,
+      "highlight": false
+    },
+    {
+      "label": "District of Columbia",
+      "year": 2026,
+      "x": 51.27,
+      "y": 37.7,
+      "highlight": false
+    },
+    {
+      "label": "Florida",
+      "year": 2026,
+      "x": 32.49,
+      "y": 135.3,
+      "highlight": true
+    },
+    {
+      "label": "Georgia",
+      "year": 2026,
+      "x": 32.13,
+      "y": 123.9,
+      "highlight": false
+    },
+    {
+      "label": "Hawaii",
+      "year": 2026,
+      "x": 36.87,
+      "y": 92.0,
+      "highlight": true
+    },
+    {
+      "label": "Idaho",
+      "year": 2026,
+      "x": 31.98,
+      "y": 174.3,
+      "highlight": true
+    },
+    {
+      "label": "Illinois",
+      "year": 2026,
+      "x": 33.76,
+      "y": 87.9,
+      "highlight": false
+    },
+    {
+      "label": "Indiana",
+      "year": 2026,
+      "x": 30.57,
+      "y": 118.2,
+      "highlight": false
+    },
+    {
+      "label": "Iowa",
+      "year": 2026,
+      "x": 29.51,
+      "y": 78.9,
+      "highlight": false
+    },
+    {
+      "label": "Kansas",
+      "year": 2026,
+      "x": 30.38,
+      "y": 102.5,
+      "highlight": true
+    },
+    {
+      "label": "Kentucky",
+      "year": 2026,
+      "x": 29.02,
+      "y": 103.6,
+      "highlight": false
+    },
+    {
+      "label": "Louisiana",
+      "year": 2026,
+      "x": 28.7,
+      "y": 46.2,
+      "highlight": false
+    },
+    {
+      "label": "Maine",
+      "year": 2026,
+      "x": 31.63,
+      "y": 139.6,
+      "highlight": false
+    },
+    {
+      "label": "Maryland",
+      "year": 2026,
+      "x": 34.99,
+      "y": 68.7,
+      "highlight": false
+    },
+    {
+      "label": "Massachusetts",
+      "year": 2026,
+      "x": 41.29,
+      "y": 104.0,
+      "highlight": false
+    },
+    {
+      "label": "Michigan",
+      "year": 2026,
+      "x": 32.37,
+      "y": 119.5,
+      "highlight": false
+    },
+    {
+      "label": "Minnesota",
+      "year": 2026,
+      "x": 37.57,
+      "y": 86.7,
+      "highlight": false
+    },
+    {
+      "label": "Mississippi",
+      "year": 2026,
+      "x": 26.6,
+      "y": 75.8,
+      "highlight": false
+    },
+    {
+      "label": "Missouri",
+      "year": 2026,
+      "x": 31.58,
+      "y": 109.3,
+      "highlight": false
+    },
+    {
+      "label": "Montana",
+      "year": 2026,
+      "x": 31.66,
+      "y": 122.3,
+      "highlight": true
+    },
+    {
+      "label": "Nebraska",
+      "year": 2026,
+      "x": 31.48,
+      "y": 100.9,
+      "highlight": false
+    },
+    {
+      "label": "Nevada",
+      "year": 2026,
+      "x": 30.38,
+      "y": 127.9,
+      "highlight": false
+    },
+    {
+      "label": "New Hampshire",
+      "year": 2026,
+      "x": 35.22,
+      "y": 131.4,
+      "highlight": false
+    },
+    {
+      "label": "New Jersey",
+      "year": 2026,
+      "x": 36.4,
+      "y": 110.2,
+      "highlight": false
+    },
+    {
+      "label": "New Mexico",
+      "year": 2026,
+      "x": 28.25,
+      "y": 94.2,
+      "highlight": false
+    },
+    {
+      "label": "New York",
+      "year": 2026,
+      "x": 37.88,
+      "y": 109.4,
+      "highlight": true
+    },
+    {
+      "label": "North Carolina",
+      "year": 2026,
+      "x": 32.51,
+      "y": 127.5,
+      "highlight": false
+    },
+    {
+      "label": "North Dakota",
+      "year": 2026,
+      "x": 33.88,
+      "y": 57.3,
+      "highlight": false
+    },
+    {
+      "label": "Ohio",
+      "year": 2026,
+      "x": 31.92,
+      "y": 117.2,
+      "highlight": false
+    },
+    {
+      "label": "Oklahoma",
+      "year": 2026,
+      "x": 30.16,
+      "y": 78.2,
+      "highlight": false
+    },
+    {
+      "label": "Oregon",
+      "year": 2026,
+      "x": 35.88,
+      "y": 94.3,
+      "highlight": false
+    },
+    {
+      "label": "Pennsylvania",
+      "year": 2026,
+      "x": 31.79,
+      "y": 97.2,
+      "highlight": false
+    },
+    {
+      "label": "Rhode Island",
+      "year": 2026,
+      "x": 35.79,
+      "y": 131.9,
+      "highlight": false
+    },
+    {
+      "label": "South Carolina",
+      "year": 2026,
+      "x": 30.69,
+      "y": 127.1,
+      "highlight": false
+    },
+    {
+      "label": "South Dakota",
+      "year": 2026,
+      "x": 30.72,
+      "y": 99.3,
+      "highlight": false
+    },
+    {
+      "label": "Tennessee",
+      "year": 2026,
+      "x": 30.09,
+      "y": 131.3,
+      "highlight": true
+    },
+    {
+      "label": "Texas",
+      "year": 2026,
+      "x": 33.07,
+      "y": 91.2,
+      "highlight": true
+    },
+    {
+      "label": "Utah",
+      "year": 2026,
+      "x": 33.93,
+      "y": 136.5,
+      "highlight": false
+    },
+    {
+      "label": "Vermont",
+      "year": 2026,
+      "x": 33.86,
+      "y": 112.0,
+      "highlight": false
+    },
+    {
+      "label": "Virginia",
+      "year": 2026,
+      "x": 33.89,
+      "y": 94.5,
+      "highlight": false
+    },
+    {
+      "label": "Washington",
+      "year": 2026,
+      "x": 41.05,
+      "y": 123.0,
+      "highlight": false
+    },
+    {
+      "label": "West Virginia",
+      "year": 2026,
+      "x": 28.69,
+      "y": 72.2,
+      "highlight": false
+    },
+    {
+      "label": "Wisconsin",
+      "year": 2026,
+      "x": 33.48,
+      "y": 122.4,
+      "highlight": false
+    },
+    {
+      "label": "Wyoming",
+      "year": 2026,
+      "x": 31.2,
+      "y": 78.3,
+      "highlight": false
+    }
+  ],
+  "id": "states/usa-housing-vs-wages",
+  "updated": "2026-12-23"
+}

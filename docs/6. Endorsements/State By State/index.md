@@ -2,13 +2,30 @@
 title: "State Dossiers (50 States, D.C., 5 Territories)"
 sidebar_label: "By State Overview"
 sidebar_position: 1
+hide_table_of_contents: true
+spread_image: "/img/states/usa-overview.jpg"
+spread_alt: "Upper Yosemite fall with reflection 1"
+spread_kicker: "U.S. States & Territories"
+spread_caption: "All 50 states, D.C., and five U.S. territories—policy leverage, federal accountability, and local blueprints."
+spread_credit: "Brocken Inaglory"
+spread_license: "CC BY-SA 3.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Upper_Yosemite_fall_with_reflection_1.jpg"
 ---
+
+import UppChart from '@site/src/components/Charts/UppChart';
+import UppMap from '@site/src/components/Maps/UppMap';
 
 # State, Territory Policy Dossiers
 
 Comprehensive, standardized eight-part strategic reports covering **all 50 U.S. states, Washington, D.C., and all 5 inhabited U.S. territories** (**56 dossiers**, **273,726+ words**). Every dossier pairs local economic, housing, utility, healthcare, education, climate, and governance realities with verified First- and Second-Term federal harms from our [12,260-event Accountability Explorer](https://unitedprogressparty.com/explorer/), an unapologetically structural, anti-oligarchic [United Progress Party platform blueprint](../../Branches/index.md) (unleashing housing supply with Smart Densification and Shall-Issue Permitting while competing in the free market with ASPHA public housing, low LVT + zero landowner subsidies, and Oregon-style lower-cap rent stabilization; dual-track Free National Healthcare keeping existing insurance alongside free federal clinics/hospitals; public power and banking; reclaiming railroad land and upgrading existing rail without HSR boondoggles; wealth taxation; and unconditional UBI), and anti-corporate primary and electoral strategies.
 
 > **Cross-Site Navigation:** [Platform Implementation Matrix](../../Branches/index.md) · [Regional Economic Development (SEE by State)](../../4.%20Domestic%20Agenda/1.%20Economic/8.%20Regional,%20SEE%20by%20state.md) · [D.C. & Territorial Statehood](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/1.%20Statehood.md) · [Executive Departments](../../Departments/index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md) · [Congressional Mandate](../../Branches/Congress_Legislative_Mandate.md) · [Judiciary & State Compacts](../../Branches/Judiciary_and_State_Compacts.md)
+
+<UppMap id="states/usa-overview" />
+
+<UppChart id="states/usa-accountability-events" />
+
+<UppChart id="states/usa-housing-vs-wages" />
 
 ---
 

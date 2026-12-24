@@ -1,0 +1,96 @@
+{
+  "type": "single-area",
+  "kicker": "Behavioral Health · Minnesota",
+  "title": "Adults Ever Diagnosed With Depression in Minnesota",
+  "subtitle": "Share of adults reporting a depression diagnosis (2011–2025)",
+  "yFormat": "percent",
+  "yLabel": "Share of adults (%)",
+  "source": "CDC BRFSS Prevalence Data",
+  "sourceUrl": "https://data.cdc.gov/Behavioral-Risk-Factors/Behavioral-Risk-Factor-Surveillance-System-BRFSS-P/dttw-5yxu",
+  "series": [
+    {
+      "id": "dep",
+      "label": "Minnesota",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2011,
+          "y": 15.1,
+          "label": "2011"
+        },
+        {
+          "x": 2012,
+          "y": 17.1,
+          "label": "2012"
+        },
+        {
+          "x": 2013,
+          "y": 18.4,
+          "label": "2013"
+        },
+        {
+          "x": 2014,
+          "y": 18.2,
+          "label": "2014"
+        },
+        {
+          "x": 2015,
+          "y": 18.9,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 17.2,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 19.0,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 17.6,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 20.2,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 19.8,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 20.5,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 23.6,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 23.1,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 24.2,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 24.3,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "id": "states/minnesota-mental-health",
+  "updated": "2026-12-23"
+}

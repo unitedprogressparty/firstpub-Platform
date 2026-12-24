@@ -1,0 +1,76 @@
+{
+  "type": "single-area",
+  "kicker": "Public Health & 988 Crisis · Pennsylvania",
+  "title": "Annual Drug Overdose Deaths in Pennsylvania",
+  "subtitle": "12-month-ending December provisional overdose fatalities (2015–2025)",
+  "yFormat": "integer",
+  "yLabel": "Deaths",
+  "source": "CDC NCHS Provisional Drug Overdose Counts",
+  "sourceUrl": "https://data.cdc.gov/NCHS/VSRR-Provisional-Drug-Overdose-Death-Counts/xkb8-kh2a",
+  "series": [
+    {
+      "id": "od",
+      "label": "Pennsylvania",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 3263,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 4648,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 5434,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 4415,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 4444,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 5178,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 5444,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 5212,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 4746,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 3360,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 2866,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "id": "states/pennsylvania-overdoses",
+  "updated": "2026-12-23"
+}

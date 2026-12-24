@@ -1,0 +1,572 @@
+{
+  "alabama": {
+    "slug": "alabama",
+    "name": "Alabama",
+    "category": "science",
+    "commons_title": "File:Wolf Creek, Little River Canyon, Alabama April 2018.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wolf_Creek,_Little_River_Canyon,_Alabama_April_2018.jpg",
+    "credit": "Thomson200",
+    "license": "CC0",
+    "display_path": "/img/states/alabama.jpg"
+  },
+  "alaska": {
+    "slug": "alaska",
+    "name": "Alaska",
+    "category": "nature",
+    "commons_title": "File:Mendenhall Glacier Ice Cave 587.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mendenhall_Glacier_Ice_Cave_587.jpg",
+    "credit": "Gillfoto",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/alaska.jpg"
+  },
+  "american-samoa": {
+    "slug": "american-samoa",
+    "name": "American Samoa",
+    "category": "nature",
+    "commons_title": "File:Pago Eroded Volcano in American Samoa.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pago_Eroded_Volcano_in_American_Samoa.jpg",
+    "credit": "National Park Service",
+    "license": "Public domain",
+    "display_path": "/img/states/american-samoa.jpg"
+  },
+  "arizona": {
+    "slug": "arizona",
+    "name": "Arizona",
+    "category": "nature",
+    "commons_title": "File:Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson,_Arizona_during_November_(58).jpg",
+    "credit": "WClarke",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/arizona.jpg"
+  },
+  "colorado": {
+    "slug": "colorado",
+    "name": "Colorado",
+    "category": "nature",
+    "commons_title": "File:2021-07-11 Maroon Bells - 007.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2021-07-11_Maroon_Bells_-_007.jpg",
+    "credit": "mark byzewski",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/colorado.jpg"
+  },
+  "connecticut": {
+    "slug": "connecticut",
+    "name": "Connecticut",
+    "category": "nature",
+    "commons_title": "File:Kent Falls State Park - Kent, Connecticut - 5112153463.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kent_Falls_State_Park_-_Kent,_Connecticut_-_5112153463.jpg",
+    "credit": "Dougtone",
+    "license": "CC BY-SA 2.0",
+    "display_path": "/img/states/connecticut.jpg"
+  },
+  "district-of-columbia": {
+    "slug": "district-of-columbia",
+    "name": "District of Columbia",
+    "category": "skyline_civic",
+    "commons_title": "File:Jefferson Memorial Cherry Blossoms Tidal Basin Washington DC.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jefferson_Memorial_Cherry_Blossoms_Tidal_Basin_Washington_DC.jpg",
+    "credit": "Jay Wald",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/district-of-columbia.jpg"
+  },
+  "georgia": {
+    "slug": "georgia",
+    "name": "Georgia",
+    "category": "nature",
+    "commons_title": "File:Tallulah Gorge view from an overlook, May 2017 2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tallulah_Gorge_view_from_an_overlook,_May_2017_2.jpg",
+    "credit": "Thomson200",
+    "license": "CC0",
+    "display_path": "/img/states/georgia.jpg"
+  },
+  "guam": {
+    "slug": "guam",
+    "name": "Guam",
+    "category": "maritime",
+    "commons_title": "File:Low tide on the Guam reef (line379280818).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Low_tide_on_the_Guam_reef_(line379280818).jpg",
+    "credit": "David Burdick/NOAA",
+    "license": "Public domain",
+    "display_path": "/img/states/guam.jpg"
+  },
+  "hawaii": {
+    "slug": "hawaii",
+    "name": "Hawaii",
+    "category": "nature",
+    "commons_title": "File:Waimea Canyon, Waimea (502960) (16954762515).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Waimea_Canyon,_Waimea_(502960)_(16954762515).jpg",
+    "credit": "Robert Linsdell from St. Andrews, Canada",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/hawaii.jpg"
+  },
+  "idaho": {
+    "slug": "idaho",
+    "name": "Idaho",
+    "category": "nature",
+    "commons_title": "File:Idaho 75 Sawtooth Valley Winter.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Idaho_75_Sawtooth_Valley_Winter.jpg",
+    "credit": "Stephen Hanafin from Twin Falls, ID, United States",
+    "license": "CC BY-SA 2.0",
+    "display_path": "/img/states/idaho.jpg"
+  },
+  "illinois": {
+    "slug": "illinois",
+    "name": "Illinois",
+    "category": "skyline_civic",
+    "commons_title": "File:35 East Wacker Jewelers Building at blue hour, Chicago.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:35_East_Wacker_Jewelers_Building_at_blue_hour,_Chicago.jpg",
+    "credit": "NorbertNagel",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/illinois.jpg"
+  },
+  "indiana": {
+    "slug": "indiana",
+    "name": "Indiana",
+    "category": "nature",
+    "commons_title": "File:Indiana Dunes National Lakeshore, Michigan City, Indiana, Estados Unidos, 2012-10-20, DD 05.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Indiana_Dunes_National_Lakeshore,_Michigan_City,_Indiana,_Estados_Unidos,_2012-10-20,_DD_05.jpg",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/indiana.jpg"
+  },
+  "iowa": {
+    "slug": "iowa",
+    "name": "Iowa",
+    "category": "energy",
+    "commons_title": "File:Wind turbine (Adair Wind Farm, Iowa, USA) 2 (48915520553).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wind_turbine_(Adair_Wind_Farm,_Iowa,_USA)_2_(48915520553).jpg",
+    "credit": "James St. John",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/iowa.jpg"
+  },
+  "kansas": {
+    "slug": "kansas",
+    "name": "Kansas",
+    "category": "energy",
+    "commons_title": "File:A wind turbine at the Cimarron Bend Wind Farm.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_wind_turbine_at_the_Cimarron_Bend_Wind_Farm.jpg",
+    "credit": "32jk4rjkf84",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/kansas.jpg"
+  },
+  "kentucky": {
+    "slug": "kentucky",
+    "name": "Kentucky",
+    "category": "nature",
+    "commons_title": "File:Cumberland River (just upstream from Cumberland Falls, Kentucky, USA) 2 (20040091791).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cumberland_River_(just_upstream_from_Cumberland_Falls,_Kentucky,_USA)_2_(20040091791).jpg",
+    "credit": "James St. John",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/kentucky.jpg"
+  },
+  "louisiana": {
+    "slug": "louisiana",
+    "name": "Louisiana",
+    "category": "nature",
+    "commons_title": "File:Oak Alley Back Garden.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oak_Alley_Back_Garden.JPG",
+    "credit": "ZeWrestler",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/louisiana.jpg"
+  },
+  "maine": {
+    "slug": "maine",
+    "name": "Maine",
+    "category": "maritime",
+    "commons_title": "File:Portland Head Light (35684655474).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portland_Head_Light_(35684655474).jpg",
+    "credit": "Bex Walton from London, England",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/maine.jpg"
+  },
+  "maryland": {
+    "slug": "maryland",
+    "name": "Maryland",
+    "category": "maritime",
+    "commons_title": "File:Assateague Island Maryland.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Assateague_Island_Maryland.jpg",
+    "credit": "Bronzeage10",
+    "license": "CC BY 4.0",
+    "display_path": "/img/states/maryland.jpg"
+  },
+  "massachusetts": {
+    "slug": "massachusetts",
+    "name": "Massachusetts",
+    "category": "maritime",
+    "commons_title": "File:FARO EN NAUSET BEACH - panoramio.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FARO_EN_NAUSET_BEACH_-_panoramio.jpg",
+    "credit": "Manuel Velazquez",
+    "license": "CC BY 3.0",
+    "display_path": "/img/states/massachusetts.jpg"
+  },
+  "michigan": {
+    "slug": "michigan",
+    "name": "Michigan",
+    "category": "bridge",
+    "commons_title": "File:Mackinac bridge in distance.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mackinac_bridge_in_distance.jpg",
+    "credit": "Arjun",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/michigan.jpg"
+  },
+  "minnesota": {
+    "slug": "minnesota",
+    "name": "Minnesota",
+    "category": "nature",
+    "commons_title": "File:Split Rock bay 0456.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Split_Rock_bay_0456.jpg",
+    "credit": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/minnesota.jpg"
+  },
+  "mississippi": {
+    "slug": "mississippi",
+    "name": "Mississippi",
+    "category": "nature",
+    "commons_title": "File:Biloxi Lighthouse 2010.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Biloxi_Lighthouse_2010.jpg",
+    "credit": "Woodlot",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/mississippi.jpg"
+  },
+  "missouri": {
+    "slug": "missouri",
+    "name": "Missouri",
+    "category": "nature",
+    "commons_title": "File:Johnsons Shut-ins 20090815 1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johnsons_Shut-ins_20090815_1.jpg",
+    "credit": "Kbh3rd",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/missouri.jpg"
+  },
+  "montana": {
+    "slug": "montana",
+    "name": "Montana",
+    "category": "nature",
+    "commons_title": "File:20240913 Canon R5 Saint Mary Lake-8479.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20240913_Canon_R5_Saint_Mary_Lake-8479.jpg",
+    "credit": "Balon Greyjoy",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/montana.jpg"
+  },
+  "nebraska": {
+    "slug": "nebraska",
+    "name": "Nebraska",
+    "category": "nature",
+    "commons_title": "File:Scotts Bluff National Monument - Nebraska (14439465562).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Scotts_Bluff_National_Monument_-_Nebraska_(14439465562).jpg",
+    "credit": "Doug Kerr from Albany, NY, United States",
+    "license": "CC BY-SA 2.0",
+    "display_path": "/img/states/nebraska.jpg"
+  },
+  "nevada": {
+    "slug": "nevada",
+    "name": "Nevada",
+    "category": "nature",
+    "commons_title": "File:Red Rock Canyon (Nevada) 09.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Red_Rock_Canyon_(Nevada)_09.JPG",
+    "credit": "Nandaro",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/nevada.jpg"
+  },
+  "new-hampshire": {
+    "slug": "new-hampshire",
+    "name": "New Hampshire",
+    "category": "nature",
+    "commons_title": "File:Flume Gorge Franconia Notch New Hampshire.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flume_Gorge_Franconia_Notch_New_Hampshire.jpg",
+    "credit": "EgorovaSvetlana",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/new-hampshire.jpg"
+  },
+  "new-jersey": {
+    "slug": "new-jersey",
+    "name": "New Jersey",
+    "category": "maritime",
+    "commons_title": "File:2009 01 03 - Barnegat Light - Barnegat Lighthouse (3167621424).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2009_01_03_-_Barnegat_Light_-_Barnegat_Lighthouse_(3167621424).jpg",
+    "credit": "thisisbossi",
+    "license": "CC BY-SA 2.0",
+    "display_path": "/img/states/new-jersey.jpg"
+  },
+  "new-mexico": {
+    "slug": "new-mexico",
+    "name": "New Mexico",
+    "category": "nature",
+    "commons_title": "File:White Sands National Park - 51875868804.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:White_Sands_National_Park_-_51875868804.jpg",
+    "credit": "Larry Mills",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/new-mexico.jpg"
+  },
+  "new-york": {
+    "slug": "new-york",
+    "name": "New York",
+    "category": "bridge",
+    "commons_title": "File:Letchworth State Park, Castile NY 2163.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Letchworth_State_Park,_Castile_NY_2163.jpg",
+    "credit": "bobistraveling",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/new-york.jpg"
+  },
+  "north-carolina": {
+    "slug": "north-carolina",
+    "name": "North Carolina",
+    "category": "nature",
+    "commons_title": "File:Cape Hatteras Lighthouse Cape Hatteras 01.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cape_Hatteras_Lighthouse_Cape_Hatteras_01.jpg",
+    "credit": "Bohemian Baltimore",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/north-carolina.jpg"
+  },
+  "north-dakota": {
+    "slug": "north-dakota",
+    "name": "North Dakota",
+    "category": "nature",
+    "commons_title": "File:Bison Theodore Roosevelt NP ND1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bison_Theodore_Roosevelt_NP_ND1.jpg",
+    "credit": "Acroterion",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/north-dakota.jpg"
+  },
+  "northern-mariana-islands": {
+    "slug": "northern-mariana-islands",
+    "name": "Northern Mariana Islands",
+    "category": "maritime",
+    "commons_title": "File:Tanapag Lagoon from above.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tanapag_Lagoon_from_above.jpg",
+    "credit": "A. Legra",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/northern-mariana-islands.jpg"
+  },
+  "ohio": {
+    "slug": "ohio",
+    "name": "Ohio",
+    "category": "nature",
+    "commons_title": "File:Brandywine Falls, Cuyahoga Valley National Park 2026 02.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brandywine_Falls,_Cuyahoga_Valley_National_Park_2026_02.jpg",
+    "credit": "Shuvaev",
+    "license": "CC BY 4.0",
+    "display_path": "/img/states/ohio.jpg"
+  },
+  "oklahoma": {
+    "slug": "oklahoma",
+    "name": "Oklahoma",
+    "category": "nature",
+    "commons_title": "File:Turner Falls Park in Winter - from viewpoint.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Turner_Falls_Park_in_Winter_-_from_viewpoint.jpg",
+    "credit": "Jacob.jose",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/oklahoma.jpg"
+  },
+  "oregon": {
+    "slug": "oregon",
+    "name": "Oregon",
+    "category": "nature",
+    "commons_title": "File:Crater Lake National Park - HCP - October 13, 2022 - 003.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_003.jpg",
+    "credit": "Vulturesong",
+    "license": "CC0",
+    "display_path": "/img/states/oregon.jpg"
+  },
+  "pennsylvania": {
+    "slug": "pennsylvania",
+    "name": "Pennsylvania",
+    "category": "skyline_civic",
+    "commons_title": "File:Waterfalls in Ricketts Glen State Park - 2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Waterfalls_in_Ricketts_Glen_State_Park_-_2.jpg",
+    "credit": "pickupimage",
+    "license": "CC0",
+    "display_path": "/img/states/pennsylvania.jpg"
+  },
+  "puerto-rico": {
+    "slug": "puerto-rico",
+    "name": "Puerto Rico",
+    "category": "nature",
+    "commons_title": "File:USA-2016-Puerto Rico-San Juan-Castillo San Felipe del Morro 07.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:USA-2016-Puerto_Rico-San_Juan-Castillo_San_Felipe_del_Morro_07.jpg",
+    "credit": "Godot13",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/puerto-rico.jpg"
+  },
+  "rhode-island": {
+    "slug": "rhode-island",
+    "name": "Rhode Island",
+    "category": "maritime",
+    "commons_title": "File:1st order Fresnel Lens With Green Light, Southeast Lighthouse, Block Island, RI.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1st_order_Fresnel_Lens_With_Green_Light,_Southeast_Lighthouse,_Block_Island,_RI.jpg",
+    "credit": "Jill24295",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/rhode-island.jpg"
+  },
+  "south-carolina": {
+    "slug": "south-carolina",
+    "name": "South Carolina",
+    "category": "nature",
+    "commons_title": "File:Edmonston-Alston House, 21 East Battery, Charleston SC 20160704 1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Edmonston-Alston_House,_21_East_Battery,_Charleston_SC_20160704_1.jpg",
+    "credit": "DXR",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/south-carolina.jpg"
+  },
+  "south-dakota": {
+    "slug": "south-dakota",
+    "name": "South Dakota",
+    "category": "nature",
+    "commons_title": "File:View from Needles Highway, Custer State Park, Custer, SD - 53764700616.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:View_from_Needles_Highway,_Custer_State_Park,_Custer,_SD_-_53764700616.jpg",
+    "credit": "w_lemay",
+    "license": "CC BY-SA 2.0",
+    "display_path": "/img/states/south-dakota.jpg"
+  },
+  "tennessee": {
+    "slug": "tennessee",
+    "name": "Tennessee",
+    "category": "nature",
+    "commons_title": "File:Clingmans Dome Road in snow 06 April 2024 01.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clingmans_Dome_Road_in_snow_06_April_2024_01.jpg",
+    "credit": "Andrew Heneen",
+    "license": "CC BY 4.0",
+    "display_path": "/img/states/tennessee.jpg"
+  },
+  "texas": {
+    "slug": "texas",
+    "name": "Texas",
+    "category": "nature",
+    "commons_title": "File:Santa Elena - 01.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Elena_-_01.jpg",
+    "credit": "P. Hughes",
+    "license": "CC BY 4.0",
+    "display_path": "/img/states/texas.jpg"
+  },
+  "u-s-virgin-islands": {
+    "slug": "u-s-virgin-islands",
+    "name": "U.S. Virgin Islands",
+    "category": "maritime",
+    "commons_title": "File:Maho Bay looking at Great Thatch Cay.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Maho_Bay_looking_at_Great_Thatch_Cay.jpg",
+    "credit": "Thomas Kriese",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/u-s-virgin-islands.jpg"
+  },
+  "usa-overview": {
+    "slug": "usa-overview",
+    "name": "United States Overview",
+    "category": "nature",
+    "commons_title": "File:Upper Yosemite fall with reflection 1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Upper_Yosemite_fall_with_reflection_1.jpg",
+    "credit": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/usa-overview.jpg"
+  },
+  "utah": {
+    "slug": "utah",
+    "name": "Utah",
+    "category": "nature",
+    "commons_title": "File:Zion National Park - HCP - October 02, 2022 - 015 - Zion Canyon Scenic Drive.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zion_National_Park_-_HCP_-_October_02,_2022_-_015_-_Zion_Canyon_Scenic_Drive.jpg",
+    "credit": "Vulturesong",
+    "license": "CC0",
+    "display_path": "/img/states/utah.jpg"
+  },
+  "vermont": {
+    "slug": "vermont",
+    "name": "Vermont",
+    "category": "nature",
+    "commons_title": "File:Quechee gorge vermont 2009.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Quechee_gorge_vermont_2009.JPG",
+    "credit": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/vermont.jpg"
+  },
+  "virginia": {
+    "slug": "virginia",
+    "name": "Virginia",
+    "category": "nature",
+    "commons_title": "File:Fullmoon at Great Falls (Virginia).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fullmoon_at_Great_Falls_(Virginia).jpg",
+    "credit": "Rob Shenk from Great Falls, VA, USA",
+    "license": "CC BY-SA 2.0",
+    "display_path": "/img/states/virginia.jpg"
+  },
+  "washington": {
+    "slug": "washington",
+    "name": "Washington",
+    "category": "nature",
+    "commons_title": "File:Rocks seen from Ruby Beach. Olympic National Park.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rocks_seen_from_Ruby_Beach._Olympic_National_Park.jpg",
+    "credit": "Ron Clausen",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/washington.jpg"
+  },
+  "west-virginia": {
+    "slug": "west-virginia",
+    "name": "West Virginia",
+    "category": "bridge",
+    "commons_title": "File:A view of the old bridge from the steel structure below the new bridge and US 19.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_old_bridge_from_the_steel_structure_below_the_new_bridge_and_US_19.jpg",
+    "credit": "Ronavni",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/west-virginia.jpg"
+  },
+  "wisconsin": {
+    "slug": "wisconsin",
+    "name": "Wisconsin",
+    "category": "nature",
+    "commons_title": "File:Devils Lake.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Devils_Lake.jpg",
+    "credit": "Iulus Ascanius at en.wikipedia",
+    "license": "Public domain",
+    "display_path": "/img/states/wisconsin.jpg"
+  },
+  "wyoming": {
+    "slug": "wyoming",
+    "name": "Wyoming",
+    "category": "nature",
+    "commons_title": "File:Grand Prismatic Spring and Midway Geyser Basin from above.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_and_Midway_Geyser_Basin_from_above.jpg",
+    "credit": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "display_path": "/img/states/wyoming.jpg"
+  },
+  "arkansas": {
+    "slug": "arkansas",
+    "name": "Arkansas",
+    "category": "nature",
+    "commons_title": "File:Buffalo River trail.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Buffalo_River_trail.jpg",
+    "credit": "JustTooLazy",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/arkansas.jpg"
+  },
+  "california": {
+    "slug": "california",
+    "name": "California",
+    "category": "bridge",
+    "commons_title": "File:Along the cliff , Au bord des falaises - Flickr - VinceTraveller.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Along_the_cliff_,_Au_bord_des_falaises_-_Flickr_-_VinceTraveller.jpg",
+    "credit": "VinceTraveller",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/california.jpg"
+  },
+  "delaware": {
+    "slug": "delaware",
+    "name": "Delaware",
+    "category": "maritime",
+    "commons_title": "File:Delaware Bay Lighthouse (7339777426).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Delaware_Bay_Lighthouse_(7339777426).jpg",
+    "credit": "Tony Alter from Newport News, USA",
+    "license": "CC BY 2.0",
+    "display_path": "/img/states/delaware.jpg"
+  },
+  "florida": {
+    "slug": "florida",
+    "name": "Florida",
+    "category": "nature",
+    "commons_title": "File:Fort Jefferson, Dry Tortugas National Park.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Jefferson,_Dry_Tortugas_National_Park.jpg",
+    "credit": "Jack Cui",
+    "license": "CC BY-SA 4.0",
+    "display_path": "/img/states/florida.jpg"
+  }
+}
