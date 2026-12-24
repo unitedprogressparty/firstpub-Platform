@@ -2,12 +2,12 @@
 title: "Index"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-western-africa.jpg"
-spread_alt: "Telli bandiagara (Western Africa)"
+spread_alt: "Dakar skyline da gorè (Western Africa)"
 spread_kicker: "Western Africa"
 spread_caption: "Regional foreign policy priorities and democratic alignment across Western Africa."
-spread_credit: "J. Drevet"
-spread_license: "CC BY-SA 3.0"
-spread_source_url: "https://commons.wikimedia.org/wiki/File:Telli_bandiagara.jpg"
+spread_credit: "Vincenzo Fotoguru Iaconianni"
+spread_license: "CC BY-SA 2.5"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Dakar_skyline_da_gor%C3%A8.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';

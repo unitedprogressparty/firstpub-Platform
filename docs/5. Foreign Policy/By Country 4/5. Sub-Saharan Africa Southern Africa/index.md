@@ -2,12 +2,12 @@
 title: "Index"
 hide_table_of_contents: true
 spread_image: "/img/foreign-policy-countries/region-southern-africa.jpg"
-spread_alt: "Ballooning, Swakopmund Namibia"
+spread_alt: "Heading South to Nelson Mandela Bridge (5440093400) (Southern Africa)"
 spread_kicker: "Southern Africa"
 spread_caption: "Regional foreign policy priorities and democratic alignment across Southern Africa."
-spread_credit: "Joachim Huber from Switzerland"
-spread_license: "CC BY-SA 2.0"
-spread_source_url: "https://commons.wikimedia.org/wiki/File:Ballooning,_Swakopmund_Namibia_(3052369581).jpg"
+spread_credit: "Dan Brown from London, UK"
+spread_license: "CC BY 2.0"
+spread_source_url: "https://commons.wikimedia.org/wiki/File:Heading_South_to_Nelson_Mandela_Bridge_(5440093400).jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
