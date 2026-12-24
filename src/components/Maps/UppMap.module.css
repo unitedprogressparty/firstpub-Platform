@@ -1,0 +1,214 @@
+.card {
+  margin: 1.75rem 0;
+  padding: 1.25rem 1.35rem 1rem;
+  background: var(--ifm-background-color);
+  border: 1px solid rgba(16, 43, 58, 0.16);
+  border-top: 3px solid #1d6576;
+  border-radius: 6px;
+  color: var(--ifm-font-color-base);
+}
+
+[data-theme='dark'] .card {
+  border-color: rgba(142, 184, 196, 0.25);
+  border-top-color: #8eb8c4;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.header {
+  margin-bottom: 0.75rem;
+}
+
+.kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #1d6576;
+}
+
+[data-theme='dark'] .kicker {
+  color: #8eb8c4;
+}
+
+.title {
+  margin: 0 0 0.28rem !important;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.28rem !important;
+  line-height: 1.25 !important;
+  color: var(--ifm-font-color-base);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  opacity: 0.78;
+}
+
+.mapWrap {
+  position: relative;
+  width: 100%;
+}
+
+.mapWrap :global(svg) {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Dark theme overrides for inline baked SVG classes */
+[data-theme='dark'] .mapWrap :global(.upp-map-ocean) {
+  fill: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-graticule) {
+  stroke: rgba(142, 184, 196, 0.12);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-land) {
+  fill: #1f303a;
+  stroke: #324a57;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-region) {
+  fill: #1c3c47;
+  stroke: #376270;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-target) {
+  fill: #d66552;
+  stroke: #f4a090;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-cap-ring) {
+  fill: #161b1e;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-cap-dot) {
+  fill: #f4f1e8;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-label-target) {
+  fill: #f6b2a6;
+  stroke: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-label-capital) {
+  fill: #f4f1e8;
+  stroke: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-label-neighbor) {
+  fill: #b8ccd4;
+  stroke: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-label-water) {
+  fill: #7ba3b0;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-leader) {
+  stroke: #f4f1e8;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-frame) {
+  stroke: rgba(142, 184, 196, 0.25);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-globe-backdrop) {
+  fill: rgba(17, 34, 44, 0.86);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-globe-ocean) {
+  fill: #152b36;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-globe-graticule) {
+  stroke: rgba(142, 184, 196, 0.14);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-globe-land) {
+  fill: #283f4b;
+  stroke: #3b5867;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-globe-target) {
+  fill: #d66552;
+  stroke: #f4a090;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-globe-halo) {
+  fill: rgba(214, 101, 82, 0.22);
+  stroke: #e07b6a;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-globe-rim) {
+  stroke: rgba(142, 184, 196, 0.45);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-scale-bg) {
+  fill: rgba(17, 34, 44, 0.82);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-scale-line) {
+  stroke: #e6ecef;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-scale-text) {
+  fill: #e6ecef;
+}
+
+.footer {
+  margin-top: 0.7rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(16, 43, 58, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+[data-theme='dark'] .footer {
+  border-top-color: rgba(142, 184, 196, 0.2);
+}
+
+.downloadBtn {
+  background: transparent;
+  color: #1d6576;
+  border: 1px solid #1d6576;
+  border-radius: 4px;
+  padding: 0.22rem 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.downloadBtn:hover {
+  background: #1d6576;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+[data-theme='dark'] .downloadBtn {
+  color: #8eb8c4;
+  border-color: #8eb8c4;
+}
+
+[data-theme='dark'] .downloadBtn:hover {
+  background: #8eb8c4;
+  color: #102b3a;
+}
+
+.state {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px dashed rgba(16, 43, 58, 0.25);
+  border-radius: 6px;
+  font-size: 0.88rem;
+  opacity: 0.78;
+}
