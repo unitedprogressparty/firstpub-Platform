@@ -138,7 +138,7 @@ const sidebars = {
         'Preface End facism/Post mortem analysis',
         'Preface End facism/How to win',
         'Preface End facism/Top Urgent Priorities Based on Election Sweep',
-        'Preface End facism/Reeducation',
+        'Preface End facism/Civic Restoration',
         'Preface End facism/What has defeated fascism',
         'Preface End facism/The issues aren_t the problem',
         'Preface End facism/why is fasicm bad',

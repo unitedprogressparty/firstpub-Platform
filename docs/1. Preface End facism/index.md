@@ -462,7 +462,7 @@ See our full [**Five-Tier Reversal Blueprint**](./keep%20track/by_solution/index
 - [Post mortem analysis](./1.%20Post%20mortem%20analysis.md)
 - [How to Win](./2.%20How%20to%20win.md)
 - [Top Urgent Priorities Based on Election Sweep](./4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md)
-- [Reeducation](./6.%20Reeducation.md)
+- [Civic Restoration & De-Radicalization](./6.%20Civic%20Restoration.md)
 - [What has defeated fascism](./7.%20What%20has%20defeated%20fascism.md)
 - [The issues aren't the problem](./8.%20The%20issues%20aren_t%20the%20problem.md)
 - [Why Fascism Is Bad](./9.%20why%20is%20fasicm%20bad.md)

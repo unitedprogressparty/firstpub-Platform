@@ -118,8 +118,8 @@ const config = {
                 label: 'Top Urgent Priorities',
               },
               {
-                to: '/docs/Preface End facism/Reeducation',
-                label: 'Civic Reeducation',
+                to: '/docs/Preface End facism/Civic Restoration',
+                label: 'Civic Restoration',
               },
               {
                 to: '/docs/Preface End facism/oligarchy',
