@@ -13,10 +13,13 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Africa_and_Europe_fr
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+import UppMap from '@site/src/components/Maps/UppMap';
 
 # Country-by-Country Foreign Policy
 
 Comprehensive bilateral policy dossiers organized across 19 global regions, coordinated through the [Department of State](../../Departments/DOS.md), [USAID](../../Agencies/USAID.md), [Department of Commerce](../../Departments/Commerce.md), and [Department of Defense](../../Departments/DoD.md).
+
+<UppMap id="world-overview" />
 
 <UppChart id="global-democracy-trend" />
 

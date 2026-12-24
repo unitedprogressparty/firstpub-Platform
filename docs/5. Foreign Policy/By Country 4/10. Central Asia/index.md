@@ -11,6 +11,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Pik_Pobedy_and_Vazha
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+import UppMap from '@site/src/components/Maps/UppMap';
 
 # Central Asia: Strategic U.S. Foreign Policy Analysis
 
@@ -18,6 +19,8 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of South and Central Asian Affairs (SCA)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
 > **Regional Coordination:** 10. Central Asia · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppMap id="region-central-asia" />
 
 <UppChart id="countries/region-central-asia" />
 

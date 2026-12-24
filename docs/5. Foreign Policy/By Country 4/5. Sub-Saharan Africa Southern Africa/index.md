@@ -11,11 +11,14 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Heading_South_to_Nel
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+import UppMap from '@site/src/components/Maps/UppMap';
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of African Affairs (AF)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
 > **Regional Coordination:** 5. Sub-Saharan Africa Southern Africa · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppMap id="region-sub-saharan-africa-southern-africa" />
 
 <UppChart id="countries/region-sub-saharan-africa-southern-africa" />
 

@@ -11,6 +11,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Dakar_skyline_da_gor
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+import UppMap from '@site/src/components/Maps/UppMap';
 
 # Sub-Saharan Africa: Western Africa - Strategic U.S. Foreign Policy Analysis
 
@@ -18,6 +19,8 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of African Affairs (AF)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
 > **Regional Coordination:** 2. Sub-Saharan Africa Western Africa · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppMap id="region-sub-saharan-africa-western-africa" />
 
 <UppChart id="countries/region-sub-saharan-africa-western-africa" />
 

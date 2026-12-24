@@ -11,6 +11,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Lake_Atitlan_at_sunr
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+import UppMap from '@site/src/components/Maps/UppMap';
 
 # Central America: Strategic U.S. Foreign Policy Analysis
 
@@ -18,6 +19,8 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Assigned Implementing Agencies:** [**Department of State**](../../../Departments/DOS.md) (*Bureau of Western Hemisphere Affairs (WHA)*) · [**USAID**](../../../Agencies/USAID.md) · [**Commerce & USTR**](../../../Departments/Commerce.md) · [**Defense**](../../../Departments/DoD.md)  
 > **Regional Coordination:** 16. Central America · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
+
+<UppMap id="region-central-america" />
 
 <UppChart id="countries/region-central-america" />
 

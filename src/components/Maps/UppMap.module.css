@@ -81,6 +81,31 @@
   stroke: #f4a090;
 }
 
+[data-theme='dark'] .mapWrap :global(.upp-map-locator-ring) {
+  fill: rgba(214, 101, 82, 0.22);
+  stroke: #e07b6a;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-region-focus) {
+  fill: #327a8c;
+  stroke: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-world-ocean) {
+  fill: #11222c;
+  stroke: rgba(142, 184, 196, 0.28);
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-world-land) {
+  fill: #367e90;
+  stroke: #11222c;
+}
+
+[data-theme='dark'] .mapWrap :global(.upp-map-world-label) {
+  fill: #eef4f6;
+  stroke: #11222c;
+}
+
 [data-theme='dark'] .mapWrap :global(.upp-map-cap-ring) {
   fill: #161b1e;
 }
