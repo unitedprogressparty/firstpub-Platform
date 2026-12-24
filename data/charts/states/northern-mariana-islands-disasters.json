@@ -1,0 +1,37 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Climate & Disasters · Northern Mariana Islands",
+  "title": "Federal Disaster Declarations by Hazard in Northern Mariana Islands",
+  "subtitle": "29 unique FEMA declarations since 1980 (top hazard types)",
+  "yFormat": "integer",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "bars": [
+    {
+      "label": "Typhoon",
+      "value": 20,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Tropical Storm",
+      "value": 6,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Biological",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Hurricane",
+      "value": 1,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/northern-mariana-islands-disasters",
+  "updated": "2026-12-23"
+}

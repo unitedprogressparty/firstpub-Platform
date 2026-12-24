@@ -1,0 +1,128 @@
+{
+  "type": "line-gap",
+  "kicker": "Labor Market · Michigan",
+  "title": "Unemployment Rate: Michigan vs. U.S.",
+  "subtitle": "Annual average unemployment rate, percent of labor force (2015–2024)",
+  "yFormat": "percent",
+  "yLabel": "Unemployment (%)",
+  "source": "U.S. Bureau of Labor Statistics (LAUS / CPS)",
+  "sourceUrl": "https://www.bls.gov/lau/",
+  "series": [
+    {
+      "id": "state",
+      "label": "Michigan",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 5.42,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 4.99,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 4.58,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 4.17,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 4.08,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 10.08,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 5.69,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 4.15,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 3.9,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 4.68,
+          "label": "2024"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "label": "U.S. Avg",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2015,
+          "y": 5.27,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 4.88,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 4.36,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 3.89,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 3.68,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 8.1,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 5.35,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 3.65,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 3.62,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 4.02,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "id": "states/michigan-unemployment",
+  "updated": "2026-12-23"
+}

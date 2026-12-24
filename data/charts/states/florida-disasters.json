@@ -1,0 +1,55 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Climate & Disasters · Florida",
+  "title": "Federal Disaster Declarations by Hazard in Florida",
+  "subtitle": "173 unique FEMA declarations since 1980 (top hazard types)",
+  "yFormat": "integer",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "bars": [
+    {
+      "label": "Fire",
+      "value": 69,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Hurricane",
+      "value": 54,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Severe Storm",
+      "value": 23,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Flood",
+      "value": 8,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Tropical Storm",
+      "value": 7,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Biological",
+      "value": 4,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Freezing",
+      "value": 4,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/florida-disasters",
+  "updated": "2026-12-23"
+}

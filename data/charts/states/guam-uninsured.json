@@ -1,0 +1,78 @@
+{
+  "type": "line-gap",
+  "kicker": "Healthcare Access · Guam",
+  "title": "Uninsured Adults (18–64): Guam vs. U.S. Median",
+  "subtitle": "Share of working-age adults without health coverage (2021–2025)",
+  "yFormat": "percent",
+  "yLabel": "Uninsured (%)",
+  "source": "CDC BRFSS Prevalence Data",
+  "sourceUrl": "https://data.cdc.gov/Behavioral-Risk-Factors/Behavioral-Risk-Factor-Surveillance-System-BRFSS-P/dttw-5yxu",
+  "series": [
+    {
+      "id": "state",
+      "label": "Guam",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2021,
+          "y": 14.9,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 15.4,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 16.7,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 15.9,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 7.1,
+          "label": "2025"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "label": "U.S. Median",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2021,
+          "y": 9.1,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 8.9,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 9.3,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 9.7,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 9.6,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "id": "states/guam-uninsured",
+  "updated": "2026-12-23"
+}

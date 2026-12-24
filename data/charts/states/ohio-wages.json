@@ -1,0 +1,128 @@
+{
+  "type": "line-gap",
+  "kicker": "Wages & Labor · Ohio",
+  "title": "Average Hourly Wages: Ohio vs. U.S.",
+  "subtitle": "Private-sector average hourly earnings, nominal USD/hr (2015–2024)",
+  "yFormat": "currency",
+  "yLabel": "$/hour",
+  "source": "U.S. Bureau of Labor Statistics (BLS)",
+  "sourceUrl": "https://www.bls.gov/sae/",
+  "series": [
+    {
+      "id": "state",
+      "label": "Ohio",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 22.75,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 23.4,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 24.03,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 24.81,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 25.33,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 26.05,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 27.46,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 29.26,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 30.79,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 31.92,
+          "label": "2024"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "label": "U.S. Avg",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2015,
+          "y": 25.01,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 25.65,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 26.31,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 27.1,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 28.0,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 29.36,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 30.61,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 32.26,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 33.7,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 35.06,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "id": "states/ohio-wages",
+  "updated": "2026-12-23"
+}

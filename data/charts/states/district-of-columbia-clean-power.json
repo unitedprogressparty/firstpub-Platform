@@ -1,0 +1,148 @@
+{
+  "type": "line-gap",
+  "kicker": "Energy Transition · District of Columbia",
+  "title": "Clean Electricity Share: District of Columbia vs. U.S.",
+  "subtitle": "Renewables plus nuclear share of electricity generation (2014–2025)",
+  "yFormat": "percent",
+  "yLabel": "Clean share (%)",
+  "source": "Ember U.S. Electricity Data",
+  "sourceUrl": "https://ember-energy.org/data/us-electricity-data/",
+  "series": [
+    {
+      "id": "state",
+      "label": "District of Columbia",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2014,
+          "y": 31.6,
+          "label": "2014"
+        },
+        {
+          "x": 2015,
+          "y": 80.2,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 85.1,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 87.9,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 88.8,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 65.8,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 64.4,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 66.8,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 79.7,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 79.6,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 80.0,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 87.9,
+          "label": "2025"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "label": "U.S. Avg",
+      "color": "#8c7a6b",
+      "data": [
+        {
+          "x": 2014,
+          "y": 32.8,
+          "label": "2014"
+        },
+        {
+          "x": 2015,
+          "y": 33.1,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 35.0,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 37.3,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 36.7,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 37.8,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 39.9,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 39.5,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 40.3,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 40.9,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 41.9,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 43.0,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "id": "states/district-of-columbia-clean-power",
+  "updated": "2026-12-23"
+}

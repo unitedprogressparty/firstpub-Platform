@@ -1,0 +1,76 @@
+{
+  "type": "single-area",
+  "kicker": "Public Health & 988 Crisis · Maine",
+  "title": "Annual Drug Overdose Deaths in Maine",
+  "subtitle": "12-month-ending December provisional overdose fatalities (2015–2025)",
+  "yFormat": "integer",
+  "yLabel": "Deaths",
+  "source": "CDC NCHS Provisional Drug Overdose Counts",
+  "sourceUrl": "https://data.cdc.gov/NCHS/VSRR-Provisional-Drug-Overdose-Death-Counts/xkb8-kh2a",
+  "series": [
+    {
+      "id": "od",
+      "label": "Maine",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 267,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 357,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 409,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 338,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 362,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 490,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 620,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 706,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 592,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 478,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 376,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "id": "states/maine-overdoses",
+  "updated": "2026-12-23"
+}

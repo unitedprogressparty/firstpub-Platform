@@ -1,0 +1,76 @@
+{
+  "type": "single-area",
+  "kicker": "Public Health & 988 Crisis · New Mexico",
+  "title": "Annual Drug Overdose Deaths in New Mexico",
+  "subtitle": "12-month-ending December provisional overdose fatalities (2015–2025)",
+  "yFormat": "integer",
+  "yLabel": "Deaths",
+  "source": "CDC NCHS Provisional Drug Overdose Counts",
+  "sourceUrl": "https://data.cdc.gov/NCHS/VSRR-Provisional-Drug-Overdose-Death-Counts/xkb8-kh2a",
+  "series": [
+    {
+      "id": "od",
+      "label": "New Mexico",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 496,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 494,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 494,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 525,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 609,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 792,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 1040,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 1007,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 994,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 784,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 961,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "id": "states/new-mexico-overdoses",
+  "updated": "2026-12-23"
+}

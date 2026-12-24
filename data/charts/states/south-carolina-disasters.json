@@ -1,0 +1,55 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Climate & Disasters · South Carolina",
+  "title": "Federal Disaster Declarations by Hazard in South Carolina",
+  "subtitle": "48 unique FEMA declarations since 1980 (top hazard types)",
+  "yFormat": "integer",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "bars": [
+    {
+      "label": "Hurricane",
+      "value": 19,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Fire",
+      "value": 7,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Severe Storm",
+      "value": 5,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Severe Ice Storm",
+      "value": 5,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Flood",
+      "value": 4,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Tropical Storm",
+      "value": 3,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Biological",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/south-carolina-disasters",
+  "updated": "2026-12-23"
+}

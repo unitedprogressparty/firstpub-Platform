@@ -1,0 +1,55 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Climate & Disasters · Alabama",
+  "title": "Federal Disaster Declarations by Hazard in Alabama",
+  "subtitle": "87 unique FEMA declarations since 1980 (top hazard types)",
+  "yFormat": "integer",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "bars": [
+    {
+      "label": "Severe Storm",
+      "value": 43,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Hurricane",
+      "value": 25,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Fire",
+      "value": 9,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Biological",
+      "value": 4,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Tornado",
+      "value": 3,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Flood",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Snowstorm",
+      "value": 1,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/alabama-disasters",
+  "updated": "2026-12-23"
+}

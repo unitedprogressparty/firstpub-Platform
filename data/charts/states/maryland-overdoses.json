@@ -1,0 +1,76 @@
+{
+  "type": "single-area",
+  "kicker": "Public Health & 988 Crisis · Maryland",
+  "title": "Annual Drug Overdose Deaths in Maryland",
+  "subtitle": "12-month-ending December provisional overdose fatalities (2015–2025)",
+  "yFormat": "integer",
+  "yLabel": "Deaths",
+  "source": "CDC NCHS Provisional Drug Overdose Counts",
+  "sourceUrl": "https://data.cdc.gov/NCHS/VSRR-Provisional-Drug-Overdose-Death-Counts/xkb8-kh2a",
+  "series": [
+    {
+      "id": "od",
+      "label": "Maryland",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 1320,
+          "label": "2015"
+        },
+        {
+          "x": 2016,
+          "y": 2074,
+          "label": "2016"
+        },
+        {
+          "x": 2017,
+          "y": 2284,
+          "label": "2017"
+        },
+        {
+          "x": 2018,
+          "y": 2393,
+          "label": "2018"
+        },
+        {
+          "x": 2019,
+          "y": 2360,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 2761,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 2724,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 2523,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 2493,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 1750,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 1386,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "id": "states/maryland-overdoses",
+  "updated": "2026-12-23"
+}

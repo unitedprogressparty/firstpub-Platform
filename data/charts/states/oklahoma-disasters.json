@@ -1,0 +1,55 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Climate & Disasters · Oklahoma",
+  "title": "Federal Disaster Declarations by Hazard in Oklahoma",
+  "subtitle": "237 unique FEMA declarations since 1980 (top hazard types)",
+  "yFormat": "integer",
+  "source": "FEMA OpenFEMA Disaster Declarations",
+  "sourceUrl": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+  "bars": [
+    {
+      "label": "Fire",
+      "value": 137,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Severe Storm",
+      "value": 48,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Biological",
+      "value": 17,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Severe Ice Storm",
+      "value": 12,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Flood",
+      "value": 10,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Tornado",
+      "value": 9,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Human Cause",
+      "value": 2,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/oklahoma-disasters",
+  "updated": "2026-12-23"
+}

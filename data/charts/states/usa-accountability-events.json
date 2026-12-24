@@ -1,0 +1,103 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Accountability Database · 56 Jurisdictions",
+  "title": "Top 15 States by Documented Federal Accountability Events",
+  "subtitle": "Verified Term-1 and Term-2 events tagged to state jurisdictions in the UPP Explorer",
+  "yFormat": "integer",
+  "source": "UPP Accountability Explorer Database",
+  "sourceUrl": "https://unitedprogressparty.com/explorer/",
+  "bars": [
+    {
+      "label": "New York",
+      "value": 1008,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "California",
+      "value": 257,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Texas",
+      "value": 233,
+      "highlight": true,
+      "color": "#b84a39"
+    },
+    {
+      "label": "Minnesota",
+      "value": 138,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Florida",
+      "value": 123,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Illinois",
+      "value": 99,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Massachusetts",
+      "value": 96,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Georgia",
+      "value": 89,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Alaska",
+      "value": 76,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Louisiana",
+      "value": 65,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Virginia",
+      "value": 64,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Arizona",
+      "value": 58,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Maryland",
+      "value": 50,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Oregon",
+      "value": 50,
+      "highlight": false,
+      "color": "#1d6576"
+    },
+    {
+      "label": "Pennsylvania",
+      "value": 49,
+      "highlight": false,
+      "color": "#1d6576"
+    }
+  ],
+  "id": "states/usa-accountability-events",
+  "updated": "2026-12-23"
+}
