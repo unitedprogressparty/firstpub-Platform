@@ -86,6 +86,11 @@ function resolveLabelCollisions(items, minGap = 16) {
   return sorted;
 }
 
+function truncLabel(text, maxLen = 22) {
+  const s = String(text || '');
+  return s.length > maxLen ? `${s.slice(0, maxLen - 1).trimEnd()}…` : s;
+}
+
 function slugHeader(text, fallback) {
   if (!text) return fallback;
   return text
@@ -184,10 +189,10 @@ function LineChartSvg({chart}) {
     const rawMin =
       chart.minY != null
         ? chart.minY
-        : chart.yFormat === 'percent'
-          ? 0
-          : ysMin < 0
-            ? ysMin * 1.08
+        : ysMin < 0
+          ? ysMin * 1.08
+          : chart.yFormat === 'percent'
+            ? 0
             : ysMin * 0.94;
     const rawMax = ysMax <= 0 ? 0.1 : ysMax * 1.06;
     const yi = niceTicks(rawMin, rawMax, 5);
@@ -324,7 +329,7 @@ function LineChartSvg({chart}) {
         )}
 
         {/* Zero reference line when crossing zero */}
-        {chart.zeroLine && yInfo.min < 0 && yInfo.max > 0 && (
+        {yInfo.min < 0 && yInfo.max > 0 && (
           <line
             x1={M.left}
             x2={M.left + PW}
@@ -382,7 +387,8 @@ function LineChartSvg({chart}) {
           <g key={lbl.id}>
             <circle cx={lbl.x - 8} cy={yScale(lbl.value)} r="3.8" fill={lbl.color} />
             <text x={lbl.x} y={lbl.y - 2} className={styles.endLabel} fill={lbl.color}>
-              {lbl.label}
+              <title>{lbl.label}</title>
+              {truncLabel(lbl.label, 21)}
             </text>
             <text x={lbl.x} y={lbl.y + 11} className={styles.endValue}>
               {formatY(lbl.value, chart.yFormat)}
@@ -663,7 +669,8 @@ function HorizontalBarChartSvg({chart}) {
                 textAnchor="end"
                 className={b.highlight ? styles.barLabelHighlight : styles.barLabel}
               >
-                {b.label}
+                <title>{b.label}</title>
+                {truncLabel(b.label, 24)}
               </text>
               <rect
                 x={BM.left}
@@ -780,7 +787,8 @@ function StackedBarChartSvg({chart}) {
                 textAnchor="end"
                 className={r.highlight ? styles.barLabelHighlight : styles.barLabel}
               >
-                {r.label}
+                <title>{r.label}</title>
+                {truncLabel(r.label, 30)}
               </text>
               {segs.map((s, si) => {
                 const val = Math.max(0, Number(r.values?.[s.id] || 0));
@@ -910,7 +918,8 @@ function DumbbellChartSvg({chart}) {
                 textAnchor="end"
                 className={r.highlight ? styles.barLabelHighlight : styles.barLabel}
               >
-                {r.label}
+                <title>{r.label}</title>
+                {truncLabel(r.label, 30)}
               </text>
               <line x1={x0} x2={x1} y1={cy} y2={cy} stroke={ec} strokeWidth="3.5" strokeLinecap="round" opacity="0.6" />
               <circle cx={x0} cy={cy} r={r.highlight ? 6 : 5} fill={startColor} stroke="#fff" strokeWidth="1.2" />
@@ -1116,7 +1125,8 @@ function LollipopChartSvg({chart}) {
                 textAnchor="end"
                 className={b.highlight ? styles.barLabelHighlight : styles.barLabel}
               >
-                {b.label}
+                <title>{b.label}</title>
+                {truncLabel(b.label, 30)}
               </text>
               <line x1={LM.left} x2={xEnd} y1={cy} y2={cy} stroke={color} strokeWidth={b.highlight ? 3.2 : 2.3} />
               <circle cx={xEnd} cy={cy} r={b.highlight ? 6.5 : 5.2} fill={color} stroke="#fff" strokeWidth="1.2" />
