@@ -1,0 +1,62 @@
+{
+  "id": "usaspending-nasa-budget",
+  "type": "single-area",
+  "kicker": "NASA Budget · USAspending.gov",
+  "title": "NASA budgetary resources stood at $39.9B in FY2026",
+  "subtitle": "Annual total budgetary resources for NASA ($B, FY2017–FY2026, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Budgetary resources ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov (NASA 080)",
+  "sourceUrl": "https://www.usaspending.gov/agency/national-aeronautics-and-space-administration",
+  "series": [
+    {
+      "id": "nasa",
+      "label": "NASA resources ($B)",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2017,
+          "y": 24.1
+        },
+        {
+          "x": 2018,
+          "y": 25.4
+        },
+        {
+          "x": 2019,
+          "y": 26.4
+        },
+        {
+          "x": 2020,
+          "y": 27.7
+        },
+        {
+          "x": 2021,
+          "y": 27.9
+        },
+        {
+          "x": 2022,
+          "y": 29.2
+        },
+        {
+          "x": 2023,
+          "y": 30.9
+        },
+        {
+          "x": 2024,
+          "y": 30.1
+        },
+        {
+          "x": 2025,
+          "y": 41.5
+        },
+        {
+          "x": 2026,
+          "y": 39.9
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

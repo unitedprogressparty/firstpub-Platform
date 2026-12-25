@@ -1,0 +1,62 @@
+{
+  "id": "usaspending-usda-budget",
+  "type": "single-area",
+  "kicker": "USDA Budget · USAspending.gov",
+  "title": "Department of Agriculture budgetary resources stood at $424.4B in FY2026",
+  "subtitle": "Annual total budgetary resources for Department of Agriculture ($B, FY2017–FY2026, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Budgetary resources ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov (USDA 012)",
+  "sourceUrl": "https://www.usaspending.gov/agency/usda",
+  "series": [
+    {
+      "id": "usda",
+      "label": "USDA resources ($B)",
+      "color": "#3f7d58",
+      "data": [
+        {
+          "x": 2017,
+          "y": 220.5
+        },
+        {
+          "x": 2018,
+          "y": 224.4
+        },
+        {
+          "x": 2019,
+          "y": 242.5
+        },
+        {
+          "x": 2020,
+          "y": 322.4
+        },
+        {
+          "x": 2021,
+          "y": 392.4
+        },
+        {
+          "x": 2022,
+          "y": 431.9
+        },
+        {
+          "x": 2023,
+          "y": 475.2
+        },
+        {
+          "x": 2024,
+          "y": 437.2
+        },
+        {
+          "x": 2025,
+          "y": 463.6
+        },
+        {
+          "x": 2026,
+          "y": 424.4
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

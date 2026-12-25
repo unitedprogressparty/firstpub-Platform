@@ -1,0 +1,62 @@
+{
+  "id": "usaspending-nsf-budget",
+  "type": "single-area",
+  "kicker": "NSF Budget · USAspending.gov",
+  "title": "National Science Foundation budgetary resources stood at $10.0B in FY2026",
+  "subtitle": "Annual total budgetary resources for National Science Foundation ($B, FY2017–FY2026, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Budgetary resources ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov (NSF 049)",
+  "sourceUrl": "https://www.usaspending.gov/agency/national-science-foundation",
+  "series": [
+    {
+      "id": "nsf",
+      "label": "NSF resources ($B)",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2017,
+          "y": 8.1
+        },
+        {
+          "x": 2018,
+          "y": 8.5
+        },
+        {
+          "x": 2019,
+          "y": 8.8
+        },
+        {
+          "x": 2020,
+          "y": 9.1
+        },
+        {
+          "x": 2021,
+          "y": 10.0
+        },
+        {
+          "x": 2022,
+          "y": 10.2
+        },
+        {
+          "x": 2023,
+          "y": 11.1
+        },
+        {
+          "x": 2024,
+          "y": 10.8
+        },
+        {
+          "x": 2025,
+          "y": 10.7
+        },
+        {
+          "x": 2026,
+          "y": 10.0
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}
