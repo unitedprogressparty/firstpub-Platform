@@ -1,0 +1,43 @@
+{
+  "type": "lollipop",
+  "kicker": "Massachusetts · CFPB Consumer Complaints",
+  "title": "Massachusetts: Credit reporting drives the bulk of CFPB consumer complaints",
+  "subtitle": "Cumulative consumer finance complaints filed by state residents (thousands, CFPB)",
+  "yFormat": "thousands",
+  "source": "Consumer Financial Protection Bureau (Complaint API)",
+  "sourceUrl": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+  "bars": [
+    {
+      "label": "Credit Reporting",
+      "value": 197.7,
+      "highlight": true
+    },
+    {
+      "label": "Debt Collection",
+      "value": 15.1,
+      "highlight": false
+    },
+    {
+      "label": "Credit Cards",
+      "value": 13.1,
+      "highlight": false
+    },
+    {
+      "label": "Bank Accounts",
+      "value": 9.9,
+      "highlight": false
+    },
+    {
+      "label": "Mortgages",
+      "value": 9.6,
+      "highlight": false
+    },
+    {
+      "label": "Student Loans",
+      "value": 4.0,
+      "highlight": false
+    }
+  ],
+  "id": "states/massachusetts-cfpb-complaints",
+  "updated": "2026-12"
+}

@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Congressional Budget Office (CBO)
 
-<UppChart id="national-debt-gdp" />
+<UppChart id="top-marginal-tax-history" />
 
 > **Navigation:** [U.S. Congress Mandate](../Congress_Legislative_Mandate.md) · [Platform Implementation Matrix](../index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established under the Congressional Budget and Impoundment Control Act of 1974 (2 U.S.C. § 601 et seq.), CBO supplies Congress with objective, nonpartisan budgetary and economic analyses, statutory cost estimates for reported legislation, baseline fiscal projections, and distributional assessments to inform federal taxing, spending, and debt-management decisions.
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="effective-tax-rate-billionaires" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Railroad Retirement Board (RRB)
 
-<UppChart id="big-three-sp500-voting" />
+<UppChart id="us-vs-peer-rail-transit-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Railroad Retirement Board administers comprehensive federal retirement, disability, survivor, unemployment, and sickness benefit programs for railroad workers and their families under the Railroad Retirement Act and the Railroad Unemployment Insurance Act (RUIA).
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="imf-sovereign-debt-g7" />
 
 ## Forward-Facing UPP Governing Mandate
 

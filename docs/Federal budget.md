@@ -17,7 +17,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** Annual President's Budget & Congressional Budget Resolution · [Full Platform Implementation Matrix](./Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppChart id="federal-outlays-breakdown" />
+<UppChart id="usaspending-agency-outlays-compare" />
 
 ## The Federal Budget in Data
 
@@ -238,15 +238,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
    32. Miscellaneous Sources  
    33. Interest on Federal Loans
 
-<UppChart id="federal-discretionary-mix" />
+<UppChart id="usaspending-dod-budget-trajectory" />
 
 <UppChart id="federal-revenue-sources" />
 
-<UppChart id="corporate-tax-revenue-share" />
+<UppChart id="sec-corporate-effective-tax-rates" />
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="treasury-avg-debt-interest-rate" />
 
-<UppChart id="us-defense-vs-diplomacy-budget" />
+<UppChart id="usaspending-civilian-agencies-shift" />
 
 <UppChart id="irs-audit-rate-millionaires-vs-eitc" />
 

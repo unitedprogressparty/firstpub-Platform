@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Surface Transportation Board (STB)
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="sec-oil-majors-profit-surge" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Surface Transportation Board (STB) is an independent adjudicatory and economic regulatory agency overseeing freight rail, passenger rail access disputes, certain interstate bus and pipeline rates, and rail mergers, abandonments, and track constructions. Charged with maintaining a competitive, reliable, and financially sound national rail network, it enforces common-carrier obligations across the dominant Class I freight railroads.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="congress-reelection-vs-approval" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. International Development Finance Corporation (DFC)
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="food-prices-vs-cpi" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The U.S. International Development Finance Corporation (DFC) is America's development bank, established under the BUILD Act of 2018 (22 U.S.C. § 9601 et seq.). In 2019, DFC absorbed the former Overseas Private Investment Corporation (OPIC) alongside USAID's Development Credit Authority, consolidating equity investing, direct debt, loan guarantees, political risk insurance, and technical assistance under one balance sheet. Its mandate is to mobilize private capital into low- and lower-middle-income countries to deliver measurable development impact while advancing transparent, market-based growth.
 
-<UppChart id="agribusiness-four-firm-share" />
+<UppChart id="us-power-additions-mix" />
 
 ## Forward-Facing UPP Governing Mandate
 

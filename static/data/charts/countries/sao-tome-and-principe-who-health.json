@@ -1,0 +1,32 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "São Tomé and Príncipe · WHO Health Coverage",
+  "title": "São Tomé and Príncipe: UHC Service Coverage Index moved from 41 (2000) to 60 (2023)",
+  "subtitle": "WHO Universal Health Coverage Service Coverage Index (0–100) vs. global median",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "referenceLine": {
+    "value": 72.0,
+    "label": "Global median: 72"
+  },
+  "bars": [
+    {
+      "label": "São Tomé and Príncipe (2000)",
+      "value": 41.0,
+      "highlight": false
+    },
+    {
+      "label": "São Tomé and Príncipe (2023)",
+      "value": 60.0,
+      "highlight": true
+    },
+    {
+      "label": "Global median",
+      "value": 72.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/sao-tome-and-principe-who-health",
+  "updated": "2026-12"
+}

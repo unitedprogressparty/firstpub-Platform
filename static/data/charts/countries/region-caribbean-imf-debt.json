@@ -1,0 +1,79 @@
+{
+  "type": "lollipop",
+  "kicker": "Caribbean · IMF Fiscal Outlook",
+  "title": "Caribbean: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 71.0,
+    "label": "Regional median: 71.0%"
+  },
+  "bars": [
+    {
+      "label": "Saint Vincent and th",
+      "value": 107.7,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Dominica",
+      "value": 99.9,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Barbados",
+      "value": 96.2,
+      "year": 2025
+    },
+    {
+      "label": "Trinidad and Tobago",
+      "value": 84.0,
+      "year": 2025
+    },
+    {
+      "label": "Saint Lucia",
+      "value": 76.8,
+      "year": 2025
+    },
+    {
+      "label": "Bahamas",
+      "value": 71.7,
+      "year": 2025
+    },
+    {
+      "label": "Antigua and Barbuda",
+      "value": 70.2,
+      "year": 2025
+    },
+    {
+      "label": "Grenada",
+      "value": 69.4,
+      "year": 2025
+    },
+    {
+      "label": "Jamaica",
+      "value": 66.0,
+      "year": 2025
+    },
+    {
+      "label": "Dominican Republic",
+      "value": 59.0,
+      "year": 2025
+    },
+    {
+      "label": "Saint Kitts and Nevi",
+      "value": 58.7,
+      "year": 2025
+    },
+    {
+      "label": "Haiti",
+      "value": 12.3,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-caribbean-imf-debt",
+  "updated": "2026-12"
+}

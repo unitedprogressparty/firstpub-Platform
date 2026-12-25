@@ -1,0 +1,122 @@
+{
+  "type": "single-area",
+  "kicker": "Tunisia · SIPRI Defense Data",
+  "title": "Tunisia: Military spending stood at 2.5% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 1.55
+        },
+        {
+          "x": 2001,
+          "y": 1.52
+        },
+        {
+          "x": 2002,
+          "y": 1.49
+        },
+        {
+          "x": 2003,
+          "y": 1.48
+        },
+        {
+          "x": 2004,
+          "y": 1.43
+        },
+        {
+          "x": 2005,
+          "y": 1.45
+        },
+        {
+          "x": 2006,
+          "y": 1.45
+        },
+        {
+          "x": 2007,
+          "y": 1.26
+        },
+        {
+          "x": 2008,
+          "y": 1.29
+        },
+        {
+          "x": 2009,
+          "y": 1.29
+        },
+        {
+          "x": 2010,
+          "y": 1.24
+        },
+        {
+          "x": 2011,
+          "y": 1.49
+        },
+        {
+          "x": 2012,
+          "y": 1.44
+        },
+        {
+          "x": 2013,
+          "y": 1.56
+        },
+        {
+          "x": 2014,
+          "y": 1.81
+        },
+        {
+          "x": 2015,
+          "y": 2.14
+        },
+        {
+          "x": 2016,
+          "y": 2.22
+        },
+        {
+          "x": 2017,
+          "y": 2.03
+        },
+        {
+          "x": 2018,
+          "y": 1.98
+        },
+        {
+          "x": 2019,
+          "y": 2.38
+        },
+        {
+          "x": 2020,
+          "y": 2.71
+        },
+        {
+          "x": 2021,
+          "y": 2.63
+        },
+        {
+          "x": 2022,
+          "y": 2.57
+        },
+        {
+          "x": 2023,
+          "y": 2.49
+        },
+        {
+          "x": 2024,
+          "y": 2.51
+        }
+      ]
+    }
+  ],
+  "id": "countries/tunisia-sipri-defense",
+  "updated": "2026-12"
+}

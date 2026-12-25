@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Agriculture (USDA)
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="tax-haven-profit-shifting" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**113 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Agriculture (USDA) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/USDA.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=USDA)
 
@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Department of Agriculture shapes how America grows food, manages national forests, and feeds low-income families through SNAP and school nutrition. Current Farm Bill subsidies heavily favor giant agribusiness monocultures and corporate middlemen over family farmers, soil health, and fresh nutrition.
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="openfda-recalls-by-year" />
 
 UPP redirects agricultural subsidies toward living topsoil, drought resilience, family-farm parity prices, and direct regional farm-to-school supply chains that fund universal free school breakfast and lunch. USDA invests aggressively in public R&D for resilient genetically engineered crops and cultivated meat, strengthens SNAP nutrition incentives, enforces humane animal-welfare standards, and practices multi-benefit Forest Service stewardship.
 
@@ -57,7 +57,7 @@ UPP redirects agricultural subsidies toward living topsoil, drought resilience, 
 
 ## Covered Bureaus, Divisions & Statutory Components
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="corporate-tax-revenue-share" />
 
 - Food and Nutrition Service (FNS / SNAP / WIC)
 - U.S. Forest Service (FS)

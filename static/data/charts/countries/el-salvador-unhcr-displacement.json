@@ -1,0 +1,156 @@
+{
+  "type": "multi-line",
+  "kicker": "El Salvador · UNHCR Displacement",
+  "title": "Forced displacement originating from El Salvador (thousands, 2015–2024)",
+  "subtitle": "Refugees, asylum seekers, and internally displaced persons (thousands, UNHCR)",
+  "yFormat": "thousands",
+  "yLabel": "People (thousands)",
+  "minY": 0,
+  "source": "UNHCR Refugee Data Finder API",
+  "sourceUrl": "https://www.unhcr.org/refugee-statistics/",
+  "series": [
+    {
+      "id": "ref",
+      "label": "Refugees (K)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 14.8
+        },
+        {
+          "x": 2016,
+          "y": 19.6
+        },
+        {
+          "x": 2017,
+          "y": 25.9
+        },
+        {
+          "x": 2018,
+          "y": 32.6
+        },
+        {
+          "x": 2019,
+          "y": 41.8
+        },
+        {
+          "x": 2020,
+          "y": 45.6
+        },
+        {
+          "x": 2021,
+          "y": 52.0
+        },
+        {
+          "x": 2022,
+          "y": 58.6
+        },
+        {
+          "x": 2023,
+          "y": 68.6
+        },
+        {
+          "x": 2024,
+          "y": 71.8
+        }
+      ]
+    },
+    {
+      "id": "idp",
+      "label": "Internally displaced (K)",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2015,
+          "y": 0.0
+        },
+        {
+          "x": 2016,
+          "y": 0.0
+        },
+        {
+          "x": 2017,
+          "y": 71.5
+        },
+        {
+          "x": 2018,
+          "y": 71.5
+        },
+        {
+          "x": 2019,
+          "y": 71.5
+        },
+        {
+          "x": 2020,
+          "y": 71.5
+        },
+        {
+          "x": 2021,
+          "y": 71.5
+        },
+        {
+          "x": 2022,
+          "y": 71.5
+        },
+        {
+          "x": 2023,
+          "y": 71.5
+        },
+        {
+          "x": 2024,
+          "y": 71.5
+        }
+      ]
+    },
+    {
+      "id": "asy",
+      "label": "Asylum seekers (K)",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 31.4
+        },
+        {
+          "x": 2016,
+          "y": 62.2
+        },
+        {
+          "x": 2017,
+          "y": 104.9
+        },
+        {
+          "x": 2018,
+          "y": 119.3
+        },
+        {
+          "x": 2019,
+          "y": 136.3
+        },
+        {
+          "x": 2020,
+          "y": 149.5
+        },
+        {
+          "x": 2021,
+          "y": 153.2
+        },
+        {
+          "x": 2022,
+          "y": 148.8
+        },
+        {
+          "x": 2023,
+          "y": 133.0
+        },
+        {
+          "x": 2024,
+          "y": 136.8
+        }
+      ]
+    }
+  ],
+  "id": "countries/el-salvador-unhcr-displacement",
+  "updated": "2026-12"
+}

@@ -16,19 +16,19 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Social Policy
 
-<UppChart id="relative-poverty-peers" />
+<UppChart id="fbi-violent-crime-long-term" />
 
 A free society protects every person's equal rights, constitutional liberties, and material dignity without trading away one freedom to defend another. Our social policy pairs bold material guarantees—Housing First, universal public education with zero voucher diversion, local journalism, and anti-corruption enforcement—with uncompromising defense of civil liberties and the Second Amendment.
 
+<UppChart id="ed-scorecard-debt-by-sector" />
+
 <UppChart id="us-homelessness-pit" />
 
-<UppChart id="incarceration-rate-peers" />
+<UppChart id="hmda-mortgage-denial-by-race" />
 
 <UppChart id="teacher-pay-penalty" />
 
 <UppChart id="firearm-deaths-by-type" />
-
-<UppChart id="dark-money-outside-spending" />
 
 <UppChart id="local-newsroom-jobs" />
 

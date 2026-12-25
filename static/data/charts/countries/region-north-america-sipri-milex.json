@@ -1,0 +1,30 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "North America · SIPRI Defense Spending",
+  "title": "North America: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "United States",
+      "value": 3.42,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Canada",
+      "value": 1.31,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Mexico",
+      "value": 0.89,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-north-america-sipri-milex",
+  "updated": "2026-12"
+}

@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "Mississippi · Federal Prime Awards",
+  "title": "Mississippi received $38.6B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/mississippi/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 30.13
+        },
+        {
+          "x": 2020,
+          "y": 37.87
+        },
+        {
+          "x": 2021,
+          "y": 40.41
+        },
+        {
+          "x": 2022,
+          "y": 33.93
+        },
+        {
+          "x": 2023,
+          "y": 37.84
+        },
+        {
+          "x": 2024,
+          "y": 36.89
+        },
+        {
+          "x": 2025,
+          "y": 38.58
+        }
+      ]
+    }
+  ],
+  "id": "states/mississippi-usaspending",
+  "updated": "2026-12"
+}

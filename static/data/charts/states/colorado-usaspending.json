@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "Colorado · Federal Prime Awards",
+  "title": "Colorado received $69.8B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/colorado/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 45.01
+        },
+        {
+          "x": 2020,
+          "y": 64.21
+        },
+        {
+          "x": 2021,
+          "y": 70.15
+        },
+        {
+          "x": 2022,
+          "y": 59.4
+        },
+        {
+          "x": 2023,
+          "y": 61.51
+        },
+        {
+          "x": 2024,
+          "y": 63.53
+        },
+        {
+          "x": 2025,
+          "y": 69.79
+        }
+      ]
+    }
+  ],
+  "id": "states/colorado-usaspending",
+  "updated": "2026-12"
+}

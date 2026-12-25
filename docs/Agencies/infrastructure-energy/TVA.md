@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Tennessee Valley Authority (TVA)
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="noaa-disasters-count-by-decade" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Tennessee Valley Authority (TVA) is a federally owned corporate agency established in 1933 to deliver low-cost electricity, flood control, navigation, watershed stewardship, and economic development across the Tennessee Valley region spanning seven southeastern states. Serving roughly 10 million residents through municipal and cooperative local power companies, it operates without private-equity dividends or shareholder extraction.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="treasury-avg-debt-interest-rate" />
 
 ## Forward-Facing UPP Governing Mandate
 

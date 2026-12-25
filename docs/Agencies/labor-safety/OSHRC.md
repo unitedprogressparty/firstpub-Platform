@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Occupational Safety and Health Review Commission is an independent adjudicatory agency that resolves contested workplace-safety citations, abatement orders, and penalties issued by OSHA under the Occupational Safety and Health Act.
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="maternal-mortality-peers" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -1,0 +1,70 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Eastern Europe · SIPRI Defense Spending",
+  "title": "Eastern Europe: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Ukraine",
+      "value": 34.48,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Russia",
+      "value": 7.05,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Poland",
+      "value": 4.15,
+      "year": 2024
+    },
+    {
+      "label": "Romania",
+      "value": 2.3,
+      "year": 2024
+    },
+    {
+      "label": "Hungary",
+      "value": 2.16,
+      "year": 2024
+    },
+    {
+      "label": "Bulgaria",
+      "value": 2.15,
+      "year": 2024
+    },
+    {
+      "label": "Belarus",
+      "value": 2.07,
+      "year": 2024
+    },
+    {
+      "label": "Slovakia",
+      "value": 2.01,
+      "year": 2024
+    },
+    {
+      "label": "Czech Republic",
+      "value": 1.92,
+      "year": 2024
+    },
+    {
+      "label": "Kosovo",
+      "value": 1.48,
+      "year": 2024
+    },
+    {
+      "label": "Moldova",
+      "value": 0.6,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-eastern-europe-sipri-milex",
+  "updated": "2026-12"
+}

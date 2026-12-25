@@ -31,4 +31,4 @@ Housing works best when we unleash abundant supply *and* enter the market oursel
 
 <UppChart id="effective-tax-rate-billionaires" />
 
-<UppChart id="renter-cost-burden-breakdown" />
+<UppChart id="oecd-tax-revenue-gdp-peers" />

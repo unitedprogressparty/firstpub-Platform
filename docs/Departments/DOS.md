@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of State (DOS)
 
-<UppChart id="us-defense-vs-diplomacy-budget" />
+<UppChart id="unhcr-global-displacement-types" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**296 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of State (DOS) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOS.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=STATE)
 
@@ -18,7 +18,7 @@ The Department of State leads American diplomacy, treaty negotiation, alliance c
 
 <UppChart id="foreign-aid-peers" />
 
-<UppChart id="world-pop-regime-type" />
+<UppChart id="rsf-press-freedom-peers" />
 
 A UPP State Department restores diplomacy as America's primary instrument abroad: rebuilding democratic alliances, repealing outdated blank-check AUMFs to end endless wars, standing up atrocity early-warning and conflict-prevention hotlines, enforcing Leahy Law human-rights standards consistently, leading binding global treaties on climate, plastics, clean water, outer space, and nuclear arms control, and executing tailored country-by-country strategies across all 19 global regions.
 
@@ -123,6 +123,6 @@ Every bilateral country strategy in `5. Foreign Policy/By Country 4/` is assigne
 - Bureau of International Narcotics and Law Enforcement Affairs (INL)
 - Office of the Legal Adviser & Office of the Inspector General (OIG)
 
-<UppChart id="unhcr-forced-displacement" />
+<UppChart id="usaspending-civilian-agencies-shift" />
 
 <UppChart id="global-extreme-poverty-1990-2025" />

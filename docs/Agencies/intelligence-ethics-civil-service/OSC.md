@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Office of Special Counsel (OSC)
 
-<UppChart id="min-wage-vs-productivity" />
+<UppChart id="competitive-house-seats-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Operating as an independent investigative and prosecutorial federal agency established under the Civil Service Reform Act of 1978, the U.S. Office of Special Counsel safeguards the merit system by investigating prohibited personnel practices, operating a confidential whistleblower disclosure channel, enforcing the Hatch Act's political-neutrality rules, and protecting uniformed servicemembers' civilian reemployment rights under USERRA. Under the United People's Party (UPP), the OSC acts as the front-line legal shield for honest public servants and taxpayers alike.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="private-union-decline" />
 
 ## Forward-Facing UPP Governing Mandate
 

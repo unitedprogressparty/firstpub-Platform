@@ -1,0 +1,45 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Northern Africa · SIPRI Defense Spending",
+  "title": "Northern Africa: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Algeria",
+      "value": 7.97,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Libya",
+      "value": 5.29,
+      "year": 2023,
+      "highlight": true
+    },
+    {
+      "label": "Morocco",
+      "value": 3.52,
+      "year": 2024
+    },
+    {
+      "label": "Tunisia",
+      "value": 2.51,
+      "year": 2024
+    },
+    {
+      "label": "Sudan",
+      "value": 0.93,
+      "year": 2021
+    },
+    {
+      "label": "Egypt",
+      "value": 0.67,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-northern-africa-sipri-milex",
+  "updated": "2026-12"
+}

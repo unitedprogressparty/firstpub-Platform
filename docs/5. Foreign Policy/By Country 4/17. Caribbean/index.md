@@ -56,6 +56,8 @@ Lastly, the Caribbean region can assist the U.S. in achieving its broader geopol
 
 Caribbean nations require support in several key areas to address domestic challenges. Economic diversification is critical, as many countries depend heavily on tourism and agriculture, making them vulnerable to external shocks. The U.S. can assist by promoting investment in technology sectors, renewable energy, and sustainable tourism, creating jobs and enhancing resilience.
 
+<UppChart id="countries/region-caribbean-imf-debt" />
+
 Additionally, Caribbean nations need assistance in strengthening their healthcare systems and emergency medical resilience against climate-driven disasters, vector-borne illnesses, and chronic noncommunicable diseases. Support for regional health infrastructure, medical supply chains, and public health initiatives will be vital for improving health outcomes and ensuring preparedness for future health emergencies.
 
 Finally, the U.S. should work with Caribbean nations to enhance educational opportunities and workforce development programs. By investing in education and skill-building initiatives, the U.S. can help foster a more competitive workforce that can adapt to the changing global economy, ultimately benefiting both the Caribbean and the United States.
@@ -67,8 +69,6 @@ Finally, the U.S. should work with Caribbean nations to enhance educational oppo
 The Caribbean is a diverse region comprising over 30 nations and territories, with a combined population of approximately 44 million people. The political systems vary widely, with some nations being democracies while others are under more authoritarian rule. The region's economic indicators show a mixed picture, with countries like the Bahamas and Barbados exhibiting higher GDP per capita, while others such as Haiti struggle with extreme poverty. The quality of life is also uneven, with many nations facing challenges related to healthcare, education, and infrastructure. Freedom index scores vary, with some nations performing well in terms of civil liberties, while others experience significant restrictions.
 
 **Importance to National/Global Interests:**
-
-<UppChart id="countries/region-caribbean-gdp" />
 
 The Caribbean's location makes it strategically important for U.S. national security and economic interests. The region serves as a critical transit point for drug trafficking and human smuggling, which directly impacts U.S. domestic security. Additionally, the Caribbean is rich in natural resources, including marine biodiversity and minerals, and has the potential to contribute to U.S. energy security through renewable energy partnerships. The region also plays an essential role in trade routes, connecting North America, South America, and Europe.
 
@@ -107,6 +107,8 @@ The Caribbean possesses valuable resources, including natural gas, minerals, and
 The Caribbean faces significant security threats, including drug trafficking, organized crime, and gang violence. Countries like Haiti and Jamaica are particularly affected, with high levels of violence undermining stability. Regional cooperation and U.S. support are essential to address these challenges and enhance security across the region.
 
 **Military Cooperation, Alliances, or Conflicts:**
+
+<UppChart id="countries/region-caribbean-rsf-press" />
 
 The U.S. has engaged in military cooperation with Caribbean nations through training programs, joint exercises, and intelligence sharing. Strengthening these ties will be crucial for enhancing regional security and addressing transnational threats.
 
@@ -148,8 +150,6 @@ The U.S. engages with Caribbean nations through various agreements and organizat
 
 **Trade Imbalances, Sanctions, or Market Access Issues:**
 
-<UppChart id="countries/region-caribbean-energy" />
-
 Caribbean nations often face trade imbalances and barriers to market access, which can hinder economic growth. The U.S. should work to reduce these barriers and promote equitable trade practices to support Caribbean economies.
 
 **Opportunities for New Trade Agreements or Partnerships:**
@@ -163,6 +163,8 @@ Emerging sectors, such as renewable energy and technology, present opportunities
 Current conflicts in Haiti and tensions related to drug trafficking significantly impact U.S.-Caribbean relations. Addressing these issues requires a comprehensive approach that includes diplomatic engagement, security cooperation, and economic support.
 
 **Terrorism, Cybersecurity, and Military Escalation Risks:**
+
+<UppChart id="countries/region-caribbean-sipri-milex" />
 
 Emerging threats, including cyber-attacks and terrorism, present new challenges for U.S.-Caribbean relations. Strengthening cybersecurity measures and enhancing information sharing will be crucial for addressing these risks.
 

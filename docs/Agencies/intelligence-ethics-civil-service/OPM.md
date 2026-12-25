@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Office of Personnel Management (OPM)
 
-<UppChart id="nlrb-union-petitions" />
+<UppChart id="childcare-cost-vs-rent" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established under the Civil Service Reform Act of 1978, the Office of Personnel Management serves as the chief human-resources agency and personnel policy manager for the federal civilian workforce, overseeing merit-system hiring, classification, pay administration, health and retirement benefits, and federal suitability vetting. Under the United People's Party (UPP), OPM builds a fiercely competent, nonpartisan, directly protected public service staffed by well-compensated professionals accountable to the public—never political loyalty tests or private staffing monopolies.
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="min-wage-vs-productivity" />
 
 ## Forward-Facing UPP Governing Mandate
 

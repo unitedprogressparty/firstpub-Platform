@@ -60,6 +60,8 @@ Eastern Asia encompasses a diverse range of countries, including China, Japan, S
 
 **Importance to National/Global Interests:**
 
+<UppChart id="countries/region-eastern-asia-imf-debt" />
+
 Eastern Asia is strategically significant due to its geopolitical location, economic prowess, and resource availability. The South China Sea serves as a critical trade route, facilitating a substantial percentage of global maritime trade. Additionally, the region is rich in natural resources, including rare earth metals, essential for modern technology. The U.S. views Eastern Asia as a critical area for countering China's influence, ensuring freedom of navigation, and maintaining a rules-based international order.
 
 **Democracy Score:**
@@ -86,8 +88,6 @@ The U.S. has engaged in various treaties and partnerships in Eastern Asia, inclu
 **Economic Interests:**
 
 **Trade Relationships:**
-
-<UppChart id="countries/region-eastern-asia-gdp" />
 
 The U.S. maintains a significant trade relationship with Eastern Asian countries, with China remaining a major trading partner despite ongoing diversification. U.S.-China bilateral goods trade has contracted from earlier peaks amid successive tariff waves and supply-chain rerouting, though imbalances remain substantial. Japan and South Korea also represent critical trade and investment partners, with major bilateral flows in autos, semiconductors, machinery, energy, and services. However, persistent trade deficits and 2025–2026 tariff negotiations have elevated market access and industrial resilience as central priorities.
 
@@ -126,6 +126,8 @@ The U.S. can leverage Eastern Asian nations' influence in multilateral organizat
 Human rights abuses in North Korea and China's repression of dissent in Hong Kong and Xinjiang significantly impact U.S.-Eastern Asia relations. The U.S. must advocate for democratic reforms and human rights protections, particularly in countries where governance practices undermine freedoms. The promotion of democracy is essential for fostering stable relationships and addressing regional challenges.
 
 **Government Stability and Policy Continuity:**
+
+<UppChart id="countries/region-eastern-asia-rsf-press" />
 
 Internal political dynamics in Eastern Asia can test governance and policy continuity—as demonstrated by South Korea's December 2024 martial-law crisis and subsequent 2025 democratic transition to President Lee Jae-myung, Japan's post-2024 LDP coalition shifts leading to Prime Minister Sanae Takaichi's 2026 mandate, tightened CCP control in Hong Kong, and persistent cross-strait pressure on Taiwan. The U.S. must monitor these developments closely, supporting democratic institutions and promoting dialogue to ensure stability.
 
@@ -168,8 +170,6 @@ Migration trends and cultural exchanges between Eastern Asia and the U.S. are si
 
 **Shared or Divergent Societal Values:**
 
-<UppChart id="countries/region-eastern-asia-energy" />
-
 While Eastern Asia shares certain cultural values with the U.S., significant differences exist, particularly concerning governance and human rights. The U.S. must approach these differences with sensitivity while advocating for shared democratic principles.
 
 **Climate Change and Environmental Challenges:**
@@ -183,6 +183,8 @@ Climate change poses significant challenges for Eastern Asia, with rising sea le
 The U.S. can work with Eastern Asian nations to promote renewable energy projects and technology sharing, addressing both climate challenges and energy security. Collaborative efforts can enhance regional resilience and sustainability.
 
 **Environmental Risks Affecting Bilateral Stability and Regional Security:**
+
+<UppChart id="countries/region-eastern-asia-sipri-milex" />
 
 Environmental degradation may exacerbate regional instability, potentially leading to resource conflicts. The U.S. must prioritize environmental cooperation to foster stability and address shared challenges.
 

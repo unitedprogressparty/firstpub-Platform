@@ -16,21 +16,21 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Healthcare
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="cms-medicare-top-drugs-spend" />
 
 Americans pay roughly double what citizens of peer democracies spend on healthcare while getting shorter lifespans, crushing medical debt, denied claims, and rural hospital closures. The problem is not a lack of medical talent or technology—it is a middleman-dominated financing system designed to extract monopoly rents from insurers, pharmacy benefit managers, and private-equity hospital chains rather than deliver care. World-class medicine should be a guaranteed public right, never a gamble tied to employment or savings.
 
+<UppChart id="cms-medicare-drug-price-growth" />
+
+<UppChart id="sec-pharma-profit-margins" />
+
+<UppChart id="who-uhc-vs-physicians-peers" />
+
+<UppChart id="openfda-recalls-by-year" />
+
 <UppChart id="us-insurance-coverage-status" />
 
-<UppChart id="us-vs-peer-drug-prices" />
-
-<UppChart id="health-admin-overhead-peers" />
-
-<UppChart id="maternal-mortality-peers" />
-
 <UppChart id="overdose-deaths-by-substance" />
-
-<UppChart id="mental-health-shortage-gap" />
 
 <UppChart id="rural-hospital-closures" />
 

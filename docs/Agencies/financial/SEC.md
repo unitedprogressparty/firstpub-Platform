@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Securities and Exchange Commission (SEC)
 
-<UppChart id="top-marginal-tax-history" />
+<UppChart id="irs-audit-rate-millionaires-vs-eitc" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Securities and Exchange Commission enforces federal securities laws, oversees equity, bond, and investment-adviser markets, mandates truthful public corporate disclosures, and polices fraud, insider trading, and market manipulation. Operating as an independent multi-member commission, the SEC protects investors and ensures capital markets allocate funds transparently toward productive economic activity rather than insider extraction.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="sec-corporate-effective-tax-rates" />
 
 ## Forward-Facing UPP Governing Mandate
 

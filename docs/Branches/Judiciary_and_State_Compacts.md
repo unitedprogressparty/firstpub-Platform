@@ -8,7 +8,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Judiciary — Interstate Compacts Mandate
 
-<UppChart id="liberal-democracy-us-peers" />
+<UppChart id="police-spend-vs-clearance" />
 
 > **Navigation:** [Platform Implementation Matrix](./index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Congressional Mandate](./Congress_Legislative_Mandate.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 
@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Structural court reform, federal sentencing policy, and multi-state constitutional compacts operate outside executive agencies. An unaccountable, ethically unbound Supreme Court majority with lifetime seats can nullify democratically enacted statutes for generations unless checked through Congress's explicit constitutional authority over court size, jurisdiction, and ethics.
 
-<UppChart id="global-temperature-anomaly" />
+<UppChart id="racial-wealth-gap-history" />
 
 UPP restores judicial legitimacy and popular sovereignty by expanding the Supreme Court to as many seats as needed to restore durable constitutional balance so no narrow lifetime faction can dominate the Court (no fewer than 24 seats, up to 45+), establishing 18-year active terms with lower-court rotation, creating an independent Judicial Ethics Board with subpoena power, narrowing presidential immunity by statute, modernizing Title 18 sentencing through the U.S. Sentencing Commission, and activating the **National Popular Vote Interstate Compact** so every American's vote counts equally.
 

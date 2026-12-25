@@ -16,9 +16,11 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Technology
 
-<UppChart id="big-tech-sp500-share" />
+<UppChart id="sec-big-tech-buybacks-vs-rd" />
 
 Technology should widen human freedom and material abundance, not hand governments a censorship switch or let surveillance monopolies hijack human attention and privacy. Right now, Washington is chasing the wrong fights—trying to police AI code like thought crime and forcing adults to upload government IDs just to use the web—while ignoring the real threats: warrantless domestic surveillance dragnets, unchecked corporate data brokerage, monopolized compute wealth, and algorithmic addiction loops aimed straight at children and gamblers.
+
+<UppChart id="big-tech-sp500-share" />
 
 <UppChart id="federal-rd-share-gdp" />
 
@@ -27,8 +29,6 @@ Technology should widen human freedom and material abundance, not hand governmen
 <UppChart id="us-data-breach-records" />
 
 <UppChart id="broadband-price-peers" />
-
-<UppChart id="data-center-electricity-share" />
 
 Our technology platform defends cognitive liberty without compromise. We reject code-level AI censorship and digital-ID traps, solving automation displacement and capital concentration through progressive taxes on hyperscale compute clusters and automated profits—funding UBI and public goods—plus "Village Well" power and water fees. We enforce ironclad Fourth Amendment limits outlawing warrantless ALPR networks, police facial recognition, FISA 702 backdoors, encryption sabotage, and government data-broker purchases, while breaking up surveillance monopolies, expanding open R&D and science-led space missions, and prosecuting cyber fraud.
 

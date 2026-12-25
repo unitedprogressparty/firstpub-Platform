@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Labor
 
-<UppChart id="national-debt-gdp" />
+<UppChart id="min-wage-vs-productivity" />
 
 Working people build and maintain every piece of this country, yet federal labor policy has left them exposed to stagnant wages, automated job displacement, punishing trade taxes, and unaffordable childcare that pushes parents out of the workforce. Real economic freedom starts with full employment, portable skills, and strong statutory rules that guarantee dignity on the job—backed by unconditional economic security so nobody has to tolerate unsafe or exploitative work just to survive.
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="ceo-worker-pay-ratio" />
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="childcare-cost-vs-rent" />
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="big-three-sp500-voting" />
 
 This section pairs active labor-market investment with honest structural reform. We expand direct federal jobs programs and paid registered apprenticeships, lower everyday consumer costs by rolling back regressive protectionist tariffs while enforcing international labor and environmental baselines, and build a universal public Care Economy with tuition-free public childcare, Pre-K, and 26 weeks of paid family and medical leave. On workplace organizing, we fiercely back private-sector unions, abolish police unions, and protect public servants through direct statutory guarantees.
 

@@ -1,0 +1,33 @@
+{
+  "type": "lollipop",
+  "kicker": "Arizona · HMDA Mortgage Equity",
+  "title": "Arizona: 2023 mortgage denial rates by applicant race",
+  "subtitle": "Percent of mortgage applications denied (denied / [originated + denied], HMDA 2023)",
+  "yFormat": "percent",
+  "source": "FFIEC / CFPB Home Mortgage Disclosure Act (HMDA 2023)",
+  "sourceUrl": "https://ffiec.cfpb.gov/data-browser/",
+  "bars": [
+    {
+      "label": "Native American",
+      "value": 43.7,
+      "highlight": true
+    },
+    {
+      "label": "Black",
+      "value": 33.8,
+      "highlight": true
+    },
+    {
+      "label": "White",
+      "value": 24.5,
+      "highlight": false
+    },
+    {
+      "label": "Asian",
+      "value": 22.7,
+      "highlight": false
+    }
+  ],
+  "id": "states/arizona-hmda-denials",
+  "updated": "2026-12"
+}

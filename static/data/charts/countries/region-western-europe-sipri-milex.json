@@ -1,0 +1,50 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Western Europe · SIPRI Defense Spending",
+  "title": "Western Europe: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "France",
+      "value": 2.05,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Netherlands",
+      "value": 1.92,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Germany",
+      "value": 1.89,
+      "year": 2024
+    },
+    {
+      "label": "Belgium",
+      "value": 1.28,
+      "year": 2024
+    },
+    {
+      "label": "Austria",
+      "value": 1.0,
+      "year": 2024
+    },
+    {
+      "label": "Luxembourg",
+      "value": 0.96,
+      "year": 2024
+    },
+    {
+      "label": "Switzerland",
+      "value": 0.72,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-western-europe-sipri-milex",
+  "updated": "2026-12"
+}

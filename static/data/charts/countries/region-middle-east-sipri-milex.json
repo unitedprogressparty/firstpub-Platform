@@ -1,0 +1,75 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Middle East · SIPRI Defense Spending",
+  "title": "Middle East: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Israel",
+      "value": 8.78,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Saudi Arabia",
+      "value": 7.3,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Qatar",
+      "value": 6.5,
+      "year": 2022
+    },
+    {
+      "label": "United Arab Emirates",
+      "value": 5.64,
+      "year": 2014
+    },
+    {
+      "label": "Oman",
+      "value": 5.59,
+      "year": 2024
+    },
+    {
+      "label": "Armenia",
+      "value": 5.48,
+      "year": 2024
+    },
+    {
+      "label": "Azerbaijan",
+      "value": 4.99,
+      "year": 2024
+    },
+    {
+      "label": "Kuwait",
+      "value": 4.84,
+      "year": 2024
+    },
+    {
+      "label": "Jordan",
+      "value": 4.8,
+      "year": 2024
+    },
+    {
+      "label": "Syria",
+      "value": 4.06,
+      "year": 2010
+    },
+    {
+      "label": "Bahrain",
+      "value": 2.89,
+      "year": 2024
+    },
+    {
+      "label": "Lebanon",
+      "value": 2.59,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-middle-east-sipri-milex",
+  "updated": "2026-12"
+}

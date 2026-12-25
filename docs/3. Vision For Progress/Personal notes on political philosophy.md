@@ -21,7 +21,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** OIRA Regulatory Restraint Standard & Cognitive Liberty Directive · [Full Platform Implementation Matrix](../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppChart id="health-admin-overhead-peers" />
+<UppChart id="who-uhc-vs-physicians-peers" />
 
 These notes outline foundational personal models and philosophical concepts regarding systemic limits, problem solving, cognition, and the nature of regulation.
 
@@ -29,7 +29,7 @@ These notes outline foundational personal models and philosophical concepts rega
 
 ## 1. The "Cowlick" Principle: Systemic Limits and "Kicking the Can"
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="cms-medicare-drug-price-growth" />
 
 * **Two Modes of Problem Solving:** When confronted with systemic friction or political conflict, problems are generally addressed in one of two ways:
   1. **Productive Resolution:** Directly resolving the underlying issue through foundational structural change.

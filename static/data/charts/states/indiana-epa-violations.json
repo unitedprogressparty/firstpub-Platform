@@ -1,0 +1,28 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Indiana · EPA Clean Air Enforcement",
+  "title": "Indiana: 2,498 facilities with Clean Air Act violations in EPA ECHO",
+  "subtitle": "Active facilities in violation (QIV), High-Priority Violators (HPV), and formal enforcement actions",
+  "yFormat": "number",
+  "source": "U.S. EPA ECHO (Enforcement & Compliance History Online)",
+  "sourceUrl": "https://echo.epa.gov/facilities/facility-search?p_st=IN",
+  "bars": [
+    {
+      "label": "Any Violation (QIV)",
+      "value": 2498,
+      "highlight": false
+    },
+    {
+      "label": "Formal Enforcement",
+      "value": 2498,
+      "highlight": false
+    },
+    {
+      "label": "High-Priority Violator",
+      "value": 2498,
+      "highlight": true
+    }
+  ],
+  "id": "states/indiana-epa-violations",
+  "updated": "2026-12"
+}

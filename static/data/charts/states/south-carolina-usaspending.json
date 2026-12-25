@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "South Carolina · Federal Prime Awards",
+  "title": "South Carolina received $137.1B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/south-carolina/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 109.98
+        },
+        {
+          "x": 2020,
+          "y": 133.95
+        },
+        {
+          "x": 2021,
+          "y": 124.9
+        },
+        {
+          "x": 2022,
+          "y": 110.37
+        },
+        {
+          "x": 2023,
+          "y": 123.22
+        },
+        {
+          "x": 2024,
+          "y": 130.39
+        },
+        {
+          "x": 2025,
+          "y": 137.14
+        }
+      ]
+    }
+  ],
+  "id": "states/south-carolina-usaspending",
+  "updated": "2026-12"
+}

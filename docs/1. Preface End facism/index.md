@@ -21,7 +21,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** Day-1 Omnibus Rescission Executive Orders & APA Rulemakings · [Full Platform Implementation Matrix](../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppChart id="liberal-democracy-us-peers" />
+<UppChart id="fedreg-executive-orders-by-year" />
 
 <!-- UNDO_NAV_START -->
 > **Full Canonical Executive Order Ledger:** Every Executive Order critiqued below links directly to its canonical dossier and embedded legal/fiscal audit. For all **513 first- and second-term orders (`EO 13765–EO 14439`)**, see the [Executive Orders Overview](./Executive%20Orders/index.md), the [Complete 513-Order Master Index](./keep%20track/every%20eo.md), and the [Day-One Omnibus Revocation Orders](./keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md).
@@ -43,7 +43,7 @@ Across both Trump administrations (`2016–2021` and `2024–Present`), our [**K
 
 The opening wave of second-term executive orders (`EO 14147–14193`, issued through February 1, 2025) launched an immediate, calculated assault on constitutional checks and balances, civil rights, and nonpartisan governance:
 
-<UppChart id="trump-eo-action-status" />
+<UppChart id="rsf-press-freedom-peers" />
 
 ### [EO 14147: Ending the Weaponization of the Federal Government](./Executive%20Orders/14147-14199/EO-14147.md)
 
@@ -410,7 +410,7 @@ enforcement at the expense of economic stability and due process.
 
 The initial January–February 2025 wave was only the opening chapter. Keep Track extends that audit across every term, agency, branch, and topic:
 
-<UppChart id="world-pop-regime-type" />
+<UppChart id="openfec-cycle-spending-surge" />
 
 - **Remaining Executive Orders (`EO 14194–14439` & First-Term `EO 13765–13984`):** All **247 subsequent Term-2 orders** and **220 Term-1 orders** are cataloged and cross-referenced in the [**Executive Orders Catalog**](./Executive%20Orders/index.md) and [**Master 513-EO Table**](./keep%20track/every%20eo.md).
 - **21 Department & Agency Ledgers + DOGE Cuts:** Track workforce purges, frozen grants, canceled leases, dropped corporate enforcement cases, and human casualties across all Cabinet Departments and Independent Agencies in [**By Agency**](./keep%20track/by_agency/index.md).
@@ -428,14 +428,14 @@ By bypassing legislative debate and judicial oversight, these measures
 threaten the very foundation of democratic governance and institutional
 integrity.
 
-<UppChart id="dark-money-outside-spending" />
+<UppChart id="trump-eo-action-status" />
 
 ## Pathways to Reversal
 
 To dismantle this authoritarian framework and restore democratic
 principles, immediate action is required:
 
-<UppChart id="us-effective-tariff-rate" />
+<UppChart id="world-pop-regime-type" />
 
 -   **Legislative Reassertion:** Congress must pass comprehensive laws
     to reestablish essential protections and constrain executive

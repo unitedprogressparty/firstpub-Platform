@@ -1,0 +1,33 @@
+{
+  "type": "lollipop",
+  "kicker": "Michigan · HMDA Mortgage Equity",
+  "title": "Michigan: 2023 mortgage denial rates by applicant race",
+  "subtitle": "Percent of mortgage applications denied (denied / [originated + denied], HMDA 2023)",
+  "yFormat": "percent",
+  "source": "FFIEC / CFPB Home Mortgage Disclosure Act (HMDA 2023)",
+  "sourceUrl": "https://ffiec.cfpb.gov/data-browser/",
+  "bars": [
+    {
+      "label": "Black",
+      "value": 42.3,
+      "highlight": true
+    },
+    {
+      "label": "Native American",
+      "value": 42.2,
+      "highlight": true
+    },
+    {
+      "label": "White",
+      "value": 22.9,
+      "highlight": false
+    },
+    {
+      "label": "Asian",
+      "value": 22.3,
+      "highlight": false
+    }
+  ],
+  "id": "states/michigan-hmda-denials",
+  "updated": "2026-12"
+}

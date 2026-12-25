@@ -22,11 +22,11 @@ Comprehensive bilateral policy dossiers organized across 19 global regions, coor
 
 <UppMap id="world-overview" />
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="ftc-doj-merger-filings-challenges" />
 
 ## Regions Covered
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="big-three-sp500-voting" />
 
 - **[Northern Africa](./1.%20Northern%20Africa/1.%20Algeria.md)** (7 dossiers)
 - **[Sub-Saharan Africa Western Africa](./2.%20Sub-Saharan%20Africa%20Western%20Africa/index.md)** (16 dossiers)
@@ -48,4 +48,4 @@ Comprehensive bilateral policy dossiers organized across 19 global regions, coor
 - **[South America](./18.%20South%20America/index.md)** (13 dossiers)
 - **[Oceania](./19.%20Oceania/1.%20Australia.md)** (5 dossiers)
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="cfpb-consumer-relief" />

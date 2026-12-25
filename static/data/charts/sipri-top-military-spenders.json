@@ -1,0 +1,85 @@
+{
+  "id": "sipri-top-military-spenders",
+  "type": "lollipop",
+  "kicker": "Global Arms · SIPRI Database",
+  "title": "U.S. military spending ($997B) dwarfs every other nation in 2024",
+  "subtitle": "Top 12 nations by total military expenditure (current $B, 2024 SIPRI)",
+  "yFormat": "currency-usd-b",
+  "source": "Stockholm International Peace Research Institute (SIPRI 2024)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "United States",
+      "value": 997.3,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "China",
+      "value": 313.7,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Russia",
+      "value": 149.0,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Germany",
+      "value": 88.5,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "India",
+      "value": 86.1,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "United Kingdom",
+      "value": 81.8,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Saudi Arabia",
+      "value": 80.3,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Ukraine",
+      "value": 64.7,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "France",
+      "value": 64.7,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Japan",
+      "value": 55.3,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Korea, South",
+      "value": 47.6,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Israel",
+      "value": 46.5,
+      "year": 2024,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

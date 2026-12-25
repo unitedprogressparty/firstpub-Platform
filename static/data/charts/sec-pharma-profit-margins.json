@@ -1,0 +1,49 @@
+{
+  "id": "sec-pharma-profit-margins",
+  "type": "horizontal-bar",
+  "kicker": "Healthcare Profiteering · SEC 10-K Filings",
+  "title": "Brand-name drugmakers capture far wider margins than insurers or hospitals",
+  "subtitle": "Latest annual net profit margin (Net Income / Total Revenue, %) from SEC 10-K filings",
+  "yFormat": "percent",
+  "source": "SEC EDGAR XBRL Company Facts (10-K Filings)",
+  "sourceUrl": "https://www.sec.gov/edgar/searchedgar/companysearch",
+  "bars": [
+    {
+      "label": "Eli Lilly",
+      "value": 31.7,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Johnson & Johnson",
+      "value": 28.5,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Merck",
+      "value": 28.1,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Pfizer",
+      "value": 12.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "AbbVie",
+      "value": 6.9,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "UnitedHealth",
+      "value": 2.7,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

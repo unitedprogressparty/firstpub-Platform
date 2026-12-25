@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # OPM, GSA & OGE — Public Administration
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="top4-bank-asset-share" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**240 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**DOGE, Office of Personnel Management (OPM) & GSA — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOGE_OPM_GSA.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOGE)
 
@@ -22,7 +22,7 @@ Each public-administration and ethics agency in this group now has its own dedic
 
 The Office of Personnel Management (OPM), General Services Administration (GSA), and Office of Government Ethics (OGE) run the backbone of federal public administration: civil-service hiring, federal buildings and procurement, and executive ethics rules. Politicized purges and weak conflict-of-interest enforcement turn public agencies into patronage shops.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="top-lobbying-sectors" />
 
 UPP replaces partisan dismantling with high-competence public stewardship: rebuilding merit civil-service careers through OPM, enforcing ironclad OGE gift bans, real-time financial disclosures, and revolving-door cooling-off rules, modernizing GSA buildings and clean-energy procurement for 200-year civic durability, and incubating efficient public-option enterprises.
 

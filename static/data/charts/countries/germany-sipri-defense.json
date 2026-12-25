@@ -1,0 +1,122 @@
+{
+  "type": "single-area",
+  "kicker": "Germany · SIPRI Defense Data",
+  "title": "Germany: Military spending stood at 1.9% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 1.34
+        },
+        {
+          "x": 2001,
+          "y": 1.31
+        },
+        {
+          "x": 2002,
+          "y": 1.31
+        },
+        {
+          "x": 2003,
+          "y": 1.3
+        },
+        {
+          "x": 2004,
+          "y": 1.25
+        },
+        {
+          "x": 2005,
+          "y": 1.23
+        },
+        {
+          "x": 2006,
+          "y": 1.18
+        },
+        {
+          "x": 2007,
+          "y": 1.15
+        },
+        {
+          "x": 2008,
+          "y": 1.19
+        },
+        {
+          "x": 2009,
+          "y": 1.28
+        },
+        {
+          "x": 2010,
+          "y": 1.24
+        },
+        {
+          "x": 2011,
+          "y": 1.18
+        },
+        {
+          "x": 2012,
+          "y": 1.22
+        },
+        {
+          "x": 2013,
+          "y": 1.16
+        },
+        {
+          "x": 2014,
+          "y": 1.13
+        },
+        {
+          "x": 2015,
+          "y": 1.12
+        },
+        {
+          "x": 2016,
+          "y": 1.13
+        },
+        {
+          "x": 2017,
+          "y": 1.13
+        },
+        {
+          "x": 2018,
+          "y": 1.15
+        },
+        {
+          "x": 2019,
+          "y": 1.24
+        },
+        {
+          "x": 2020,
+          "y": 1.36
+        },
+        {
+          "x": 2021,
+          "y": 1.3
+        },
+        {
+          "x": 2022,
+          "y": 1.35
+        },
+        {
+          "x": 2023,
+          "y": 1.49
+        },
+        {
+          "x": 2024,
+          "y": 1.89
+        }
+      ]
+    }
+  ],
+  "id": "countries/germany-sipri-defense",
+  "updated": "2026-12"
+}

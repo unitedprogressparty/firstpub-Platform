@@ -16,21 +16,21 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Foreign Policy
 
-<UppChart id="us-defense-vs-diplomacy-budget" />
+<UppChart id="sipri-top-military-spenders" />
 
 American foreign policy should build a freer, safer, and more stable world—not trade human lives for corporate resource grabs or burn democratic alliances to the ground. After the 2025–2026 ruptures of blanket tariffs, USAID dismantling, Paris Agreement and WHO withdrawals, and coercive threats against allies, the United Progress Party restores predictable, treaty-honoring diplomacy, rebuilds a fully staffed diplomatic corps, and anchors global leadership in universal human dignity—starting with a binding Global Child Survival, Nutrition & Education Compact.
 
-<UppChart id="world-pop-regime-type" />
+<UppChart id="sipri-milex-gdp-share-peers" />
 
-<UppChart id="global-nuclear-warheads-1986-2026" />
+<UppChart id="unhcr-global-displacement-types" />
 
-<UppChart id="global-clean-vs-fossil-invest" />
+<UppChart id="rsf-press-freedom-peers" />
 
-<UppChart id="unhcr-forced-displacement" />
+<UppChart id="climatewatch-top-emitters-history" />
 
-<UppChart id="us-effective-tariff-rate" />
+<UppChart id="imf-sovereign-debt-g7" />
 
-<UppChart id="global-arms-exports-share" />
+<UppChart id="usaspending-dod-budget-trajectory" />
 
 Real moral leadership comes backed by clear-eyed strength. We honor enlisted troops while slashing contractor bloat and legacy waste, lead a universal satellite-verified nuclear drawdown ("Megatons to Megawatts 2.0") backed by overwhelming conventional deterrence, and enforce our 24% / 18-month Anti-Appeasement Doctrine so organized fascism is contained before it triggers global war. On trade, climate, and public health, we replace corporate ISDS traps and indiscriminate tariffs with fair rules, clean infrastructure, resilient supply chains, and serious global cooperation.
 

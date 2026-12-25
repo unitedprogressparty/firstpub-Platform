@@ -1,0 +1,54 @@
+{
+  "id": "openfec-cycle-spending-surge",
+  "type": "stacked-bar",
+  "kicker": "Campaign Finance · Federal Election Commission",
+  "title": "Total federal election spending exploded past presidential cycles since 2016",
+  "subtitle": "Cumulative FEC disbursements ($B) by committee type across presidential election cycles",
+  "yFormat": "currency-usd-b",
+  "source": "Federal Election Commission (OpenFEC API v1)",
+  "sourceUrl": "https://www.fec.gov/data/",
+  "segments": [
+    {
+      "id": "pac",
+      "label": "PACs & Super PACs",
+      "color": "#b84a39"
+    },
+    {
+      "id": "cand",
+      "label": "Candidates",
+      "color": "#102b3a"
+    },
+    {
+      "id": "party",
+      "label": "Party Committees",
+      "color": "#1d6576"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2016 Cycle",
+      "values": {
+        "cand": 2.7,
+        "pac": 3.05,
+        "party": 1.26
+      }
+    },
+    {
+      "label": "2020 Cycle",
+      "values": {
+        "cand": 6.75,
+        "pac": 6.53,
+        "party": 2.15
+      }
+    },
+    {
+      "label": "2024 Cycle",
+      "values": {
+        "cand": 3.88,
+        "pac": 9.47,
+        "party": 1.92
+      }
+    }
+  ],
+  "updated": "2026-12"
+}

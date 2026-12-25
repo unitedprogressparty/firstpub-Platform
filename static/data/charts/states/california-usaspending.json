@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "California · Federal Prime Awards",
+  "title": "California received $485.8B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/california/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 311.57
+        },
+        {
+          "x": 2020,
+          "y": 463.22
+        },
+        {
+          "x": 2021,
+          "y": 510.37
+        },
+        {
+          "x": 2022,
+          "y": 425.28
+        },
+        {
+          "x": 2023,
+          "y": 424.17
+        },
+        {
+          "x": 2024,
+          "y": 444.94
+        },
+        {
+          "x": 2025,
+          "y": 485.78
+        }
+      ]
+    }
+  ],
+  "id": "states/california-usaspending",
+  "updated": "2026-12"
+}

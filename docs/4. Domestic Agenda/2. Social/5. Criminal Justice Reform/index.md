@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Criminal Justice Reform
 
-<UppChart id="competitive-house-seats-decline" />
+<UppChart id="ed-scorecard-debt-by-sector" />
 
 A justice system that incarcerates more of its own citizens than any other wealthy democracy while shielding armed officers from accountability is not producing public safety—it is producing resentment, trauma, and wasted lives. For decades, mandatory minimum sentences, cash bail, for-profit prisons, and militarized policing have punished poverty and addiction with cages instead of solving crime, while police union contracts routinely bury misconduct records and block independent oversight.
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="fbi-violent-crime-long-term" />
 
-<UppChart id="police-spend-vs-clearance" />
+<UppChart id="usaspending-agency-outlays-compare" />
 
-<UppChart id="student-debt-by-age" />
+<UppChart id="congress-reelection-vs-approval" />
 
 We overhaul policing, sentencing, and prisons from the ground up. Under FPAUDJA, we abolish police unions nationwide, end qualified immunity, demilitarize departments, establish subpoena-backed civilian oversight and a national decertification registry, and debundle mental-health and social crises to unarmed specialists. We ban private prisons, end cash bail, repeal non-violent mandatory minimums retroactively, guarantee trauma-informed rehabilitation and post-release housing, and prevent school violence through counselors, crisis teams, and voluntary safety resources—never by stripping Second Amendment rights.
 

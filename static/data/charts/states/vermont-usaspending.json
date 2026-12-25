@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "Vermont · Federal Prime Awards",
+  "title": "Vermont received $8.9B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/vermont/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 5.76
+        },
+        {
+          "x": 2020,
+          "y": 9.29
+        },
+        {
+          "x": 2021,
+          "y": 9.92
+        },
+        {
+          "x": 2022,
+          "y": 7.62
+        },
+        {
+          "x": 2023,
+          "y": 8.01
+        },
+        {
+          "x": 2024,
+          "y": 8.69
+        },
+        {
+          "x": 2025,
+          "y": 8.87
+        }
+      ]
+    }
+  ],
+  "id": "states/vermont-usaspending",
+  "updated": "2026-12"
+}

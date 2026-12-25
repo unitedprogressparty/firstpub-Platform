@@ -1,0 +1,184 @@
+{
+  "type": "multi-line",
+  "kicker": "Lebanon · IMF Economic Outlook",
+  "title": "Lebanon: Real GDP growth vs. consumer inflation (2005–2026)",
+  "subtitle": "Annual % change in real GDP and CPI inflation (IMF World Economic Outlook, incl. projections)",
+  "yFormat": "percent",
+  "yLabel": "Annual % change",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/",
+  "series": [
+    {
+      "id": "gdp",
+      "label": "Real GDP growth",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2005,
+          "y": 2.5
+        },
+        {
+          "x": 2006,
+          "y": 1.5
+        },
+        {
+          "x": 2007,
+          "y": 9.3
+        },
+        {
+          "x": 2008,
+          "y": 9.1
+        },
+        {
+          "x": 2009,
+          "y": 10.2
+        },
+        {
+          "x": 2010,
+          "y": 8.0
+        },
+        {
+          "x": 2011,
+          "y": 0.9
+        },
+        {
+          "x": 2012,
+          "y": 2.8
+        },
+        {
+          "x": 2013,
+          "y": 3.8
+        },
+        {
+          "x": 2014,
+          "y": 2.4
+        },
+        {
+          "x": 2015,
+          "y": 0.5
+        },
+        {
+          "x": 2016,
+          "y": 1.6
+        },
+        {
+          "x": 2017,
+          "y": 0.8
+        },
+        {
+          "x": 2018,
+          "y": -1.9
+        },
+        {
+          "x": 2019,
+          "y": -6.6
+        },
+        {
+          "x": 2020,
+          "y": -28.7
+        },
+        {
+          "x": 2021,
+          "y": 1.6
+        },
+        {
+          "x": 2022,
+          "y": 1.4
+        },
+        {
+          "x": 2023,
+          "y": -0.5
+        },
+        {
+          "x": 2024,
+          "y": -5.2
+        },
+        {
+          "x": 2025,
+          "y": 4.0
+        }
+      ]
+    },
+    {
+      "id": "infl",
+      "label": "Inflation (CPI)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2005,
+          "y": -1.4
+        },
+        {
+          "x": 2006,
+          "y": 4.1
+        },
+        {
+          "x": 2007,
+          "y": 4.1
+        },
+        {
+          "x": 2008,
+          "y": 10.7
+        },
+        {
+          "x": 2009,
+          "y": 1.2
+        },
+        {
+          "x": 2010,
+          "y": 4.0
+        },
+        {
+          "x": 2011,
+          "y": 5.0
+        },
+        {
+          "x": 2012,
+          "y": 6.6
+        },
+        {
+          "x": 2013,
+          "y": 4.8
+        },
+        {
+          "x": 2014,
+          "y": 1.9
+        },
+        {
+          "x": 2015,
+          "y": -3.7
+        },
+        {
+          "x": 2016,
+          "y": -0.8
+        },
+        {
+          "x": 2017,
+          "y": 4.4
+        },
+        {
+          "x": 2018,
+          "y": 6.1
+        },
+        {
+          "x": 2019,
+          "y": 2.9
+        },
+        {
+          "x": 2020,
+          "y": 84.9
+        },
+        {
+          "x": 2024,
+          "y": 45.2
+        },
+        {
+          "x": 2025,
+          "y": 14.6
+        }
+      ]
+    }
+  ],
+  "id": "countries/lebanon-imf-macro",
+  "updated": "2026-12"
+}

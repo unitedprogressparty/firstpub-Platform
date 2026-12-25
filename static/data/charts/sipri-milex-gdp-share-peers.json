@@ -1,0 +1,85 @@
+{
+  "id": "sipri-milex-gdp-share-peers",
+  "type": "horizontal-bar",
+  "kicker": "Defense Burden · SIPRI Database",
+  "title": "Military spending as a share of GDP across major powers (2024)",
+  "subtitle": "Defense outlays as % of GDP (2024, SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI 2024)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Ukraine",
+      "value": 34.5,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Israel",
+      "value": 8.8,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Saudi Arabia",
+      "value": 7.3,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Russia",
+      "value": 7.1,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Poland",
+      "value": 4.2,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "United States",
+      "value": 3.4,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "India",
+      "value": 2.3,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "United Kingdom",
+      "value": 2.3,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "France",
+      "value": 2.1,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Germany",
+      "value": 1.9,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "China",
+      "value": 1.7,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Japan",
+      "value": 1.4,
+      "year": 2024,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

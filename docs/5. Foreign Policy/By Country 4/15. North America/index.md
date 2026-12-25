@@ -32,7 +32,7 @@ import UppMap from '@site/src/components/Maps/UppMap';
 
 The **United States, Canada, and Mexico** form the most deeply integrated continental economy on Earth, linked by shared watersheds, interconnected power grids, family ties, and peaceful land borders. Entering late 2026, that foundation is badly fractured. Sweeping 2025–2026 U.S. tariffs, annexation rhetoric toward Canada, border and security threats toward Mexico, and the July 2026 joint review of the United States–Mexico–Canada Agreement (USMCA)—shifting the pact into mandatory annual reviews instead of a 16-year extension—have damaged workers, supply chains, and allied trust on all three sides. Treating our immediate neighbors as leverage targets rather than sovereign equals weakens American security and raises household costs.
 
-<UppChart id="countries/region-north-america-gdp" />
+<UppChart id="countries/region-north-america-imf-debt" />
 
 ## Crises & Flashpoints
 
@@ -72,6 +72,8 @@ All three are constitutional democracies under late-2026 strain. In **Canada**, 
 A century of pragmatic institution-building produced the 1944 Water Treaty (Colorado River and Rio Grande), the 1958 NORAD command, the 1988 Canada–U.S. Free Trade Agreement, NAFTA (1994), and USMCA (2020), alongside post-9/11 border intelligence frameworks. That long arc of predictability ruptured in 2025–2026 under unilateral tariffs, sovereignty rhetoric, and USMCA's shift to annual reviews.
 
 ## 2. Strategic Importance
+
+<UppChart id="countries/region-north-america-rsf-press" />
 
 ### Economic & Trade Interests
 
@@ -121,7 +123,7 @@ Since January 2025, the second Trump administration has treated North American i
 4. **Humane, Orderly Legal Immigration:** Replace chaotic deterrence theater with adequately staffed, fast, fair asylum adjudication, expanded lawful work and family-reunification pathways aligned with continental labor needs, strong protections against worker exploitation, and restored development assistance addressing the economic and climate drivers of displacement in southern Mexico and Central America.
 5. **Continental Clean-Grid & Watershed Compact:** Rejoin the Paris Agreement and WHO, finance a cross-border high-voltage direct-current (**HVDC**) clean-energy grid connecting Canadian hydropower, U.S. wind and solar, and Mexican solar capacity, expand joint boreal and western wildfire response, and modernize **Great Lakes, Colorado River, and Rio Grande** watershed compacts alongside sustainable critical-mineral supply chains—explicitly requiring free, prior, and informed consent and full respect for **Indigenous sovereignty** across all three nations.
 
-<UppChart id="countries/region-north-america-energy" />
+<UppChart id="countries/region-north-america-sipri-milex" />
 
 ---
 

@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Myanmar (Burma) · Press Freedom (RSF 2025)",
+  "title": "Myanmar (Burma) ranked #169 globally in press freedom (25.3/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Safety",
+      "value": 15.6,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 18.6,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 24.0
+    },
+    {
+      "label": "Economic",
+      "value": 32.4
+    },
+    {
+      "label": "Social",
+      "value": 36.0
+    }
+  ],
+  "id": "countries/myanmar-burma-rsf-press",
+  "updated": "2026-12"
+}

@@ -1,0 +1,49 @@
+{
+  "type": "lollipop",
+  "kicker": "Northern Africa · IMF Fiscal Outlook",
+  "title": "Northern Africa: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 84.2,
+    "label": "Regional median: 84.2%"
+  },
+  "bars": [
+    {
+      "label": "Sudan",
+      "value": 204.4,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Libya",
+      "value": 153.8,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Egypt",
+      "value": 86.8,
+      "year": 2025
+    },
+    {
+      "label": "Tunisia",
+      "value": 81.7,
+      "year": 2025
+    },
+    {
+      "label": "Morocco",
+      "value": 66.6,
+      "year": 2025
+    },
+    {
+      "label": "Algeria",
+      "value": 52.1,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-northern-africa-imf-debt",
+  "updated": "2026-12"
+}

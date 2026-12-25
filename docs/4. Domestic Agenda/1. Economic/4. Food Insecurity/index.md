@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Food Insecurity
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="us-power-additions-mix" />
 
 No resident of the world's richest agricultural nation should ever skip meals or watch grocery bills outpace paychecks. Yet American food policy funnels massive subsidies to giant monoculture agribusinesses and meatpacking monopolies that squeeze independent family farms on one end while gouging shoppers at the supermarket on the other. Meanwhile, deep tillage, synthetic fertilizer overuse, and toxic industrial runoff are stripping away living topsoil and fouling rural drinking water across major farming regions.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="lcoe-clean-vs-fossil-2010-2024" />
 
-<UppChart id="agribusiness-four-firm-share" />
+<UppChart id="sec-oil-majors-profit-surge" />
 
-<UppChart id="food-prices-vs-cpi" />
+<UppChart id="fdic-bank-failures-history" />
 
 Our food-security agenda lowers grocery prices while rebuilding the land that feeds us. We realign federal farm subsidies toward small and mid-sized growers producing nutritious food, launch public regional food hubs and processing facilities to break corporate middleman monopolies, and back science-driven genetic engineering and cultivated-protein research to boost yields and climate resilience. Pair that with water-smart regenerative farming and direct payments for verified topsoil recovery, and abundance becomes permanent instead of fragile.
 

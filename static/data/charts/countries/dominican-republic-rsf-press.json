@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Dominican Republic · Press Freedom (RSF 2025)",
+  "title": "Dominican Republic ranked #43 globally in press freedom (69.9/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 51.5,
+      "highlight": true
+    },
+    {
+      "label": "Safety",
+      "value": 67.1,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 68.6
+    },
+    {
+      "label": "Social",
+      "value": 77.7
+    },
+    {
+      "label": "Legal",
+      "value": 84.4
+    }
+  ],
+  "id": "countries/dominican-republic-rsf-press",
+  "updated": "2026-12"
+}

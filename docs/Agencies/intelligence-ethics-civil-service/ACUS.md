@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Administrative Conference of the United States (ACUS)
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="rsf-press-freedom-subscores-us" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Authorized by the Administrative Conference Act of 1964, the Administrative Conference of the United States is an independent, nonpartisan advisory agency charged with studying federal administrative procedure—rulemaking, adjudication, licensing, public participation, and judicial review—and issuing consensus recommendations to make government fairer, faster, more transparent, and more effective. Under the United People's Party (UPP), ACUS serves as the engine of streamlined, objective, citizen-legible federal governance.
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="top-001-campaign-share" />
 
 ## Forward-Facing UPP Governing Mandate
 

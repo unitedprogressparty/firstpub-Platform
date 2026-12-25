@@ -1,0 +1,65 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Sub-Saharan Africa Western Africa · Press Freedom (RSF 2025)",
+  "title": "Sub-Saharan Africa Western Africa: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Cape Verde",
+      "value": 75.0
+    },
+    {
+      "label": "Mauritania",
+      "value": 67.5
+    },
+    {
+      "label": "Ghana",
+      "value": 67.1
+    },
+    {
+      "label": "Liberia",
+      "value": 66.6
+    },
+    {
+      "label": "Sierra Leone",
+      "value": 66.4
+    },
+    {
+      "label": "Gambia",
+      "value": 65.5
+    },
+    {
+      "label": "Côte d'Ivoire",
+      "value": 63.7
+    },
+    {
+      "label": "Senegal",
+      "value": 59.4
+    },
+    {
+      "label": "Niger",
+      "value": 57.0
+    },
+    {
+      "label": "Benin",
+      "value": 54.6
+    },
+    {
+      "label": "Guinea",
+      "value": 52.5
+    },
+    {
+      "label": "Burkina Faso",
+      "value": 52.2
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-western-africa-rsf-press",
+  "updated": "2026-12"
+}

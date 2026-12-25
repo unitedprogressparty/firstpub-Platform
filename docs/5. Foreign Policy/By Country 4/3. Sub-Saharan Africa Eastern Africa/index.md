@@ -32,7 +32,7 @@ import UppMap from '@site/src/components/Maps/UppMap';
 
 Eastern Africa spans 18 sovereign nations across the Horn of Africa, the East African Community, the Great Lakes, and the western Indian Ocean—home to fast-growing economies, world-leading geothermal grids, fintech pioneers, critical-mineral belts, and the Bab el-Mandeb chokepoint.
 
-<UppChart id="countries/region-sub-saharan-africa-eastern-africa-gdp" />
+<UppChart id="countries/region-sub-saharan-africa-eastern-africa-imf-debt" />
 
 Too often, U.S. policy swung between neglect, paternalistic charity, and reducing the region to China-rivalry talking points. The United Progress Party treats **all 18 nations—from Kenya and Ethiopia to Mauritius, Seychelles, Somalia, Zambia, and Zimbabwe—as equal sovereign partners.** Late-2026 strategy must replace aid sabotage and coercive deals with reliable public health, fair trade, sovereign debt relief, clean-energy co-investment, and consistent human-rights diplomacy.
 
@@ -71,6 +71,8 @@ Political trajectories vary sharply. **Mauritius** (2024 transition) and **Seych
 Post-Cold War U.S. engagement coalesced around famine response, counterterrorism after the 1998 embassy bombings, the **2000 African Growth and Opportunity Act (AGOA)**, and the landmark **2003 launch of PEPFAR**. Recent years added heightened competition from China, Russia, and Gulf states alongside rising African agency through the AU's 2023 permanent G20 seat and the African Continental Free Trade Area (AfCFTA).
 
 ## 2. Strategic Importance
+
+<UppChart id="countries/region-sub-saharan-africa-eastern-africa-rsf-press" />
 
 ### Economic & Trade Interests
 
@@ -116,7 +118,7 @@ Trump's second term inflicted deep humanitarian and strategic harm across Easter
 
 A United Progress Party administration builds an equal, non-stereotypical partnership with all 18 nations, aligned with [Democracy and Human Rights](../../4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md), [Trade Agreements](../../5.%20International%20Economic%20Policy/1.%20Trade%20Agreements.md), [Energy Security](../../6.%20Climate,%20Environment%20and%20Global%20Commons/2.%20Global%20Clean%20Energy%20and%20Security.md), and [Health](../../7.%20Global%20Health,%20Food%20and%20Human%20Mobility/1.%20Global%20Health%20and%20Health%20Equity.md):
 
-<UppChart id="countries/region-sub-saharan-africa-eastern-africa-energy" />
+<UppChart id="countries/region-sub-saharan-africa-eastern-africa-sipri-milex" />
 
 1. **Restore PEPFAR, USAID & Global Health:** Immediately rebuild [USAID](../../../Agencies/USAID.md), PEPFAR, malaria, TB, maternal-health, and famine early-warning programs—permanently banning use of medicine as bargaining leverage. Route funds through transparent local African health institutions and rejoin the WHO to co-invest in regional vaccine production.
 2. **Fair Trade, Long-Term AGOA & Zero Blanket Tariffs:** Scrap punitive blanket consumer tariffs and enact a durable ten-year AGOA expansion beyond 2028 supporting local mineral processing, clean manufacturing, textiles, and digital trade, tied fairly to baseline labor and rights standards.

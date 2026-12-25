@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Homeland Security (DHS)
 
-<UppChart id="national-debt-gdp" />
+<UppChart id="sipri-top-military-spenders" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,909 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Homeland Security (DHS) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DHS.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DHS)
 
@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Department of Homeland Security spans legal immigration processing (USCIS), disaster response and pre-mitigation (FEMA), and critical-infrastructure cybersecurity (CISA)—alongside enforcement bureaus that expanded into abusive domestic dragnet operations.
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="global-deforestation-by-region" />
 
 UPP overhauls DHS around real safety and human dignity: welcoming roughly one million legal immigrants per year through fast, humane USCIS pathways while preparing resilient borders and climate diplomacy against destabilizing **mass climate migration** as coastal regions face displacement; pivoting FEMA from slow post-disaster bureaucracy to massive pre-disaster flood/wildfire hardening and direct household aid; and focusing CISA strictly on defending grids, water systems, and elections from cyberattacks without domestic surveillance abuse.
 
@@ -55,7 +55,7 @@ UPP overhauls DHS around real safety and human dignity: welcoming roughly one mi
 
 ## Covered Bureaus, Divisions & Statutory Components
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="water-withdrawals-peers" />
 
 - U.S. Immigration and Customs Enforcement (ICE)
 - U.S. Customs and Border Protection (CBP)

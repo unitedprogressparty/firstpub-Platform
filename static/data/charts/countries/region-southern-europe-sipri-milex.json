@@ -1,0 +1,75 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Southern Europe · SIPRI Defense Spending",
+  "title": "Southern Europe: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Greece",
+      "value": 3.13,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Serbia",
+      "value": 2.6,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "North Macedonia",
+      "value": 2.1,
+      "year": 2024
+    },
+    {
+      "label": "Albania",
+      "value": 2.04,
+      "year": 2024
+    },
+    {
+      "label": "Montenegro",
+      "value": 1.83,
+      "year": 2024
+    },
+    {
+      "label": "Croatia",
+      "value": 1.79,
+      "year": 2024
+    },
+    {
+      "label": "Italy",
+      "value": 1.61,
+      "year": 2024
+    },
+    {
+      "label": "Portugal",
+      "value": 1.53,
+      "year": 2024
+    },
+    {
+      "label": "Spain",
+      "value": 1.43,
+      "year": 2024
+    },
+    {
+      "label": "Slovenia",
+      "value": 1.31,
+      "year": 2024
+    },
+    {
+      "label": "Bosnia and Herzegovi",
+      "value": 0.75,
+      "year": 2024
+    },
+    {
+      "label": "Malta",
+      "value": 0.45,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-southern-europe-sipri-milex",
+  "updated": "2026-12"
+}

@@ -40,17 +40,19 @@ The region anticipates potential crises, particularly as climate change exacerba
 
 Moreover, the region's political alignment has swung sharply away from the earlier "pink tide" toward conservative and right-wing governments in Argentina, Bolivia, Chile, Colombia, Ecuador, and Peru, while center-left and leftist leaders hold office in Brazil and Uruguay. Navigating these ideological shifts, anti-establishment sentiment, and growing economic competition from China requires pragmatic, dignified U.S. engagement with regional leaders regardless of partisan orientation.
 
+<UppChart id="countries/region-south-america-imf-debt" />
+
 Thus, the interconnected crises in South America—encompassing political, economic, and environmental challenges—pose significant risks to regional stability and require proactive U.S. engagement to mitigate potential conflicts and support sustainable development.
 
 **Frank Narrative**
 
 The strategic importance of South America for the United States cannot be overstated. The region is a vital partner in several key areas, including trade, energy security, and counterterrorism efforts. For decades, South America has been a source of essential commodities, from oil and gas to agricultural products, which are crucial for U.S. markets and energy needs. Additionally, the U.S. has historically supported initiatives aimed at combating drug trafficking and organized crime, which are prevalent issues in countries such as Colombia and Peru.
 
-<UppChart id="countries/region-south-america-gdp" />
-
 Looking ahead, the U.S. must strengthen its partnerships with South American nations to address emerging challenges. This includes enhancing cooperation on climate change initiatives, as the region is highly vulnerable to its impacts. By investing in renewable energy projects and supporting sustainable agricultural practices, the U.S. can help bolster economic resilience while aligning with broader global climate goals. Furthermore, fostering democratic governance and human rights will be paramount in ensuring long-term stability in the region.
 
 The U.S. must also prioritize addressing the root causes of migration from countries like Venezuela and Nicaragua, where economic collapse and political repression have driven people to seek refuge elsewhere. By providing humanitarian assistance and supporting democratic reforms, the U.S. can help create the conditions necessary for individuals to thrive in their home countries, thereby reducing the pressure on borders and fostering regional stability.
+
+<UppChart id="countries/region-south-america-rsf-press" />
 
 Finally, South America can play a pivotal role in U.S. foreign policy objectives concerning global security. By collaborating with regional allies to counteract extremist groups and organized crime, the U.S. can help ensure that South America remains a secure and stable partner in a complex global landscape.
 
@@ -67,8 +69,6 @@ South America consists of twelve countries, including Brazil, Argentina, Chile, 
 South America's geographical positioning and resource wealth make it a critical player in global trade and energy markets. The region is integral to U.S. strategic interests, particularly in energy supply, agricultural exports, and countering illicit drug trafficking.
 
 **Democracy Score:**
-
-<UppChart id="countries/region-south-america-energy" />
 
 The political landscape in South America is varied, with some countries experiencing strong democratic governance and others facing significant challenges. For instance, Uruguay and Chile consistently rank high in democratic indices, while Venezuela remains in a fragile post-Maduro interim transition following years of authoritarian rule under Nicolás Maduro. Current governments span a wide ideological spectrum, from market-oriented and conservative administrations in Argentina, Bolivia, Chile, Colombia, Ecuador, and Peru to center-left and leftist governments in Brazil and Uruguay.
 
@@ -135,6 +135,8 @@ The political landscape in South America is varied, with some countries experien
 South America has historically contributed to U.S. strategic interests through trade and security cooperation. In the future, the U.S. would like to enhance partnerships focused on sustainable development, climate resilience, and democratic governance.
 
 **What Does This Country Need from the U.S./World?**
+
+<UppChart id="countries/region-south-america-sipri-milex" />
 
 South American countries require support in addressing domestic challenges such as economic diversification, technological advancement, and humanitarian assistance for displaced populations.
 

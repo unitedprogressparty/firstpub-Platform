@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Finance
 
-<UppChart id="corporate-tax-revenue-share" />
+<UppChart id="fedreg-executive-orders-by-year" />
 
 Finance exists to move capital into homes, factories, clean grids, and small businesses—not to run a taxpayer-backstopped casino that privatizes gains and dumps losses onto working families. For decades, deregulation, corporate tax dodging, and private-equity buyouts turned basic necessities from housing to insurance into extractive tollbooths.
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="cfpb-complaints-by-product" />
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="top-marginal-tax-history" />
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="usaspending-civilian-agencies-shift" />
 
 Our financial platform cleans up the rules from top to bottom: progressive taxes and closed corporate loopholes (with zero VAT or regressive sales taxes), statutory debt-ceiling abolition, structural antitrust breakups with repeat-violator nationalization, Glass-Steagall firewalls, strong consumer protection, postal banking, and real accountability for Wall Street buyout firms and crypto fraud.
 

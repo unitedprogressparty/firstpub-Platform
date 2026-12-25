@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Commodity Futures Trading Commission (CFTC)
 
-<UppChart id="national-debt-gdp" />
+<UppChart id="sec-corporate-effective-tax-rates" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Commodity Futures Trading Commission regulates U.S. derivatives markets—including futures, options, and swaps—covering agricultural goods, energy, metals, interest rates, currencies, and digital commodities. Its statutory purpose is to prevent manipulation, excessive speculation, wash trading, and systemic clearing failures so futures prices reflect genuine physical supply and demand rather than leveraged gambling.
 
-<UppChart id="agribusiness-four-firm-share" />
+<UppChart id="corporate-tax-revenue-share" />
 
 ## Forward-Facing UPP Governing Mandate
 

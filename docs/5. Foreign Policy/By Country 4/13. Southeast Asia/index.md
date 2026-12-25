@@ -66,6 +66,8 @@ Southeast Asia's strategic location along major shipping routes makes it crucial
 
 **Democracy Score:**
 
+<UppChart id="countries/region-southeast-asia-imf-debt" />
+
 The political landscape in Southeast Asia is diverse, with varying degrees of democracy. Countries like Indonesia have made significant strides in democratic governance, while others, such as Myanmar and Thailand, face challenges related to authoritarianism and political repression. The ruling parties in many Southeast Asian nations often prioritize stability over democratic reforms, which can lead to tensions with the U.S. as it advocates for democratic values. Understanding these dynamics is crucial for developing effective foreign policy strategies that promote democracy while recognizing the realities on the ground.
 
 **Historical Context:**
@@ -89,8 +91,6 @@ The U.S. has established numerous partnerships in Southeast Asia, including secu
 Southeast Asia is a crucial trading partner for the U.S., with total two-way goods and services trade between the U.S. and ASEAN reaching roughly $686 billion in 2025 (including a U.S. goods trade deficit of about $327 billion). The region is a significant source of imports, including electronics, textiles, and agricultural products. Major trade partnerships include those with countries like Vietnam, Singapore, Thailand, Malaysia, and Indonesia. U.S. investments in Southeast Asia have also increased, focusing on technology, semiconductors, infrastructure, and renewable energy sectors.
 
 **Strategic Resources and Economic Partnerships:**
-
-<UppChart id="countries/region-southeast-asia-gdp" />
 
 The region is rich in strategic resources, such as oil, natural gas, and rare earth minerals. U.S. interests in these resources are vital for energy security and technological innovation. Strengthening economic partnerships through trade agreements and sustainable development initiatives will be essential for enhancing U.S. influence and ensuring mutual benefits.
 
@@ -129,6 +129,8 @@ Human rights and democratic governance remain pressing issues in Southeast Asia.
 Internal political dynamics, including protests and power shifts, impact the stability of governments in Southeast Asia. The U.S. must navigate these complexities to maintain effective partnerships and support democratic aspirations. Continuous engagement will be necessary to promote stability and democratic governance.
 
 **Current Agreements and Treaties:**
+
+<UppChart id="countries/region-southeast-asia-rsf-press" />
 
 The U.S. is engaged in various agreements and treaties with Southeast Asian nations, including the U.S.-Philippines Mutual Defense Treaty, the U.S.-Vietnam Bilateral Trade Agreement, and participation in ASEAN initiatives. These partnerships provide a framework for cooperation on security, trade, and regional stability.
 
@@ -170,8 +172,6 @@ Climate change poses significant challenges for Southeast Asia, including rising
 
 **Opportunities for Joint Climate Initiatives and Renewable Energy Projects:**
 
-<UppChart id="countries/region-southeast-asia-energy" />
-
 Joint climate initiatives and renewable energy projects present opportunities for cooperation between the U.S. and Southeast Asia. By investing in sustainable development, the U.S. can enhance its influence while supporting environmental resilience.
 
 **Environmental Risks Affecting Bilateral Stability and Regional Security:**
@@ -191,6 +191,8 @@ Southeast Asian nations have historically contributed to U.S. strategic interest
 Southeast Asian nations require support in addressing domestic challenges, including economic diversification, technological assistance, and capacity building in governance. U.S. support can help these countries navigate complex issues and foster stability.
 
 **Concrete Policy Proposal:**
+
+<UppChart id="countries/region-southeast-asia-sipri-milex" />
 
 The U.S. should propose a comprehensive engagement strategy focusing on strengthening alliances, promoting democratic governance, and fostering economic development. This strategy should include initiatives for joint military exercises, trade agreements, and collaborative efforts to address climate change.
 

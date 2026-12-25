@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Housing Finance Agency (FHFA)
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="oecd-tax-revenue-gdp-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Federal Housing Finance Agency regulates and supervises housing Government-Sponsored Enterprises (GSEs)—Fannie Mae, Freddie Mac, and the 11 Federal Home Loan Banks (FHLBs)—which together back trillions of dollars in U.S. residential mortgages and wholesale housing liquidity. Its core mandate is to ensure safe, sound, equitable secondary mortgage markets and advance affordable housing finance nationwide.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="renter-cost-burden-breakdown" />
 
 ## Forward-Facing UPP Governing Mandate
 

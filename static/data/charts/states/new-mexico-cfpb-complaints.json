@@ -1,0 +1,43 @@
+{
+  "type": "lollipop",
+  "kicker": "New Mexico · CFPB Consumer Complaints",
+  "title": "New Mexico: Credit reporting drives the bulk of CFPB consumer complaints",
+  "subtitle": "Cumulative consumer finance complaints filed by state residents (thousands, CFPB)",
+  "yFormat": "thousands",
+  "source": "Consumer Financial Protection Bureau (Complaint API)",
+  "sourceUrl": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+  "bars": [
+    {
+      "label": "Credit Reporting",
+      "value": 27.2,
+      "highlight": true
+    },
+    {
+      "label": "Debt Collection",
+      "value": 3.9,
+      "highlight": false
+    },
+    {
+      "label": "Credit Cards",
+      "value": 2.2,
+      "highlight": false
+    },
+    {
+      "label": "Mortgages",
+      "value": 1.9,
+      "highlight": false
+    },
+    {
+      "label": "Bank Accounts",
+      "value": 1.8,
+      "highlight": false
+    },
+    {
+      "label": "Student Loans",
+      "value": 0.5,
+      "highlight": false
+    }
+  ],
+  "id": "states/new-mexico-cfpb-complaints",
+  "updated": "2026-12"
+}

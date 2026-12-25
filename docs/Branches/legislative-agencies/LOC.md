@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Library of Congress & U.S. Copyright Office (LOC)
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="sec-big-tech-buybacks-vs-rd" />
 
 > **Navigation:** [U.S. Congress Mandate](../Congress_Legislative_Mandate.md) · [Platform Implementation Matrix](../index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 As the nation's oldest federal cultural institution and the research library of Congress (2 U.S.C. § 131 et seq.), the Library of Congress collects, preserves, and provides universal access to the recorded knowledge, legislative history, and creative heritage of the United States—while housing the U.S. Copyright Office, which administers copyright registration, recordation, statutory licensing, and domestic IP policy advice.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="us-data-breach-records" />
 
 ## Forward-Facing UPP Governing Mandate
 

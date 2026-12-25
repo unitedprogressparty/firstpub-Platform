@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Pension Benefit Guaranty Corporation (PBGC)
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="top4-bank-asset-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Pension Benefit Guaranty Corporation insures private-sector defined-benefit pension plans across both single-employer and multiemployer systems—protecting earned retirement benefits when sponsoring employers become insolvent, terminate plans, or collapse.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="buybacks-vs-wage-growth" />
 
 ## Forward-Facing UPP Governing Mandate
 

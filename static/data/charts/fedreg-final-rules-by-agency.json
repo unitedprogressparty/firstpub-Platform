@@ -1,0 +1,58 @@
+{
+  "id": "fedreg-final-rules-by-agency",
+  "type": "lollipop",
+  "kicker": "Administrative State · Federal Register",
+  "title": "DOT, EPA, and Treasury issue the highest volume of federal final rules",
+  "subtitle": "Published final rules (2021–2025) by major agency in the Federal Register",
+  "yFormat": "number",
+  "source": "National Archives / Federal Register API v1",
+  "sourceUrl": "https://www.federalregister.gov/agencies",
+  "bars": [
+    {
+      "label": "DOT",
+      "value": 3809,
+      "highlight": false
+    },
+    {
+      "label": "EPA",
+      "value": 1832,
+      "highlight": true
+    },
+    {
+      "label": "Commerce",
+      "value": 1558,
+      "highlight": false
+    },
+    {
+      "label": "HHS",
+      "value": 670,
+      "highlight": true
+    },
+    {
+      "label": "Treasury",
+      "value": 615,
+      "highlight": false
+    },
+    {
+      "label": "FCC",
+      "value": 559,
+      "highlight": false
+    },
+    {
+      "label": "Interior",
+      "value": 488,
+      "highlight": false
+    },
+    {
+      "label": "DOL",
+      "value": 157,
+      "highlight": false
+    },
+    {
+      "label": "SEC",
+      "value": 130,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

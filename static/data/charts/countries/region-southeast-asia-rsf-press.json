@@ -1,0 +1,63 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Southeast Asia · Press Freedom (RSF 2025)",
+  "title": "Southeast Asia: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Timor-Leste (East Ti",
+      "value": 71.8
+    },
+    {
+      "label": "Thailand",
+      "value": 56.7
+    },
+    {
+      "label": "Malaysia",
+      "value": 56.1
+    },
+    {
+      "label": "Brunei",
+      "value": 53.5
+    },
+    {
+      "label": "Philippines",
+      "value": 49.6
+    },
+    {
+      "label": "Singapore",
+      "value": 45.8
+    },
+    {
+      "label": "Indonesia",
+      "value": 44.1
+    },
+    {
+      "label": "Laos",
+      "value": 33.2
+    },
+    {
+      "label": "Cambodia",
+      "value": 28.2
+    },
+    {
+      "label": "Myanmar (Burma)",
+      "value": 25.3,
+      "highlight": true
+    },
+    {
+      "label": "Vietnam",
+      "value": 19.7,
+      "highlight": true
+    }
+  ],
+  "id": "countries/region-southeast-asia-rsf-press",
+  "updated": "2026-12"
+}

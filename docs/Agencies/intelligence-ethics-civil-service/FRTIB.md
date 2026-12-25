@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Retirement Thrift Investment Board (FRTIB)
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established by the Federal Employees' Retirement System Act of 1986, the Federal Retirement Thrift Investment Board is an independent federal agency that administers the Thrift Savings Plan (TSP)—the defined-contribution retirement plan serving millions of federal civilian employees and uniformed servicemembers—holding its assets exclusively in trust as a fiduciary for plan participants. Under the United People's Party (UPP), the FRTIB stands as the gold-standard benchmark of honest, rock-bottom-fee, kickback-free retirement stewardship for public servants.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="ceo-worker-pay-ratio" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -1,0 +1,43 @@
+{
+  "type": "lollipop",
+  "kicker": "Virginia · CFPB Consumer Complaints",
+  "title": "Virginia: Credit reporting drives the bulk of CFPB consumer complaints",
+  "subtitle": "Cumulative consumer finance complaints filed by state residents (thousands, CFPB)",
+  "yFormat": "thousands",
+  "source": "Consumer Financial Protection Bureau (Complaint API)",
+  "sourceUrl": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+  "bars": [
+    {
+      "label": "Credit Reporting",
+      "value": 295.0,
+      "highlight": true
+    },
+    {
+      "label": "Debt Collection",
+      "value": 30.5,
+      "highlight": false
+    },
+    {
+      "label": "Credit Cards",
+      "value": 17.7,
+      "highlight": false
+    },
+    {
+      "label": "Mortgages",
+      "value": 15.0,
+      "highlight": false
+    },
+    {
+      "label": "Bank Accounts",
+      "value": 14.2,
+      "highlight": false
+    },
+    {
+      "label": "Student Loans",
+      "value": 4.4,
+      "highlight": false
+    }
+  ],
+  "id": "states/virginia-cfpb-complaints",
+  "updated": "2026-12"
+}

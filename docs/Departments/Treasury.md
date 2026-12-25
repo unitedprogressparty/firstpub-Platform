@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of the Treasury
 
-<UppChart id="top-marginal-tax-history" />
+<UppChart id="treasury-avg-debt-interest-rate" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**191 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of the Treasury — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/Treasury.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=TREASURY)
 
@@ -16,9 +16,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Department of the Treasury and the IRS control the federal government's tax base, borrowing, financial-crime enforcement, and direct household payments. For decades, statutory loopholes, stepped-up basis shelters, offshore shell companies, and starved IRS audit budgets turned the tax code upside down—letting billionaires pay lower effective rates than nurses and teachers while working families carried the freight.
 
-<UppChart id="corporate-tax-revenue-share" />
+<UppChart id="sec-corporate-effective-tax-rates" />
 
-<UppChart id="irs-audit-rate-millionaires-vs-eitc" />
+<UppChart id="oecd-tax-revenue-gdp-peers" />
 
 A United Progress Party Treasury flips the revenue base cleanly onto extreme wealth, corporate windfalls, speculative land hoarding, and carbon pollution—funding universal public goods out of current progressive revenue rather than deficit gimmicks. Treasury and the IRS directly administer Universal Basic Income (UBI) and Carbon Dividend payments, enforce global minimum corporate taxes, block hostile foreign land grabs through CFIUS, and replace broad civilian-starving sanctions with surgical anti-kleptocracy freezes.
 
@@ -89,6 +89,6 @@ A United Progress Party Treasury flips the revenue base cleanly onto extreme wea
 - Bureau of Engraving and Printing (BEP) & U.S. Mint
 - Office of Inspector General (OIG) & TIGTA
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="imf-sovereign-debt-g7" />
 
-<UppChart id="tax-haven-profit-shifting" />
+<UppChart id="irs-audit-rate-millionaires-vs-eitc" />

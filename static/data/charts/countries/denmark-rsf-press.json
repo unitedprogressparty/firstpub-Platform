@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Denmark · Press Freedom (RSF 2025)",
+  "title": "Denmark ranked #6 globally in press freedom (86.9/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 78.5,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 83.8,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 86.8
+    },
+    {
+      "label": "Political",
+      "value": 91.1
+    },
+    {
+      "label": "Safety",
+      "value": 94.4
+    }
+  ],
+  "id": "countries/denmark-rsf-press",
+  "updated": "2026-12"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "usaspending-top-federal-contractors",
+  "type": "lollipop",
+  "kicker": "Contracting Oligarchy · USAspending.gov",
+  "title": "Lockheed Martin Corp. captured $34.1B in FY2025 federal contracts",
+  "subtitle": "Top 10 prime federal contract recipients by obligated award dollars ($B, FY2025)",
+  "yFormat": "currency-usd-b",
+  "source": "U.S. Treasury / USAspending.gov (FY2025 Prime Contracts)",
+  "sourceUrl": "https://www.usaspending.gov/search",
+  "bars": [
+    {
+      "label": "Lockheed Martin Corp.",
+      "value": 34.1,
+      "highlight": true
+    },
+    {
+      "label": "Optum Public Sector Solu…",
+      "value": 22.5,
+      "highlight": true
+    },
+    {
+      "label": "Electric Boat Corp.",
+      "value": 21.4,
+      "highlight": true
+    },
+    {
+      "label": "Triwest Healthcare Allia…",
+      "value": 13.4,
+      "highlight": false
+    },
+    {
+      "label": "Mckesson Corp.",
+      "value": 11.9,
+      "highlight": false
+    },
+    {
+      "label": "Raytheon Company",
+      "value": 11.1,
+      "highlight": false
+    },
+    {
+      "label": "Lockheed Martin Corp.",
+      "value": 10.4,
+      "highlight": false
+    },
+    {
+      "label": "Amerisourcebergen Drug C…",
+      "value": 7.4,
+      "highlight": false
+    },
+    {
+      "label": "Rtx Corp.",
+      "value": 7.3,
+      "highlight": false
+    },
+    {
+      "label": "Booz Allen Hamilton Inc",
+      "value": 6.6,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Election Commission (FEC)
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="top-lobbying-sectors" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established by the 1974 amendments to the Federal Election Campaign Act (FECA), the Federal Election Commission administers and enforces federal campaign finance law, discloses receipts and expenditures for federal candidates and political committees, and oversees public presidential campaign financing. Under the United People's Party (UPP), the FEC is redesigned as a deadlock-proof, independent anti-corruption enforcement agency built to give voters—not billionaires or corporate treasuries—sovereign control over elections.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="imf-sovereign-debt-g7" />
 
 ## Forward-Facing UPP Governing Mandate
 

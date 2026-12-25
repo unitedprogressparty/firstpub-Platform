@@ -44,9 +44,9 @@ Looking ahead, the region faces heightened risks from industrial competitiveness
 
 **Frank Narrative** 
 
-The relationship between the U.S. and Western Europe is characterized by shared values, mutual defense commitments, and historical ties. In the face of the current geopolitical landscape, particularly the Russian aggression in Ukraine, the U.S. has reaffirmed its commitment to NATO and collective security. Western European nations are critical partners in countering threats from authoritarian regimes and ensuring the protection of democratic governance. The commitment to common security interests has been demonstrated through increased military support for Ukraine and coordinated sanctions against Russia, showcasing the strength of transatlantic solidarity.
+<UppChart id="countries/region-western-europe-imf-debt" />
 
-<UppChart id="countries/region-western-europe-gdp" />
+The relationship between the U.S. and Western Europe is characterized by shared values, mutual defense commitments, and historical ties. In the face of the current geopolitical landscape, particularly the Russian aggression in Ukraine, the U.S. has reaffirmed its commitment to NATO and collective security. Western European nations are critical partners in countering threats from authoritarian regimes and ensuring the protection of democratic governance. The commitment to common security interests has been demonstrated through increased military support for Ukraine and coordinated sanctions against Russia, showcasing the strength of transatlantic solidarity.
 
 Moreover, Western Europe plays a vital role in global energy security and climate leadership. Although the United States’ January 2026 withdrawal from the Paris Agreement opened a sharp transatlantic policy gap, Western Europe’s continued transition to renewable energy, grid modernization, and low-carbon industrial technologies underscores the value of restoring U.S. climate alignment and green-investment partnerships. The U.S. can support European countries in diversifying their energy supplies and accelerating clean-energy deployment, enhancing energy security while addressing shared climate threats.
 
@@ -59,6 +59,8 @@ Lastly, the U.S. must remain vigilant about the internal challenges facing Weste
 Western Europe has historically contributed to U.S. strategic interests through its commitment to NATO and collective defense. Countries like the United Kingdom, Germany, and France have been pivotal in counterterrorism efforts and stability operations. In the future, we would like to see increased cooperation in military exercises, joint cybersecurity initiatives, and collaborative approaches to emerging threats such as disinformation campaigns from adversarial nations.
 
 **What Does This Country Need from the U.S./World?**
+
+<UppChart id="countries/region-western-europe-rsf-press" />
 
 Western European nations require support in addressing domestic challenges, including economic diversification and technological advancement. U.S. assistance in these areas could bolster their resilience against economic shocks and promote sustainable growth. Additionally, collaboration in research and development, particularly in green technology and digital innovation, would be beneficial for both parties.
 
@@ -73,8 +75,6 @@ Western Europe comprises a diverse array of countries, each with unique politica
 Western Europe's strategic location, combined with its economic and military capabilities, significantly impacts regional and global stability. The region serves as a vital hub for trade routes, energy supplies, and military alliances. As a leader in multilateral organizations, Western Europe plays a crucial role in shaping international norms and policies, particularly regarding climate change and human rights.
 
 **Democracy Score:**
-
-<UppChart id="countries/region-western-europe-energy" />
 
 The political landscape in Western Europe is characterized by a strong commitment to democratic governance, though coalition fragmentation and populist pressures have intensified. Several core states have navigated major political transitions in 2024–2026—including Germany’s CDU/CSU–SPD coalition under Chancellor Friedrich Merz, a fractured hung parliament in France, coalition talks and a February 2026 D66-led transition in the Netherlands, Austria’s first three-party coalition under Chancellor Christian Stocker, and a December 2026 caretaker crisis in Belgium. While democratic institutions remain resilient, growing polarization requires sustained engagement.
 
@@ -163,6 +163,8 @@ Environmental degradation can exacerbate existing conflicts and create new chall
 ### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
+
+<UppChart id="countries/region-western-europe-sipri-milex" />
 
 Western Europe has historically contributed to U.S. strategic interests through its commitment to NATO and collective defense. Countries like the United Kingdom, Germany, and France have been pivotal in counterterrorism efforts and stability operations. In the future, we would like to see increased cooperation in military exercises, joint cybersecurity initiatives, and collaborative approaches to emerging threats such as disinformation campaigns from adversarial nations.
 

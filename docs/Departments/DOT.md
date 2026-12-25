@@ -18,7 +18,7 @@ The Department of Transportation oversees national rail corridors, urban transit
 
 <UppChart id="us-vs-peer-rail-transit-share" />
 
-<UppChart id="electric-car-sales-boom" />
+<UppChart id="usaspending-agency-outlays-compare" />
 
 UPP's transportation agenda is grounded in hard practicality: **we reject wasteful greenfield high-speed rail boondoggles** that burn decades and hundreds of billions enriching consultants. Instead, DOT leads the **gradual public reclamation of railroad land and rights-of-way over time**, fully funds and modernizes existing Amtrak, commuter, and freight rail so current trains run punctually, restricts new rail expansion to small strictly evidence-based upgrades, funds **zero-fare high-frequency local buses and streetcars**, bans public subsidies for private sports stadiums, and builds climate-resilient bridges and ports.
 
@@ -58,4 +58,4 @@ UPP's transportation agenda is grounded in hard practicality: **we reject wastef
 - Surface Transportation Board (STB)
 - Office of Inspector General (OIG)
 
-<UppChart id="us-ghg-by-sector" />
+<UppChart id="electric-car-sales-boom" />

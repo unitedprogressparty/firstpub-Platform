@@ -1,0 +1,47 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Central America · Press Freedom (RSF 2025)",
+  "title": "Central America: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Costa Rica",
+      "value": 73.1
+    },
+    {
+      "label": "Belize",
+      "value": 68.3
+    },
+    {
+      "label": "Panama",
+      "value": 66.8
+    },
+    {
+      "label": "El Salvador",
+      "value": 41.2
+    },
+    {
+      "label": "Guatemala",
+      "value": 40.3
+    },
+    {
+      "label": "Honduras",
+      "value": 38.5,
+      "highlight": true
+    },
+    {
+      "label": "Nicaragua",
+      "value": 22.8,
+      "highlight": true
+    }
+  ],
+  "id": "countries/region-central-america-rsf-press",
+  "updated": "2026-12"
+}

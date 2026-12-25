@@ -1,0 +1,109 @@
+{
+  "type": "multi-line",
+  "kicker": "Chile · UNHCR Displacement",
+  "title": "Forced displacement originating from Chile (thousands, 2015–2024)",
+  "subtitle": "Refugees, asylum seekers, and internally displaced persons (thousands, UNHCR)",
+  "yFormat": "thousands",
+  "yLabel": "People (thousands)",
+  "minY": 0,
+  "source": "UNHCR Refugee Data Finder API",
+  "sourceUrl": "https://www.unhcr.org/refugee-statistics/",
+  "series": [
+    {
+      "id": "ref",
+      "label": "Refugees (K)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 0.6
+        },
+        {
+          "x": 2016,
+          "y": 0.5
+        },
+        {
+          "x": 2017,
+          "y": 0.5
+        },
+        {
+          "x": 2018,
+          "y": 0.5
+        },
+        {
+          "x": 2019,
+          "y": 0.5
+        },
+        {
+          "x": 2020,
+          "y": 0.7
+        },
+        {
+          "x": 2021,
+          "y": 1.0
+        },
+        {
+          "x": 2022,
+          "y": 1.5
+        },
+        {
+          "x": 2023,
+          "y": 1.9
+        },
+        {
+          "x": 2024,
+          "y": 4.8
+        }
+      ]
+    },
+    {
+      "id": "asy",
+      "label": "Asylum seekers (K)",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 0.1
+        },
+        {
+          "x": 2016,
+          "y": 0.2
+        },
+        {
+          "x": 2017,
+          "y": 0.3
+        },
+        {
+          "x": 2018,
+          "y": 0.5
+        },
+        {
+          "x": 2019,
+          "y": 1.3
+        },
+        {
+          "x": 2020,
+          "y": 2.1
+        },
+        {
+          "x": 2021,
+          "y": 9.1
+        },
+        {
+          "x": 2022,
+          "y": 11.9
+        },
+        {
+          "x": 2023,
+          "y": 19.2
+        },
+        {
+          "x": 2024,
+          "y": 24.4
+        }
+      ]
+    }
+  ],
+  "id": "countries/chile-unhcr-displacement",
+  "updated": "2026-12"
+}

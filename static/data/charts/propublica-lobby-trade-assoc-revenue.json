@@ -1,0 +1,43 @@
+{
+  "id": "propublica-lobby-trade-assoc-revenue",
+  "type": "horizontal-bar",
+  "kicker": "Corporate Influence · IRS Form 990",
+  "title": "Trade associations and ideological networks pull in hundreds of millions tax-exempt",
+  "subtitle": "Latest reported IRS Form 990 total annual revenue ($M) via ProPublica Nonprofit Explorer",
+  "yFormat": "currency-m",
+  "source": "IRS Form 990 via ProPublica Nonprofit Explorer API",
+  "sourceUrl": "https://projects.propublica.org/nonprofits/",
+  "bars": [
+    {
+      "label": "American Hospital Assn.",
+      "value": 303.7,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "American Petroleum Inst.",
+      "value": 252.3,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "U.S. Chamber of Commerce",
+      "value": 225.8,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Heritage Foundation",
+      "value": 133.9,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Federalist Society",
+      "value": 22.5,
+      "year": 2024,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

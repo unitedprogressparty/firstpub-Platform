@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Maritime Commission (FMC)
 
-<UppChart id="national-debt-gdp" />
+<UppChart id="critical-minerals-import-reliance" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Federal Maritime Commission (FMC) is the independent federal agency responsible for regulating U.S. international ocean transportation for the benefit of American exporters, importers, and consumers. Operating under the Shipping Act and the Ocean Shipping Reform Act, it oversees global ocean carrier alliances, marine terminal operators, freight forwarders, and port-access practices to maintain competitive, non-discriminatory maritime trade.
 
-<UppChart id="agribusiness-four-firm-share" />
+<UppChart id="lcoe-clean-vs-fossil-2010-2024" />
 
 ## Forward-Facing UPP Governing Mandate
 

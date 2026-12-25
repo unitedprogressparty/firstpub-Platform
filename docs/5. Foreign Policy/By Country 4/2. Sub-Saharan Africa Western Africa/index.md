@@ -44,11 +44,11 @@ In addition to security concerns, Western Africa grapples with political instabi
 
 Moreover, fiscal pressures, inflation, and external shocks have strained economies across the region, even as major producers pursue structural reforms. Ghana has worked through debt restructuring under its IMF program while Nigeria has adjusted to post-2023 fuel-subsidy and foreign-exchange reforms, and shifts in U.S. trade policy—including AGOA's 2025 lapse and subsequent renewal through December 2028, alongside new 2025–2026 U.S. tariff actions—have heightened economic uncertainty. Persistent youth unemployment and elevated living costs continue to fuel social discontent and increase vulnerability to extremist recruitment.
 
+<UppChart id="countries/region-sub-saharan-africa-western-africa-imf-debt" />
+
 Looking ahead, climate change poses a significant risk to Western Africa, with increased frequency of droughts and floods threatening agriculture and livelihoods. This environmental crisis is likely to exacerbate existing tensions over resources and could lead to further conflicts. The U.S. has an opportunity to engage in climate resilience initiatives, but proactive measures are essential to mitigate these risks.
 
 **Frank Narrative**
-
-<UppChart id="countries/region-sub-saharan-africa-western-africa-gdp" />
 
 The Western African region has long been a focal point for U.S. foreign policy due to its strategic importance and the myriad challenges it faces. The U.S. has historically aimed to bolster democratic governance and promote economic development in the region, recognizing that stability in West Africa is vital for U.S. interests in counterterrorism, trade, and humanitarian assistance. In recent years, the resurgence of extremist violence has underscored the urgent need for a coordinated international response. The U.S. has been actively involved in training local security forces and providing intelligence support to combat terrorist groups, particularly in Nigeria and the Sahel region.
 
@@ -63,6 +63,8 @@ Ultimately, the partnership between the U.S. and Western African nations must be
 ### 1. Overview
 
 **Country Profile:**
+
+<UppChart id="countries/region-sub-saharan-africa-western-africa-rsf-press" />
 
 Western Africa consists of several nations, with Nigeria being the most populous and economically significant. The region is characterized by a diverse landscape that includes coastal areas, savannahs, and the Sahelian desert. As of 2026, Nigeria has a population of roughly 243 million, making it the largest country in Africa. The political system varies across the region, with coastal democracies such as Ghana, Liberia, and Senegal coexisting alongside tightly controlled systems and the military-led Alliance of Sahel States (AES). Nigeria's nominal GDP is projected at around $387 billion in 2026 following currency adjustments and structural reforms, with key sectors including oil and gas, agriculture, services, and telecommunications. The quality of life varies widely, with urban areas experiencing more development than rural regions, and the Freedom Index scores reflect significant challenges in governance and human rights.
 
@@ -170,14 +172,14 @@ Western African nations can play a critical role in helping the U.S. achieve its
 
 **What Does This Country Need from the U.S./World?**
 
-<UppChart id="countries/region-sub-saharan-africa-western-africa-energy" />
-
 Western African countries require support in addressing domestic challenges such as economic diversification, security threats, and governance issues. U.S. assistance in building institutional capacities, providing technological support, and fostering trade relationships can significantly aid in overcoming these challenges.
 
 **Concrete Policy Proposal:**  
 The U.S. should develop a comprehensive policy framework that includes security cooperation, economic partnerships, and support for democratic governance in Western Africa. This framework should prioritize counterterrorism efforts, promote trade diversification, and enhance governance initiatives.
 
 **Diplomatic Objectives:**
+
+<UppChart id="countries/region-sub-saharan-africa-western-africa-sipri-milex" />
 
 Strengthening alliances and managing adversarial relationships is crucial for U.S. interests in Western Africa. The U.S. should promote democratic values, human rights, and good governance through diplomatic channels and support for civil society organizations.
 

@@ -1,0 +1,32 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Burkina Faso · WHO Health Coverage",
+  "title": "Burkina Faso: UHC Service Coverage Index moved from 19 (2000) to 47 (2023)",
+  "subtitle": "WHO Universal Health Coverage Service Coverage Index (0–100) vs. global median",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "referenceLine": {
+    "value": 72.0,
+    "label": "Global median: 72"
+  },
+  "bars": [
+    {
+      "label": "Burkina Faso (2000)",
+      "value": 19.0,
+      "highlight": false
+    },
+    {
+      "label": "Burkina Faso (2023)",
+      "value": 47.0,
+      "highlight": true
+    },
+    {
+      "label": "Global median",
+      "value": 72.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/burkina-faso-who-health",
+  "updated": "2026-12"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cms-medicare-drug-price-growth",
+  "type": "dumbbell",
+  "kicker": "Pharma Price Hikes · CMS Part D",
+  "title": "Per-patient Medicare spending jumped sharply on top brand drugs (2020–2024)",
+  "subtitle": "Average annual spending per beneficiary ($) for top-grossing Part D drugs, 2020 vs. 2024",
+  "yFormat": "currency",
+  "startLabel": "2020",
+  "endLabel": "2024",
+  "startColor": "#1d6576",
+  "endColor": "#b84a39",
+  "source": "Centers for Medicare & Medicaid Services (Part D 2020–2024)",
+  "sourceUrl": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-spending-by-drug",
+  "rows": [
+    {
+      "label": "Eliquis",
+      "start": 3761.0,
+      "end": 4695.0,
+      "highlight": false
+    },
+    {
+      "label": "Ozempic",
+      "start": 5399.0,
+      "end": 6642.0,
+      "highlight": false
+    },
+    {
+      "label": "Jardiance",
+      "start": 3995.0,
+      "end": 4496.0,
+      "highlight": false
+    },
+    {
+      "label": "Xarelto",
+      "start": 3968.0,
+      "end": 4718.0,
+      "highlight": false
+    },
+    {
+      "label": "Trulicity",
+      "start": 6605.0,
+      "end": 6915.0,
+      "highlight": false
+    },
+    {
+      "label": "Trelegy Ellipta",
+      "start": 3548.0,
+      "end": 4172.0,
+      "highlight": false
+    },
+    {
+      "label": "Farxiga",
+      "start": 3799.0,
+      "end": 4168.0,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

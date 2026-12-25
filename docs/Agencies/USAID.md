@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. Agency for International Development (USAID)
 
-<UppChart id="foreign-aid-peers" />
+<UppChart id="unhcr-global-displacement-types" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**48 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**U.S. Agency for International Development (USAID) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/USAID.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=USAID)
 
@@ -16,9 +16,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The U.S. Agency for International Development carries out civilian humanitarian relief, global health, clean water, agricultural resilience, and grassroots democratic support abroad. Gutting civilian aid destabilizes entire regions, accelerates preventable disease and famine, and hands strategic influence to authoritarian rivals.
 
-<UppChart id="global-extreme-poverty-1990-2025" />
+<UppChart id="foreign-aid-peers" />
 
-<UppChart id="global-child-mortality-collapse" />
+<UppChart id="global-extreme-poverty-1990-2025" />
 
 UPP rebuilds and modernizes USAID around measurable human impact: guaranteeing basic nutrition, clean water (WASH), and primary care for every child worldwide, scaling international clean-energy microgrids and drought-resilient farming, backing local grassroots democracy, women's equality, and Indigenous land rights, and auditing every dollar transparently so aid reaches communities instead of Beltway contractors.
 
@@ -69,6 +69,6 @@ UPP rebuilds and modernizes USAID around measurable human impact: guaranteeing b
 - Regional Bureaus (Africa, Asia, Europe & Eurasia, Latin America & Caribbean, Middle East)
 - USAID Office of Inspector General
 
-<UppChart id="unhcr-forced-displacement" />
+<UppChart id="who-uhc-vs-physicians-peers" />
 
-<UppChart id="global-clean-vs-fossil-invest" />
+<UppChart id="global-child-mortality-collapse" />

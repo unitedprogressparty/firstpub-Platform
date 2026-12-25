@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Justice (DOJ)
 
-<UppChart id="incarceration-rate-peers" />
+<UppChart id="fbi-violent-crime-long-term" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,215 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Justice (DOJ) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOJ.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOJ)
 
@@ -16,9 +16,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Department of Justice—including the Civil Rights Division, Bureau of Prisons, Office of Justice Programs (OJP), Office on Violence Against Women (OVW), U.S. Attorneys, U.S. Marshals, DEA, and ATF—holds the federal government's legal enforcement, civil-rights, and criminal-justice machinery. For decades it enabled mass incarceration, militarized domestic policing, qualified immunity, and selective enforcement that shielded white-collar crooks while warehousing poor citizens.
 
-<UppChart id="pretrial-jail-detention-mix" />
+<UppChart id="incarceration-rate-peers" />
 
-<UppChart id="police-settlement-payouts" />
+<UppChart id="pretrial-jail-detention-mix" />
 
 UPP overhauls DOJ from top to bottom: enacting FPAUDJA to end qualified immunity, abolish abusive police unions, and debundle social services from armed response; executing FDCEA mass decarceration, banning private prisons and cash bail, and funding CCRRA trauma-informed rehabilitation through OJP and BOP; legalizing marijuana with full expungement and shifting DEA resources to harm reduction; expanding OVW survivor shelters and legal aid; and **defending the Second Amendment unconditionally**—rejecting assault-weapon/magazine bans, ERPOs, and registries while disarming militarized domestic police first because police are civilians.
 

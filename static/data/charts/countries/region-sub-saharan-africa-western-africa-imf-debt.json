@@ -1,0 +1,79 @@
+{
+  "type": "lollipop",
+  "kicker": "Sub-Saharan Africa Western Africa · IMF Fiscal Outlook",
+  "title": "Sub-Saharan Africa Western Africa: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 54.2,
+    "label": "Regional median: 54.2%"
+  },
+  "bars": [
+    {
+      "label": "Senegal",
+      "value": 127.7,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Cape Verde",
+      "value": 115.4,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Guinea-Bissau",
+      "value": 75.1,
+      "year": 2025
+    },
+    {
+      "label": "Gambia",
+      "value": 73.7,
+      "year": 2025
+    },
+    {
+      "label": "Togo",
+      "value": 64.9,
+      "year": 2025
+    },
+    {
+      "label": "Benin",
+      "value": 59.3,
+      "year": 2025
+    },
+    {
+      "label": "Côte d'Ivoire",
+      "value": 57.1,
+      "year": 2025
+    },
+    {
+      "label": "Liberia",
+      "value": 55.1,
+      "year": 2025
+    },
+    {
+      "label": "Burkina Faso",
+      "value": 53.2,
+      "year": 2025
+    },
+    {
+      "label": "Sierra Leone",
+      "value": 51.4,
+      "year": 2025
+    },
+    {
+      "label": "Ghana",
+      "value": 48.8,
+      "year": 2025
+    },
+    {
+      "label": "Niger",
+      "value": 45.5,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-western-africa-imf-debt",
+  "updated": "2026-12"
+}

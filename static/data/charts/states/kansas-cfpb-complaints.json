@@ -1,0 +1,43 @@
+{
+  "type": "lollipop",
+  "kicker": "Kansas · CFPB Consumer Complaints",
+  "title": "Kansas: Credit reporting drives the bulk of CFPB consumer complaints",
+  "subtitle": "Cumulative consumer finance complaints filed by state residents (thousands, CFPB)",
+  "yFormat": "thousands",
+  "source": "Consumer Financial Protection Bureau (Complaint API)",
+  "sourceUrl": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+  "bars": [
+    {
+      "label": "Credit Reporting",
+      "value": 33.9,
+      "highlight": true
+    },
+    {
+      "label": "Debt Collection",
+      "value": 5.0,
+      "highlight": false
+    },
+    {
+      "label": "Credit Cards",
+      "value": 2.7,
+      "highlight": false
+    },
+    {
+      "label": "Bank Accounts",
+      "value": 2.1,
+      "highlight": false
+    },
+    {
+      "label": "Mortgages",
+      "value": 1.9,
+      "highlight": false
+    },
+    {
+      "label": "Student Loans",
+      "value": 0.9,
+      "highlight": false
+    }
+  ],
+  "id": "states/kansas-cfpb-complaints",
+  "updated": "2026-12"
+}

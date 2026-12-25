@@ -1,0 +1,73 @@
+{
+  "id": "epa-echo-clean-air-violators-states",
+  "type": "horizontal-bar",
+  "kicker": "Pollution Enforcement · EPA ECHO",
+  "title": "IL leads major industrial states with 28,582 Clean Air Act violators",
+  "subtitle": "Facilities with quarters in violation (QIV) under the Clean Air Act across 12 major states",
+  "yFormat": "number",
+  "source": "U.S. EPA ECHO (Enforcement & Compliance History Online)",
+  "sourceUrl": "https://echo.epa.gov/",
+  "bars": [
+    {
+      "label": "IL",
+      "value": 28582,
+      "highlight": true
+    },
+    {
+      "label": "LA",
+      "value": 13873,
+      "highlight": true
+    },
+    {
+      "label": "NY",
+      "value": 12635,
+      "highlight": true
+    },
+    {
+      "label": "PA",
+      "value": 11506,
+      "highlight": true
+    },
+    {
+      "label": "OH",
+      "value": 11049,
+      "highlight": true
+    },
+    {
+      "label": "TX",
+      "value": 7802,
+      "highlight": true
+    },
+    {
+      "label": "GA",
+      "value": 7494,
+      "highlight": true
+    },
+    {
+      "label": "NJ",
+      "value": 7245,
+      "highlight": true
+    },
+    {
+      "label": "FL",
+      "value": 6887,
+      "highlight": true
+    },
+    {
+      "label": "MI",
+      "value": 3506,
+      "highlight": false
+    },
+    {
+      "label": "CA",
+      "value": 2919,
+      "highlight": false
+    },
+    {
+      "label": "IN",
+      "value": 2498,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

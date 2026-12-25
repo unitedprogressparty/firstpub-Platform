@@ -1,0 +1,79 @@
+{
+  "type": "lollipop",
+  "kicker": "Middle East · IMF Fiscal Outlook",
+  "title": "Middle East: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 39.0,
+    "label": "Regional median: 39.0%"
+  },
+  "bars": [
+    {
+      "label": "Bahrain",
+      "value": 144.3,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Lebanon",
+      "value": 139.4,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Jordan",
+      "value": 83.6,
+      "year": 2025
+    },
+    {
+      "label": "Israel",
+      "value": 67.9,
+      "year": 2025
+    },
+    {
+      "label": "Cyprus",
+      "value": 55.0,
+      "year": 2025
+    },
+    {
+      "label": "Iraq",
+      "value": 52.8,
+      "year": 2025
+    },
+    {
+      "label": "Armenia",
+      "value": 46.9,
+      "year": 2025
+    },
+    {
+      "label": "Qatar",
+      "value": 42.5,
+      "year": 2025
+    },
+    {
+      "label": "Iran",
+      "value": 35.6,
+      "year": 2025
+    },
+    {
+      "label": "Oman",
+      "value": 34.7,
+      "year": 2025
+    },
+    {
+      "label": "Georgia",
+      "value": 34.3,
+      "year": 2025
+    },
+    {
+      "label": "United Arab Emirates",
+      "value": 33.9,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-middle-east-imf-debt",
+  "updated": "2026-12"
+}

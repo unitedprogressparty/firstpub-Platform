@@ -32,7 +32,7 @@ import UppMap from '@site/src/components/Maps/UppMap';
 
 Eastern Europe is the decisive front line between democratic sovereignty and neo-imperial aggression. Its eleven states—**Ukraine, Moldova, Poland, Romania, Bulgaria, the Czech Republic, Slovakia, Hungary, Kosovo, Russia, and Belarus**—combine frontline NATO/EU democracies, accession candidates under active threat, a historic 2026 democratic reset in Hungary alongside ongoing rule-of-law strain in Slovakia, and two entrenched dictatorships exporting war and repression. Entering 2027, Russia's invasion of Ukraine enters its fifth year, New START has expired with zero verification left, and 2025–2026 U.S. aid uncertainty plus USAID cuts tested frontline endurance. U.S. policy here allows zero hedging: steadfast support for Ukraine and democratic allies, zero appeasement of Putin or Lukashenko, and verifiable nuclear drawdown.
 
-<UppChart id="countries/region-eastern-europe-gdp" />
+<UppChart id="countries/region-eastern-europe-imf-debt" />
 
 ## Crises & Flashpoints
 
@@ -76,6 +76,8 @@ Cold War partition placed most of this region under Soviet dominance until 1989�
 
 ## 2. Strategic Importance
 
+<UppChart id="countries/region-eastern-europe-rsf-press" />
+
 ### Economic & Trade Interests
 
 **Poland, Czechia, Slovakia, Hungary, and Romania** anchor Europe's nearshoring belt for automotive, EV-battery, machinery, software, and aerospace manufacturing. **Ukraine** feeds global grain markets across Africa and the Middle East while holding major lithium, titanium, and graphite reserves. Simultaneously, tightening oil price caps, export controls, and shadow-fleet enforcement directly starves Russia's war economy of hard currency and dual-use chips.
@@ -116,7 +118,7 @@ For regional EU members, the **Turnberry U.S.–EU framework (2025–2026)** cap
 
 UPP replaces erratic transactionalism with moral clarity, durable deterrence, and verifiable arms control:
 
-<UppChart id="countries/region-eastern-europe-energy" />
+<UppChart id="countries/region-eastern-europe-sipri-milex" />
 
 - **Steadfast Defense & Reconstruction of Ukraine:** Lock in multi-year conventional defense aid, air defense, long-range strike, munitions co-production, and grid hardening—with **zero appeasement or forced land concessions**. Back Ukraine's EU accession via immobilized Russian sovereign assets and audited green reconstruction.
 - **Zero Appeasement of Putin & Lukashenko:** Tighten financial, energy, shadow-fleet, and dual-use export sanctions under [Economic Sanctions](../../5.%20International%20Economic%20Policy/8.%20Economic%20Sanctions%20Reform.md), counter transnational repression under [Authoritarianism](../../4.%20Diplomacy,%20Law%20and%20Human%20Rights/2.%20Countering%20Global%20Authoritarianism.md), pursue international war-crimes prosecution, and protect Russian and Belarusian exiles and independent journalists.

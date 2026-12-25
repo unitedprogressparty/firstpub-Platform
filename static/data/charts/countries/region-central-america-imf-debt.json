@@ -1,0 +1,54 @@
+{
+  "type": "lollipop",
+  "kicker": "Central America · IMF Fiscal Outlook",
+  "title": "Central America: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 56.6,
+    "label": "Regional median: 56.6%"
+  },
+  "bars": [
+    {
+      "label": "El Salvador",
+      "value": 87.6,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Belize",
+      "value": 66.9,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Costa Rica",
+      "value": 60.4,
+      "year": 2025
+    },
+    {
+      "label": "Panama",
+      "value": 56.6,
+      "year": 2025
+    },
+    {
+      "label": "Honduras",
+      "value": 40.3,
+      "year": 2025
+    },
+    {
+      "label": "Nicaragua",
+      "value": 34.6,
+      "year": 2025
+    },
+    {
+      "label": "Guatemala",
+      "value": 26.7,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-central-america-imf-debt",
+  "updated": "2026-12"
+}

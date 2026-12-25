@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Trade Commission (FTC)
 
-<UppChart id="private-union-decline" />
+<UppChart id="nlrb-union-petitions" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Federal Trade Commission enforces federal antitrust and unfair-methods-of-competition statutes alongside core consumer-protection and data-privacy laws. Through administrative rulemaking, civil enforcement, and merger review, the FTC defends open, competitive markets against monopolistic gatekeepers, deceptive pricing, collusion, and exploitative commercial surveillance.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="paid-family-leave-peers" />
 
 ## Forward-Facing UPP Governing Mandate
 

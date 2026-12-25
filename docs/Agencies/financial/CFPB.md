@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Consumer Financial Protection Bureau (CFPB)
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="ceo-worker-pay-ratio" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Consumer Financial Protection Bureau writes, supervises, and enforces federal consumer financial laws across banks, credit unions, mortgage servicers, debt collectors, credit bureaus, fintech apps, and payday lenders. Established to prevent predatory lending and opaque household credit traps, it ensures financial products remain transparent, honest, and accountable to working families.
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="min-wage-vs-productivity" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -16,19 +16,19 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Political Reform
 
-<UppChart id="liberal-democracy-us-peers" />
+<UppChart id="openfec-cycle-spending-surge" />
 
 Democratic self-government breaks down when minority veto gates, partisan gerrymandering, billionaire mega-donors, and unaccountable courts can overrule the clear will of the public for decades. Today's constitutional gridlock is not an accident—it is built into the Senate filibuster, a capped and gerrymandered Congress, an Electoral College that ignores the national majority, a nine-seat lifetime Supreme Court, and a presidency increasingly shielded from criminal law. Fixing policy means fixing the democratic machinery that makes and enforces policy.
 
-<UppChart id="congress-reelection-vs-approval" />
+<UppChart id="propublica-chamber-vs-phrma-trend" />
+
+<UppChart id="fedreg-executive-orders-by-year" />
+
+<UppChart id="rsf-press-freedom-subscores-us" />
 
 <UppChart id="competitive-house-seats-decline" />
 
-<UppChart id="electoral-system-turnout" />
-
 <UppChart id="scotus-public-approval" />
-
-<UppChart id="dark-money-outside-spending" />
 
 We modernize every branch to restore majority rule and constitutional accountability. In Congress, we abolish the filibuster, expand both chambers, end gerrymandering, ban member stock trading, and restore secret floor ballots so donors and party whips cannot police votes. We expand the Supreme Court to 24–45+ justices with 18-year terms and an independent ethics board, replace the Electoral College with a National Popular Vote, curb presidential immunity, admit D.C. and willing territories as states, honor tribal treaties, rebuild the merit civil service, and enforce Federal Supremacy against state nullification.
 

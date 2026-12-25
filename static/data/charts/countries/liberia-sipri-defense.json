@@ -1,0 +1,106 @@
+{
+  "type": "single-area",
+  "kicker": "Liberia · SIPRI Defense Data",
+  "title": "Liberia: Military spending stood at 0.7% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2004,
+          "y": 0.5
+        },
+        {
+          "x": 2005,
+          "y": 0.69
+        },
+        {
+          "x": 2006,
+          "y": 0.35
+        },
+        {
+          "x": 2007,
+          "y": 0.21
+        },
+        {
+          "x": 2008,
+          "y": 0.29
+        },
+        {
+          "x": 2009,
+          "y": 0.38
+        },
+        {
+          "x": 2010,
+          "y": 0.46
+        },
+        {
+          "x": 2011,
+          "y": 0.54
+        },
+        {
+          "x": 2012,
+          "y": 0.57
+        },
+        {
+          "x": 2013,
+          "y": 0.5
+        },
+        {
+          "x": 2014,
+          "y": 0.47
+        },
+        {
+          "x": 2015,
+          "y": 0.48
+        },
+        {
+          "x": 2016,
+          "y": 0.45
+        },
+        {
+          "x": 2017,
+          "y": 0.4
+        },
+        {
+          "x": 2018,
+          "y": 0.41
+        },
+        {
+          "x": 2019,
+          "y": 0.42
+        },
+        {
+          "x": 2020,
+          "y": 0.42
+        },
+        {
+          "x": 2021,
+          "y": 0.85
+        },
+        {
+          "x": 2022,
+          "y": 1.31
+        },
+        {
+          "x": 2023,
+          "y": 1.42
+        },
+        {
+          "x": 2024,
+          "y": 0.71
+        }
+      ]
+    }
+  ],
+  "id": "countries/liberia-sipri-defense",
+  "updated": "2026-12"
+}

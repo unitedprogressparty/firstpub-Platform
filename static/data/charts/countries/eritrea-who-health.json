@@ -1,0 +1,32 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Eritrea · WHO Health Coverage",
+  "title": "Eritrea: UHC Service Coverage Index moved from 24 (2000) to 40 (2023)",
+  "subtitle": "WHO Universal Health Coverage Service Coverage Index (0–100) vs. global median",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "referenceLine": {
+    "value": 72.0,
+    "label": "Global median: 72"
+  },
+  "bars": [
+    {
+      "label": "Eritrea (2000)",
+      "value": 24.0,
+      "highlight": false
+    },
+    {
+      "label": "Eritrea (2023)",
+      "value": 40.0,
+      "highlight": true
+    },
+    {
+      "label": "Global median",
+      "value": 72.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/eritrea-who-health",
+  "updated": "2026-12"
+}

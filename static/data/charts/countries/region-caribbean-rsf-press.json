@@ -1,0 +1,39 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Caribbean · Press Freedom (RSF 2025)",
+  "title": "Caribbean: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Trinidad and Tobago",
+      "value": 79.7
+    },
+    {
+      "label": "Jamaica",
+      "value": 75.8
+    },
+    {
+      "label": "Dominican Republic",
+      "value": 69.9
+    },
+    {
+      "label": "Haiti",
+      "value": 51.1,
+      "highlight": true
+    },
+    {
+      "label": "Cuba",
+      "value": 26.0,
+      "highlight": true
+    }
+  ],
+  "id": "countries/region-caribbean-rsf-press",
+  "updated": "2026-12"
+}

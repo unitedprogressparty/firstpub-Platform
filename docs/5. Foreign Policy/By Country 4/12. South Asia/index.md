@@ -42,17 +42,19 @@ Public health systems across South Asia also continue to face structural gaps in
 
 Looking ahead, the region is likely to confront additional crises, including the potential resurgence of extremist groups in Afghanistan and the impact of climate change on food and water security. The geopolitical landscape is shifting, with China's Belt and Road Initiative making inroads in the region, presenting both challenges and opportunities for U.S. engagement. The need for effective diplomacy and collaborative frameworks to address these challenges cannot be overstated.
 
+<UppChart id="countries/region-south-asia-imf-debt" />
+
 Finally, the rise of populism and nationalism in South Asia could lead to further internal divisions and conflicts. As countries in the region grapple with their unique socio-political dynamics, the U.S. must remain agile and responsive to the evolving landscape to promote stability and foster collaborative partnerships.
 
 **Frank Narrative**
 
 The United States has significant strategic interests in South Asia, primarily focused on countering terrorism, promoting democratic governance, and ensuring regional stability. Historically, the U.S. has relied on Pakistan as a critical partner in its counterterrorism efforts. However, the complex relationship has faced challenges due to Pakistan's internal political dynamics and its ties with China. Recently, the U.S. has increased its partnership with India, recognizing its potential as a regional counterbalance to China and a vital ally in promoting democratic values.
 
-<UppChart id="countries/region-south-asia-gdp" />
-
 In Afghanistan, the U.S. withdrawal has left a power vacuum and a humanitarian crisis that poses risks not only to Afghans but also to neighboring countries. The Taliban's resurgence has raised concerns about the potential for increased terrorist activity and the destabilization of the region. The U.S. must navigate the delicate balance of engaging with Afghanistan to address humanitarian needs while also working to prevent a resurgence of terrorist threats that could impact South Asia and beyond.
 
 The U.S. has also focused on strengthening economic ties with South Asian countries, recognizing their growing markets and strategic resources. By promoting trade agreements and investment opportunities, the U.S. aims to bolster economic resilience in the region. This economic collaboration can serve as a means to foster stability and counter extremist ideologies that thrive in poverty-stricken areas.
+
+<UppChart id="countries/region-south-asia-rsf-press" />
 
 Lastly, addressing climate change and environmental challenges in South Asia is essential for long-term stability. The region is particularly vulnerable to the impacts of climate change, including extreme weather events and resource scarcity. The U.S. can play a pivotal role in supporting sustainable development initiatives and facilitating climate resilience efforts in South Asia, fostering goodwill and strengthening bilateral relationships.
 
@@ -69,8 +71,6 @@ South Asia encompasses several countries, including India, Pakistan, Bangladesh,
 South Asia's strategic location is pivotal for global trade routes and energy security. The region is home to vital shipping lanes, including the Arabian Sea and the Indian Ocean, which are critical for international trade. The U.S. has an interest in ensuring freedom of navigation in these waters, particularly in light of China's expanding influence. Furthermore, South Asia's role in counterterrorism efforts is crucial, as several extremist groups operate within the region, posing threats to both local and global security.
 
 **Democracy Score:**
-
-<UppChart id="countries/region-south-asia-energy" />
 
 The political landscape in South Asia is marked by democratic resilience alongside recurring institutional strain. In India, Prime Minister Narendra Modi's third term heading a BJP-led NDA coalition (since June 2024) has drawn continued debate over press freedom and minority rights. In Pakistan, heavy military influence shapes governance under Prime Minister Shehbaz Sharif's coalition, while Bangladesh transitioned from Sheikh Hasina's ouster in 2024 through an interim government to an elected BNP government under Prime Minister Tarique Rahman in February 2026. Nepal likewise experienced a generational shift in March 2026 following youth-led anti-corruption protests. Overall, the region's democracy scores vary widely, from resilient electoral democracies to Taliban-ruled Afghanistan.
 
@@ -169,6 +169,8 @@ The political landscape in South Asia is marked by democratic resilience alongsi
 South Asian countries can contribute to U.S. strategic interests by enhancing regional security through counterterrorism efforts and promoting democratic values. The U.S. would like to see increased collaboration on defense and intelligence sharing, as well as greater engagement in multilateral forums to address shared challenges.
 
 **What Does This Country Need from the U.S./World?**
+
+<UppChart id="countries/region-south-asia-sipri-milex" />
 
 South Asian countries require U.S. support in addressing domestic challenges, including economic diversification, technological assistance, and capacity building. By investing in infrastructure and education, the U.S. can foster more robust partnerships that benefit both parties.
 

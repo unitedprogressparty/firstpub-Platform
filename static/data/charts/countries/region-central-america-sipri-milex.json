@@ -1,0 +1,40 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Central America · SIPRI Defense Spending",
+  "title": "Central America: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Honduras",
+      "value": 1.58,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "El Salvador",
+      "value": 1.19,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Belize",
+      "value": 0.9,
+      "year": 2024
+    },
+    {
+      "label": "Nicaragua",
+      "value": 0.55,
+      "year": 2024
+    },
+    {
+      "label": "Guatemala",
+      "value": 0.37,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-central-america-sipri-milex",
+  "updated": "2026-12"
+}

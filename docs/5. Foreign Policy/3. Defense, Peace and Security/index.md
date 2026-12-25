@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Defense, Peace & Security
 
-<UppChart id="big-three-sp500-voting" />
+<UppChart id="federal-rd-share-gdp" />
 
 True national defense means taking care of the people who wear the uniform, ending reckless wars of choice, and deterring 21st-century threats—not subsidizing cost-plus defense contractors, bloated Cold War bases, or taxpayer-funded stadium flyovers. The United Progress Party raises enlisted pay, strengthens the public VA, repeals outdated open-ended war authorizations, and puts military engineering to work on domestic resilience and disaster defense.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="sipri-milex-gdp-share-peers" />
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="usaspending-top-federal-contractors" />
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="big-tech-sp500-share" />
 
 We pair overwhelming conventional deterrence with a Day-One satellite-verified nuclear drawdown ("Megatons to Megawatts 2.0"), modern diplomacy to prevent future conflicts before shots are fired, a broader definition of security covering climate and pandemic risks, and hard peacetime restraint norms in cyberspace backed by allied attribution and defensive resilience.
 

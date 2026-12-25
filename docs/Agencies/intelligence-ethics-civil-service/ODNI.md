@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Office of the Director of National Intelligence (ODNI)
 
-<UppChart id="dark-money-outside-spending" />
+<UppChart id="usaspending-agency-outlays-compare" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Created by the Intelligence Reform and Terrorism Prevention Act of 2004, the Office of the Director of National Intelligence leads, integrates, and coordinates the 18-element U.S. Intelligence Community (IC), manages the National Intelligence Program budget, sets collection priorities, and delivers objective all-source intelligence to policymakers and Congress. Under the United People's Party (UPP), ODNI enforces constitutional boundaries, analytic integrity, and strict legislative oversight across the entire intelligence apparatus.
 
-<UppChart id="us-defense-vs-diplomacy-budget" />
+<UppChart id="dark-money-outside-spending" />
 
 ## Forward-Facing UPP Governing Mandate
 

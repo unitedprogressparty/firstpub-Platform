@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Institute of Museum and Library Services (IMLS)
 
-<UppChart id="big-tech-sp500-share" />
+<UppChart id="federal-rd-share-gdp" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

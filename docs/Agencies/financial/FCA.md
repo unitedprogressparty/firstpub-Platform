@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Farm Credit Administration (FCA)
 
-<UppChart id="agribusiness-four-firm-share" />
+<UppChart id="top-marginal-tax-history" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Farm Credit Administration is the independent federal regulator ensuring the safety, soundness, and statutory mission compliance of the Farm Credit System (FCS)—a nationwide network of borrower-owned cooperative lending institutions and Farmer Mac that finances U.S. agriculture, rural infrastructure, and agribusiness credit. It also enforces strict borrower-rights protections and oversees agricultural secondary-market liquidity.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="effective-tax-rate-billionaires" />
 
 ## Forward-Facing UPP Governing Mandate
 

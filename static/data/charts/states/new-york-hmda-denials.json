@@ -1,0 +1,33 @@
+{
+  "type": "lollipop",
+  "kicker": "New York · HMDA Mortgage Equity",
+  "title": "New York: 2023 mortgage denial rates by applicant race",
+  "subtitle": "Percent of mortgage applications denied (denied / [originated + denied], HMDA 2023)",
+  "yFormat": "percent",
+  "source": "FFIEC / CFPB Home Mortgage Disclosure Act (HMDA 2023)",
+  "sourceUrl": "https://ffiec.cfpb.gov/data-browser/",
+  "bars": [
+    {
+      "label": "Native American",
+      "value": 51.6,
+      "highlight": true
+    },
+    {
+      "label": "Black",
+      "value": 42.1,
+      "highlight": true
+    },
+    {
+      "label": "Asian",
+      "value": 25.0,
+      "highlight": false
+    },
+    {
+      "label": "White",
+      "value": 24.2,
+      "highlight": false
+    }
+  ],
+  "id": "states/new-york-hmda-denials",
+  "updated": "2026-12"
+}

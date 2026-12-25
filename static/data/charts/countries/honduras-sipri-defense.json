@@ -1,0 +1,122 @@
+{
+  "type": "single-area",
+  "kicker": "Honduras · SIPRI Defense Data",
+  "title": "Honduras: Military spending stood at 1.6% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 0.73
+        },
+        {
+          "x": 2001,
+          "y": 0.82
+        },
+        {
+          "x": 2002,
+          "y": 0.81
+        },
+        {
+          "x": 2003,
+          "y": 1.0
+        },
+        {
+          "x": 2004,
+          "y": 0.68
+        },
+        {
+          "x": 2005,
+          "y": 0.64
+        },
+        {
+          "x": 2006,
+          "y": 0.69
+        },
+        {
+          "x": 2007,
+          "y": 0.78
+        },
+        {
+          "x": 2008,
+          "y": 0.95
+        },
+        {
+          "x": 2009,
+          "y": 1.07
+        },
+        {
+          "x": 2010,
+          "y": 1.07
+        },
+        {
+          "x": 2011,
+          "y": 1.13
+        },
+        {
+          "x": 2012,
+          "y": 1.13
+        },
+        {
+          "x": 2013,
+          "y": 1.38
+        },
+        {
+          "x": 2014,
+          "y": 1.19
+        },
+        {
+          "x": 2015,
+          "y": 1.35
+        },
+        {
+          "x": 2016,
+          "y": 1.53
+        },
+        {
+          "x": 2017,
+          "y": 1.59
+        },
+        {
+          "x": 2018,
+          "y": 1.49
+        },
+        {
+          "x": 2019,
+          "y": 1.58
+        },
+        {
+          "x": 2020,
+          "y": 1.47
+        },
+        {
+          "x": 2021,
+          "y": 1.5
+        },
+        {
+          "x": 2022,
+          "y": 1.47
+        },
+        {
+          "x": 2023,
+          "y": 1.52
+        },
+        {
+          "x": 2024,
+          "y": 1.58
+        }
+      ]
+    }
+  ],
+  "id": "countries/honduras-sipri-defense",
+  "updated": "2026-12"
+}

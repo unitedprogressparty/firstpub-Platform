@@ -1,0 +1,73 @@
+{
+  "id": "usaspending-agency-outlays-compare",
+  "type": "horizontal-bar",
+  "kicker": "Federal Spending · USAspending.gov",
+  "title": "HHS, SSA, Treasury, and DoD dominate FY2026 federal agency outlays",
+  "subtitle": "Reported agency outlays ($B, FY2026) across major cabinet departments and agencies",
+  "yFormat": "currency-usd-b",
+  "source": "U.S. Treasury / USAspending.gov API v2",
+  "sourceUrl": "https://www.usaspending.gov/explorer/agency",
+  "bars": [
+    {
+      "label": "HHS",
+      "value": 2954.9,
+      "highlight": true
+    },
+    {
+      "label": "TREAS",
+      "value": 2120.6,
+      "highlight": false
+    },
+    {
+      "label": "SSA",
+      "value": 1812.9,
+      "highlight": false
+    },
+    {
+      "label": "DOD",
+      "value": 1486.2,
+      "highlight": true
+    },
+    {
+      "label": "VA",
+      "value": 441.3,
+      "highlight": false
+    },
+    {
+      "label": "DHS",
+      "value": 293.6,
+      "highlight": false
+    },
+    {
+      "label": "USDA",
+      "value": 236.0,
+      "highlight": false
+    },
+    {
+      "label": "ED",
+      "value": 147.8,
+      "highlight": false
+    },
+    {
+      "label": "DOT",
+      "value": 143.9,
+      "highlight": false
+    },
+    {
+      "label": "HUD",
+      "value": 94.4,
+      "highlight": false
+    },
+    {
+      "label": "DOL",
+      "value": 70.2,
+      "highlight": false
+    },
+    {
+      "label": "DOE",
+      "value": 68.8,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

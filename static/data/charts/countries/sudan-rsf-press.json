@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Sudan · Press Freedom (RSF 2025)",
+  "title": "Sudan ranked #156 globally in press freedom (30.3/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Safety",
+      "value": 18.1,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 29.3,
+      "highlight": true
+    },
+    {
+      "label": "Economic",
+      "value": 30.1
+    },
+    {
+      "label": "Legal",
+      "value": 33.5
+    },
+    {
+      "label": "Social",
+      "value": 40.6
+    }
+  ],
+  "id": "countries/sudan-rsf-press",
+  "updated": "2026-12"
+}

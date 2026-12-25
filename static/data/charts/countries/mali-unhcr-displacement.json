@@ -1,0 +1,156 @@
+{
+  "type": "multi-line",
+  "kicker": "Mali · UNHCR Displacement",
+  "title": "Forced displacement originating from Mali (thousands, 2015–2024)",
+  "subtitle": "Refugees, asylum seekers, and internally displaced persons (thousands, UNHCR)",
+  "yFormat": "thousands",
+  "yLabel": "People (thousands)",
+  "minY": 0,
+  "source": "UNHCR Refugee Data Finder API",
+  "sourceUrl": "https://www.unhcr.org/refugee-statistics/",
+  "series": [
+    {
+      "id": "ref",
+      "label": "Refugees (K)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 154.2
+        },
+        {
+          "x": 2016,
+          "y": 156.4
+        },
+        {
+          "x": 2017,
+          "y": 150.3
+        },
+        {
+          "x": 2018,
+          "y": 158.3
+        },
+        {
+          "x": 2019,
+          "y": 164.5
+        },
+        {
+          "x": 2020,
+          "y": 164.6
+        },
+        {
+          "x": 2021,
+          "y": 183.4
+        },
+        {
+          "x": 2022,
+          "y": 225.7
+        },
+        {
+          "x": 2023,
+          "y": 249.0
+        },
+        {
+          "x": 2024,
+          "y": 354.1
+        }
+      ]
+    },
+    {
+      "id": "idp",
+      "label": "Internally displaced (K)",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2015,
+          "y": 61.9
+        },
+        {
+          "x": 2016,
+          "y": 36.7
+        },
+        {
+          "x": 2017,
+          "y": 38.2
+        },
+        {
+          "x": 2018,
+          "y": 120.3
+        },
+        {
+          "x": 2019,
+          "y": 207.8
+        },
+        {
+          "x": 2020,
+          "y": 333.0
+        },
+        {
+          "x": 2021,
+          "y": 350.1
+        },
+        {
+          "x": 2022,
+          "y": 379.9
+        },
+        {
+          "x": 2023,
+          "y": 354.7
+        },
+        {
+          "x": 2024,
+          "y": 360.6
+        }
+      ]
+    },
+    {
+      "id": "asy",
+      "label": "Asylum seekers (K)",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 9.9
+        },
+        {
+          "x": 2016,
+          "y": 9.7
+        },
+        {
+          "x": 2017,
+          "y": 15.1
+        },
+        {
+          "x": 2018,
+          "y": 10.9
+        },
+        {
+          "x": 2019,
+          "y": 8.6
+        },
+        {
+          "x": 2020,
+          "y": 11.1
+        },
+        {
+          "x": 2021,
+          "y": 24.3
+        },
+        {
+          "x": 2022,
+          "y": 12.4
+        },
+        {
+          "x": 2023,
+          "y": 14.1
+        },
+        {
+          "x": 2024,
+          "y": 18.5
+        }
+      ]
+    }
+  ],
+  "id": "countries/mali-unhcr-displacement",
+  "updated": "2026-12"
+}

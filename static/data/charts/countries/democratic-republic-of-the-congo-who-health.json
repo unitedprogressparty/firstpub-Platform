@@ -1,0 +1,32 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Democratic Republic of the Congo · WHO Health Coverage",
+  "title": "Democratic Republic of the Congo: UHC Service Coverage Index moved from 25 (2000) to 41 (2023)",
+  "subtitle": "WHO Universal Health Coverage Service Coverage Index (0–100) vs. global median",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "referenceLine": {
+    "value": 72.0,
+    "label": "Global median: 72"
+  },
+  "bars": [
+    {
+      "label": "Democratic Republic of the Congo (2000)",
+      "value": 25.0,
+      "highlight": false
+    },
+    {
+      "label": "Democratic Republic of the Congo (2023)",
+      "value": 41.0,
+      "highlight": true
+    },
+    {
+      "label": "Global median",
+      "value": 72.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/democratic-republic-of-the-congo-who-health",
+  "updated": "2026-12"
+}

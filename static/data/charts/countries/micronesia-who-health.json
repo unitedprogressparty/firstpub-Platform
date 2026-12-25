@@ -1,0 +1,32 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Micronesia · WHO Health Coverage",
+  "title": "Micronesia: UHC Service Coverage Index moved from 42 (2000) to 65 (2023)",
+  "subtitle": "WHO Universal Health Coverage Service Coverage Index (0–100) vs. global median",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "referenceLine": {
+    "value": 72.0,
+    "label": "Global median: 72"
+  },
+  "bars": [
+    {
+      "label": "Micronesia (2000)",
+      "value": 42.0,
+      "highlight": false
+    },
+    {
+      "label": "Micronesia (2023)",
+      "value": 65.0,
+      "highlight": true
+    },
+    {
+      "label": "Global median",
+      "value": 72.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/micronesia-who-health",
+  "updated": "2026-12"
+}

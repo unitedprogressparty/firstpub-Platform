@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Behavioral Health
 
-<UppChart id="police-spend-vs-clearance" />
+<UppChart id="maternal-mortality-peers" />
 
 America treats mental illness and addiction largely through police calls, jail cells, and emergency-room hallways—the most expensive, least humane system imaginable. Overdose deaths, untreated depression, and housing loss feed each other in a cycle that can only be broken by funding behavioral health on equal footing with physical care.
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="police-settlement-payouts" />
+
+<UppChart id="police-spend-vs-clearance" />
 
 <UppChart id="us-vs-peer-drug-prices" />
-
-<UppChart id="health-admin-overhead-peers" />
 
 Our platform shifts behavioral health straight into medicine and economic stability: universal no-cost care, unarmed 24/7 clinical crisis response separated from armed policing, walk-in psychiatric emergency centers, on-demand addiction treatment, school-based support, dignified long-term care, recovery hiring incentives, and transferring drug-scheduling decisions from DEA enforcement to HHS/FDA science.
 

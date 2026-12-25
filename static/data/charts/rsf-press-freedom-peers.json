@@ -1,0 +1,89 @@
+{
+  "id": "rsf-press-freedom-peers",
+  "type": "dumbbell",
+  "kicker": "Press Freedom · RSF 2025 Index",
+  "title": "U.S. press freedom trails Nordic and Western European democracies",
+  "subtitle": "Reporters Without Borders overall score (0–100, higher = freer press): 2024 vs. 2025",
+  "yFormat": "decimal1",
+  "startLabel": "2024",
+  "endLabel": "2025",
+  "startColor": "#5b7c8a",
+  "endColor": "#1d6576",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "rows": [
+    {
+      "label": "Norway",
+      "start": 91.9,
+      "end": 92.3,
+      "highlight": false
+    },
+    {
+      "label": "Finland",
+      "start": 86.5,
+      "end": 87.2,
+      "highlight": false
+    },
+    {
+      "label": "Germany",
+      "start": 83.8,
+      "end": 83.8,
+      "highlight": false
+    },
+    {
+      "label": "Canada",
+      "start": 81.7,
+      "end": 78.8,
+      "highlight": false
+    },
+    {
+      "label": "UK",
+      "start": 77.5,
+      "end": 78.9,
+      "highlight": false
+    },
+    {
+      "label": "France",
+      "start": 78.7,
+      "end": 76.6,
+      "highlight": false
+    },
+    {
+      "label": "United States",
+      "start": 66.6,
+      "end": 65.5,
+      "highlight": true
+    },
+    {
+      "label": "Japan",
+      "start": 62.1,
+      "end": 63.1,
+      "highlight": false
+    },
+    {
+      "label": "India",
+      "start": 31.3,
+      "end": 33.0,
+      "highlight": false
+    },
+    {
+      "label": "Turkey",
+      "start": 31.6,
+      "end": 29.4,
+      "highlight": false
+    },
+    {
+      "label": "Russia",
+      "start": 29.9,
+      "end": 24.6,
+      "highlight": false
+    },
+    {
+      "label": "China",
+      "start": 23.4,
+      "end": 14.8,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

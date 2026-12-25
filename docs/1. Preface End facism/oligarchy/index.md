@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Oligarchy & Corporate Power
 
-<UppChart id="us-billionaire-wealth-surge" />
+<UppChart id="sec-buybacks-corporate-giants" />
 
 > **Navigation:** [End Fascism](../index.md) · [The Issues Aren't the Problem](../8.%20The%20issues%20aren_t%20the%20problem.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -24,9 +24,9 @@ Isolated policy crises—housing prices, medical bankruptcies, rigged primaries,
 
 ## Six Categories
 
-<UppChart id="effective-tax-rate-billionaires" />
+<UppChart id="sec-corporate-effective-tax-rates" />
 
-<UppChart id="big-three-sp500-voting" />
+<UppChart id="usaspending-top-federal-contractors" />
 
 - [**Billionaires & Dynastic Families**](./1.%20Billionaires%20and%20Dynasties/index.md) — Wealth hoarding, tax-avoidance mechanics, corporate extraction, and political interference across tech, finance, inherited dynasties, fossil fuels, media, and real estate.
 - [**Worst Big Corporations & Monopolies**](./2.%20Worst%2050%20Corporations%20and%20Monopolies/index.md) — Documented offenses against workers, consumers, and ecosystems, plus four-firm sector cartels and the biggest corporate tax dodgers and subsidy queens.
@@ -42,12 +42,12 @@ Isolated policy crises—housing prices, medical bankruptcies, rigged primaries,
 - **Democratic Anti-Capture:** [Campaign Finance](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md) · [Judicial Reform](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) · [Legal Bribes](../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) · [Local Journalism & Public Media](../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md)
 - **Labor & Justice:** [Unions (Private vs. Police/Public)](../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) · [Overhaul Police](../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) · [End Mass Incarceration](../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md)
 
-<UppChart id="top-001-campaign-share" />
+<UppChart id="propublica-lobby-trade-assoc-revenue" />
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="openfec-cycle-spending-surge" />
+
+<UppChart id="cfpb-complaints-top-companies" />
+
+<UppChart id="big-three-sp500-voting" />
 
 <UppChart id="agribusiness-four-firm-share" />
-
-<UppChart id="media-conglomerate-share" />
-
-<UppChart id="private-prison-inmates" />

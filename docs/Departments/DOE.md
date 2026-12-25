@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Energy (DOE)
 
-<UppChart id="us-power-additions-mix" />
+<UppChart id="eia-electricity-price-state-gap" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**119 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Energy (DOE) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOE.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=ENERGY)
 
@@ -16,9 +16,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Department of Energy oversees the nation's electrical grid strategy, nuclear power and weapons stockpile (NNSA), and flagship national laboratories. Under investor-owned utility bottlenecks and fragmented regional grids, clean midday solar gets curtailed in the Southwest while families elsewhere face blackouts and seventy-cent peak winter kilowatt bills.
 
-<UppChart id="lcoe-clean-vs-fossil-2010-2024" />
+<UppChart id="us-power-additions-mix" />
 
-<UppChart id="grid-interconnection-queue" />
+<UppChart id="lcoe-clean-vs-fossil-2010-2024" />
 
 UPP transforms DOE into an engine of clean energy abundance too cheap to hoard: building an interconnected national HVDC and underground Supergrid, deploying standardized next-generation nuclear reactors and SMRs with closed-fuel-cycle recycling, managing a fair phaseout of fossil gas with strict methane rules, pricing industrial data-center grid demand fairly, and leading global nuclear risk reduction while maintaining a lean U.S. and allied strategic deterrent.
 
@@ -64,6 +64,6 @@ UPP transforms DOE into an engine of clean energy abundance too cheap to hoard: 
 - Energy Information Administration (EIA)
 - Power Marketing Administrations (BPA, SEPA, SWPA, WAPA)
 
-<UppChart id="us-renewable-jobs-vs-fossil" />
+<UppChart id="grid-interconnection-queue" />
 
-<UppChart id="data-center-electricity-share" />
+<UppChart id="us-renewable-jobs-vs-fossil" />

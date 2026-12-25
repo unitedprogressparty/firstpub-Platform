@@ -1,0 +1,122 @@
+{
+  "type": "single-area",
+  "kicker": "Saudi Arabia · SIPRI Defense Data",
+  "title": "Saudi Arabia: Military spending stood at 7.3% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 10.53
+        },
+        {
+          "x": 2001,
+          "y": 11.42
+        },
+        {
+          "x": 2002,
+          "y": 9.76
+        },
+        {
+          "x": 2003,
+          "y": 8.69
+        },
+        {
+          "x": 2004,
+          "y": 8.08
+        },
+        {
+          "x": 2005,
+          "y": 7.73
+        },
+        {
+          "x": 2006,
+          "y": 7.85
+        },
+        {
+          "x": 2007,
+          "y": 8.53
+        },
+        {
+          "x": 2008,
+          "y": 7.35
+        },
+        {
+          "x": 2009,
+          "y": 9.62
+        },
+        {
+          "x": 2010,
+          "y": 8.57
+        },
+        {
+          "x": 2011,
+          "y": 7.17
+        },
+        {
+          "x": 2012,
+          "y": 7.62
+        },
+        {
+          "x": 2013,
+          "y": 8.89
+        },
+        {
+          "x": 2014,
+          "y": 10.54
+        },
+        {
+          "x": 2015,
+          "y": 13.02
+        },
+        {
+          "x": 2016,
+          "y": 9.56
+        },
+        {
+          "x": 2017,
+          "y": 9.85
+        },
+        {
+          "x": 2018,
+          "y": 8.81
+        },
+        {
+          "x": 2019,
+          "y": 7.79
+        },
+        {
+          "x": 2020,
+          "y": 8.79
+        },
+        {
+          "x": 2021,
+          "y": 7.23
+        },
+        {
+          "x": 2022,
+          "y": 6.4
+        },
+        {
+          "x": 2023,
+          "y": 7.28
+        },
+        {
+          "x": 2024,
+          "y": 7.3
+        }
+      ]
+    }
+  ],
+  "id": "countries/saudi-arabia-sipri-defense",
+  "updated": "2026-12"
+}

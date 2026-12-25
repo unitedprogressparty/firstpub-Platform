@@ -1,0 +1,34 @@
+{
+  "id": "noaa-disasters-count-by-decade",
+  "type": "grouped-bar",
+  "kicker": "Climate Acceleration · NOAA NCEI",
+  "title": "Annual U.S. billion-dollar disasters jumped more than 6× from the 1980s to the 2020s",
+  "subtitle": "Average number of billion-dollar weather & climate disasters per year by decade (1980–2024)",
+  "yFormat": "decimal1",
+  "source": "NOAA National Centers for Environmental Information (NCEI)",
+  "sourceUrl": "https://www.ncei.noaa.gov/access/billions/",
+  "series": [
+    {
+      "id": "avg",
+      "label": "Disasters per year",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "1980s",
+    "1990s",
+    "2000s",
+    "2010s",
+    "2020–24"
+  ],
+  "values": {
+    "avg": [
+      3.3,
+      5.7,
+      6.7,
+      13.1,
+      23.0
+    ]
+  },
+  "updated": "2026-12"
+}

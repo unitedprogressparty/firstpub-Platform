@@ -1,0 +1,32 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "New Zealand · WHO Health Coverage",
+  "title": "New Zealand: UHC Service Coverage Index moved from 81 (2000) to 89 (2023)",
+  "subtitle": "WHO Universal Health Coverage Service Coverage Index (0–100) vs. global median",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "referenceLine": {
+    "value": 72.0,
+    "label": "Global median: 72"
+  },
+  "bars": [
+    {
+      "label": "New Zealand (2000)",
+      "value": 81.0,
+      "highlight": false
+    },
+    {
+      "label": "New Zealand (2023)",
+      "value": 89.0,
+      "highlight": true
+    },
+    {
+      "label": "Global median",
+      "value": 72.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/new-zealand-who-health",
+  "updated": "2026-12"
+}

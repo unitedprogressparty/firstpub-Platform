@@ -1,0 +1,53 @@
+{
+  "id": "cfpb-complaints-by-product",
+  "type": "horizontal-bar",
+  "kicker": "Consumer Finance · CFPB Database",
+  "title": "Credit reporting errors dwarf every other consumer finance grievance",
+  "subtitle": "Cumulative complaints by financial product category (thousands, CFPB Complaint Database)",
+  "yFormat": "thousands",
+  "source": "Consumer Financial Protection Bureau (Complaint API)",
+  "sourceUrl": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+  "bars": [
+    {
+      "label": "Credit Reporting",
+      "value": 16648.0,
+      "highlight": true
+    },
+    {
+      "label": "Debt Collection",
+      "value": 1270.0,
+      "highlight": false
+    },
+    {
+      "label": "Credit Cards",
+      "value": 584.0,
+      "highlight": false
+    },
+    {
+      "label": "Bank Accounts",
+      "value": 512.0,
+      "highlight": false
+    },
+    {
+      "label": "Mortgages",
+      "value": 472.0,
+      "highlight": false
+    },
+    {
+      "label": "Auto & Personal Loans",
+      "value": 225.0,
+      "highlight": false
+    },
+    {
+      "label": "Money Transfers",
+      "value": 210.0,
+      "highlight": false
+    },
+    {
+      "label": "Student Loans",
+      "value": 139.0,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

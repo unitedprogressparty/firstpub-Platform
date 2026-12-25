@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Tanzania · Press Freedom (RSF 2025)",
+  "title": "Tanzania ranked #95 globally in press freedom (53.7/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 42.0,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 46.7,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 54.0
+    },
+    {
+      "label": "Social",
+      "value": 59.2
+    },
+    {
+      "label": "Safety",
+      "value": 66.5
+    }
+  ],
+  "id": "countries/tanzania-rsf-press",
+  "updated": "2026-12"
+}

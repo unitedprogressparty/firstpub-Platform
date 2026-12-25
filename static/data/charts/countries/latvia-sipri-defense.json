@@ -1,0 +1,122 @@
+{
+  "type": "single-area",
+  "kicker": "Latvia · SIPRI Defense Data",
+  "title": "Latvia: Military spending stood at 3.3% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 0.9
+        },
+        {
+          "x": 2001,
+          "y": 1.06
+        },
+        {
+          "x": 2002,
+          "y": 1.59
+        },
+        {
+          "x": 2003,
+          "y": 1.68
+        },
+        {
+          "x": 2004,
+          "y": 1.66
+        },
+        {
+          "x": 2005,
+          "y": 1.67
+        },
+        {
+          "x": 2006,
+          "y": 1.8
+        },
+        {
+          "x": 2007,
+          "y": 1.64
+        },
+        {
+          "x": 2008,
+          "y": 1.7
+        },
+        {
+          "x": 2009,
+          "y": 1.42
+        },
+        {
+          "x": 2010,
+          "y": 1.11
+        },
+        {
+          "x": 2011,
+          "y": 1.11
+        },
+        {
+          "x": 2012,
+          "y": 0.94
+        },
+        {
+          "x": 2013,
+          "y": 0.97
+        },
+        {
+          "x": 2014,
+          "y": 0.98
+        },
+        {
+          "x": 2015,
+          "y": 1.07
+        },
+        {
+          "x": 2016,
+          "y": 1.5
+        },
+        {
+          "x": 2017,
+          "y": 1.65
+        },
+        {
+          "x": 2018,
+          "y": 2.13
+        },
+        {
+          "x": 2019,
+          "y": 2.09
+        },
+        {
+          "x": 2020,
+          "y": 2.23
+        },
+        {
+          "x": 2021,
+          "y": 2.16
+        },
+        {
+          "x": 2022,
+          "y": 2.25
+        },
+        {
+          "x": 2023,
+          "y": 2.97
+        },
+        {
+          "x": 2024,
+          "y": 3.26
+        }
+      ]
+    }
+  ],
+  "id": "countries/latvia-sipri-defense",
+  "updated": "2026-12"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ed-scorecard-debt-by-sector",
+  "type": "grouped-bar",
+  "kicker": "Higher Education \u00b7 College Scorecard",
+  "title": "For-profit and private colleges charge far more than large public universities",
+  "subtitle": "Median annual net price vs. median completer debt ($) at the 100 largest U.S. schools per sector",
+  "yFormat": "currency",
+  "source": "U.S. Department of Education (College Scorecard API)",
+  "sourceUrl": "https://collegescorecard.ed.gov/data/",
+  "updated": "2026-12",
+  "series": [
+    {
+      "id": "price",
+      "label": "Median net price/yr",
+      "color": "#1d6576"
+    },
+    {
+      "id": "debt",
+      "label": "Median debt at grad",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "Public",
+    "Private Nonprofit",
+    "For-Profit"
+  ],
+  "values": {
+    "price": [
+      14676.0,
+      30604.0,
+      27942
+    ],
+    "debt": [
+      17425.0,
+      20500,
+      16910
+    ]
+  }
+}

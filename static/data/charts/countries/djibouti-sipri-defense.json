@@ -1,0 +1,46 @@
+{
+  "type": "single-area",
+  "kicker": "Djibouti · SIPRI Defense Data",
+  "title": "Djibouti: Military spending stood at 2.6% of GDP (2008)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 5.07
+        },
+        {
+          "x": 2004,
+          "y": 5.61
+        },
+        {
+          "x": 2005,
+          "y": 4.51
+        },
+        {
+          "x": 2006,
+          "y": 4.59
+        },
+        {
+          "x": 2007,
+          "y": 2.9
+        },
+        {
+          "x": 2008,
+          "y": 2.63
+        }
+      ]
+    }
+  ],
+  "id": "countries/djibouti-sipri-defense",
+  "updated": "2026-12"
+}

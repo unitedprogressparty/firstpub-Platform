@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Archives and Records Administration (NARA)
 
-<UppChart id="national-debt-gdp" />
+<UppChart id="sec-big-tech-buybacks-vs-rd" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Operating under the Federal Records Act (`44 U.S.C. chs. 21, 29, 31, 33`), the Presidential Records Act (`44 U.S.C. ch. 22`), and the NARA Act of 1984, NARA preserves, manages, and provides permanent public access to the official records of the federal government and U.S. presidencies. It safeguards documentary evidence of public rights, federal decision-making, and national history across every branch.
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="rd-spending-peers" />
 
 ## Forward-Facing UPP Governing Mandate
 

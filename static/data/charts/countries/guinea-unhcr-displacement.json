@@ -1,0 +1,109 @@
+{
+  "type": "multi-line",
+  "kicker": "Guinea · UNHCR Displacement",
+  "title": "Forced displacement originating from Guinea (thousands, 2015–2024)",
+  "subtitle": "Refugees, asylum seekers, and internally displaced persons (thousands, UNHCR)",
+  "yFormat": "thousands",
+  "yLabel": "People (thousands)",
+  "minY": 0,
+  "source": "UNHCR Refugee Data Finder API",
+  "sourceUrl": "https://www.unhcr.org/refugee-statistics/",
+  "series": [
+    {
+      "id": "ref",
+      "label": "Refugees (K)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 17.0
+        },
+        {
+          "x": 2016,
+          "y": 17.5
+        },
+        {
+          "x": 2017,
+          "y": 20.3
+        },
+        {
+          "x": 2018,
+          "y": 23.5
+        },
+        {
+          "x": 2019,
+          "y": 26.9
+        },
+        {
+          "x": 2020,
+          "y": 26.8
+        },
+        {
+          "x": 2021,
+          "y": 34.4
+        },
+        {
+          "x": 2022,
+          "y": 35.2
+        },
+        {
+          "x": 2023,
+          "y": 38.6
+        },
+        {
+          "x": 2024,
+          "y": 42.1
+        }
+      ]
+    },
+    {
+      "id": "asy",
+      "label": "Asylum seekers (K)",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 17.8
+        },
+        {
+          "x": 2016,
+          "y": 24.4
+        },
+        {
+          "x": 2017,
+          "y": 34.5
+        },
+        {
+          "x": 2018,
+          "y": 33.0
+        },
+        {
+          "x": 2019,
+          "y": 30.4
+        },
+        {
+          "x": 2020,
+          "y": 31.6
+        },
+        {
+          "x": 2021,
+          "y": 26.5
+        },
+        {
+          "x": 2022,
+          "y": 25.2
+        },
+        {
+          "x": 2023,
+          "y": 34.5
+        },
+        {
+          "x": 2024,
+          "y": 55.2
+        }
+      ]
+    }
+  ],
+  "id": "countries/guinea-unhcr-displacement",
+  "updated": "2026-12"
+}

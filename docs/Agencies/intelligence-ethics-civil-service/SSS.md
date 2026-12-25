@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Selective Service System (SSS)
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="racial-wealth-gap-history" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established under the Military Selective Service Act, the Selective Service System maintains a registration database and standby mobilization framework designed to supply personnel to the U.S. Armed Forces and administer alternative civilian service for conscientious objectors during a congressionally authorized national emergency. Under the United People's Party (UPP), the agency is fundamentally reoriented away from forced conscription for discretionary foreign wars toward an equal, voluntary civic-resilience and national-service registry.
 
-<UppChart id="us-defense-vs-diplomacy-budget" />
+<UppChart id="us-insurance-coverage-status" />
 
 ## Forward-Facing UPP Governing Mandate
 

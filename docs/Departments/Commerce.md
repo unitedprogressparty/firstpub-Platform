@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Commerce (DOC)
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="agribusiness-four-firm-share" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**111 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Commerce (DOC) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/Commerce.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=COMMERCE)
 
@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Department of Commerce (EDA, NOAA, NIST, USPTO) and the Office of the U.S. Trade Representative govern trade policy, supply chains, patent standards, ocean stewardship, and regional economic development. Reckless unilateral tariff wars raise costs directly on working families while corporate-drafted trade pacts used secret ISDS tribunals to override domestic labor and environmental laws.
 
-<UppChart id="agribusiness-four-firm-share" />
+<UppChart id="noaa-disasters-count-by-decade" />
 
 UPP uses Commerce and USTR to cut protectionist tariff spikes, negotiate transparent trade pacts with enforceable labor, wage, and climate floors (eliminating ISDS corporate tribunals), reform TRIPS intellectual-property walls so lifesaving medicines stay accessible worldwide, invest in regional economic equity across every state, expand municipal fiber broadband and public basic-science R&D, and enforce precautionary NOAA ocean-sanctuary and fisheries stewardship.
 
@@ -65,7 +65,7 @@ UPP uses Commerce and USTR to cut protectionist tariff spikes, negotiate transpa
 
 ## Covered Bureaus, Divisions & Statutory Components
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="food-prices-vs-cpi" />
 
 - National Oceanic and Atmospheric Administration (NOAA, NWS, NMFS, NESDIS, OAR)
 - U.S. Census Bureau

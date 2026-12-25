@@ -20,9 +20,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Every policy in the United Progress Party platform flows from one coherent premise: human rights are not favors handed down by monarchs, corporations, or partisan majorities. They follow directly from equal moral worth at birth, sovereignty over one's own mind and body, shared inheritance of land and natural resources, and Franklin Roosevelt's recognition that people trapped by hunger, eviction, or medical ruin are not truly free. Progress means turning those axioms into concrete material security and personal liberty for everyone.
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="cms-medicare-top-drugs-spend" />
 
-<UppChart id="health-admin-overhead-peers" />
+<UppChart id="sec-pharma-profit-margins" />
 
 This section lays out the philosophical backbone behind our domestic and foreign agendas—from fair-share progressive taxation, shared worker ownership, and unconditional basic income to universal public goods, ecological stewardship, and a habitable planet for future generations. It also draws clear constitutional limits on state power, rejecting reactive micro-regulation and speech policing ("the cowlick principle") in favor of structural fixes that expand human freedom rather than trapping citizens in endless administrative red tape.
 

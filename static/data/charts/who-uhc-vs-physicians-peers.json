@@ -1,0 +1,100 @@
+{
+  "id": "who-uhc-vs-physicians-peers",
+  "type": "scatter-outlier",
+  "kicker": "Global Health Capacity · WHO GHO",
+  "title": "Universal health coverage index vs. physicians per 10,000 residents",
+  "subtitle": "Latest WHO Global Health Observatory figures across high-income and peer economies",
+  "xLabel": "Physicians per 10,000 people",
+  "yLabel": "UHC Service Coverage Index (0–100)",
+  "xFormat": "decimal1",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory API)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "points": [
+    {
+      "label": "United States",
+      "x": 26.5,
+      "y": 88.0,
+      "year": 2023,
+      "highlight": true
+    },
+    {
+      "label": "Germany",
+      "x": 45.9,
+      "y": 87.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "France",
+      "x": 40.1,
+      "y": 82.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "UK",
+      "x": 33.5,
+      "y": 88.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Canada",
+      "x": 28.5,
+      "y": 92.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Japan",
+      "x": 26.5,
+      "y": 86.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Sweden",
+      "x": 44.7,
+      "y": 85.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Norway",
+      "x": 49.8,
+      "y": 89.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Australia",
+      "x": 42.3,
+      "y": 89.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "South Korea",
+      "x": 26.6,
+      "y": 88.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Mexico",
+      "x": 27.5,
+      "y": 79.0,
+      "year": 2023,
+      "highlight": false
+    },
+    {
+      "label": "Brazil",
+      "x": 25.0,
+      "y": 84.0,
+      "year": 2023,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

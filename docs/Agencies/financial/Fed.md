@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Reserve System (The Fed)
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="childcare-cost-vs-rent" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Federal Reserve System conducts U.S. monetary policy, supervises systemically important depository institutions and bank holding companies, maintains financial stability, and operates core payment, clearing, and settlement infrastructure. Created under the Federal Reserve Act of 1913, it operates independently of partisan election cycles while answering directly to Congress for its dual mandate of maximum employment and stable prices.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="private-union-decline" />
 
 ## Forward-Facing UPP Governing Mandate
 

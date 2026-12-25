@@ -1,0 +1,73 @@
+{
+  "id": "cms-medicare-top-drugs-spend",
+  "type": "lollipop",
+  "kicker": "Medicare Drug Costs · CMS Part D",
+  "title": "Just 10 brand drugs cost Medicare Part D $82.3B in 2024",
+  "subtitle": "Top 10 Medicare Part D drugs by gross annual spending ($B, 2024 CMS Drug Spending Dashboard)",
+  "yFormat": "currency-usd-b",
+  "source": "Centers for Medicare & Medicaid Services (Part D 2024)",
+  "sourceUrl": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-spending-by-drug",
+  "bars": [
+    {
+      "label": "Eliquis",
+      "value": 20.77,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Ozempic",
+      "value": 12.97,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Jardiance",
+      "value": 11.44,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Mounjaro",
+      "value": 6.34,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Xarelto",
+      "value": 6.23,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Trulicity",
+      "value": 5.45,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Trelegy Ellipta",
+      "value": 5.29,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Farxiga",
+      "value": 5.29,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Humira(Cf) Pen",
+      "value": 4.33,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Revlimid",
+      "value": 4.18,
+      "year": 2024,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Malta · Press Freedom (RSF 2025)",
+  "title": "Malta ranked #67 globally in press freedom (63.0/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Political",
+      "value": 44.3,
+      "highlight": true
+    },
+    {
+      "label": "Economic",
+      "value": 51.2,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 65.0
+    },
+    {
+      "label": "Legal",
+      "value": 65.1
+    },
+    {
+      "label": "Safety",
+      "value": 89.2
+    }
+  ],
+  "id": "countries/malta-rsf-press",
+  "updated": "2026-12"
+}

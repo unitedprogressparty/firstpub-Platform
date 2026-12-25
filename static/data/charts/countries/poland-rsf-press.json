@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Poland · Press Freedom (RSF 2025)",
+  "title": "Poland ranked #31 globally in press freedom (74.8/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 62.9,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 64.7,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 74.5
+    },
+    {
+      "label": "Social",
+      "value": 80.8
+    },
+    {
+      "label": "Safety",
+      "value": 91.0
+    }
+  ],
+  "id": "countries/poland-rsf-press",
+  "updated": "2026-12"
+}

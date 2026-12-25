@@ -8,7 +8,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. Congress — Legislative Reform Mandate
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="top-lobbying-sectors" />
 
 > **Navigation:** [Platform Implementation Matrix](./index.md) · [Executive Departments](../Departments/index.md) · [Independent Agencies](../Agencies/2.%20Independent%20Agencies.md) · [Judiciary & State Compacts](./Judiciary_and_State_Compacts.md) · [Big Changes](../2.%20Big%20Changes.md) · [Federal Budget](../Federal%20budget.md)
 
@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Executive agencies cannot unilaterally amend the Constitution, overhaul the federal tax code, admit new states, or change chamber rules. Every permanent structural guarantee in the United Progress Party platform ultimately runs through statutes passed by the **United States Congress**.
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="usaspending-agency-outlays-compare" />
 
 On Day One of a governing majority, UPP prioritizes disarming minority-rule vetoes and ending legalized bribery: abolishing the Senate filibuster, expanding the House and banning partisan gerrymandering, rebalancing the Senate (two base seats per state plus population-allocated district seats), restoring secret legislative floor votes where needed to break donor coercion, banning congressional stock trading and lobbying revolving doors, admitting D.C. and willing U.S. territories as states, and enacting the flagship tax, healthcare, housing, labor, and climate bills.
 
@@ -85,4 +85,4 @@ On Day One of a governing majority, UPP prioritizes disarming minority-rule veto
 | [**Upholding International Law, Geneva Conventions & War-Crimes Accountability**](../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/4.%20Upholding%20International%20Law.md) | [State Department](../Departments/DOS.md) | Ratifying treaties, repealing outdated AUMFs, enforcing War Powers & authorizing civilian diplomacy |
 | [**Global Women's Equality, Girls' Education & Repealing the Helms/Global Gag Restrictions**](../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/8.%20Global%20Gender%20Equality.md) | [State Department](../Departments/DOS.md) | Ratifying treaties, repealing outdated AUMFs, enforcing War Powers & authorizing civilian diplomacy |
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="competitive-house-seats-decline" />

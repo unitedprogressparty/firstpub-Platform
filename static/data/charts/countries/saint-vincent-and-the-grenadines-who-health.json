@@ -1,0 +1,32 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Saint Vincent and the Grenadines · WHO Health Coverage",
+  "title": "Saint Vincent and the Grenadines: UHC Service Coverage Index moved from 67 (2000) to 80 (2023)",
+  "subtitle": "WHO Universal Health Coverage Service Coverage Index (0–100) vs. global median",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "referenceLine": {
+    "value": 72.0,
+    "label": "Global median: 72"
+  },
+  "bars": [
+    {
+      "label": "Saint Vincent and the Grenadines (2000)",
+      "value": 67.0,
+      "highlight": false
+    },
+    {
+      "label": "Saint Vincent and the Grenadines (2023)",
+      "value": 80.0,
+      "highlight": true
+    },
+    {
+      "label": "Global median",
+      "value": 72.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/saint-vincent-and-the-grenadines-who-health",
+  "updated": "2026-12"
+}

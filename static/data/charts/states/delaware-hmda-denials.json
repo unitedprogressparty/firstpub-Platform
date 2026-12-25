@@ -1,0 +1,33 @@
+{
+  "type": "lollipop",
+  "kicker": "Delaware · HMDA Mortgage Equity",
+  "title": "Delaware: 2023 mortgage denial rates by applicant race",
+  "subtitle": "Percent of mortgage applications denied (denied / [originated + denied], HMDA 2023)",
+  "yFormat": "percent",
+  "source": "FFIEC / CFPB Home Mortgage Disclosure Act (HMDA 2023)",
+  "sourceUrl": "https://ffiec.cfpb.gov/data-browser/",
+  "bars": [
+    {
+      "label": "Native American",
+      "value": 61.0,
+      "highlight": true
+    },
+    {
+      "label": "Black",
+      "value": 37.7,
+      "highlight": true
+    },
+    {
+      "label": "Asian",
+      "value": 23.1,
+      "highlight": false
+    },
+    {
+      "label": "White",
+      "value": 22.5,
+      "highlight": false
+    }
+  ],
+  "id": "states/delaware-hmda-denials",
+  "updated": "2026-12"
+}

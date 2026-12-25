@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Kosovo · Press Freedom (RSF 2025)",
+  "title": "Kosovo ranked #99 globally in press freedom (52.7/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 39.9,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 44.6,
+      "highlight": true
+    },
+    {
+      "label": "Safety",
+      "value": 53.4
+    },
+    {
+      "label": "Social",
+      "value": 57.3
+    },
+    {
+      "label": "Legal",
+      "value": 68.5
+    }
+  ],
+  "id": "countries/kosovo-rsf-press",
+  "updated": "2026-12"
+}

@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Venezuela · Press Freedom (RSF 2025)",
+  "title": "Venezuela ranked #160 globally in press freedom (29.2/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Political",
+      "value": 14.5,
+      "highlight": true
+    },
+    {
+      "label": "Safety",
+      "value": 28.2,
+      "highlight": true
+    },
+    {
+      "label": "Economic",
+      "value": 29.6
+    },
+    {
+      "label": "Legal",
+      "value": 36.5
+    },
+    {
+      "label": "Social",
+      "value": 37.2
+    }
+  ],
+  "id": "countries/venezuela-rsf-press",
+  "updated": "2026-12"
+}

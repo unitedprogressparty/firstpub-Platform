@@ -1,0 +1,32 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Austria · WHO Health Coverage",
+  "title": "Austria: UHC Service Coverage Index moved from 71 (2000) to 84 (2023)",
+  "subtitle": "WHO Universal Health Coverage Service Coverage Index (0–100) vs. global median",
+  "yFormat": "number",
+  "source": "World Health Organization (Global Health Observatory)",
+  "sourceUrl": "https://www.who.int/data/gho",
+  "referenceLine": {
+    "value": 72.0,
+    "label": "Global median: 72"
+  },
+  "bars": [
+    {
+      "label": "Austria (2000)",
+      "value": 71.0,
+      "highlight": false
+    },
+    {
+      "label": "Austria (2023)",
+      "value": 84.0,
+      "highlight": true
+    },
+    {
+      "label": "Global median",
+      "value": 72.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/austria-who-health",
+  "updated": "2026-12"
+}

@@ -1,0 +1,44 @@
+{
+  "type": "lollipop",
+  "kicker": "Eastern Asia · IMF Fiscal Outlook",
+  "title": "Eastern Asia: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 52.4,
+    "label": "Regional median: 52.4%"
+  },
+  "bars": [
+    {
+      "label": "Japan",
+      "value": 204.8,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "China",
+      "value": 98.6,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "South Korea",
+      "value": 52.4,
+      "year": 2025
+    },
+    {
+      "label": "Mongolia",
+      "value": 45.0,
+      "year": 2025
+    },
+    {
+      "label": "Taiwan",
+      "value": 23.6,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-eastern-asia-imf-debt",
+  "updated": "2026-12"
+}

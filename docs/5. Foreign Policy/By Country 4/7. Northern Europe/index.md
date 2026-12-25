@@ -32,7 +32,7 @@ import UppMap from '@site/src/components/Maps/UppMap';
 
 Northern Europe—the **United Kingdom, Ireland, the Nordic democracies (Denmark, Finland, Iceland, Norway, Sweden), and the Baltic states (Estonia, Latvia, Lithuania)**—anchors the world's highest-performing democratic institutions, social safety nets, and clean-energy grids. By late 2026, these ten nations also sit on the sharpest front line of transatlantic security. Finland and Sweden's NATO accession turned the Baltic Sea into an allied corridor facing a hostile Russia, while Arctic ice melt elevated Greenland, Svalbard, and the GIUK gap into premier strategic terrain. Yet Trump's second term rattled even these steadfast partners through sovereignty threats toward Denmark over Greenland, sweeping tariffs partially capped by the Turnberry U.S.–EU framework, January 2026 exits from the Paris Agreement and WHO, and February 2026's expiration of New START. Rebuilding durable trust requires treating allies as sovereign equals, not leverage.
 
-<UppChart id="countries/region-northern-europe-gdp" />
+<UppChart id="countries/region-northern-europe-imf-debt" />
 
 ## Crises & Flashpoints
 
@@ -76,6 +76,8 @@ Postwar cooperation anchored NATO's northern flank in 1949 via the UK, Norway, D
 
 ## 2. Strategic Importance
 
+<UppChart id="countries/region-northern-europe-rsf-press" />
+
 ### Economic & Trade Interests
 
 Northern Europe is one of America's highest-value trade corridors. London anchors global offshore capital clearing; Dublin hosts European hubs for U.S. tech and life-sciences firms; Denmark leads biologics and offshore wind; Norway supplies critical European natural gas and subsea engineering; and Sweden and Finland export grid hardware, telecom equipment, and defense systems. Low-friction access reinforces U.S. consumer affordability, pension returns, and supply-chain resilience.
@@ -118,7 +120,7 @@ Three 2026 ruptures widened the gap: **uncertain U.S. Ukraine aid** entering the
 
 UPP resets Northern European policy around sovereign respect, conventional strength, clean industry, and verifiable arms control:
 
-<UppChart id="countries/region-northern-europe-energy" />
+<UppChart id="countries/region-northern-europe-sipri-milex" />
 
 - **Unconditional Allied Sovereignty:** Permanently renounce territorial, tariff, or basing coercion against NATO partners—honoring Danish sovereignty and Greenlandic self-determination under the 2026 trilateral framework and reviving consultative Arctic Council governance focused on science, Indigenous rights, and safe shipping.
 - **Conventional Baltic & High-North Deterrence:** Keep Article 5 ironclad via integrated air defense, subsea-cable protection, rotational Baltic brigades, hardened cyber/GPS backups, and munitions co-production with the UK, Sweden, Finland, and Norway. Sustain steady military and reconstruction aid for Ukraine—zero territorial concessions—and enforce shadow-fleet sanctions.

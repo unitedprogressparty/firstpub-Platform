@@ -1,0 +1,204 @@
+{
+  "type": "multi-line",
+  "kicker": "Singapore · IMF Economic Outlook",
+  "title": "Singapore: Real GDP growth vs. consumer inflation (2005–2026)",
+  "subtitle": "Annual % change in real GDP and CPI inflation (IMF World Economic Outlook, incl. projections)",
+  "yFormat": "percent",
+  "yLabel": "Annual % change",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/",
+  "series": [
+    {
+      "id": "gdp",
+      "label": "Real GDP growth",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2005,
+          "y": 7.4
+        },
+        {
+          "x": 2006,
+          "y": 9.0
+        },
+        {
+          "x": 2007,
+          "y": 9.0
+        },
+        {
+          "x": 2008,
+          "y": 1.9
+        },
+        {
+          "x": 2009,
+          "y": 0.1
+        },
+        {
+          "x": 2010,
+          "y": 14.5
+        },
+        {
+          "x": 2011,
+          "y": 6.2
+        },
+        {
+          "x": 2012,
+          "y": 4.4
+        },
+        {
+          "x": 2013,
+          "y": 4.8
+        },
+        {
+          "x": 2014,
+          "y": 3.9
+        },
+        {
+          "x": 2015,
+          "y": 3.0
+        },
+        {
+          "x": 2016,
+          "y": 3.9
+        },
+        {
+          "x": 2017,
+          "y": 4.3
+        },
+        {
+          "x": 2018,
+          "y": 3.2
+        },
+        {
+          "x": 2019,
+          "y": 1.2
+        },
+        {
+          "x": 2020,
+          "y": -3.6
+        },
+        {
+          "x": 2021,
+          "y": 10.1
+        },
+        {
+          "x": 2022,
+          "y": 4.0
+        },
+        {
+          "x": 2023,
+          "y": 1.5
+        },
+        {
+          "x": 2024,
+          "y": 5.3
+        },
+        {
+          "x": 2025,
+          "y": 5.0
+        },
+        {
+          "x": 2026,
+          "y": 5.0
+        }
+      ]
+    },
+    {
+      "id": "infl",
+      "label": "Inflation (CPI)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2005,
+          "y": 0.5
+        },
+        {
+          "x": 2006,
+          "y": 1.0
+        },
+        {
+          "x": 2007,
+          "y": 2.1
+        },
+        {
+          "x": 2008,
+          "y": 6.6
+        },
+        {
+          "x": 2009,
+          "y": 0.6
+        },
+        {
+          "x": 2010,
+          "y": 2.8
+        },
+        {
+          "x": 2011,
+          "y": 5.3
+        },
+        {
+          "x": 2012,
+          "y": 4.6
+        },
+        {
+          "x": 2013,
+          "y": 2.4
+        },
+        {
+          "x": 2014,
+          "y": 1.0
+        },
+        {
+          "x": 2015,
+          "y": -0.5
+        },
+        {
+          "x": 2016,
+          "y": -0.5
+        },
+        {
+          "x": 2017,
+          "y": 0.6
+        },
+        {
+          "x": 2018,
+          "y": 0.4
+        },
+        {
+          "x": 2019,
+          "y": 0.6
+        },
+        {
+          "x": 2020,
+          "y": -0.2
+        },
+        {
+          "x": 2021,
+          "y": 2.3
+        },
+        {
+          "x": 2022,
+          "y": 6.1
+        },
+        {
+          "x": 2023,
+          "y": 4.8
+        },
+        {
+          "x": 2024,
+          "y": 2.4
+        },
+        {
+          "x": 2025,
+          "y": 0.9
+        },
+        {
+          "x": 2026,
+          "y": 2.3
+        }
+      ]
+    }
+  ],
+  "id": "countries/singapore-imf-macro",
+  "updated": "2026-12"
+}

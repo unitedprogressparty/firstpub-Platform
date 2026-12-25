@@ -1,0 +1,228 @@
+{
+  "id": "unhcr-global-displacement-types",
+  "type": "multi-line",
+  "kicker": "Forced Displacement · UNHCR",
+  "title": "Internally displaced people and refugees surged past 93M combined",
+  "subtitle": "Global UNHCR-tracked refugees, asylum seekers, and internally displaced persons (millions)",
+  "yFormat": "millions",
+  "yLabel": "Millions of people",
+  "minY": 0,
+  "source": "UNHCR Refugee Data Finder API",
+  "sourceUrl": "https://www.unhcr.org/refugee-statistics/",
+  "series": [
+    {
+      "id": "idps",
+      "label": "Internally displaced",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2010,
+          "y": 14.7
+        },
+        {
+          "x": 2011,
+          "y": 15.5
+        },
+        {
+          "x": 2012,
+          "y": 17.7
+        },
+        {
+          "x": 2013,
+          "y": 23.9
+        },
+        {
+          "x": 2014,
+          "y": 32.3
+        },
+        {
+          "x": 2015,
+          "y": 37.5
+        },
+        {
+          "x": 2016,
+          "y": 36.6
+        },
+        {
+          "x": 2017,
+          "y": 39.1
+        },
+        {
+          "x": 2018,
+          "y": 41.4
+        },
+        {
+          "x": 2019,
+          "y": 43.5
+        },
+        {
+          "x": 2020,
+          "y": 48.6
+        },
+        {
+          "x": 2021,
+          "y": 51.3
+        },
+        {
+          "x": 2022,
+          "y": 57.3
+        },
+        {
+          "x": 2023,
+          "y": 63.3
+        },
+        {
+          "x": 2024,
+          "y": 68.1
+        },
+        {
+          "x": 2025,
+          "y": 64.2
+        }
+      ]
+    },
+    {
+      "id": "refugees",
+      "label": "Refugees",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2010,
+          "y": 10.5
+        },
+        {
+          "x": 2011,
+          "y": 10.4
+        },
+        {
+          "x": 2012,
+          "y": 10.5
+        },
+        {
+          "x": 2013,
+          "y": 11.7
+        },
+        {
+          "x": 2014,
+          "y": 14.4
+        },
+        {
+          "x": 2015,
+          "y": 16.1
+        },
+        {
+          "x": 2016,
+          "y": 17.2
+        },
+        {
+          "x": 2017,
+          "y": 19.9
+        },
+        {
+          "x": 2018,
+          "y": 20.4
+        },
+        {
+          "x": 2019,
+          "y": 20.4
+        },
+        {
+          "x": 2020,
+          "y": 20.7
+        },
+        {
+          "x": 2021,
+          "y": 21.3
+        },
+        {
+          "x": 2022,
+          "y": 29.4
+        },
+        {
+          "x": 2023,
+          "y": 31.6
+        },
+        {
+          "x": 2024,
+          "y": 31.0
+        },
+        {
+          "x": 2025,
+          "y": 28.5
+        }
+      ]
+    },
+    {
+      "id": "asylum",
+      "label": "Asylum seekers",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2010,
+          "y": 0.8
+        },
+        {
+          "x": 2011,
+          "y": 0.9
+        },
+        {
+          "x": 2012,
+          "y": 0.9
+        },
+        {
+          "x": 2013,
+          "y": 1.2
+        },
+        {
+          "x": 2014,
+          "y": 1.8
+        },
+        {
+          "x": 2015,
+          "y": 3.2
+        },
+        {
+          "x": 2016,
+          "y": 2.7
+        },
+        {
+          "x": 2017,
+          "y": 3.1
+        },
+        {
+          "x": 2018,
+          "y": 3.5
+        },
+        {
+          "x": 2019,
+          "y": 4.1
+        },
+        {
+          "x": 2020,
+          "y": 4.2
+        },
+        {
+          "x": 2021,
+          "y": 4.6
+        },
+        {
+          "x": 2022,
+          "y": 5.4
+        },
+        {
+          "x": 2023,
+          "y": 6.9
+        },
+        {
+          "x": 2024,
+          "y": 8.4
+        },
+        {
+          "x": 2025,
+          "y": 9.0
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

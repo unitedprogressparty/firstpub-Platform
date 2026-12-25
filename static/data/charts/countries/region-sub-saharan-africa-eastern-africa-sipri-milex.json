@@ -1,0 +1,75 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Sub-Saharan Africa Eastern Africa · SIPRI Defense Spending",
+  "title": "Sub-Saharan Africa Eastern Africa: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Burundi",
+      "value": 3.8,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Djibouti",
+      "value": 2.63,
+      "year": 2008,
+      "highlight": true
+    },
+    {
+      "label": "Mozambique",
+      "value": 1.99,
+      "year": 2024
+    },
+    {
+      "label": "South Sudan",
+      "value": 1.96,
+      "year": 2024
+    },
+    {
+      "label": "Uganda",
+      "value": 1.88,
+      "year": 2024
+    },
+    {
+      "label": "Somalia",
+      "value": 1.59,
+      "year": 2024
+    },
+    {
+      "label": "Zambia",
+      "value": 1.33,
+      "year": 2024
+    },
+    {
+      "label": "Rwanda",
+      "value": 1.25,
+      "year": 2024
+    },
+    {
+      "label": "Seychelles",
+      "value": 1.18,
+      "year": 2024
+    },
+    {
+      "label": "Tanzania",
+      "value": 1.15,
+      "year": 2024
+    },
+    {
+      "label": "Malawi",
+      "value": 1.02,
+      "year": 2024
+    },
+    {
+      "label": "Kenya",
+      "value": 1.0,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-eastern-africa-sipri-milex",
+  "updated": "2026-12"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "usaspending-civilian-agencies-shift",
+  "type": "grouped-bar",
+  "kicker": "Public Capacity · USAspending.gov",
+  "title": "Civilian agency obligations: FY2019 vs. FY2025",
+  "subtitle": "Annual total obligated dollars ($B) for core domestic, science, and diplomatic agencies",
+  "yFormat": "currency-usd-b",
+  "source": "U.S. Treasury / USAspending.gov API v2",
+  "sourceUrl": "https://www.usaspending.gov/explorer/agency",
+  "series": [
+    {
+      "id": "fy19",
+      "label": "FY2019",
+      "color": "#5b7c8a"
+    },
+    {
+      "id": "fylat",
+      "label": "FY2025",
+      "color": "#1d6576"
+    }
+  ],
+  "categories": [
+    "EPA",
+    "NASA",
+    "State (DOS)",
+    "Energy (DOE)",
+    "HUD",
+    "Labor (DOL)",
+    "Education"
+  ],
+  "values": {
+    "fy19": [
+      10.6,
+      24.0,
+      43.6,
+      47.5,
+      62.7,
+      49.5,
+      120.4
+    ],
+    "fylat": [
+      34.3,
+      28.8,
+      44.5,
+      98.5,
+      90.5,
+      70.6,
+      179.7
+    ]
+  },
+  "updated": "2026-12"
+}

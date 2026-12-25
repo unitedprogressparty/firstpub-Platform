@@ -44,9 +44,9 @@ In summary, Central America is currently facing a confluence of crises that thre
 
 **Frank Narrative** 
 
-The United States has historically viewed Central America as a region of strategic importance, given its proximity and influence on U.S. national security. Over the years, the U.S. has engaged in various initiatives aimed at stabilizing the region, including economic aid, security cooperation, and efforts to combat organized crime. Central America has played a crucial role in U.S. counter-narcotics efforts, as drug trafficking routes often traverse the region. To further U.S. strategic goals, it is essential for Central American countries to collaborate in addressing these shared security concerns.
+<UppChart id="countries/region-central-america-imf-debt" />
 
-<UppChart id="countries/region-central-america-gdp" />
+The United States has historically viewed Central America as a region of strategic importance, given its proximity and influence on U.S. national security. Over the years, the U.S. has engaged in various initiatives aimed at stabilizing the region, including economic aid, security cooperation, and efforts to combat organized crime. Central America has played a crucial role in U.S. counter-narcotics efforts, as drug trafficking routes often traverse the region. To further U.S. strategic goals, it is essential for Central American countries to collaborate in addressing these shared security concerns.
 
 In addition to security cooperation, Central America has the potential to contribute to U.S. energy security through its natural resources. As the U.S. seeks to diversify its energy sources, partnerships with Central American countries in renewable energy projects could yield mutual benefits. The U.S. would like to see greater investment and development in clean energy initiatives in Central America, which would not only enhance regional energy independence but also contribute to global climate goals. By fostering these partnerships, the U.S. can encourage sustainable development while reinforcing its interests in the region.
 
@@ -59,6 +59,8 @@ In conclusion, Central America has the potential to be an essential partner for 
 Central American countries have historically contributed to U.S. strategic interests through cooperation in counterterrorism and addressing organized crime. The U.S. has relied on these nations to combat drug trafficking and human trafficking, which pose significant threats to both regional and U.S. security. Additionally, partnerships in economic development initiatives have allowed for greater stability in the region, which is essential for curbing migration flows to the U.S. In the future, the U.S. would like to see enhanced collaboration on issues such as renewable energy, climate resilience, and democratic governance to foster a more stable and prosperous Central America.
 
 **What Does This Country Need from the U.S./World?**
+
+<UppChart id="countries/region-central-america-rsf-press" />
 
 Central American nations require U.S. support to address their domestic challenges, particularly in economic diversification and combating corruption. Economic assistance aimed at strengthening local economies and creating job opportunities is essential to reduce the socioeconomic factors driving migration. Additionally, U.S. technological assistance in areas like infrastructure development and education can help build a more resilient and self-sustaining region. By providing this support, the U.S. can foster a stronger partnership with Central America while addressing the root causes of instability.
 
@@ -73,8 +75,6 @@ Central America comprises seven countries: Belize, Guatemala, Honduras, El Salva
 Central America’s strategic location is vital for U.S. national security, especially concerning drug trafficking and migration issues. The region serves as a transit route for illicit drugs entering the U.S., making the cooperation of Central American governments crucial in combating organized crime. Additionally, the humanitarian crisis stemming from migration flows poses significant challenges for the U.S. Border security and immigration policies are directly impacted by conditions in Central America. The U.S. has an interest in promoting stability and prosperity in the region to mitigate these challenges and foster a secure environment.
 
 **Democracy Score:**
-
-<UppChart id="countries/region-central-america-energy" />
 
 The political landscape in Central America is complex, with varying degrees of democratic governance. Countries like Costa Rica are known for their stable democratic institutions, while others, such as Nicaragua, have seen significant erosion of democratic norms under authoritarian regimes. The ruling parties often face allegations of corruption and human rights abuses, which undermine public trust and democratic processes. Current governance practices reveal a need for reform and increased accountability to ensure the protection of civil liberties and democratic values.
 
@@ -169,6 +169,8 @@ Environmental degradation can exacerbate conflicts and instability in Central Am
 ### 4. Policy Goals
 
 **How Can This Country Help the U.S. Achieve Its Regional Goals?**
+
+<UppChart id="countries/region-central-america-sipri-milex" />
 
 Central American countries have historically contributed to U.S. strategic interests through cooperation in counterterrorism and addressing organized crime. The U.S. has relied on these nations to combat drug trafficking and human trafficking, which pose significant threats to both regional and U.S. security. Additionally, partnerships in economic development initiatives have allowed for greater stability in the region, which is essential for curbing migration flows to the U.S. In the future, the U.S. would like to see enhanced collaboration on issues such as renewable energy, climate resilience, and democratic governance to foster a more stable and prosperous Central America.
 

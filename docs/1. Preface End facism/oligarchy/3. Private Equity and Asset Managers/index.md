@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Private Equity & Asset Managers
 
-<UppChart id="agribusiness-four-firm-share" />
+<UppChart id="cms-medicare-drug-price-growth" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Curbing Private Equity Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)
 
@@ -26,7 +26,7 @@ This section profiles **25 major private equity sponsors, corporate landlords, h
 
 ## Deep-Dive Reports
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="openfda-recalls-by-year" />
 
 - [**Corporate Landlords & Housing Extraction**](./1.%20Corporate%20Landlords%20and%20Housing%20Extraction.md) — Single-family home bulk-buying, the DOJ RealPage algorithmic rent-fixing lawsuit, manufactured-housing park consolidation, eviction mills, junk fees, and UPP housing remedies.
 - [**Healthcare, Hospital & Nursing Home Stripping**](./2.%20Healthcare,%20Hospital%20and%20Nursing%20Home%20Stripping.md) — Leveraged buyouts and real-estate stripping at Steward Health Care, Prospect Medical Holdings, Lifepoint, Envision, and USAP; peer-reviewed mortality and patient-safety findings; and UPP healthcare remedies.
@@ -35,7 +35,7 @@ This section profiles **25 major private equity sponsors, corporate landlords, h
 
 ## Master Roster: Private Equity & Asset-Management Extractors
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="usgs-colorado-river-flow-decline" />
 
 | Firm | Primary Category | Documented Extraction Footprint & Public-Record Flashpoints | Deep Dive |
 | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ This section profiles **25 major private equity sponsors, corporate landlords, h
 
 ## Core United Progress Party Remedies
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="sec-pharma-profit-margins" />
 
 - **End Tax-Code Rewards for Financial Extraction:** [Closing Corporate & Billionaire Tax Loopholes](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/10.%20Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes.md) (repealing carried interest, capping §1031 exchanges, ending partnership basis shifting, zero VAT or regressive taxes).
 - **Direct Anti-PE Liability & Buyout Reforms:** [Curbing Private Equity Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/8.%20Private%20Equity%20and%20Corporate%20Takeovers.md) (joint-and-several sponsor liability, LBO/dividend-recap/sale-leaseback surtaxes, ESOP/worker buyout priority).

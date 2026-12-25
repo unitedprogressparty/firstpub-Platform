@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Labor Relations Board (NLRB)
 
-<UppChart id="us-household-debt-mix" />
+<UppChart id="top-001-campaign-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The National Labor Relations Board protects the rights of private-sector workers to organize, join unions, engage in concerted activity, and bargain collectively over wages, hours, and working conditions while adjudicating unfair labor practices.
 
-<UppChart id="us-federal-debt-gdp" />
+<UppChart id="childcare-cost-vs-rent" />
 
 ## Forward-Facing UPP Governing Mandate
 

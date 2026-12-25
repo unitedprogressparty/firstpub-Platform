@@ -41,17 +41,19 @@ Moreover, the region is grappling with the effects of climate change, which exac
 
 In addition to the CAR, the Democratic Republic of the Congo (DRC) faces acute security and humanitarian crises. In 2025, Rwanda-backed M23 forces seized major eastern hubs including Goma and Bukavu, dramatically expanding displacement and undermining state authority despite the U.S.- and Qatar-mediated Washington Accords (June 2025). Ongoing disputes over critical minerals, eastern governance, and foreign military presence continue to fuel instability. The U.S. must remain vigilant in addressing these challenges and collaborating with Central African nations to promote peace, security, and development.
 
+<UppChart id="countries/region-sub-saharan-africa-central-africa-imf-debt" />
+
 Finally, as the region continues to evolve, future risks may arise from the emergence of new rebel groups, political transitions, and the potential for increased external intervention. The U.S. needs to closely monitor these developments and engage in proactive diplomacy to mitigate the risks of escalating conflicts and bolster regional stability.
 
 **Frank Narrative** 
 
 The United States has a vested interest in Central Africa due to its strategic significance for regional stability, natural resources, and counterterrorism efforts. Historically, the U.S. has sought to promote peace and development in the region, recognizing that instability can have far-reaching implications not only for Central Africa but also for global security. The U.S. has engaged in various programs aimed at strengthening governance, supporting civil society, and addressing humanitarian needs. However, as challenges mount, the U.S. must recalibrate its approach to ensure that its foreign policy remains effective in promoting its interests and those of Central African nations.
 
-<UppChart id="countries/region-sub-saharan-africa-central-africa-gdp" />
-
 In the context of counterterrorism, U.S. support has been crucial in training and equipping local security forces to combat armed groups and insurgencies. This cooperation has helped improve security in certain areas, but persistent violence underscores the need for a comprehensive strategy that addresses underlying grievances and promotes socio-economic development. The U.S. should leverage its partnerships with Central African governments to enhance regional security cooperation, focusing on intelligence sharing and joint operations against extremist groups.
 
 Central African nations also play a pivotal role in the global supply chain of critical minerals, such as cobalt and coltan, which are essential for modern technology. The U.S. has a strong interest in ensuring that these resources are extracted sustainably and ethically, with respect for human rights and environmental standards. By investing in responsible sourcing initiatives and supporting local industries, the U.S. can help foster economic diversification and stability in the region while securing access to vital resources.
+
+<UppChart id="countries/region-sub-saharan-africa-central-africa-rsf-press" />
 
 Looking ahead, the U.S. should prioritize diplomatic engagement and support for conflict resolution initiatives. This involves not only addressing immediate security concerns but also investing in long-term development programs that promote education, healthcare, and economic opportunities. By working collaboratively with Central African nations, the U.S. can help build a more resilient and prosperous region that aligns with its strategic interests while contributing to global peace and security.
 
@@ -220,8 +222,6 @@ Central African nations are experiencing significant refugee flows due to ongoin
 ***Corruption, Governance, and Institutional Transparency:***  
 *Assess levels of corruption, judicial independence, and transparency within key institutions. Propose measures to strengthen the rule of law and good governance, thereby fostering a more robust partnership with the U.S.* 
 
-<UppChart id="countries/region-sub-saharan-africa-central-africa-energy" />
-
 Corruption remains a significant challenge in Central Africa, undermining governance and public trust. The U.S. should support anti-corruption initiatives and promote judicial independence to strengthen the rule of law. By providing technical assistance and capacity building for key institutions, the U.S. can help foster a more transparent and accountable governance framework, enhancing bilateral relations.
 
 ***Regional Multilateral Engagement and International Institutions:***  
@@ -231,6 +231,8 @@ Central African nations are active participants in regional organizations, such 
 
 ***Human Rights and Social Justice Beyond Governance:***  
 *While political governance is covered, consider adding a more focused section on labor rights, indigenous rights, gender equality, and broader social justice issues. Detail how these areas influence diplomatic ties and domestic stability.* 
+
+<UppChart id="countries/region-sub-saharan-africa-central-africa-sipri-milex" />
 
 Human rights and social justice issues are critical in Central Africa, where labor rights, gender equality, and indigenous rights often face significant challenges. The U.S. should advocate for the protection of these rights and support initiatives that promote social justice. By prioritizing human rights in its diplomatic engagement, the U.S. can strengthen bilateral ties and contribute to greater stability and resilience in Central Africa.
 

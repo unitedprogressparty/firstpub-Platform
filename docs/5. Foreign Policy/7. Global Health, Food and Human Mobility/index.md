@@ -16,11 +16,11 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Global Health, Food & Human Mobility
 
-<UppChart id="us-vs-peer-drug-prices" />
+<UppChart id="highway-vs-transit-spend" />
 
 Pandemics, famine, prohibition-driven cartel violence, mass displacement, and rapid urban growth are all connected human-scale challenges. Treating them as border-wall problems—or walking out of global health agencies—turns manageable crises into chronic catastrophes.
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="openfda-recalls-by-year" />
 
 <UppChart id="agribusiness-four-firm-share" />
 

@@ -1,0 +1,69 @@
+{
+  "id": "sec-buybacks-corporate-giants",
+  "type": "horizontal-bar",
+  "kicker": "Shareholder Extraction · Stock Buybacks",
+  "title": "Apple spent $439B on buybacks over five fiscal years",
+  "subtitle": "Cumulative common stock repurchases over the 5 most recent 10-K years ($B)",
+  "yFormat": "currency-usd-b",
+  "source": "SEC EDGAR XBRL (PaymentsForRepurchaseOfCommonStock)",
+  "sourceUrl": "https://www.sec.gov/edgar/searchedgar/companysearch",
+  "bars": [
+    {
+      "label": "Apple",
+      "value": 438.6,
+      "year": 2025,
+      "highlight": true,
+      "note": "5-yr sum (2021–2025)"
+    },
+    {
+      "label": "Alphabet",
+      "value": 279.0,
+      "year": 2025,
+      "highlight": true,
+      "note": "5-yr sum (2021–2025)"
+    },
+    {
+      "label": "Meta",
+      "value": 148.6,
+      "year": 2025,
+      "highlight": false,
+      "note": "5-yr sum (2021–2025)"
+    },
+    {
+      "label": "Microsoft",
+      "value": 118.0,
+      "year": 2025,
+      "highlight": false,
+      "note": "5-yr sum (2021–2025)"
+    },
+    {
+      "label": "JPMorgan Chase",
+      "value": 81.8,
+      "year": 2025,
+      "highlight": false,
+      "note": "5-yr sum (2021–2025)"
+    },
+    {
+      "label": "ExxonMobil",
+      "value": 73.0,
+      "year": 2025,
+      "highlight": false,
+      "note": "5-yr sum (2021–2025)"
+    },
+    {
+      "label": "Bank of America",
+      "value": 69.3,
+      "year": 2025,
+      "highlight": false,
+      "note": "5-yr sum (2021–2025)"
+    },
+    {
+      "label": "Chevron",
+      "value": 54.9,
+      "year": 2025,
+      "highlight": false,
+      "note": "5-yr sum (2021–2025)"
+    }
+  ],
+  "updated": "2026-12"
+}

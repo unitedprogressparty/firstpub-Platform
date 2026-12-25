@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Amtrak (National Railroad Passenger Corporation)
 
-<UppChart id="us-power-additions-mix" />
+<UppChart id="us-vs-peer-rail-transit-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Amtrak (the National Railroad Passenger Corporation) is a federally chartered corporation providing intercity passenger rail service across the continental United States. Linking over 500 destinations in 46 states and operating the heavily trafficked Northeast Corridor, it serves as the nation's primary public passenger rail operator while sharing the vast majority of its route mileage with privately owned freight railroads.
 
-<UppChart id="lcoe-clean-vs-fossil-2010-2024" />
+<UppChart id="usaspending-agency-outlays-compare" />
 
 ## Forward-Facing UPP Governing Mandate
 

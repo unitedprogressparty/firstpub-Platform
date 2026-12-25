@@ -45,11 +45,11 @@ Looking ahead, the geopolitical landscape in Central Asia is likely to remain vo
 
 Central Asia plays a crucial role in U.S. foreign policy, particularly in terms of counterterrorism and promoting stability in a region marked by geopolitical rivalries. The U.S. aims to support Central Asian governments in their fight against extremism while encouraging economic diversification to reduce dependence on Russia and China. By engaging with countries in the region, the U.S. can help foster an environment conducive to democratic reforms and human rights, which are essential for long-term stability. The U.S. also seeks to enhance its partnerships through initiatives that promote trade and investment, thereby ensuring that these nations have the resources necessary to address their domestic challenges.
 
+<UppChart id="countries/region-central-asia-imf-debt" />
+
 In the past, Central Asian countries have contributed to U.S. strategic interests by allowing military access and cooperation in counterterrorism efforts. For instance, Uzbekistan and Kyrgyzstan provided support for U.S. operations in Afghanistan. Moving forward, the U.S. would like to deepen these partnerships by assisting in capacity-building initiatives, including training law enforcement and military personnel to combat terrorism and organized crime. The U.S. must also leverage its influence to help Central Asian nations develop sustainable economic strategies that promote regional stability and reduce vulnerabilities to external pressures.
 
 Central Asian countries require U.S. support to overcome numerous domestic challenges, such as governance issues, economic diversification, and environmental sustainability. The U.S. can play a pivotal role in providing technological assistance, investment, and expertise to help these nations transition to more diversified economies and strengthen their democratic institutions. By promoting good governance and transparency, the U.S. can encourage Central Asian governments to address corruption and human rights abuses, ultimately leading to more stable societies that align with U.S. values and interests.
-
-<UppChart id="countries/region-central-asia-gdp" />
 
 As the geopolitical landscape evolves, Central Asian countries recognize the importance of balancing their relationships with major powers. They expect the U.S. to remain engaged in the region, providing support for their sovereignty and encouraging development that respects their unique political and cultural contexts. By fostering cooperation on shared challenges, such as security and economic development, the U.S. can help Central Asian nations navigate the complex dynamics of their relationships with Russia and China, ensuring that their interests are safeguarded in an increasingly competitive environment.
 
@@ -66,6 +66,8 @@ Central Asia is characterized by a diverse geography that includes vast steppes,
 The strategic location of Central Asia offers significant advantages for global trade routes, particularly as a bridge between Europe and Asia. The region is also rich in energy resources, making it critical for energy security, particularly for countries seeking to diversify their energy sources. Additionally, Central Asia's stability is vital for regional security, especially given its proximity to Afghanistan, where instability could have spillover effects. The U.S. has a vested interest in promoting stability and democracy in Central Asia to prevent the spread of extremism and ensure that the region does not become a battleground for great power competition.
 
 **Democracy Score:**
+
+<UppChart id="countries/region-central-asia-rsf-press" />
 
 The political landscape in Central Asia is characterized by authoritarian regimes that often suppress dissent and limit political freedoms. The ruling parties in each country maintain tight control over governance, with limited opportunities for genuine democratic participation. While some countries, like Kyrgyzstan, have experienced brief periods of democratic governance, the overall trend is towards increasing repression. The current political dynamics are influenced by historical legacies of Soviet governance and contemporary pressures from regional powers. The need for reform and democratization remains critical for the long-term stability of the region.
 
@@ -167,8 +169,6 @@ Central Asian countries can assist the U.S. in achieving its regional goals by e
 
 Central Asian countries require U.S. support to address domestic challenges, including economic diversification, governance reforms, and climate change adaptation. By providing technological assistance, investment, and expertise, the U.S. can help these nations build resilient economies and strengthen democratic institutions.
 
-<UppChart id="countries/region-central-asia-energy" />
-
 Concrete Policy Proposal:  
 The U.S. should build on the **bipartisan C5+1 framework** (including the November 2025 White House summit) with a balanced strategy combining **Middle Corridor** connectivity, **critical minerals** co-development, sanctions-compliance partnerships, security cooperation, and **restoring targeted USAID and development assistance** after 2025 funding cuts to sustain governance, water-resilience, and civil-society ties.
 
@@ -177,6 +177,8 @@ The U.S. should build on the **bipartisan C5+1 framework** (including the Novemb
 Strengthening alliances with Central Asian nations while managing relationships with Russia and China is essential for promoting stability in the region. The U.S. should continue advocating for democratic values and human rights, fostering partnerships that align with these principles.
 
 **Economic Strategies:**
+
+<UppChart id="countries/region-central-asia-sipri-milex" />
 
 Expanding trade and investment opportunities in sectors such as energy, technology, and agriculture will benefit both the U.S. and Central Asian countries. Encouraging sustainable development practices will help promote long-term economic stability.
 
