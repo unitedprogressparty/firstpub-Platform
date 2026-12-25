@@ -106,6 +106,10 @@ const config = {
                 label: 'Overview',
               },
               {
+                to: '/docs/Preface End facism/keep track',
+                label: 'Keep Track',
+              },
+              {
                 to: '/docs/Preface End facism/Post mortem analysis',
                 label: '2024 Post-Mortem',
               },
@@ -190,49 +194,6 @@ const config = {
               {
                 to: '/docs/Branches/Judiciary_and_State_Compacts',
                 label: 'Federal Judiciary & State Compacts',
-              },
-            ],
-          },
-          {
-            type: 'dropdown',
-            label: 'Keep Track',
-            position: 'left',
-            items: [
-              {
-                to: '/docs/Preface End facism/keep track',
-                label: 'Keep Track Hub',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/by_topic',
-                label: 'By Topic',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/by_victim',
-                label: 'By Victim (Federal & Local)',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/by_agency',
-                label: 'By Agency',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/chronological_timeline',
-                label: 'By Date (Timeline)',
-              },
-              {
-                to: '/docs/Officials',
-                label: 'By Official',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/by_solution',
-                label: 'By Solution',
-              },
-              {
-                to: '/docs/Preface End facism/Executive Orders',
-                label: 'Executive Orders',
-              },
-              {
-                to: '/docs/Preface End facism/keep track/project_2025',
-                label: 'Project 2025 Tracker',
               },
             ],
           },
