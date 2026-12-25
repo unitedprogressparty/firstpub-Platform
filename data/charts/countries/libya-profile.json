@@ -1,0 +1,49 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "Libya: Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "Libya",
+      "value": 166.87,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Tunisia",
+      "value": 102.62,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Morocco",
+      "value": 92.77,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Egypt",
+      "value": 49.46,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Algeria",
+      "value": 38.98,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Sudan",
+      "value": 2.38,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/libya-profile",
+  "updated": "2026-12"
+}

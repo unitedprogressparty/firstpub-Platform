@@ -1,0 +1,41 @@
+{
+  "id": "irs-audit-rate-millionaires-vs-eitc",
+  "type": "dumbbell",
+  "kicker": "Treasury / IRS · Enforcement",
+  "title": "IRS Audit Rates: Millionaires vs. EITC Low-Income Filers (%)",
+  "subtitle": "Decades of IRS starvation slashed audits on $1M+ returns far more sharply than on working-class credit filers.",
+  "yFormat": "percent",
+  "startLabel": "FY2010",
+  "endLabel": "FY2023–24",
+  "startColor": "#1d6576",
+  "endColor": "#b84a39",
+  "source": "GAO / TRAC Syracuse IRS Audit Data",
+  "sourceUrl": "https://trac.syr.edu/reports/",
+  "rows": [
+    {
+      "label": "$10M+ Returns",
+      "start": 21.5,
+      "end": 2.6,
+      "highlight": true
+    },
+    {
+      "label": "$1M–$5M Returns",
+      "start": 8.4,
+      "end": 1.1,
+      "highlight": true
+    },
+    {
+      "label": "EITC (Low-Income) Returns",
+      "start": 2.1,
+      "end": 0.9
+    },
+    {
+      "label": "All Individual Returns",
+      "start": 1.1,
+      "end": 0.4
+    }
+  ],
+  "minX": 0,
+  "maxX": 24,
+  "updated": "2026-12"
+}

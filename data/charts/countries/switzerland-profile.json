@@ -1,0 +1,55 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "Switzerland: Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "Luxembourg",
+      "value": 349.89,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Belgium",
+      "value": 152.92,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Netherlands",
+      "value": 152.73,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Switzerland",
+      "value": 147.16,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Austria",
+      "value": 107.36,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Germany",
+      "value": 77.97,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "France",
+      "value": 67.97,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/switzerland-profile",
+  "updated": "2026-12"
+}

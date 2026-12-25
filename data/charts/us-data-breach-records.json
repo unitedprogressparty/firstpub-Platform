@@ -1,0 +1,57 @@
+{
+  "id": "us-data-breach-records",
+  "type": "single-area",
+  "kicker": "Privacy · Cybersecurity",
+  "title": "Individuals Affected by Reported U.S. Data Breaches (Millions)",
+  "subtitle": "Unregulated data brokers and lax statutory liability expose hundreds of millions of records every year.",
+  "yFormat": "millions",
+  "source": "Identity Theft Resource Center (ITRC) Annual Report",
+  "sourceUrl": "https://www.idtheftcenter.org/",
+  "series": [
+    {
+      "id": "us-data-breach-records",
+      "label": "Individuals Affected by Reported",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 169,
+          "label": "2015"
+        },
+        {
+          "x": 2017,
+          "y": 197,
+          "label": "2017"
+        },
+        {
+          "x": 2019,
+          "y": 164,
+          "label": "2019"
+        },
+        {
+          "x": 2021,
+          "y": 294,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 422,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 353,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 1730,
+          "label": "2024",
+          "note": "Includes massive National Public Data & Ticketmaster breaches"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

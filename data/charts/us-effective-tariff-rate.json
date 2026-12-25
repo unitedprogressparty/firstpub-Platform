@@ -1,0 +1,76 @@
+{
+  "id": "us-effective-tariff-rate",
+  "type": "single-area",
+  "kicker": "Trade Policy · Tariffs",
+  "title": "U.S. Average Effective Tariff Rate on Imports (%)",
+  "subtitle": "2025–2026 blanket tariff actions pushed effective U.S. duties to levels unseen since the 1930s.",
+  "yFormat": "percent",
+  "source": "U.S. Census Bureau / Yale Budget Lab / ITC",
+  "sourceUrl": "https://dataweb.usitc.gov/",
+  "series": [
+    {
+      "id": "us-effective-tariff-rate",
+      "label": "U.S. Average Effective Tariff Ra",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1930,
+          "y": 17.6,
+          "label": "1930"
+        },
+        {
+          "x": 1935,
+          "y": 17.5,
+          "label": "1935"
+        },
+        {
+          "x": 1950,
+          "y": 6.0,
+          "label": "1950"
+        },
+        {
+          "x": 1970,
+          "y": 6.5,
+          "label": "1970"
+        },
+        {
+          "x": 1985,
+          "y": 3.8,
+          "label": "1985"
+        },
+        {
+          "x": 2000,
+          "y": 1.6,
+          "label": "2000"
+        },
+        {
+          "x": 2017,
+          "y": 1.4,
+          "label": "2017"
+        },
+        {
+          "x": 2019,
+          "y": 2.9,
+          "label": "2019"
+        },
+        {
+          "x": 2024,
+          "y": 2.5,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 15.8,
+          "label": "2025"
+        },
+        {
+          "x": 2026,
+          "y": 13.4,
+          "label": "2026"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

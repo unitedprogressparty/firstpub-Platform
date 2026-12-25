@@ -1,0 +1,55 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "San Marino: Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "San Marino",
+      "value": 340.98,
+      "year": 2023,
+      "highlight": true
+    },
+    {
+      "label": "Malta",
+      "value": 241.53,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Slovenia",
+      "value": 150.48,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "North Macedonia",
+      "value": 133.26,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Serbia",
+      "value": 111.35,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Montenegro",
+      "value": 105.21,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Croatia",
+      "value": 101.44,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/san-marino-profile",
+  "updated": "2026-12"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "fema-disaster-fund-outlays",
+  "type": "single-area",
+  "kicker": "FEMA · Disaster Response",
+  "title": "Annual FEMA Disaster Relief Fund Obligations ($ Billions)",
+  "subtitle": "Climate-intensified disasters pushed federal emergency payouts far above historic baselines.",
+  "yFormat": "billions",
+  "source": "Congressional Research Service / DHS FEMA DRF Reports",
+  "sourceUrl": "https://www.fema.gov/about/reports-and-data/openfema",
+  "series": [
+    {
+      "id": "fema-disaster-fund-outlays",
+      "label": "Annual FEMA Disaster Relief Fund",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 3.5,
+          "label": "2000"
+        },
+        {
+          "x": 2005,
+          "y": 29.0,
+          "label": "2005"
+        },
+        {
+          "x": 2010,
+          "y": 8.0,
+          "label": "2010"
+        },
+        {
+          "x": 2012,
+          "y": 14.5,
+          "label": "2012"
+        },
+        {
+          "x": 2017,
+          "y": 32.0,
+          "label": "2017"
+        },
+        {
+          "x": 2020,
+          "y": 46.0,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 29.5,
+          "label": "2022"
+        },
+        {
+          "x": 2024,
+          "y": 43.0,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

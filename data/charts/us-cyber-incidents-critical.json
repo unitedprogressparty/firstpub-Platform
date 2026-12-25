@@ -1,0 +1,39 @@
+{
+  "id": "us-cyber-incidents-critical",
+  "type": "lollipop",
+  "kicker": "Cybersecurity · Critical Sectors",
+  "title": "Share of Confirmed Ransomware & Severe Intrusions by Sector (%)",
+  "subtitle": "Healthcare, manufacturing, government, and water/energy utilities bear the brunt of unhardened IT.",
+  "yFormat": "percent-int",
+  "source": "FBI IC3 Annual Report / CISA Advisories",
+  "sourceUrl": "https://www.ic3.gov/",
+  "bars": [
+    {
+      "label": "Healthcare & Public Health",
+      "value": 25,
+      "highlight": true
+    },
+    {
+      "label": "Critical Manufacturing",
+      "value": 18
+    },
+    {
+      "label": "Government Facilities",
+      "value": 14
+    },
+    {
+      "label": "Financial Services",
+      "value": 11
+    },
+    {
+      "label": "IT & Telecoms",
+      "value": 10
+    },
+    {
+      "label": "Energy & Water",
+      "value": 8
+    }
+  ],
+  "maxVal": 30,
+  "updated": "2026-12"
+}

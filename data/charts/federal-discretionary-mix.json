@@ -1,0 +1,52 @@
+{
+  "id": "federal-discretionary-mix",
+  "type": "stacked-bar",
+  "kicker": "Federal Budget · Priorities",
+  "title": "U.S. Discretionary Outlays by Function (%)",
+  "subtitle": "Defense consumes roughly half of all annually appropriated federal spending before healthcare or housing.",
+  "yFormat": "percent-int",
+  "source": "CBO Budget & Economic Outlook (FY2025)",
+  "sourceUrl": "https://www.cbo.gov/publication/59710",
+  "segments": [
+    {
+      "id": "def",
+      "label": "Defense",
+      "color": "#102b3a"
+    },
+    {
+      "id": "vet",
+      "label": "Veterans / Health",
+      "color": "#1d6576"
+    },
+    {
+      "id": "edu",
+      "label": "Education / Income Sec.",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "inf",
+      "label": "Transit / Science / Env.",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "oth",
+      "label": "Int'l / Justice / Other",
+      "color": "#5b7c8a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "FY2024 Discretionary ($1.8T)",
+      "values": {
+        "def": 49,
+        "vet": 14,
+        "edu": 14,
+        "inf": 12,
+        "oth": 11
+      },
+      "highlight": true
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "corporate-single-family-share",
+  "type": "grouped-bar",
+  "kicker": "Housing Speculation · Landlords",
+  "title": "Investor Share of U.S. Home Purchases (%)",
+  "subtitle": "Investor purchases surged across Sun Belt metros following 2008 foreclosures and pandemic-era yield chasing.",
+  "yFormat": "percent-int",
+  "source": "Redfin / CoreLogic Investor Home Purchase Data",
+  "sourceUrl": "https://www.redfin.com/news/investor-home-purchases-q4-2024/",
+  "series": [
+    {
+      "id": "s2019",
+      "label": "2019",
+      "color": "#5b7c8a"
+    },
+    {
+      "id": "s2022",
+      "label": "2022 Peak",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "s2024",
+      "label": "2024–25",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "Atlanta",
+    "Phoenix",
+    "Jacksonville",
+    "Charlotte",
+    "Miami",
+    "U.S. Avg."
+  ],
+  "values": {
+    "s2019": [
+      19,
+      17,
+      18,
+      16,
+      22,
+      15
+    ],
+    "s2022": [
+      33,
+      27,
+      30,
+      26,
+      29,
+      21
+    ],
+    "s2024": [
+      26,
+      21,
+      24,
+      21,
+      28,
+      18
+    ]
+  },
+  "updated": "2026-12"
+}

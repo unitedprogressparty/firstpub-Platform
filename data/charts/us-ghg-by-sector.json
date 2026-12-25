@@ -1,0 +1,62 @@
+{
+  "id": "us-ghg-by-sector",
+  "type": "stacked-bar",
+  "kicker": "Climate · Emissions Breakdown",
+  "title": "U.S. Greenhouse Gas Emissions by Sector (%)",
+  "subtitle": "Transportation and electric power account for more than half of all U.S. climate pollution.",
+  "yFormat": "percent-int",
+  "source": "EPA Inventory of U.S. GHG Emissions (2024)",
+  "sourceUrl": "https://www.epa.gov/ghgemissions/sources-greenhouse-gas-emissions",
+  "segments": [
+    {
+      "id": "tr",
+      "label": "Transport",
+      "color": "#b84a39"
+    },
+    {
+      "id": "pw",
+      "label": "Electric Power",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "in",
+      "label": "Industry",
+      "color": "#102b3a"
+    },
+    {
+      "id": "cm",
+      "label": "Buildings",
+      "color": "#1d6576"
+    },
+    {
+      "id": "ag",
+      "label": "Agriculture",
+      "color": "#3f7d58"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2005 Share",
+      "values": {
+        "tr": 27,
+        "pw": 33,
+        "in": 20,
+        "cm": 12,
+        "ag": 8
+      }
+    },
+    {
+      "label": "2023–24 Share",
+      "values": {
+        "tr": 28,
+        "pw": 25,
+        "in": 23,
+        "cm": 13,
+        "ag": 11
+      },
+      "highlight": true
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

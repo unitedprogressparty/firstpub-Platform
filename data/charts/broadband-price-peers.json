@@ -1,0 +1,55 @@
+{
+  "id": "broadband-price-peers",
+  "type": "lollipop",
+  "kicker": "Telecoms · Municipal Fiber",
+  "title": "Average Monthly Fixed Broadband Cost ($/mo)",
+  "subtitle": "Concentrated regional U.S. telecom monopolies charge far more than competitive peer markets.",
+  "yFormat": "currency",
+  "source": "Cable.co.uk / OECD Broadband Pricing Portal",
+  "sourceUrl": "https://www.oecd.org/en/topics/broadband-connectivity.html",
+  "bars": [
+    {
+      "label": "United States",
+      "value": 68,
+      "highlight": true,
+      "note": "Municipal fiber averages ~$50 for gigabit"
+    },
+    {
+      "label": "Canada",
+      "value": 62
+    },
+    {
+      "label": "Australia",
+      "value": 54
+    },
+    {
+      "label": "Germany",
+      "value": 46
+    },
+    {
+      "label": "Netherlands",
+      "value": 44
+    },
+    {
+      "label": "United Kingdom",
+      "value": 39
+    },
+    {
+      "label": "Sweden",
+      "value": 37
+    },
+    {
+      "label": "France",
+      "value": 32
+    },
+    {
+      "label": "Japan",
+      "value": 31
+    },
+    {
+      "label": "South Korea",
+      "value": 24
+    }
+  ],
+  "updated": "2026-12"
+}

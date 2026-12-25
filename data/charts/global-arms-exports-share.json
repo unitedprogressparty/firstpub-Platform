@@ -1,0 +1,69 @@
+{
+  "id": "global-arms-exports-share",
+  "type": "stacked-bar",
+  "kicker": "Defense & Trade · Arms Flows",
+  "title": "Share of Global Major Arms Exports (2020–2024, %)",
+  "subtitle": "The U.S. supplies roughly 43% of global arms transfers—demanding strict Leahy Law and human-rights enforcement.",
+  "yFormat": "percent-int",
+  "source": "SIPRI Arms Transfers Database 2025",
+  "sourceUrl": "https://www.sipri.org/databases/armstransfers",
+  "segments": [
+    {
+      "id": "usa",
+      "label": "United States",
+      "color": "#102b3a"
+    },
+    {
+      "id": "fra",
+      "label": "France",
+      "color": "#1d6576"
+    },
+    {
+      "id": "rus",
+      "label": "Russia",
+      "color": "#b84a39"
+    },
+    {
+      "id": "chn",
+      "label": "China",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "ger",
+      "label": "Germany",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "oth",
+      "label": "All Other",
+      "color": "#5b7c8a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2015–2019",
+      "values": {
+        "usa": 35,
+        "fra": 7,
+        "rus": 21,
+        "chn": 6,
+        "ger": 6,
+        "oth": 25
+      }
+    },
+    {
+      "label": "2020–2024",
+      "values": {
+        "usa": 43,
+        "fra": 10,
+        "rus": 8,
+        "chn": 6,
+        "ger": 6,
+        "oth": 27
+      },
+      "highlight": true
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

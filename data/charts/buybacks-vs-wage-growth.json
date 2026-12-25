@@ -1,0 +1,109 @@
+{
+  "id": "buybacks-vs-wage-growth",
+  "type": "divergence-area",
+  "kicker": "Corporate Finance · Surplus Extraction",
+  "title": "S&P 500 Stock Buybacks vs. Real Median Wage Index",
+  "subtitle": "Indexed to 100 in 2010: corporate share repurchases quadrupled while real median worker pay edged up modestly.",
+  "yFormat": "index",
+  "source": "S&P Dow Jones Indices / BLS Weekly Earnings",
+  "sourceUrl": "https://www.spglobal.com/spdji/en/",
+  "series": [
+    {
+      "id": "buybacks",
+      "label": "S&P 500 buybacks (idx)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2010,
+          "y": 100,
+          "label": "2010"
+        },
+        {
+          "x": 2012,
+          "y": 133,
+          "label": "2012"
+        },
+        {
+          "x": 2014,
+          "y": 185,
+          "label": "2014"
+        },
+        {
+          "x": 2016,
+          "y": 179,
+          "label": "2016"
+        },
+        {
+          "x": 2018,
+          "y": 270,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 174,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 308,
+          "label": "2022"
+        },
+        {
+          "x": 2024,
+          "y": 318,
+          "label": "2024"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "label": "Real median wage (idx)",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2010,
+          "y": 100,
+          "label": "2010"
+        },
+        {
+          "x": 2012,
+          "y": 98,
+          "label": "2012"
+        },
+        {
+          "x": 2014,
+          "y": 99,
+          "label": "2014"
+        },
+        {
+          "x": 2016,
+          "y": 103,
+          "label": "2016"
+        },
+        {
+          "x": 2018,
+          "y": 105,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 112,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 108,
+          "label": "2022"
+        },
+        {
+          "x": 2024,
+          "y": 112,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "gapLabel": "Buyback divergence",
+  "minY": 80,
+  "updated": "2026-12"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "orbital-launches-by-actor",
+  "type": "stacked-bar",
+  "kicker": "Space Governance · LEO Growth",
+  "title": "Annual Global Orbital Launches by Operator Group",
+  "subtitle": "Mega-constellations pushed orbital traffic past historic norms—requiring binding debris & treaty rules.",
+  "yFormat": "number",
+  "source": "Jonathan McDowell Space Report / UNOOSA",
+  "sourceUrl": "https://planet4589.org/space/gcat/",
+  "segments": [
+    {
+      "id": "us_priv",
+      "label": "U.S. Commercial (SpaceX etc.)",
+      "color": "#102b3a"
+    },
+    {
+      "id": "china",
+      "label": "China",
+      "color": "#b84a39"
+    },
+    {
+      "id": "other",
+      "label": "Europe / India / Japan / Other",
+      "color": "#1d6576"
+    },
+    {
+      "id": "rus",
+      "label": "Russia",
+      "color": "#5b7c8a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2016",
+      "values": {
+        "us_priv": 11,
+        "china": 22,
+        "other": 35,
+        "rus": 17
+      }
+    },
+    {
+      "label": "2020",
+      "values": {
+        "us_priv": 34,
+        "china": 39,
+        "other": 24,
+        "rus": 17
+      }
+    },
+    {
+      "label": "2022",
+      "values": {
+        "us_priv": 78,
+        "china": 64,
+        "other": 22,
+        "rus": 22
+      }
+    },
+    {
+      "label": "2024",
+      "values": {
+        "us_priv": 145,
+        "china": 68,
+        "other": 29,
+        "rus": 17
+      },
+      "highlight": true
+    }
+  ],
+  "updated": "2026-12"
+}

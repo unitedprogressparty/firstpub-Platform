@@ -1,0 +1,89 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Middle East · Clean Transition",
+  "title": "Middle East: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption derived from renewable sources.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Georgia",
+      "values": {
+        "ren": 25.2,
+        "non": 74.8
+      }
+    },
+    {
+      "label": "Cyprus",
+      "values": {
+        "ren": 15.6,
+        "non": 84.4
+      }
+    },
+    {
+      "label": "Palestine",
+      "values": {
+        "ren": 15.4,
+        "non": 84.6
+      }
+    },
+    {
+      "label": "Turkey",
+      "values": {
+        "ren": 12.0,
+        "non": 88.0
+      }
+    },
+    {
+      "label": "Jordan",
+      "values": {
+        "ren": 11.5,
+        "non": 88.5
+      }
+    },
+    {
+      "label": "Armenia",
+      "values": {
+        "ren": 9.1,
+        "non": 90.9
+      }
+    },
+    {
+      "label": "Lebanon",
+      "values": {
+        "ren": 6.8,
+        "non": 93.2
+      }
+    },
+    {
+      "label": "Israel",
+      "values": {
+        "ren": 6.2,
+        "non": 93.8
+      }
+    },
+    {
+      "label": "Azerbaijan",
+      "values": {
+        "ren": 1.3,
+        "non": 98.7
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/region-middle-east-energy",
+  "updated": "2026-12"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "wealth-concentration-gini-peers",
+  "type": "lollipop",
+  "kicker": "Wealth Inequality · Global Peers",
+  "title": "Wealth Gini Coefficient (0 = Equal, 100 = One Person Holds All)",
+  "subtitle": "U.S. net-worth inequality exceeds almost every wealthy democracy on Earth.",
+  "yFormat": "index",
+  "source": "UBS Global Wealth Report / World Bank",
+  "sourceUrl": "https://www.ubs.com/global/en/wealthmanagement/insights/global-wealth-report.html",
+  "bars": [
+    {
+      "label": "United States",
+      "value": 85,
+      "highlight": true
+    },
+    {
+      "label": "Sweden",
+      "value": 83
+    },
+    {
+      "label": "Germany",
+      "value": 77
+    },
+    {
+      "label": "United Kingdom",
+      "value": 70
+    },
+    {
+      "label": "Canada",
+      "value": 72
+    },
+    {
+      "label": "France",
+      "value": 70
+    },
+    {
+      "label": "Australia",
+      "value": 66
+    },
+    {
+      "label": "Japan",
+      "value": 65
+    },
+    {
+      "label": "Belgium",
+      "value": 60
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

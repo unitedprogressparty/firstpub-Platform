@@ -1,0 +1,73 @@
+{
+  "type": "lollipop",
+  "kicker": "Middle East · Prosperity",
+  "title": "Middle East: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "Qatar",
+      "value": 114.0,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "United Arab Emirates",
+      "value": 72.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Saudi Arabia",
+      "value": 63.1,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Bahrain",
+      "value": 60.6,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Cyprus",
+      "value": 57.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Israel",
+      "value": 48.5,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Kuwait",
+      "value": 48.3,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Turkey",
+      "value": 37.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Oman",
+      "value": 36.1,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Georgia",
+      "value": 25.4,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-middle-east-gdp",
+  "updated": "2026-12"
+}

@@ -1,0 +1,74 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Clean Energy · Final Consumption",
+  "title": "Cameroon: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption from renewables compared to regional peers.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Democratic Republic of",
+      "highlight": false,
+      "values": {
+        "ren": 96.3,
+        "non": 3.7
+      }
+    },
+    {
+      "label": "Central African Republ",
+      "highlight": false,
+      "values": {
+        "ren": 90.9,
+        "non": 9.1
+      }
+    },
+    {
+      "label": "Cameroon",
+      "highlight": true,
+      "values": {
+        "ren": 79.2,
+        "non": 20.8
+      }
+    },
+    {
+      "label": "Republic of the Congo",
+      "highlight": false,
+      "values": {
+        "ren": 71.4,
+        "non": 28.6
+      }
+    },
+    {
+      "label": "Chad",
+      "highlight": false,
+      "values": {
+        "ren": 70.0,
+        "non": 30.0
+      }
+    },
+    {
+      "label": "Angola",
+      "highlight": false,
+      "values": {
+        "ren": 52.9,
+        "non": 47.1
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/cameroon-profile",
+  "updated": "2026-12"
+}

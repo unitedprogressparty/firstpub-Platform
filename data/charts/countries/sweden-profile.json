@@ -1,0 +1,51 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "Sweden: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "Denmark",
+      "start": 57.6,
+      "end": 73.7,
+      "highlight": false
+    },
+    {
+      "label": "Iceland",
+      "start": 50.2,
+      "end": 68.4,
+      "highlight": false
+    },
+    {
+      "label": "Sweden",
+      "start": 47.9,
+      "end": 63.9,
+      "highlight": true
+    },
+    {
+      "label": "Finland",
+      "start": 47.0,
+      "end": 56.4,
+      "highlight": false
+    },
+    {
+      "label": "United Kingdom",
+      "start": 44.0,
+      "end": 54.2,
+      "highlight": false
+    },
+    {
+      "label": "Estonia",
+      "start": 20.5,
+      "end": 42.7,
+      "highlight": false
+    }
+  ],
+  "id": "countries/sweden-profile",
+  "updated": "2026-12"
+}

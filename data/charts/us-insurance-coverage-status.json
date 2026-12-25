@@ -1,0 +1,73 @@
+{
+  "id": "us-insurance-coverage-status",
+  "type": "stacked-bar",
+  "kicker": "Universal Care · Coverage Gaps",
+  "title": "Working-Age U.S. Adults by Coverage Adequacy (%)",
+  "subtitle": "Nearly half of working-age adults are either uninsured, experienced a gap, or are underinsured by high deductibles.",
+  "yFormat": "percent-int",
+  "source": "Commonwealth Fund Biennial Health Insurance Survey",
+  "sourceUrl": "https://www.commonwealthfund.org/publications/surveys/",
+  "segments": [
+    {
+      "id": "adeq",
+      "label": "Adequately Insured",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "under",
+      "label": "Underinsured (High Deductible)",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "gap",
+      "label": "Coverage Gap",
+      "color": "#5b7c8a"
+    },
+    {
+      "id": "unins",
+      "label": "Uninsured Now",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2010 (Pre-ACA)",
+      "values": {
+        "adeq": 54,
+        "under": 16,
+        "gap": 9,
+        "unins": 21
+      }
+    },
+    {
+      "label": "2016",
+      "values": {
+        "adeq": 58,
+        "under": 23,
+        "gap": 7,
+        "unins": 12
+      }
+    },
+    {
+      "label": "2022",
+      "values": {
+        "adeq": 57,
+        "under": 23,
+        "gap": 11,
+        "unins": 9
+      }
+    },
+    {
+      "label": "2024",
+      "values": {
+        "adeq": 56,
+        "under": 23,
+        "gap": 12,
+        "unins": 9
+      },
+      "highlight": true
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

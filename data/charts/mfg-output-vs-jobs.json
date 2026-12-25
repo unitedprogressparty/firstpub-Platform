@@ -1,0 +1,109 @@
+{
+  "id": "mfg-output-vs-jobs",
+  "type": "divergence-area",
+  "kicker": "Industrial Policy · Automation",
+  "title": "U.S. Manufacturing Output vs. Employment (1990 = 100)",
+  "subtitle": "Real output kept growing even as automation and offshoring cut millions of factory jobs.",
+  "yFormat": "index",
+  "source": "Federal Reserve / BLS via FRED",
+  "sourceUrl": "https://fred.stlouisfed.org/series/MANEMP",
+  "series": [
+    {
+      "id": "out",
+      "label": "Real mfg. output",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 1990,
+          "y": 100,
+          "label": "1990"
+        },
+        {
+          "x": 1995,
+          "y": 119,
+          "label": "1995"
+        },
+        {
+          "x": 2000,
+          "y": 146,
+          "label": "2000"
+        },
+        {
+          "x": 2005,
+          "y": 150,
+          "label": "2005"
+        },
+        {
+          "x": 2010,
+          "y": 131,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 147,
+          "label": "2015"
+        },
+        {
+          "x": 2020,
+          "y": 135,
+          "label": "2020"
+        },
+        {
+          "x": 2024,
+          "y": 143,
+          "label": "2024"
+        }
+      ]
+    },
+    {
+      "id": "emp",
+      "label": "Mfg. jobs",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1990,
+          "y": 100,
+          "label": "1990"
+        },
+        {
+          "x": 1995,
+          "y": 97,
+          "label": "1995"
+        },
+        {
+          "x": 2000,
+          "y": 98,
+          "label": "2000"
+        },
+        {
+          "x": 2005,
+          "y": 80,
+          "label": "2005"
+        },
+        {
+          "x": 2010,
+          "y": 65,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 70,
+          "label": "2015"
+        },
+        {
+          "x": 2020,
+          "y": 69,
+          "label": "2020"
+        },
+        {
+          "x": 2024,
+          "y": 73,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "gapLabel": "Automation / trade gap",
+  "minY": 50,
+  "updated": "2026-12"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "trump-eo-action-status",
+  "type": "grouped-bar",
+  "kicker": "Executive Accountability · 513 Orders",
+  "title": "Trump Executive Orders by Late-2026 Action Status",
+  "subtitle": "Exact classification across 220 Term 1 and 293 Term 2 Federal Register dossiers on this platform.",
+  "yFormat": "number",
+  "source": "UPP Federal Register Audit (EO 13765–13984 & 14147–14439)",
+  "sourceUrl": "https://www.federalregister.gov/presidential-documents/executive-orders",
+  "series": [
+    {
+      "id": "t1",
+      "label": "Term 1 (2017–21)",
+      "color": "#5b7c8a"
+    },
+    {
+      "id": "t2",
+      "label": "Term 2 (2025–26)",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "Rescind & Rebuild",
+    "Rescind Day 1",
+    "Already Revoked/Exp.",
+    "Keep / Audit"
+  ],
+  "values": {
+    "t1": [
+      15,
+      15,
+      103,
+      87
+    ],
+    "t2": [
+      132,
+      61,
+      30,
+      70
+    ]
+  },
+  "updated": "2026-12"
+}

@@ -1,0 +1,49 @@
+{
+  "type": "lollipop",
+  "kicker": "Northern Africa · Prosperity",
+  "title": "Northern Africa: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "Egypt",
+      "value": 17.3,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Algeria",
+      "value": 15.9,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Libya",
+      "value": 14.7,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Tunisia",
+      "value": 13.0,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Morocco",
+      "value": 9.6,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Sudan",
+      "value": 1.9,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-northern-africa-gdp",
+  "updated": "2026-12"
+}

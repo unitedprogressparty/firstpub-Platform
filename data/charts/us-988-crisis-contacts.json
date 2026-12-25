@@ -1,0 +1,41 @@
+{
+  "id": "us-988-crisis-contacts",
+  "type": "single-area",
+  "kicker": "Mental Health · 988 Lifeline",
+  "title": "Monthly 988 Suicide & Crisis Lifeline Contacts (Thousands)",
+  "subtitle": "Since launching in 2022, demand for non-police crisis response grew steadily past half a million contacts a month.",
+  "yFormat": "thousands",
+  "source": "SAMHSA 988 Suicide & Crisis Lifeline Metrics",
+  "sourceUrl": "https://www.samhsa.gov/find-help/988/performance-metrics",
+  "series": [
+    {
+      "id": "us-988-crisis-contacts",
+      "label": "Monthly 988 Suicide & Crisis Lif",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2022,
+          "y": 280,
+          "label": "Jul 2022"
+        },
+        {
+          "x": 2023,
+          "y": 420,
+          "label": "2023 Avg."
+        },
+        {
+          "x": 2024,
+          "y": 510,
+          "label": "2024 Avg."
+        },
+        {
+          "x": 2025,
+          "y": 560,
+          "label": "2025 Est."
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

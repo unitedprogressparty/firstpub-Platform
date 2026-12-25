@@ -1,0 +1,61 @@
+{
+  "id": "big-tech-sp500-share",
+  "type": "single-area",
+  "kicker": "Digital Monopolies · Market Weight",
+  "title": "Top-7 Tech Platforms' Share of S&P 500 Market Cap (%)",
+  "subtitle": "Market power concentrated faster in seven digital platforms than at any point in modern corporate history.",
+  "yFormat": "percent",
+  "source": "S&P Dow Jones Indices / Goldman Sachs Global Research",
+  "sourceUrl": "https://www.spglobal.com/spdji/en/",
+  "series": [
+    {
+      "id": "big-tech-sp500-share",
+      "label": "Top-7 Tech Platforms' Share of S",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2013,
+          "y": 9.8,
+          "label": "2013"
+        },
+        {
+          "x": 2016,
+          "y": 13.5,
+          "label": "2016"
+        },
+        {
+          "x": 2019,
+          "y": 18.6,
+          "label": "2019"
+        },
+        {
+          "x": 2021,
+          "y": 25.0,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 20.1,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 28.0,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 33.2,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 34.5,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "methane-emissions-by-sector",
+  "type": "grouped-bar",
+  "kicker": "Natural Gas · Emissions",
+  "title": "U.S. Methane Emissions by Major Source (MMT CO₂e)",
+  "subtitle": "Oil/gas leaks, livestock, and landfills drive nearly all U.S. human-caused methane emissions.",
+  "yFormat": "m-tonnes",
+  "source": "EPA Inventory of U.S. Greenhouse Gas Emissions",
+  "sourceUrl": "https://www.epa.gov/ghgemissions/inventory-us-greenhouse-gas-emissions-and-sinks",
+  "series": [
+    {
+      "id": "y2005",
+      "label": "2005",
+      "color": "#5b7c8a"
+    },
+    {
+      "id": "y2023",
+      "label": "Latest (2023–24)",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "Oil & Gas",
+    "Livestock",
+    "Landfills",
+    "Coal Mining",
+    "Wastewater"
+  ],
+  "values": {
+    "y2005": [
+      210,
+      185,
+      131,
+      64,
+      21
+    ],
+    "y2023": [
+      218,
+      195,
+      119,
+      44,
+      22
+    ]
+  },
+  "updated": "2026-12"
+}

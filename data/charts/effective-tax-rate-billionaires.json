@@ -1,0 +1,32 @@
+{
+  "id": "effective-tax-rate-billionaires",
+  "type": "lollipop",
+  "kicker": "Tax Fairness · Effective Rates",
+  "title": "Total Effective Tax Rate (All Federal, State & Local Taxes, %)",
+  "subtitle": "When unrealized capital gains are included, the richest 400 households pay a lower effective rate than working families.",
+  "yFormat": "percent",
+  "source": "Saez & Zucman / White House CEA–OMB Study",
+  "sourceUrl": "https://www.whitehouse.gov/omb/",
+  "bars": [
+    {
+      "label": "Upper-Middle (90–99%)",
+      "value": 31.2
+    },
+    {
+      "label": "Middle Quintile (40–60%)",
+      "value": 24.2
+    },
+    {
+      "label": "Bottom 50% (incl. payroll/sales)",
+      "value": 21.8
+    },
+    {
+      "label": "Top 400 Billionaires (incl. unrealized)",
+      "value": 8.2,
+      "highlight": true,
+      "note": "Buy, borrow, die shields appreciating stock"
+    }
+  ],
+  "maxVal": 36,
+  "updated": "2026-12"
+}

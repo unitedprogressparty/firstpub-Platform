@@ -1,0 +1,119 @@
+{
+  "id": "min-wage-vs-productivity",
+  "type": "divergence-area",
+  "kicker": "Wages · Purchasing Power",
+  "title": "Real Federal Minimum Wage vs. Productivity Benchmark",
+  "subtitle": "Actual inflation-adjusted federal minimum wage vs. value had it tracked U.S. productivity since 1968 (2024 dollars).",
+  "yFormat": "currency",
+  "source": "DOL Wage & Hour Division / EPI",
+  "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/history",
+  "series": [
+    {
+      "id": "min_wage_prod",
+      "label": "Productivity-linked wage",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 1968,
+          "y": 14,
+          "label": "1968"
+        },
+        {
+          "x": 1975,
+          "y": 16,
+          "label": "1975"
+        },
+        {
+          "x": 1981,
+          "y": 17,
+          "label": "1981"
+        },
+        {
+          "x": 1990,
+          "y": 19,
+          "label": "1990"
+        },
+        {
+          "x": 1997,
+          "y": 21,
+          "label": "1997"
+        },
+        {
+          "x": 2009,
+          "y": 24,
+          "label": "2009"
+        },
+        {
+          "x": 2015,
+          "y": 25,
+          "label": "2015"
+        },
+        {
+          "x": 2020,
+          "y": 26,
+          "label": "2020"
+        },
+        {
+          "x": 2025,
+          "y": 27,
+          "label": "2025"
+        }
+      ]
+    },
+    {
+      "id": "min_wage_real",
+      "label": "Actual real min. wage",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1968,
+          "y": 14,
+          "label": "1968"
+        },
+        {
+          "x": 1975,
+          "y": 12,
+          "label": "1975"
+        },
+        {
+          "x": 1981,
+          "y": 11,
+          "label": "1981"
+        },
+        {
+          "x": 1990,
+          "y": 8,
+          "label": "1990"
+        },
+        {
+          "x": 1997,
+          "y": 9,
+          "label": "1997"
+        },
+        {
+          "x": 2009,
+          "y": 10,
+          "label": "2009"
+        },
+        {
+          "x": 2015,
+          "y": 9,
+          "label": "2015"
+        },
+        {
+          "x": 2020,
+          "y": 8,
+          "label": "2020"
+        },
+        {
+          "x": 2025,
+          "y": 7.25,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "gapLabel": "Unpaid productivity gap",
+  "minY": 0,
+  "updated": "2026-12"
+}

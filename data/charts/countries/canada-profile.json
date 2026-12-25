@@ -1,0 +1,31 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "Canada: Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "Mexico",
+      "value": 80.68,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Canada",
+      "value": 63.52,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "United States",
+      "value": 25.02,
+      "year": 2024,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/canada-profile",
+  "updated": "2026-12"
+}

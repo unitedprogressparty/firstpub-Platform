@@ -1,0 +1,89 @@
+{
+  "id": "gun-ownership-vs-homicide",
+  "type": "scatter-outlier",
+  "kicker": "Public Safety · Peer Context",
+  "title": "Civilian Firearms per 100 Residents vs. Homicide Rate",
+  "subtitle": "Among high-income democracies, peer nations with high gun ownership (Switzerland, Finland, Canada) show low homicide—highlighting inequality and social-safety drivers.",
+  "xLabel": "Firearms per 100 people",
+  "yLabel": "Homicides per 100K",
+  "xFormat": "decimal1",
+  "yFormat": "decimal1",
+  "source": "Small Arms Survey / UNODC Homicide Statistics",
+  "sourceUrl": "https://www.smallarmssurvey.org/",
+  "points": [
+    {
+      "label": "United States",
+      "x": 120.5,
+      "y": 5.8,
+      "year": 2023,
+      "highlight": true
+    },
+    {
+      "label": "Canada",
+      "x": 34.7,
+      "y": 1.9,
+      "year": 2023
+    },
+    {
+      "label": "Finland",
+      "x": 32.4,
+      "y": 1.2,
+      "year": 2023
+    },
+    {
+      "label": "Austria",
+      "x": 30.0,
+      "y": 0.9,
+      "year": 2023
+    },
+    {
+      "label": "Switzerland",
+      "x": 27.6,
+      "y": 0.6,
+      "year": 2023
+    },
+    {
+      "label": "Norway",
+      "x": 28.8,
+      "y": 0.7,
+      "year": 2023
+    },
+    {
+      "label": "Sweden",
+      "x": 23.1,
+      "y": 1.1,
+      "year": 2023
+    },
+    {
+      "label": "Germany",
+      "x": 19.6,
+      "y": 0.8,
+      "year": 2023
+    },
+    {
+      "label": "France",
+      "x": 19.6,
+      "y": 1.3,
+      "year": 2023
+    },
+    {
+      "label": "Australia",
+      "x": 14.5,
+      "y": 0.9,
+      "year": 2023
+    },
+    {
+      "label": "UK",
+      "x": 4.6,
+      "y": 1.1,
+      "year": 2023
+    },
+    {
+      "label": "Japan",
+      "x": 0.3,
+      "y": 0.2,
+      "year": 2023
+    }
+  ],
+  "updated": "2026-12"
+}

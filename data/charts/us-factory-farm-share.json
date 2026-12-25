@@ -1,0 +1,61 @@
+{
+  "id": "us-factory-farm-share",
+  "type": "stacked-bar",
+  "kicker": "Animal Welfare · Industrial Ag",
+  "title": "Share of U.S. Livestock Raised in Large CAFOs (%)",
+  "subtitle": "Concentrated animal feeding operations dominate U.S. meat, poultry, and dairy production.",
+  "yFormat": "percent-int",
+  "source": "USDA Census of Agriculture / Food & Water Watch",
+  "sourceUrl": "https://www.nass.usda.gov/AgCensus/",
+  "segments": [
+    {
+      "id": "cafo",
+      "label": "Industrial CAFOs",
+      "color": "#b84a39"
+    },
+    {
+      "id": "sm",
+      "label": "Smaller / Pasture Farms",
+      "color": "#3f7d58"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Broiler Chickens",
+      "values": {
+        "cafo": 99,
+        "sm": 1
+      }
+    },
+    {
+      "label": "Egg-Laying Hens",
+      "values": {
+        "cafo": 98,
+        "sm": 2
+      }
+    },
+    {
+      "label": "Hogs / Pork",
+      "values": {
+        "cafo": 98,
+        "sm": 2
+      }
+    },
+    {
+      "label": "Beef Cattle (Feedlots)",
+      "values": {
+        "cafo": 70,
+        "sm": 30
+      }
+    },
+    {
+      "label": "Dairy Cows",
+      "values": {
+        "cafo": 66,
+        "sm": 34
+      }
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

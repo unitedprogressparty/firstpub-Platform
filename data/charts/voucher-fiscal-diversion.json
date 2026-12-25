@@ -1,0 +1,49 @@
+{
+  "id": "voucher-fiscal-diversion",
+  "type": "grouped-bar",
+  "kicker": "Education · Public Funding",
+  "title": "State Universal Voucher Costs & Prior-Private Recipients",
+  "subtitle": "In states enacting universal vouchers, ~65–75% of subsidies go to families already paying private tuition.",
+  "yFormat": "percent-int",
+  "source": "Institute on Taxation & Economic Policy / State Fiscal Notes",
+  "sourceUrl": "https://itep.org/",
+  "series": [
+    {
+      "id": "already",
+      "label": "Already in Private School",
+      "color": "#b84a39"
+    },
+    {
+      "id": "switched",
+      "label": "Switched from Public",
+      "color": "#1d6576"
+    }
+  ],
+  "categories": [
+    "Arizona",
+    "Iowa",
+    "Florida",
+    "Ohio",
+    "Utah",
+    "Arkansas"
+  ],
+  "values": {
+    "already": [
+      75,
+      68,
+      69,
+      71,
+      74,
+      72
+    ],
+    "switched": [
+      25,
+      32,
+      31,
+      29,
+      26,
+      28
+    ]
+  },
+  "updated": "2026-12"
+}

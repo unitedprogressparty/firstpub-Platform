@@ -1,0 +1,71 @@
+{
+  "id": "veteran-homelessness-drop",
+  "type": "single-area",
+  "kicker": "Housing First · Veterans",
+  "title": "Unhoused Veterans on a Single Night (U.S., Thousands)",
+  "subtitle": "HUD-VASH Housing First investment cut veteran homelessness by more than half since 2009—proving the model works.",
+  "yFormat": "thousands",
+  "source": "HUD Annual Homeless Assessment Report (AHAR)",
+  "sourceUrl": "https://www.huduser.gov/portal/datasets/ahar.html",
+  "series": [
+    {
+      "id": "veteran-homelessness-drop",
+      "label": "Unhoused Veterans on a Single Ni",
+      "color": "#3f7d58",
+      "data": [
+        {
+          "x": 2009,
+          "y": 73.4,
+          "label": "2009"
+        },
+        {
+          "x": 2011,
+          "y": 65.5,
+          "label": "2011"
+        },
+        {
+          "x": 2013,
+          "y": 55.6,
+          "label": "2013"
+        },
+        {
+          "x": 2015,
+          "y": 47.7,
+          "label": "2015"
+        },
+        {
+          "x": 2017,
+          "y": 40.0,
+          "label": "2017"
+        },
+        {
+          "x": 2019,
+          "y": 37.1,
+          "label": "2019"
+        },
+        {
+          "x": 2022,
+          "y": 33.1,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 35.6,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 32.9,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 31.4,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

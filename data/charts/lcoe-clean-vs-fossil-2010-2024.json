@@ -1,0 +1,45 @@
+{
+  "id": "lcoe-clean-vs-fossil-2010-2024",
+  "type": "dumbbell",
+  "kicker": "Clean Energy · Cost Collapse",
+  "title": "Utility-Scale Electricity Cost ($/MWh): 2010 vs. 2024",
+  "subtitle": "Solar and onshore wind plunged 70–90% in fifteen years, undercutting coal and peaker gas.",
+  "yFormat": "currency",
+  "startLabel": "2010",
+  "endLabel": "2024",
+  "startColor": "#5b7c8a",
+  "endColor": "#3f7d58",
+  "source": "IRENA / Lazard LCOE+ 2024–2025",
+  "sourceUrl": "https://www.lazard.com/research-insights/levelized-cost-of-energyplus/",
+  "rows": [
+    {
+      "label": "Utility Solar PV",
+      "start": 359,
+      "end": 43,
+      "highlight": true
+    },
+    {
+      "label": "Onshore Wind",
+      "start": 135,
+      "end": 37,
+      "highlight": true
+    },
+    {
+      "label": "Offshore Wind",
+      "start": 188,
+      "end": 82
+    },
+    {
+      "label": "Combined-Cycle Gas",
+      "start": 88,
+      "end": 76
+    },
+    {
+      "label": "Coal (Unabated)",
+      "start": 111,
+      "end": 117
+    }
+  ],
+  "minX": 0,
+  "updated": "2026-12"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "racial-wealth-gap-history",
+  "type": "dumbbell",
+  "kicker": "Civil Rights · Wealth",
+  "title": "Median Household Net Worth by Race: 1989 vs. 2022 ($K)",
+  "subtitle": "Decades after the Civil Rights Act, the median White household still holds roughly six times the wealth of Black households.",
+  "yFormat": "currency-k",
+  "startLabel": "1989",
+  "endLabel": "2022",
+  "startColor": "#5b7c8a",
+  "endColor": "#1d6576",
+  "source": "Federal Reserve Survey of Consumer Finances (2022 dollars)",
+  "sourceUrl": "https://www.federalreserve.gov/econres/scfindex.htm",
+  "rows": [
+    {
+      "label": "White Households",
+      "start": 168,
+      "end": 285
+    },
+    {
+      "label": "Hispanic Households",
+      "start": 15,
+      "end": 62
+    },
+    {
+      "label": "Black Households",
+      "start": 14,
+      "end": 45,
+      "highlight": true
+    }
+  ],
+  "minX": 0,
+  "maxX": 310,
+  "updated": "2026-12"
+}

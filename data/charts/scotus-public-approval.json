@@ -1,0 +1,76 @@
+{
+  "id": "scotus-public-approval",
+  "type": "single-area",
+  "kicker": "Judiciary · Legitimacy",
+  "title": "U.S. Supreme Court Public Approval (%)",
+  "subtitle": "Confidence dropped to historic lows following ethics scandals, dark-money capture, and rights reversals.",
+  "yFormat": "percent",
+  "source": "Gallup Historical Supreme Court Polling",
+  "sourceUrl": "https://news.gallup.com/poll/4732/supreme-court.aspx",
+  "series": [
+    {
+      "id": "scotus-public-approval",
+      "label": "U.S. Supreme Court Public Approv",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 62,
+          "label": "2000"
+        },
+        {
+          "x": 2005,
+          "y": 56,
+          "label": "2005"
+        },
+        {
+          "x": 2010,
+          "y": 51,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 49,
+          "label": "2015"
+        },
+        {
+          "x": 2018,
+          "y": 53,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 58,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 40,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 40,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 41,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 43,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 39,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "minY": 20,
+  "updated": "2026-12"
+}

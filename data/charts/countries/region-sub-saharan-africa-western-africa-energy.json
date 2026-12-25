@@ -1,0 +1,89 @@
+{
+  "type": "stacked-bar",
+  "kicker": "West Africa · Clean Transition",
+  "title": "West Africa: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption derived from renewable sources.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Liberia",
+      "values": {
+        "ren": 92.8,
+        "non": 7.2
+      }
+    },
+    {
+      "label": "Guinea-Bissau",
+      "values": {
+        "ren": 87.4,
+        "non": 12.6
+      }
+    },
+    {
+      "label": "Nigeria",
+      "values": {
+        "ren": 80.3,
+        "non": 19.7
+      }
+    },
+    {
+      "label": "Niger",
+      "values": {
+        "ren": 79.6,
+        "non": 20.4
+      }
+    },
+    {
+      "label": "Togo",
+      "values": {
+        "ren": 75.1,
+        "non": 24.9
+      }
+    },
+    {
+      "label": "Sierra Leone",
+      "values": {
+        "ren": 71.6,
+        "non": 28.4
+      }
+    },
+    {
+      "label": "Burkina Faso",
+      "values": {
+        "ren": 71.4,
+        "non": 28.6
+      }
+    },
+    {
+      "label": "Mali",
+      "values": {
+        "ren": 71.1,
+        "non": 28.9
+      }
+    },
+    {
+      "label": "Guinea",
+      "values": {
+        "ren": 66.6,
+        "non": 33.4
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/region-sub-saharan-africa-western-africa-energy",
+  "updated": "2026-12"
+}

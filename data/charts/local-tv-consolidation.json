@@ -1,0 +1,36 @@
+{
+  "id": "local-tv-consolidation",
+  "type": "lollipop",
+  "kicker": "Media · Broadcast Ownership",
+  "title": "U.S. Households Reached by Top Broadcast TV Owners (%)",
+  "subtitle": "Relaxed FCC ownership caps let giant station chains blanket local newsrooms with identical scripts.",
+  "yFormat": "percent-int",
+  "source": "FCC Ownership Reports / Free Press",
+  "sourceUrl": "https://www.freepress.net/",
+  "bars": [
+    {
+      "label": "Nexstar Media Group",
+      "value": 39,
+      "highlight": true
+    },
+    {
+      "label": "Sinclair Broadcast Group",
+      "value": 38,
+      "highlight": true
+    },
+    {
+      "label": "Gray Television",
+      "value": 36
+    },
+    {
+      "label": "Tegna",
+      "value": 39
+    },
+    {
+      "label": "Scripps",
+      "value": 30
+    }
+  ],
+  "maxVal": 50,
+  "updated": "2026-12"
+}

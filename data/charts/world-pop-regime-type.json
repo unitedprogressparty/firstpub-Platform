@@ -1,0 +1,64 @@
+{
+  "id": "world-pop-regime-type",
+  "type": "stacked-bar",
+  "kicker": "Global Democracy · V-Dem",
+  "title": "Share of World Population Living by Regime Type (%)",
+  "subtitle": "Over 70% of the global population now lives under electoral or closed autocracies—up sharply from 2010.",
+  "yFormat": "percent-int",
+  "source": "V-Dem Institute Democracy Report 2025",
+  "sourceUrl": "https://www.v-dem.net/publications/democracy-reports/",
+  "segments": [
+    {
+      "id": "lib",
+      "label": "Liberal Democracies",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "elec",
+      "label": "Electoral Democracies",
+      "color": "#1d6576"
+    },
+    {
+      "id": "eaut",
+      "label": "Electoral Autocracies",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "caut",
+      "label": "Closed Autocracies",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "1995",
+      "values": {
+        "lib": 16,
+        "elec": 30,
+        "eaut": 24,
+        "caut": 30
+      }
+    },
+    {
+      "label": "2010",
+      "values": {
+        "lib": 15,
+        "elec": 36,
+        "eaut": 26,
+        "caut": 23
+      }
+    },
+    {
+      "label": "2024–25",
+      "values": {
+        "lib": 12,
+        "elec": 16,
+        "eaut": 44,
+        "caut": 28
+      },
+      "highlight": true
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "big-three-sp500-voting",
+  "type": "stacked-bar",
+  "kicker": "Asset Managers · Common Ownership",
+  "title": "Share of S&P 500 Votes Held by the Big Three (%)",
+  "subtitle": "BlackRock, Vanguard, and State Street cast roughly a quarter of all votes at America's largest corporations.",
+  "yFormat": "percent-int",
+  "source": "Bebchuk & Hirst (Harvard Law Review) / SEC 13F",
+  "sourceUrl": "https://papers.ssrn.com/",
+  "segments": [
+    {
+      "id": "br",
+      "label": "BlackRock",
+      "color": "#102b3a"
+    },
+    {
+      "id": "vg",
+      "label": "Vanguard",
+      "color": "#1d6576"
+    },
+    {
+      "id": "ss",
+      "label": "State Street",
+      "color": "#c78d2f"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2000",
+      "values": {
+        "br": 0.5,
+        "vg": 2.0,
+        "ss": 2.7
+      }
+    },
+    {
+      "label": "2010",
+      "values": {
+        "br": 5.2,
+        "vg": 4.0,
+        "ss": 3.8
+      }
+    },
+    {
+      "label": "2017",
+      "values": {
+        "br": 8.7,
+        "vg": 7.4,
+        "ss": 4.4
+      }
+    },
+    {
+      "label": "2024",
+      "values": {
+        "br": 9.1,
+        "vg": 10.6,
+        "ss": 4.3
+      },
+      "highlight": true
+    }
+  ],
+  "updated": "2026-12"
+}

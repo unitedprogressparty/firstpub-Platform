@@ -1,0 +1,71 @@
+{
+  "id": "student-debt-by-age",
+  "type": "stacked-bar",
+  "kicker": "Education · Student Debt",
+  "title": "U.S. Federal Student Loan Balance by Age Group ($B)",
+  "subtitle": "Student debt lingers decades past graduation, weighing heavily on borrowers aged 35–61.",
+  "yFormat": "billions",
+  "source": "U.S. Department of Education Federal Student Aid",
+  "sourceUrl": "https://studentaid.gov/data-center/student/portfolio",
+  "segments": [
+    {
+      "id": "u24",
+      "label": "24 & Under",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "a25",
+      "label": "25–34",
+      "color": "#1d6576"
+    },
+    {
+      "id": "a35",
+      "label": "35–49",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "a50",
+      "label": "50–61",
+      "color": "#b84a39"
+    },
+    {
+      "id": "a62",
+      "label": "62+",
+      "color": "#102b3a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2017",
+      "values": {
+        "u24": 122,
+        "a25": 480,
+        "a35": 488,
+        "a50": 212,
+        "a62": 58
+      }
+    },
+    {
+      "label": "2020",
+      "values": {
+        "u24": 124,
+        "a25": 499,
+        "a35": 586,
+        "a50": 265,
+        "a62": 82
+      }
+    },
+    {
+      "label": "2024",
+      "values": {
+        "u24": 100,
+        "a25": 489,
+        "a35": 626,
+        "a50": 297,
+        "a62": 109
+      },
+      "highlight": true
+    }
+  ],
+  "updated": "2026-12"
+}

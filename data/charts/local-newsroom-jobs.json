@@ -1,0 +1,66 @@
+{
+  "id": "local-newsroom-jobs",
+  "type": "single-area",
+  "kicker": "Local Journalism · Democracy",
+  "title": "U.S. Newspaper Newsroom Employment (Thousands)",
+  "subtitle": "Private-equity rollups and ad consolidation cut local reporting jobs by more than half since 2008.",
+  "yFormat": "thousands",
+  "source": "Pew Research Center / Bureau of Labor Statistics",
+  "sourceUrl": "https://www.pewresearch.org/journalism/fact-sheet/newspapers/",
+  "series": [
+    {
+      "id": "local-newsroom-jobs",
+      "label": "U.S. Newspaper Newsroom Employme",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2008,
+          "y": 71.1,
+          "label": "2008"
+        },
+        {
+          "x": 2010,
+          "y": 54.6,
+          "label": "2010"
+        },
+        {
+          "x": 2012,
+          "y": 49.0,
+          "label": "2012"
+        },
+        {
+          "x": 2014,
+          "y": 45.2,
+          "label": "2014"
+        },
+        {
+          "x": 2016,
+          "y": 38.0,
+          "label": "2016"
+        },
+        {
+          "x": 2018,
+          "y": 37.9,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 30.8,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 28.5,
+          "label": "2022"
+        },
+        {
+          "x": 2024,
+          "y": 26.2,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

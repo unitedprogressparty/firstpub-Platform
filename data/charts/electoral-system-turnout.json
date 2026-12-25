@@ -1,0 +1,43 @@
+{
+  "id": "electoral-system-turnout",
+  "type": "grouped-bar",
+  "kicker": "Voting Systems · Reform",
+  "title": "Average Turnout & Wasted Votes by Electoral System (%)",
+  "subtitle": "Proportional and multi-member systems consistently out-perform winner-take-all single-member districts.",
+  "yFormat": "percent-int",
+  "source": "International IDEA / Electoral Reform Society",
+  "sourceUrl": "https://www.idea.int/data-tools/data/voter-turnout-database",
+  "series": [
+    {
+      "id": "turn",
+      "label": "Avg. Voter Turnout",
+      "color": "#1d6576"
+    },
+    {
+      "id": "waste",
+      "label": "Votes w/ Zero Representation",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "Proportional (EU Avg.)",
+    "Mixed-Member (DE/NZ)",
+    "Ranked-Choice (AU)",
+    "First-Past-the-Post (US)"
+  ],
+  "values": {
+    "turn": [
+      74,
+      77,
+      90,
+      62
+    ],
+    "waste": [
+      7,
+      14,
+      24,
+      49
+    ]
+  },
+  "updated": "2026-12"
+}

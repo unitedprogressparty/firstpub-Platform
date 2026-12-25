@@ -1,0 +1,43 @@
+{
+  "type": "lollipop",
+  "kicker": "Oceania · Prosperity",
+  "title": "Oceania: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "Australia",
+      "value": 60.4,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "New Zealand",
+      "value": 48.2,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Melanesia",
+      "value": 13.9,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Polynesia",
+      "value": 8.0,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Micronesia",
+      "value": 4.0,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-oceania-gdp",
+  "updated": "2026-12"
+}

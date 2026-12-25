@@ -1,0 +1,72 @@
+{
+  "id": "global-deforestation-by-region",
+  "type": "stacked-bar",
+  "kicker": "Forests · Carbon Sinks",
+  "title": "Share of Tropical Primary Forest Loss by Country (%)",
+  "subtitle": "Brazil and DR Congo hold the largest remaining tropical carbon sinks requiring paid conservation compacts.",
+  "yFormat": "percent-int",
+  "source": "Global Forest Watch / World Resources Institute",
+  "sourceUrl": "https://www.globalforestwatch.org/",
+  "segments": [
+    {
+      "id": "bra",
+      "label": "Brazil",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "cod",
+      "label": "DR Congo",
+      "color": "#1d6576"
+    },
+    {
+      "id": "bol",
+      "label": "Bolivia",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "idn",
+      "label": "Indonesia",
+      "color": "#102b3a"
+    },
+    {
+      "id": "oth",
+      "label": "All Other Tropics",
+      "color": "#5b7c8a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2018",
+      "values": {
+        "bra": 37,
+        "cod": 13,
+        "bol": 4,
+        "idn": 9,
+        "oth": 37
+      }
+    },
+    {
+      "label": "2022",
+      "values": {
+        "bra": 43,
+        "cod": 12,
+        "bol": 9,
+        "idn": 6,
+        "oth": 30
+      }
+    },
+    {
+      "label": "2023–24",
+      "values": {
+        "bra": 31,
+        "cod": 14,
+        "bol": 13,
+        "idn": 8,
+        "oth": 34
+      },
+      "highlight": true
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

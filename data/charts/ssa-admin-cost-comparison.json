@@ -1,0 +1,32 @@
+{
+  "id": "ssa-admin-cost-comparison",
+  "type": "lollipop",
+  "kicker": "Social Security · Efficiency",
+  "title": "Administrative Overhead as % of Total Outlays",
+  "subtitle": "Public Social Security delivers universal retirement insurance at a tiny fraction of private-market overhead.",
+  "yFormat": "percent",
+  "source": "SSA Trustees Report / CMS / Private Insurer Filings",
+  "sourceUrl": "https://www.ssa.gov/oact/STATS/admin.html",
+  "bars": [
+    {
+      "label": "Individual Private Health Plans",
+      "value": 16.5,
+      "highlight": true
+    },
+    {
+      "label": "Medicare Advantage (Private)",
+      "value": 12.0
+    },
+    {
+      "label": "Traditional Medicare",
+      "value": 1.3
+    },
+    {
+      "label": "Social Security (OASI)",
+      "value": 0.5,
+      "note": "Half a penny per dollar of benefits paid"
+    }
+  ],
+  "maxVal": 20,
+  "updated": "2026-12"
+}

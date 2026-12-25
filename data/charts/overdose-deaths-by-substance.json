@@ -1,0 +1,71 @@
+{
+  "id": "overdose-deaths-by-substance",
+  "type": "stacked-bar",
+  "kicker": "Addiction & Recovery · Crisis",
+  "title": "U.S. Overdose Deaths by Substance (Thousands)",
+  "subtitle": "Synthetic opioids (fentanyl) drove the sharp rise; deaths dipped in 2024–25 where naloxone and MAT expanded.",
+  "yFormat": "thousands",
+  "source": "CDC NCHS National Vital Statistics",
+  "sourceUrl": "https://www.cdc.gov/nchs/nvss/vsrr/drug-overdose-data.htm",
+  "segments": [
+    {
+      "id": "fent",
+      "label": "Synthetic Opioids",
+      "color": "#b84a39"
+    },
+    {
+      "id": "stim",
+      "label": "Stimulants / Cocaine",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "rx",
+      "label": "Rx Opioids / Heroin",
+      "color": "#102b3a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2015",
+      "values": {
+        "fent": 9.6,
+        "stim": 12.5,
+        "rx": 28.2
+      }
+    },
+    {
+      "label": "2018",
+      "values": {
+        "fent": 31.3,
+        "stim": 27.3,
+        "rx": 29.8
+      }
+    },
+    {
+      "label": "2021",
+      "values": {
+        "fent": 70.6,
+        "stim": 57.0,
+        "rx": 25.9
+      }
+    },
+    {
+      "label": "2023",
+      "values": {
+        "fent": 74.7,
+        "stim": 64.2,
+        "rx": 18.0
+      },
+      "highlight": true
+    },
+    {
+      "label": "2024",
+      "values": {
+        "fent": 48.4,
+        "stim": 44.0,
+        "rx": 12.5
+      }
+    }
+  ],
+  "updated": "2026-12"
+}

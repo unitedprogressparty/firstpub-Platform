@@ -1,0 +1,51 @@
+{
+  "id": "top-lobbying-sectors",
+  "type": "lollipop",
+  "kicker": "Influence · Federal Lobbying",
+  "title": "Top U.S. Federal Lobbying Sectors (2024, $ Millions)",
+  "subtitle": "Annual registered lobbying spend; undisclosed dark-money 'shadow lobbying' adds billions more.",
+  "yFormat": "currency-m",
+  "source": "OpenSecrets Federal Lobbying Totals",
+  "sourceUrl": "https://www.opensecrets.org/federal-lobbying/sectors",
+  "bars": [
+    {
+      "label": "Health / Pharma / Hospitals",
+      "value": 745,
+      "highlight": true
+    },
+    {
+      "label": "Finance / Insurance / Real Estate",
+      "value": 640
+    },
+    {
+      "label": "Misc. Business / Chamber",
+      "value": 620
+    },
+    {
+      "label": "Communications & Tech",
+      "value": 510
+    },
+    {
+      "label": "Energy & Natural Resources",
+      "value": 360
+    },
+    {
+      "label": "Transportation",
+      "value": 270
+    },
+    {
+      "label": "Agribusiness",
+      "value": 180
+    },
+    {
+      "label": "Defense Contractors",
+      "value": 150
+    },
+    {
+      "label": "Labor Unions (All)",
+      "value": 55,
+      "note": "Less than 8% of Health/Pharma lobbying alone"
+    }
+  ],
+  "updated": "2026-12"
+}

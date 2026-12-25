@@ -1,0 +1,61 @@
+{
+  "id": "cannabis-arrests-legalization",
+  "type": "multi-line",
+  "kicker": "Drug Policy · Reform",
+  "title": "Annual U.S. Cannabis Arrests vs. Legalizing States",
+  "subtitle": "State-level legalization halved annual arrests, yet hundreds of thousands remain cited each year without federal reform.",
+  "yFormat": "thousands",
+  "source": "FBI Crime Data Explorer / Pew Research",
+  "sourceUrl": "https://cde.ucr.cjis.gov/",
+  "series": [
+    {
+      "id": "arr",
+      "label": "Cannabis arrests (K)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2010,
+          "y": 853,
+          "label": "2010"
+        },
+        {
+          "x": 2012,
+          "y": 749,
+          "label": "2012"
+        },
+        {
+          "x": 2014,
+          "y": 701,
+          "label": "2014"
+        },
+        {
+          "x": 2016,
+          "y": 653,
+          "label": "2016"
+        },
+        {
+          "x": 2018,
+          "y": 663,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 350,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 227,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 220,
+          "label": "2023"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

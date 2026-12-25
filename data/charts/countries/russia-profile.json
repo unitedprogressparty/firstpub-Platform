@@ -1,0 +1,55 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "Russia: Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "Hungary",
+      "value": 140.78,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Czech Republic",
+      "value": 128.04,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Kosovo",
+      "value": 124.24,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Belarus",
+      "value": 112.11,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Bulgaria",
+      "value": 102.72,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Poland",
+      "value": 97.26,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Russia",
+      "value": 33.71,
+      "year": 2025,
+      "highlight": true
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/russia-profile",
+  "updated": "2026-12"
+}

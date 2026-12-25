@@ -1,0 +1,62 @@
+{
+  "id": "pretrial-jail-detention-mix",
+  "type": "stacked-bar",
+  "kicker": "Criminal Justice · Cash Bail",
+  "title": "U.S. Local Jail Population: Unconvicted vs. Convicted",
+  "subtitle": "Over two-thirds of people held in local U.S. jails have NOT been convicted of a crime—largely trapped by cash bail.",
+  "yFormat": "percent-int",
+  "source": "Bureau of Justice Statistics / Prison Policy Initiative",
+  "sourceUrl": "https://www.prisonpolicy.org/reports/pie2025.html",
+  "segments": [
+    {
+      "id": "unconv",
+      "label": "Pretrial / Unconvicted",
+      "color": "#b84a39"
+    },
+    {
+      "id": "conv",
+      "label": "Convicted / Serving Sentence",
+      "color": "#5b7c8a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "1983",
+      "values": {
+        "unconv": 51,
+        "conv": 49
+      }
+    },
+    {
+      "label": "2000",
+      "values": {
+        "unconv": 56,
+        "conv": 44
+      }
+    },
+    {
+      "label": "2010",
+      "values": {
+        "unconv": 61,
+        "conv": 39
+      }
+    },
+    {
+      "label": "2020",
+      "values": {
+        "unconv": 74,
+        "conv": 26
+      }
+    },
+    {
+      "label": "2024",
+      "values": {
+        "unconv": 68,
+        "conv": 32
+      },
+      "highlight": true
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

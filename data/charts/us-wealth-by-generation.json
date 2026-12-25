@@ -1,0 +1,64 @@
+{
+  "id": "us-wealth-by-generation",
+  "type": "stacked-bar",
+  "kicker": "Generational Wealth · Shift",
+  "title": "Share of Total U.S. Wealth Held by Generation (%)",
+  "subtitle": "Boomers held ~21% of wealth at the same age Millennials hold less than 10%.",
+  "yFormat": "percent-int",
+  "source": "Federal Reserve Distributional Financial Accounts",
+  "sourceUrl": "https://www.federalreserve.gov/releases/z1/dataviz/dfa/",
+  "segments": [
+    {
+      "id": "sil",
+      "label": "Silent",
+      "color": "#5b7c8a"
+    },
+    {
+      "id": "boo",
+      "label": "Boomers",
+      "color": "#102b3a"
+    },
+    {
+      "id": "gx",
+      "label": "Gen X",
+      "color": "#1d6576"
+    },
+    {
+      "id": "mil",
+      "label": "Millennials",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "1990 Q1",
+      "values": {
+        "sil": 53,
+        "boo": 21,
+        "gx": 1,
+        "mil": 0
+      }
+    },
+    {
+      "label": "2005 Q1",
+      "values": {
+        "sil": 31,
+        "boo": 54,
+        "gx": 10,
+        "mil": 0
+      }
+    },
+    {
+      "label": "2024–25",
+      "values": {
+        "sil": 12,
+        "boo": 52,
+        "gx": 26,
+        "mil": 10
+      },
+      "highlight": true
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

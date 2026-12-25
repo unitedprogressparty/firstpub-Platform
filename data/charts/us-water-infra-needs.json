@@ -1,0 +1,47 @@
+{
+  "id": "us-water-infra-needs",
+  "type": "stacked-bar",
+  "kicker": "Water Systems · 20-Year Need",
+  "title": "EPA 20-Year Drinking Water & Wastewater Needs ($B)",
+  "subtitle": "Distribution pipes, lead service lines, and PFAS treatment represent massive backlogged public work.",
+  "yFormat": "billions",
+  "source": "EPA 7th Drinking Water Infrastructure Needs Survey",
+  "sourceUrl": "https://www.epa.gov/dwsrf/epas-7th-drinking-water-infrastructure-needs-survey-and-assessment",
+  "segments": [
+    {
+      "id": "dist",
+      "label": "Distribution / Pipes",
+      "color": "#1d6576"
+    },
+    {
+      "id": "trt",
+      "label": "Treatment & PFAS",
+      "color": "#b84a39"
+    },
+    {
+      "id": "sto",
+      "label": "Storage / Source",
+      "color": "#102b3a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Drinking Water (2023 Survey)",
+      "values": {
+        "dist": 421,
+        "trt": 106,
+        "sto": 98
+      },
+      "highlight": true
+    },
+    {
+      "label": "Wastewater / Stormwater",
+      "values": {
+        "dist": 295,
+        "trt": 225,
+        "sto": 110
+      }
+    }
+  ],
+  "updated": "2026-12"
+}

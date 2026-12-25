@@ -1,0 +1,39 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "South Korea: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "South Korea",
+      "start": 26.4,
+      "end": 56.0,
+      "highlight": true
+    },
+    {
+      "label": "Japan",
+      "start": 39.7,
+      "end": 48.3,
+      "highlight": false
+    },
+    {
+      "label": "China",
+      "start": 4.1,
+      "end": 25.1,
+      "highlight": false
+    },
+    {
+      "label": "Mongolia",
+      "start": 5.8,
+      "end": 17.8,
+      "highlight": false
+    }
+  ],
+  "id": "countries/south-korea-profile",
+  "updated": "2026-12"
+}

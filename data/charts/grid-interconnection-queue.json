@@ -1,0 +1,61 @@
+{
+  "id": "grid-interconnection-queue",
+  "type": "single-area",
+  "kicker": "Electric Grid · Clean Buildout",
+  "title": "U.S. Power Queue Waiting for Grid Connection (GW)",
+  "subtitle": "Over 2,000 GW of mostly solar, wind, and storage projects sit stuck in fragmented utility queues.",
+  "yFormat": "gw",
+  "source": "Lawrence Berkeley National Lab (Queued Up)",
+  "sourceUrl": "https://emp.lbl.gov/queues",
+  "series": [
+    {
+      "id": "grid-interconnection-queue",
+      "label": "U.S. Power Queue Waiting for Gri",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 400,
+          "label": "2015"
+        },
+        {
+          "x": 2017,
+          "y": 540,
+          "label": "2017"
+        },
+        {
+          "x": 2019,
+          "y": 730,
+          "label": "2019"
+        },
+        {
+          "x": 2020,
+          "y": 930,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 1350,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 2020,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 2590,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 2290,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

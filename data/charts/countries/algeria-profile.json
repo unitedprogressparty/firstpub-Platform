@@ -1,0 +1,51 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "Algeria: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "Egypt",
+      "start": 10.0,
+      "end": 17.3,
+      "highlight": false
+    },
+    {
+      "label": "Algeria",
+      "start": 11.6,
+      "end": 15.9,
+      "highlight": true
+    },
+    {
+      "label": "Libya",
+      "start": 17.9,
+      "end": 14.7,
+      "highlight": false
+    },
+    {
+      "label": "Tunisia",
+      "start": 9.1,
+      "end": 13.0,
+      "highlight": false
+    },
+    {
+      "label": "Morocco",
+      "start": 5.1,
+      "end": 9.6,
+      "highlight": false
+    },
+    {
+      "label": "Sudan",
+      "start": 3.6,
+      "end": 1.9,
+      "highlight": false
+    }
+  ],
+  "id": "countries/algeria-profile",
+  "updated": "2026-12"
+}

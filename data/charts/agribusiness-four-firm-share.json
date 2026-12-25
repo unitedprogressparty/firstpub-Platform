@@ -1,0 +1,49 @@
+{
+  "id": "agribusiness-four-firm-share",
+  "type": "lollipop",
+  "kicker": "Agribusiness · Monopoly Power",
+  "title": "Top-4 Firm Market Share Across U.S. Food Sectors",
+  "subtitle": "Four-firm concentration (CR4) squeezes family farmers on one side and shoppers at checkout on the other.",
+  "yFormat": "percent-int",
+  "source": "USDA Economic Research Service & Academic Antitrust Studies",
+  "sourceUrl": "https://www.ers.usda.gov/topics/food-markets-prices/",
+  "bars": [
+    {
+      "label": "Baby Formula",
+      "value": 90,
+      "highlight": true
+    },
+    {
+      "label": "Corn Seeds",
+      "value": 85
+    },
+    {
+      "label": "Beef Packing",
+      "value": 85,
+      "highlight": true
+    },
+    {
+      "label": "Breakfast Cereal",
+      "value": 83
+    },
+    {
+      "label": "Soybean Processing",
+      "value": 80
+    },
+    {
+      "label": "Soda / Soft Drinks",
+      "value": 79
+    },
+    {
+      "label": "Pork Packing",
+      "value": 70
+    },
+    {
+      "label": "Grocery Retail (Top 4)",
+      "value": 42,
+      "note": "Up sharply from ~16% in 1990"
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

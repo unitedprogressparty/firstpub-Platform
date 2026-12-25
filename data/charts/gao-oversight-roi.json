@@ -1,0 +1,32 @@
+{
+  "id": "gao-oversight-roi",
+  "type": "lollipop",
+  "kicker": "Oversight · Return on Investment",
+  "title": "Fiscal Return per $1 Appropriated to Watchdog Agencies",
+  "subtitle": "Nonpartisan auditors, inspectors general, and tax enforcers pay for themselves many times over.",
+  "yFormat": "currency",
+  "source": "GAO Performance & Accountability Report / CBO / TIGTA",
+  "sourceUrl": "https://www.gao.gov/about/what-gao-does/performance-and-accountability",
+  "bars": [
+    {
+      "label": "GAO (Gov. Accountability Office)",
+      "value": 84,
+      "highlight": true,
+      "note": "$70B+ annual financial benefits"
+    },
+    {
+      "label": "HHS Inspector General (Medicare)",
+      "value": 16
+    },
+    {
+      "label": "IRS High-Earner Audit Dollar",
+      "value": 12,
+      "note": "CBO estimate for marginal enforcement"
+    },
+    {
+      "label": "DOJ False Claims Act",
+      "value": 9
+    }
+  ],
+  "updated": "2026-12"
+}

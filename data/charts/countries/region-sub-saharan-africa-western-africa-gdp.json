@@ -1,0 +1,73 @@
+{
+  "type": "lollipop",
+  "kicker": "West Africa · Prosperity",
+  "title": "West Africa: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "Cape Verde",
+      "value": 10.4,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Nigeria",
+      "value": 8.1,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Ghana",
+      "value": 7.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Côte d'Ivoire",
+      "value": 7.0,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Guinea",
+      "value": 6.7,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Mauritania",
+      "value": 6.5,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Senegal",
+      "value": 5.3,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Benin",
+      "value": 4.9,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Togo",
+      "value": 3.5,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Sierra Leone",
+      "value": 3.2,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-sub-saharan-africa-western-africa-gdp",
+  "updated": "2026-12"
+}

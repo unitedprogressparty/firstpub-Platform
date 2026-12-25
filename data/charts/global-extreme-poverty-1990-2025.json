@@ -1,0 +1,46 @@
+{
+  "id": "global-extreme-poverty-1990-2025",
+  "type": "dumbbell",
+  "kicker": "Global Development · Progress",
+  "title": "Extreme Poverty Share (<$2.15/day): 1990 vs. Latest (%)",
+  "subtitle": "Long-run development progress stalled after 2020 amid debt distress, conflict, and aid cutoffs.",
+  "yFormat": "percent",
+  "startLabel": "1990",
+  "endLabel": "Latest",
+  "startColor": "#5b7c8a",
+  "endColor": "#1d6576",
+  "source": "World Bank Poverty & Inequality Platform",
+  "sourceUrl": "https://pip.worldbank.org/",
+  "rows": [
+    {
+      "label": "East Asia & Pacific",
+      "start": 65.8,
+      "end": 1.1
+    },
+    {
+      "label": "South Asia",
+      "start": 49.7,
+      "end": 8.5
+    },
+    {
+      "label": "World Average",
+      "start": 37.8,
+      "end": 8.5,
+      "highlight": true
+    },
+    {
+      "label": "Latin America",
+      "start": 15.2,
+      "end": 4.2
+    },
+    {
+      "label": "Sub-Saharan Africa",
+      "start": 55.6,
+      "end": 36.2,
+      "highlight": true
+    }
+  ],
+  "minX": 0,
+  "maxX": 72,
+  "updated": "2026-12"
+}

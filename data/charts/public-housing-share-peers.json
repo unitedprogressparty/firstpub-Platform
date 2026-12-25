@@ -1,0 +1,52 @@
+{
+  "id": "public-housing-share-peers",
+  "type": "lollipop",
+  "kicker": "Housing Policy · International Comparison",
+  "title": "Social & Public Housing Share of Total Housing Stock",
+  "subtitle": "Vienna, the Netherlands, and Denmark maintain large non-speculative public stocks that cap private rents.",
+  "yFormat": "percent",
+  "source": "OECD Affordable Housing Database (PH4.2)",
+  "sourceUrl": "https://www.oecd.org/en/data/datasets/oecd-affordable-housing-database.html",
+  "bars": [
+    {
+      "label": "Netherlands",
+      "value": 34.0
+    },
+    {
+      "label": "Austria",
+      "value": 24.0,
+      "note": "Over 40% in Vienna including limited-profit housing"
+    },
+    {
+      "label": "Denmark",
+      "value": 21.0
+    },
+    {
+      "label": "United Kingdom",
+      "value": 16.5
+    },
+    {
+      "label": "France",
+      "value": 14.0
+    },
+    {
+      "label": "Finland",
+      "value": 11.0
+    },
+    {
+      "label": "Germany",
+      "value": 4.2
+    },
+    {
+      "label": "Canada",
+      "value": 3.5
+    },
+    {
+      "label": "United States",
+      "value": 1.1,
+      "highlight": true,
+      "note": "Restricted to means-tested residual stock"
+    }
+  ],
+  "updated": "2026-12"
+}

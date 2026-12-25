@@ -1,0 +1,35 @@
+{
+  "id": "competitive-house-seats-decline",
+  "type": "dumbbell",
+  "kicker": "Elections · Gerrymandering",
+  "title": "Competitive U.S. House Seats (Cook PVI Toss-Up/Lean): 1998 vs. 2026",
+  "subtitle": "Partisan map-drawing and geographic sorting wiped out most genuinely contested House districts.",
+  "yFormat": "number",
+  "startLabel": "1998",
+  "endLabel": "2026",
+  "startColor": "#5b7c8a",
+  "endColor": "#1d6576",
+  "source": "Cook Political Report / Brennan Center Redistricting Archive",
+  "sourceUrl": "https://www.cookpolitical.com/ratings/house-race-ratings",
+  "rows": [
+    {
+      "label": "Competitive Districts (within 5 pts)",
+      "start": 115,
+      "end": 42,
+      "highlight": true
+    },
+    {
+      "label": "Safe Democratic Seats",
+      "start": 152,
+      "end": 188
+    },
+    {
+      "label": "Safe Republican Seats",
+      "start": 168,
+      "end": 205
+    }
+  ],
+  "minX": 0,
+  "maxX": 230,
+  "updated": "2026-12"
+}

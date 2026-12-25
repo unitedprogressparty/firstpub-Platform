@@ -1,0 +1,48 @@
+{
+  "id": "police-settlement-payouts",
+  "type": "lollipop",
+  "kicker": "Policing · Taxpayer Cost",
+  "title": "Cumulative Police Misconduct Settlements (Select Cities, $M)",
+  "subtitle": "Multi-year taxpayer payouts shielding officer union contracts and municipalities from personal liability.",
+  "yFormat": "currency-m",
+  "source": "Washington Post / Municipal Comptroller Audits (5-yr Window)",
+  "sourceUrl": "https://www.washingtonpost.com/investigations/interactive/2022/police-misconduct-repeated-settlements/",
+  "bars": [
+    {
+      "label": "New York City",
+      "value": 550,
+      "highlight": true,
+      "note": "Over half a billion in repeated misconduct payouts"
+    },
+    {
+      "label": "Chicago",
+      "value": 320,
+      "highlight": true
+    },
+    {
+      "label": "Los Angeles",
+      "value": 240
+    },
+    {
+      "label": "Minneapolis",
+      "value": 72
+    },
+    {
+      "label": "Baltimore",
+      "value": 56
+    },
+    {
+      "label": "Philadelphia",
+      "value": 52
+    },
+    {
+      "label": "Seattle",
+      "value": 32
+    },
+    {
+      "label": "Denver",
+      "value": 28
+    }
+  ],
+  "updated": "2026-12"
+}

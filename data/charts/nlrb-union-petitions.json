@@ -1,0 +1,56 @@
+{
+  "id": "nlrb-union-petitions",
+  "type": "single-area",
+  "kicker": "NLRB · Private-Sector Organizing",
+  "title": "Annual NLRB Union Election Petitions Filed",
+  "subtitle": "Worker organizing demand jumped over 50% between FY2021 and FY2024 even before 2025 board purges.",
+  "yFormat": "number",
+  "source": "National Labor Relations Board Fiscal Reports",
+  "sourceUrl": "https://www.nlrb.gov/reports/agency-performance",
+  "series": [
+    {
+      "id": "nlrb-union-petitions",
+      "label": "Annual NLRB Union Election Petit",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2016,
+          "y": 2436,
+          "label": "2016"
+        },
+        {
+          "x": 2018,
+          "y": 2131,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 1957,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 1638,
+          "label": "2021"
+        },
+        {
+          "x": 2022,
+          "y": 2510,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 2594,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 3286,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

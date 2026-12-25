@@ -1,0 +1,89 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Southeast Asia · Clean Transition",
+  "title": "Southeast Asia: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption derived from renewable sources.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Myanmar (Burma)",
+      "values": {
+        "ren": 62.9,
+        "non": 37.1
+      }
+    },
+    {
+      "label": "Cambodia",
+      "values": {
+        "ren": 52.4,
+        "non": 47.6
+      }
+    },
+    {
+      "label": "Laos",
+      "values": {
+        "ren": 49.2,
+        "non": 50.8
+      }
+    },
+    {
+      "label": "Philippines",
+      "values": {
+        "ren": 28.0,
+        "non": 72.0
+      }
+    },
+    {
+      "label": "Vietnam",
+      "values": {
+        "ren": 24.2,
+        "non": 75.8
+      }
+    },
+    {
+      "label": "Indonesia",
+      "values": {
+        "ren": 20.2,
+        "non": 79.8
+      }
+    },
+    {
+      "label": "Thailand",
+      "values": {
+        "ren": 19.0,
+        "non": 81.0
+      }
+    },
+    {
+      "label": "Timor-Leste (East Timo",
+      "values": {
+        "ren": 11.4,
+        "non": 88.6
+      }
+    },
+    {
+      "label": "Malaysia",
+      "values": {
+        "ren": 7.5,
+        "non": 92.5
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/region-southeast-asia-energy",
+  "updated": "2026-12"
+}

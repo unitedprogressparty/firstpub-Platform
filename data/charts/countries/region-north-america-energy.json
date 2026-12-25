@@ -1,0 +1,47 @@
+{
+  "type": "stacked-bar",
+  "kicker": "North America · Clean Transition",
+  "title": "North America: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption derived from renewable sources.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Canada",
+      "values": {
+        "ren": 23.8,
+        "non": 76.2
+      }
+    },
+    {
+      "label": "Mexico",
+      "values": {
+        "ren": 13.0,
+        "non": 87.0
+      }
+    },
+    {
+      "label": "United States",
+      "values": {
+        "ren": 10.9,
+        "non": 89.1
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/region-north-america-energy",
+  "updated": "2026-12"
+}

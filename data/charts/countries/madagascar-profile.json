@@ -1,0 +1,74 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Clean Energy · Final Consumption",
+  "title": "Madagascar: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption from renewables compared to regional peers.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Somalia",
+      "highlight": false,
+      "values": {
+        "ren": 95.4,
+        "non": 4.6
+      }
+    },
+    {
+      "label": "Madagascar",
+      "highlight": true,
+      "values": {
+        "ren": 83.1,
+        "non": 16.9
+      }
+    },
+    {
+      "label": "Burundi",
+      "highlight": false,
+      "values": {
+        "ren": 83.0,
+        "non": 17.0
+      }
+    },
+    {
+      "label": "Rwanda",
+      "highlight": false,
+      "values": {
+        "ren": 79.9,
+        "non": 20.1
+      }
+    },
+    {
+      "label": "Mozambique",
+      "highlight": false,
+      "values": {
+        "ren": 76.9,
+        "non": 23.1
+      }
+    },
+    {
+      "label": "Seychelles",
+      "highlight": false,
+      "values": {
+        "ren": 1.9,
+        "non": 98.1
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/madagascar-profile",
+  "updated": "2026-12"
+}

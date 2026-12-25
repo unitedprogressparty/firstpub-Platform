@@ -1,0 +1,61 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Oceania · Clean Transition",
+  "title": "Oceania: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption derived from renewable sources.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Polynesia",
+      "values": {
+        "ren": 35.9,
+        "non": 64.1
+      }
+    },
+    {
+      "label": "New Zealand",
+      "values": {
+        "ren": 28.9,
+        "non": 71.1
+      }
+    },
+    {
+      "label": "Melanesia",
+      "values": {
+        "ren": 28.4,
+        "non": 71.6
+      }
+    },
+    {
+      "label": "Australia",
+      "values": {
+        "ren": 12.3,
+        "non": 87.7
+      }
+    },
+    {
+      "label": "Micronesia",
+      "values": {
+        "ren": 2.0,
+        "non": 98.0
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/region-oceania-energy",
+  "updated": "2026-12"
+}

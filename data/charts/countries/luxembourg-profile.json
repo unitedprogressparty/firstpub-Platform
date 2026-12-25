@@ -1,0 +1,46 @@
+{
+  "type": "grouped-bar",
+  "kicker": "Public Priorities · Guns vs. Health",
+  "title": "Luxembourg: Health vs. Military Spending (% of GDP)",
+  "subtitle": "Current health expenditure compared against military spending across regional peers.",
+  "yFormat": "percent",
+  "series": [
+    {
+      "id": "hl",
+      "label": "Health Spend (% GDP)",
+      "color": "#1d6576"
+    },
+    {
+      "id": "mil",
+      "label": "Military Spend (% GDP)",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "Luxembourg",
+    "Austria",
+    "Belgium",
+    "France",
+    "Germany"
+  ],
+  "values": {
+    "hl": [
+      5.9,
+      11.8,
+      10.8,
+      11.5,
+      12.3
+    ],
+    "mil": [
+      0.9,
+      1.1,
+      2.0,
+      2.0,
+      2.3
+    ]
+  },
+  "source": "World Bank / WHO & SIPRI",
+  "sourceUrl": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS",
+  "id": "countries/luxembourg-profile",
+  "updated": "2026-12"
+}
