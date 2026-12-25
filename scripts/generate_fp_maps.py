@@ -70,7 +70,9 @@ SLUG_TO_ISOS: dict[str, list[str]] = {
     "palestine": ["PSX"],
     "western-sahara": ["SAH"],
     "taiwan": ["TWN"],
-    "south-sudan": ["SDS"],
+    "south-sudan": ["SSD"],
+    "denmark": ["DNK"],
+    "finland": ["FIN"],
     "north-macedonia": ["MKD"],
     "czech-republic": ["CZE"],
     "bosnia-and-herzegovina": ["BIH"],
@@ -161,16 +163,27 @@ FRAME_OVERRIDES: dict[str, tuple[float, float, float]] = {
     "region-southeast-asia": (114.0, 5.5, 2950.0),
     "region-central-asia": (66.5, 43.0, 2150.0),
     "region-western-europe": (5.8, 48.4, 1650.0),
-    "region-northern-europe": (11.0, 61.5, 2250.0),
-    "region-eastern-europe": (26.5, 51.5, 2100.0),
+    "region-northern-europe": (10.5, 61.2, 2450.0),
+    "region-eastern-europe": (27.5, 52.0, 2250.0),
     "region-southern-europe": (11.5, 41.2, 1950.0),
-    "region-northern-africa": (13.0, 27.0, 2950.0),
+    "region-northern-africa": (14.5, 24.0, 3300.0),
     "region-sub-saharan-africa-western-africa": (-4.5, 12.8, 2200.0),
-    "region-sub-saharan-africa-eastern-africa": (38.0, -3.5, 2850.0),
+    "region-sub-saharan-africa-eastern-africa": (39.0, -2.5, 4450.0),
     "region-sub-saharan-africa-central-africa": (18.5, 2.5, 2300.0),
     "region-sub-saharan-africa-southern-africa": (23.0, -25.0, 1750.0),
     "region-north-america": (-99.0, 44.0, 4850.0),
-    "region-oceania": (152.0, -20.0, 4650.0),
+    "region-oceania": (158.0, -24.5, 5350.0),
+}
+
+REGION_LABEL_SKIP_NAMES: set[str] = {
+    "Ashmore and Cartier Is.",
+    "Indian Ocean Ter.",
+    "Somaliland",
+    "Åland",
+}
+
+REGION_LABEL_POINT_OVERRIDES: dict[tuple[str, str], tuple[float, float]] = {
+    ("region-eastern-europe", "RUS"): (38.0, 55.5),
 }
 
 # Explicit display names for capitals & territories missing or ambiguous in ne_10m_populated_places
@@ -191,6 +204,8 @@ CAPITAL_OVERRIDES: dict[str, tuple[str, float, float]] = {
     "TWN": ("Taipei", 121.5654, 25.0330),
     "ZAF": ("Pretoria", 28.1879, -25.7461),
     "NLD": ("Amsterdam", 4.9041, 52.3676),
+    "DNK": ("Copenhagen", 12.5683, 55.6761),
+    "SSD": ("Juba", 31.5825, 4.8594),
     "CHE": ("Bern", 7.4474, 46.9480),
     "BOL": ("Sucre", -65.2627, -19.0333),
     "LKA": ("Colombo", 79.8612, 6.9271),
@@ -447,7 +462,7 @@ def feature_iso(props: dict[str, Any]) -> str:
     for field in ("ISO_A3_EH", "ADM0_A3", "SU_A3", "ISO_A3", "SOV_A3"):
         val = props.get(field)
         if val and val != "-99":
-            return str(val)
+            return "SSD" if str(val) == "SDS" else str(val)
     return ""
 
 
@@ -1221,12 +1236,17 @@ def render_laea_map(
             if is_region and len(in_polys) > 0:
                 lp = largest_poly(in_polys)
                 p_lon, p_lat, p_r = spherical_centroid_and_radius(lp)
+                if (slug, iso) in REGION_LABEL_POINT_OVERRIDES:
+                    p_lon, p_lat = REGION_LABEL_POINT_OVERRIDES[(slug, iso)]
+                    p_r = max(p_r, 1200.0)
                 xu, yu, cos_c = laea_project(p_lon, p_lat, lon0, lat0)
                 if cos_c > 0.15:
                     px, py = cx + xu * scale_px, cy - yu * scale_px
                     if 28 < px < W - 28 and 24 < py < H - 24:
-                        nm = short_name(str(props.get("NAME") or props.get("ADMIN") or iso))
-                        neighbor_candidates.append((p_r, nm, px, py, True))
+                        raw_nm = str(props.get("NAME") or props.get("ADMIN") or iso)
+                        nm = short_name(raw_nm)
+                        if raw_nm not in REGION_LABEL_SKIP_NAMES and nm not in REGION_LABEL_SKIP_NAMES:
+                            neighbor_candidates.append((p_r, nm, px, py, True))
 
         if out_polys:
             bucket = region_paths if (is_region_peer and not is_region) else land_paths
@@ -1346,12 +1366,12 @@ def render_laea_map(
 
     # Labels
     if is_region:
-        # Label up to 14 largest member countries cleanly inside the region
+        # Label up to 18 largest member countries cleanly inside the region
         neighbor_candidates.sort(key=lambda item: item[0], reverse=True)
         placed = 0
         seen_names: set[str] = set()
         for _, nm, px, py, _ in neighbor_candidates:
-            if placed >= 14 or nm in seen_names:
+            if placed >= 18 or nm in seen_names:
                 continue
             pos = try_place_label(
                 nm,
@@ -1359,7 +1379,17 @@ def render_laea_map(
                 py,
                 10.0,
                 occupied,
-                [(0, 4, "middle"), (0, -9, "middle"), (12, 4, "start"), (-12, 4, "end")],
+                [
+                    (0, 4, "middle"),
+                    (0, -9, "middle"),
+                    (0, 15, "middle"),
+                    (12, 4, "start"),
+                    (-12, 4, "end"),
+                    (12, -8, "start"),
+                    (-12, -8, "end"),
+                    (12, 14, "start"),
+                    (-12, 14, "end"),
+                ],
             )
             if pos:
                 lx, ly, anch = pos
@@ -1555,16 +1585,17 @@ def main() -> int:
     capitals = load_capitals(ne_data["places_10m"])
 
     ne_name_to_iso: dict[str, str] = {}
-    for fc in (ne_data["countries_50m"], ne_data["countries_10m"]):
-        for feat in fc["features"]:
-            p = feat.get("properties", {})
-            iso = feature_iso(p)
-            if not iso:
-                continue
-            for k in ("ADMIN", "NAME", "NAME_LONG", "SOVEREIGNT", "BRK_NAME", "GEOUNIT"):
-                v = p.get(k)
-                if v:
-                    ne_name_to_iso.setdefault(str(v).lower().strip(), iso)
+    for key_fields in (("ADMIN", "NAME", "NAME_LONG", "BRK_NAME", "GEOUNIT"), ("SOVEREIGNT",)):
+        for fc in (ne_data["countries_50m"], ne_data["countries_10m"]):
+            for feat in fc["features"]:
+                p = feat.get("properties", {})
+                iso = feature_iso(p)
+                if not iso:
+                    continue
+                for k in key_fields:
+                    v = p.get(k)
+                    if v:
+                        ne_name_to_iso.setdefault(str(v).lower().strip(), iso)
 
     pages, region_isos = discover_all_pages(ne_name_to_iso)
     only_set = set(s.strip() for s in args.only.split(",")) if args.only else None

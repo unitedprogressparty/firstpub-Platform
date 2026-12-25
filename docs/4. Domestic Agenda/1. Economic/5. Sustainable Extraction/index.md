@@ -17,8 +17,8 @@ import UppChart from '@site/src/components/Charts/UppChart';
 # Sustainable Extraction
 
 <!-- IMPLEMENTATION_BANNER_START -->
-> **Assigned Implementing Agency / Branch:** [**Department of Agriculture (USDA)**](../../../Departments/USDA.md) (*U.S. Forest Service (USFS) Forest Products Lab*) · **Partners:** [HUD](../../../Departments/HUD.md) · [Commerce (EDA, NOAA, NIST, USPTO) & USTR](../../../Departments/Commerce.md)  
-> **Execution Mechanism:** Mass-Timber Building Code Adoption & Sustainable Forestry Grants · [Full Platform Implementation Matrix](../../../Branches/index.md)
+> **Assigned Implementing Agency / Branch:** [**Department of the Interior (DOI)**](../../../Departments/DOI.md) (*Bureau of Land Management (BLM), BOEM, BSEE & USGS*) · **Partners:** [EPA](../../../Agencies/EPA.md) · [Commerce (EDA, NOAA, NIST, USPTO) & USTR](../../../Departments/Commerce.md) · [DOE (Nuclear, Grid, NNSA)](../../../Departments/DOE.md)  
+> **Execution Mechanism:** Federal Mineral Leasing & Reclamation Reform, Deep-Sea Mining Moratorium & Methane Enforcement · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
 Modern economies run on physical minerals, ocean resources, and transitional fuels—the question is never whether society extracts them, but whether corporations strip ecosystems for short-term payouts while leaving communities with poisoned water and stranded liabilities.
