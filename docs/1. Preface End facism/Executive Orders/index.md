@@ -6,12 +6,22 @@ sidebar_position: 1
 
 # Trump Executive Orders Catalog
 
-Canonical accountability dossiers for all **513 official Trump Executive Orders** across both terms—**220 First-Term Orders (`EO 13765–EO 13984`, 2017–2021)** and **293 Second-Term Orders (`EO 14147–EO 14439`, 2025–Present)**—cross-referenced with [42 Comprehensive Legal & Fiscal Deep-Dive Audits](#2-comprehensive-in-depth-legal-institutional--fiscal-audits-42-orders), [Accountability by Agency](../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md).
+Canonical accountability dossiers for all **513 official Trump Executive Orders** across both terms—**220 First-Term Orders (`EO 13765–EO 13984`, 2017–2021)** and **293 Second-Term Orders (`EO 14147–EO 14439`, 2025–Present)**—all standardized on the same five-section Federal Register primary-source template with explicit late-2026 **Action Status** tags, cross-referenced with [42 Landmark Deep-Dive Audits](#2-comprehensive-in-depth-legal-institutional--fiscal-audits-42-orders), [Accountability by Agency](../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md).
 
 > **Complete Single-Page Master Table & Live Search:** Browse all 513 orders in one sortable table in the [**Master Executive Order Table (`every eo.md`)**](../keep%20track/every%20eo.md) (*this page groups orders by range & highlights 42 deep-dive audits*), read the [**Undo Authoritarian Policies Critique**](../index.md), or filter live in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.com/explorer/).
 
 ---
 
+## Action Status Breakdown (All 513 Orders, Late 2026)
+
+| Action Status | First Term (220) | Second Term (293) | Total (513) | Meaning |
+| :--- | :---: | :---: | :---: | :--- |
+| **Rescind & Rebuild** | 15 | 132 | **147** | Active structurally destructive orders needing Day-1 rescission plus rulemaking, staffing restoration, or legislation |
+| **Rescind Day 1** | 15 | 61 | **76** | Active harmful orders cleanly ended by immediate presidential rescission |
+| **Already Revoked / Expired** | 103 | 30 | **133** | Orders already revoked, superseded, or expired (including one-off holidays and closed commissions) |
+| **Keep / Audit** | 87 | 70 | **157** | Routine, ceremonial, technical, or benign/mixed orders not needing blind rescission |
+
+---
 ## 1. Canonical Directory by Term & Order Number Range
 
 | Administration | Order Range | Date Span | Orders | Deep-Dive Audits | Linked Lawsuits | Jump to First Order |
