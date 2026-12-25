@@ -219,17 +219,12 @@ EXACT_THEMATIC_CHARTS: dict[str, list[str]] = {
         "lcoe-clean-vs-fossil-2010-2024",
     ],
 
-    "7. The Wonders We Have Made/1. What We Built, and What We Build Next.md": [
-        "global-life-expectancy-rise", "nasa-budget-share-history", "us-power-additions-mix",
-    ],
-    "7. The Wonders We Have Made/2. The Good Life, Art, and Discovery.md": [
-        "working-hours-peers", "global-literacy-rise", "paid-family-leave-peers",
-    ],
-    "7. The Wonders We Have Made/3. Why Nothing Rotten Is Permanent.md": [
+    "7. The Wonders We Have Made/1. Why Nothing Rotten Is Permanent.md": [
         "global-child-mortality-collapse", "global-extreme-poverty-1990-2025", "clean-air-pm25-progress",
     ],
     "7. The Wonders We Have Made/index.md": [
-        "global-life-expectancy-rise", "global-literacy-rise", "lcoe-clean-vs-fossil-2010-2024",
+        "global-life-expectancy-rise", "lcoe-clean-vs-fossil-2010-2024", "working-hours-peers",
+        "paid-family-leave-peers",
     ],
 
     # ------------------------------------------------------------------
