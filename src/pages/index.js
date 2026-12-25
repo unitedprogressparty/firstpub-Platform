@@ -67,6 +67,7 @@ const PILLARS = [
     links: [
       {label: 'Party Business', to: '/docs/Party Business'},
       {label: 'Bylaws', to: '/docs/Party Business/Bylaws'},
+      {label: 'Nominations and Primaries', to: '/docs/Party Business/Nominations and primaries'},
       {label: 'Research Library', to: '/docs/Lit Summery'},
     ],
   },

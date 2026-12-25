@@ -255,6 +255,10 @@ const config = {
                 label: 'Bylaws',
               },
               {
+                to: '/docs/Party Business/Nominations and primaries',
+                label: 'Nominations and Primaries',
+              },
+              {
                 to: '/docs/Party Business/Compliance',
                 label: 'Compliance',
               },

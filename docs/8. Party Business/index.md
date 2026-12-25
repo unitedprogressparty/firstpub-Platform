@@ -6,11 +6,12 @@ sidebar_position: 0
 
 # Party Business
 
-Internal United Progress Party governance, bylaws, compliance, fundraising, outreach, and voter-research outlines.
+United Progress Party governance, membership, nominations, compliance, fundraising, and voter research.
 
 ## Contents
 
 - **[Bylaws](./1.%20Bylaws.md)**
+- **[Nominations and Primaries](./6.%20Nominations%20and%20primaries.md)**
 - **[Party Finance](./3.%20Money/index.md)**
 - **[Polling & Voter Research](./5.%20Intelligence/index.md)**
 - [Compliance](./2.%20Compliance.md)
