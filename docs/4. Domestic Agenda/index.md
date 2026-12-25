@@ -16,15 +16,17 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Domestic Agenda
 
-Section overview and linked documents for **Domestic Agenda**.
+The United Progress Party's Domestic Agenda is a complete governing blueprint built to lower everyday costs, break corporate monopolies, and restore constitutional self-government. Rather than choosing between market stagnation and bureaucratic micromanagement, we pair unconditional human rights with direct public competition—entering broken markets with public options in healthcare, housing, pharma, banking, and broadband while keeping honest private enterprise open to compete on quality and price instead of monopoly power.
+
+Across six integrated policy tracks, this agenda tackles root causes instead of symptoms. We replace regressive taxes and tariff hikes with progressive wealth and corporate taxation funding unconditional basic income, defend full civil liberties—including bodily autonomy, digital privacy, cognitive freedom, and the Second Amendment—accelerate clean energy and nuclear power alongside fix-it-first infrastructure, and overhaul Congress, the courts, and campaign finance so democratic institutions answer to citizens again.
 
 <UppChart id="family-essentials-inflation" />
 
 ## Contents
 
-- **[Economic Policy](./1.%20Economic/index.md)**
-- **[Social Policy](./2.%20Social/index.md)**
-- **[Environmental Policy](./3.%20Environmental/index.md)**
-- **[Political Reform](./4.%20Political%20Reform/index.md)**
-- **[Technology & Innovation](./5.%20Technology/index.md)**
-- **[Healthcare](./6.%20Healthcare/index.md)**
+- [**Economic Policy**](./1.%20Economic/index.md) — Progressive taxation, unconditional UBI, strong private-sector labor power, abundant housing, fix-it-first infrastructure, and domestic manufacturing without blanket tariffs.
+- [**Social Policy**](./2.%20Social/index.md) — Civil and reproductive rights, universal public education with zero vouchers, police and prison overhaul, unconditional Second Amendment protection, and anti-corruption enforcement.
+- [**Environmental Policy**](./3.%20Environmental/index.md) — Upstream carbon tax and dividend, modern nuclear energy, climate adaptation, biodiversity corridors, and lead- and PFAS-free public water.
+- [**Political Reform**](./4.%20Political%20Reform/index.md) — Abolishing the filibuster, expanding Congress and the Supreme Court, National Popular Vote, D.C./territorial statehood, treaty enforcement, and civil-service restoration.
+- [**Technology & Innovation**](./5.%20Technology/index.md) — Cognitive liberty with zero AI code censorship, progressive compute taxes, Fourth Amendment surveillance bans, open R&D, and youth protection without digital-ID traps.
+- [**Healthcare**](./6.%20Healthcare/index.md) — Dual-track universal care combining an at-cost Public Option with free federal public hospitals, free dental, public generic pharma, and universal mental healthcare.

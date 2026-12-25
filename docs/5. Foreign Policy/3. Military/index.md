@@ -16,12 +16,14 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Defense
 
-Section overview and linked documents for **Military & Defense**.
+True national defense means taking care of the people who wear the uniform and deterring 21st-century threats—not subsidizing cost-plus defense contractors, bloated Cold War bases, or taxpayer-funded stadium flyovers. The United Progress Party delivers a major raise for enlisted troops, overhauls barracks and base childcare, protects and fully staffs the public VA while guaranteeing veterans freedom to use any provider, and puts military engineering to work rebuilding domestic infrastructure and disaster defenses.
+
+We pair overwhelming conventional superiority with an enforceable Day-One nuclear drawdown. Following New START's 2026 expiration, UPP launches universal, satellite-verified open-air dismantlement ("Megatons to Megawatts 2.0"), begins unilateral U.S. surplus scrapping down to a minimal strategic reserve alongside a European B61 pullout, and enforces binding embargoes, alliance suspensions, and forward maritime deterrence against holdout nuclear states. In cyberspace, we harden civilian infrastructure and negotiate strict peacetime off-limits rules backed by joint allied attribution.
 
 <UppChart id="military-spending-global" />
 
 ## Contents
 
-- [Honor the military](./1.%20Honor%20the%20military.md)
-- [Nuclear Proliferation](./2.%20Nuclear%20Proliferation.md)
-- [Cyber Warfare](./3.%20Cyber%20Warfare.md)
+- [**Honor the Military**](./1.%20Honor%20the%20military.md) — Raise enlisted pay, ban stadium flyovers and air shows, cut contractor waste and obsolete bases, strengthen the VA, and expand Army Corps civil works.
+- [**Nuclear Proliferation & Strategic Drawdown**](./2.%20Nuclear%20Proliferation.md) — Launch satellite-verified "Megatons to Megawatts 2.0," unilaterally scrap U.S. surpluses to a minimal reserve, pull B61s from Europe, and sanction holdouts.
+- [**Cyber Warfare Restraint**](./3.%20Cyber%20Warfare.md) — Put civilian grids, telecoms, and nuclear command off-limits through binding norms, hardened defenses, crisis hotlines, and joint allied attribution.

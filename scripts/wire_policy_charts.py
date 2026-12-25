@@ -44,7 +44,7 @@ MAPPING: List[Tuple[str, List[str]]] = [
     ("4. Domestic Agenda/2. Social/1. Rights/2. Voting rights.md", ["voter-turnout-peers"]),
     (f"4. Domestic Agenda/2. Social/1. Rights/{W}/1. Body autonomy abortion.md", ["maternal-mortality-peers"]),
     (f"4. Domestic Agenda/2. Social/1. Rights/{W}/4. Pay inequality.md", ["gender-pay-gap-trend"]),
-    ("4. Domestic Agenda/2. Social/4. End Homelessness/index.md", ["relative-poverty-peers"]),
+    ("4. Domestic Agenda/2. Social/4. End Homelessness.md", ["relative-poverty-peers"]),
     ("4. Domestic Agenda/2. Social/5. Criminal Justice Reform/index.md", ["incarceration-rate-peers"]),
     ("4. Domestic Agenda/2. Social/5. Criminal Justice Reform/2. End Mass Incarceration.md", ["incarceration-rate-peers"]),
     ("4. Domestic Agenda/2. Social/6. Improve Education/index.md", ["college-tuition-vs-cpi"]),

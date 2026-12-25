@@ -16,12 +16,14 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Anti-Corruption
 
-Section overview and linked documents for **Anti-Corruption**.
+Corruption is rarely just an envelope of cash passed under a table. In the United States, most self-dealing has been legalized—laundered through Super PACs, lobbyist bundling, revolving-door consulting contracts, stock trading by lawmakers, corporate tax evasion, and donor-rigged university admissions. Every dollar siphoned through rigged contracts or bought legislation drains schools, hospitals, and infrastructure while convincing ordinary citizens that the whole system belongs to insiders rather than the public.
+
+We replace weak disclosure theater with radical transparency and real deterrence across government, business, and education. Public officials at every level face strict anti-bribery penalties, mandatory blind trusts, open-ledger municipal and federal procurement, subpoena-backed independent Inspectors General and city ombudsmen, and zero-tolerance bans on official gifts, sponsored travel, and Super PAC dark money. In the private and academic sectors, we enforce executive clawbacks, whistleblower bounties, corporate tax-loophole audits, bans on legacy and donor admissions, and conflict-free research rules.
 
 <UppChart id="political-corruption-peers" />
 
 ## Contents
 
-- [In government](./1.%20In%20government.md)
-- [In business and education](./2.%20In%20business%20and%20education.md)
-- [Legalbribes01](./legalbribes01.md)
+- [**Anti-Corruption in Government**](./1.%20In%20government.md) — Harsh anti-bribery deterrence, blind trusts, open municipal and federal contracting, independent city ombudsmen and Inspectors General, anti-nepotism rules, and ironclad whistleblower protections.
+- [**Corruption in Business & Education**](./2.%20In%20business%20and%20education.md) — Executive clawbacks, corporate political-spending disclosure, aggressive CFPB/FTC and IRS enforcement, banning legacy and donor university admissions, research conflict rules, and predatory-college audits.
+- [**Legal Bribes & Lobbying Loopholes**](./legalbribes01.md) — Close legalized pay-to-play channels by dismantling Super PACs, banning lobbyist bundling, outlawing official gifts and paid travel, and requiring real-time influence disclosure.

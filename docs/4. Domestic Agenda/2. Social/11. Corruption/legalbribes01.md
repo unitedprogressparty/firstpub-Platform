@@ -23,7 +23,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 > **See also:** [Campaign Finance Reform](../../4.%20Political%20Reform/7.%20Campaign%20Finance.md) for UPP's legislative platform (small-donor matching, FEC restructuring, and constitutional amendment). This page analyzes the broader mechanisms of "legal bribery."
 
-**Title: An Analysis of ‘Legal Bribes’ and Loopholes in the Political Arena**
+# Legal Bribes & Lobbying Loopholes
 
 **I. Introduction**  
 The term “legal bribe” characterizes the provision of monetary or in-kind benefits to public officials that, though permissible under existing laws, function similarly to outright bribery by unduly influencing the political decision-making process. In many jurisdictions, various legal loopholes, high contribution thresholds, and poorly enforced regulations permit practices that undermine the spirit of anti-corruption laws. As a result, political figures may be swayed more by special interests than by the broader public interest, eroding public trust in democratic institutions. This analysis explores how campaign contributions, gifts and perquisites, lobbying expenses, revolving door practices, consulting contracts, and additional regulatory gaps can amount to de facto bribery. Although these actions may not be illegal, their ethical implications call for stricter reforms to ensure transparent and equitable governance.

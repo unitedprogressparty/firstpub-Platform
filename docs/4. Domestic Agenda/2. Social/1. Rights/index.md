@@ -16,14 +16,16 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Civil Rights
 
-Section overview and linked documents for **Civil & Constitutional Rights**.
+Equal standing under the law is a birthright, not a privilege states can revoke by zip code or court whim. Across the country, coordinated rollbacks have stripped away reproductive freedom, gutted voting protections, targeted LGBTQ+ citizens, and kept disabled Americans trapped in archaic poverty rules just to qualify for healthcare and support. A free republic cannot function when millions of its own residents are treated as second-class citizens in clinics, workplaces, courts, or polling places.
+
+The United Progress Party codifies comprehensive, federally enforceable civil rights across every protected class—race, religion, ethnicity, gender, sexual orientation, gender identity, and disability. We pass the Equality Act and the John Lewis Voting Rights Advancement Act, guarantee automatic registration and broad national ballot access, lock bodily autonomy and pay equity into federal law, abolish the $2,000 SSI asset trap, marriage penalties, and Section 14(c) subminimum wages, and enforce ADA accessibility with wealth-scaled penalties that big corporations cannot shrug off.
 
 <UppChart id="liberal-democracy-us-peers" />
 
 ## Contents
 
-- **[Women's Rights](./4.%20Women%E2%80%99s%20Rights/index.md)**
-- [Race, Religion, Ethnicity, Gender, Orientation, Ableness](./1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md)
-- [Voting rights](./2.%20Voting%20rights.md)
-- [Lgbtq](./3.%20Lgbtq.md)
-- [Disability Rights, Accessibility, and Independent Living](./5.%20Disability%20Rights%20and%20Accessibility.md)
+- [**Women's Rights**](./4.%20Women%E2%80%99s%20Rights/index.md) — Federal statutory right to abortion and reproductive care, survivor-centered action against gender-based violence, and pay-transparency enforcement closing the gender and racial pay gap.
+- [**Equality & Non-Discrimination**](./1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md) — Comprehensive federal protections banning discrimination across employment, housing, healthcare, and justice, paired with aggressive hate-crime prosecution and civil-rights enforcement.
+- [**Voting Rights**](./2.%20Voting%20rights.md) — Restore federal VRA preclearance, mandate automatic, online, and same-day registration, guarantee 15-day early voting and no-excuse mail ballots, and make Election Day a federal holiday.
+- [**LGBTQ+ Rights**](./3.%20Lgbtq.md) — Enact the Equality Act, protect medically affirming healthcare, ban conversion therapy, defend LGBTQ+ youth and families, and end discrimination across government and the military.
+- [**Disability Rights, Accessibility, and Independent Living**](./5.%20Disability%20Rights%20and%20Accessibility.md) — Abolish SSI asset limits and marriage penalties, repeal Section 14(c) subminimum wages, guarantee free assistive devices and home care, and back ADA rules with wealth-scaled fines.

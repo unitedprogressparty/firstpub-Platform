@@ -30,7 +30,7 @@ UPP restores judicial legitimacy and popular sovereignty by expanding the Suprem
 
 | Platform Proposal | Lead Institution | Role of Supreme Court / Judicial Conference / State Compacts |
 | :--- | :--- | :--- |
-| [**Eight Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Constitutional civil-rights review, binding judicial ethics & interstate mutual-defense compacts |
+| [**Eleven Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Constitutional civil-rights review, binding judicial ethics & interstate mutual-defense compacts |
 | [**Day-One Sweep Structural Power Reforms**](../1.%20Preface%20End%20facism/4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md) | [U.S. Congress (House & Senate)](./Congress_Legislative_Mandate.md) | Constitutional civil-rights review, binding judicial ethics & interstate mutual-defense compacts |
 | [**Federal Decarceration and Community Empowerment Act (FDCEA)**](../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) | U.S. Sentencing Commission Title 18 guideline reform & judicial enforcement of constitutional rights |
 | [**Limited Presidential Accountability Act & Ban on Self-Serving Pardons**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) | [U.S. Congress (House & Senate)](./Congress_Legislative_Mandate.md) | U.S. Sentencing Commission Title 18 guideline reform & judicial enforcement of constitutional rights |

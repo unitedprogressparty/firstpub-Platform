@@ -16,13 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Universal Access
 
-Section overview and linked documents for **Universal Access**.
+No resident of the United States should ever skip an insulin dose, ignore an infected tooth, or go bankrupt after an emergency room visit. Yet tying care to private insurance monopolies leaves tens of millions underinsured and forces patients to battle prior-authorization denials and inflated drug prices just to stay alive. Universal access means every person can walk into a clinic or pharmacy and get treated promptly—with zero deductibles, zero surprise bills, and zero financial ruin.
+
+We deliver universal care through a practical dual-track design that uses direct public competition to lower prices across the entire market. On Track One, an at-cost federal Public Option competes on exchanges alongside existing private insurance using Medicare-anchored rates to force private premiums down. On Track Two, Free National Healthcare builds federally run public hospitals and community clinics providing care—including full dental services—completely free at the point of use, backed by an at-cost Federal Public Generic and Biosimilar Manufacturer.
 
 <UppChart id="healthcare-spend-vs-life" />
 
 ## Contents
 
-- [Public Option](./1.%20Public%20Option.md)
-- [Free National Healthcare](./2.%20Free%20National%20Healthcare.md)
-- [Dental Care Free To All](./3.%20Dental%20Care%20Free%20To%20All.md)
-- [Prescription Drug Pricing, PBM Reform, and Public Generic Pharma](./4.%20Prescription%20Drug%20Pricing%20and%20Public%20Pharma.md)
+- [**Public Option**](./1.%20Public%20Option.md) — Launch an at-cost, sliding-scale CMS health insurance plan competing alongside private insurers on exchanges with Medicare-anchored provider rates to drive down premiums.
+- [**Free National Healthcare**](./2.%20Free%20National%20Healthcare.md) — Build a nationwide network of federally run public hospitals and community clinics providing free, zero-out-of-pocket medical care alongside private providers.
+- [**Free Universal Dental Care**](./3.%20Dental%20Care%20Free%20To%20All.md) — Fully integrate preventive, restorative, surgical, and prosthodontic dental services into universal care at zero out-of-pocket cost, expanding rural and school dental clinics.
+- [**Prescription Drug Pricing, PBM Reform, and Public Generic Pharma**](./4.%20Prescription%20Drug%20Pricing%20and%20Public%20Pharma.md) — Launch a federal at-cost generic and biosimilar manufacturer, break up PBM conglomerates, enforce Bayh-Dole march-in rights, outlaw patent thickets, and negotiate all drug prices day one.

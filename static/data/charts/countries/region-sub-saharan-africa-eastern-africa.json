@@ -1,0 +1,125 @@
+{
+  "id": "countries/region-sub-saharan-africa-eastern-africa",
+  "type": "horizontal-bar",
+  "kicker": "Eastern Africa \u00b7 Regional Snapshot",
+  "title": "Eastern Africa: Electoral democracy across 18 tracked states (median 0.28)",
+  "subtitle": "V-Dem Electoral Democracy Index (0\u20131 scale; teal \u2265 global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-24",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Seychelles",
+      "value": 0.76,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Mauritius",
+      "value": 0.74,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Kenya",
+      "value": 0.56,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Malawi",
+      "value": 0.56,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Zambia",
+      "value": 0.5,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Madagascar",
+      "value": 0.36,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Tanzania",
+      "value": 0.36,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Comoros",
+      "value": 0.29,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Mozambique",
+      "value": 0.28,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Zimbabwe",
+      "value": 0.27,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Ethiopia",
+      "value": 0.26,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Djibouti",
+      "value": 0.25,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Uganda",
+      "value": 0.25,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Rwanda",
+      "value": 0.19,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Burundi",
+      "value": 0.18,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Somalia",
+      "value": 0.17,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "South Sudan",
+      "value": 0.13,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Eritrea",
+      "value": 0.07,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

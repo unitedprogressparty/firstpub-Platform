@@ -40,7 +40,7 @@ A United Progress Party Treasury flips the revenue base cleanly onto extreme wea
 
 | Platform Proposal | Lead Institution | Role of Treasury / IRS |
 | :--- | :--- | :--- |
-| [**Eight Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | IRS tax-code administration, enforcement audits & revenue collection |
+| [**Eleven Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | IRS tax-code administration, enforcement audits & revenue collection |
 | [**Progressive Balanced Federal Budget & Defense Reallocation**](../Federal%20budget.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | IRS tax-code administration, enforcement audits & revenue collection |
 | [**Dismantling Oligarchic Capture, Cronyism & Privatization**](../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) | [Fed / FTC / SEC / CFPB](../Agencies/Financial_and_Market_Regulators.md) | IRS tax-code administration, enforcement audits & revenue collection |
 | [**Working-Class Economic Delivery & Cost-of-Living Benchmark Tracking**](../1.%20Preface%20End%20facism/1.%20Post%20mortem%20analysis.md) | [White House / OMB / OSTP / NSC](./White_House_EOP.md) | Tax-credit alignment, ending speculative real-estate shelters & municipal housing finance |

@@ -96,7 +96,7 @@ anyone whose independent judgment might threaten a totalitarian regime.
 It's a cynical use of executive power to ensure a completely loyal,
 unchallenged bureaucracy.
 
-### [EO 14153: Unleashing Alaska\'s Extraordinary Resource Potential](./Executive%20Orders/14147-14199/EO-14153.md)
+### [EO 14153: Unleashing Alaska's Extraordinary Resource Potential](./Executive%20Orders/14147-14199/EO-14153.md)
 
 Rather than pursuing common-sense energy and resource policies, this
 order pushes for a ruthless exploitation of Alaska's natural resources.
@@ -137,7 +137,7 @@ enforcement actions that will be used to target political opponents and
 minority groups. It is a chilling example of how fear and repression are
 being institutionalized.
 
-### [EO 14158: Establishing and Implementing the President\'s \"Department of Government Efficiency\"](./Executive%20Orders/14147-14199/EO-14158.md)
+### [EO 14158: Establishing and Implementing the President's "Department of Government Efficiency"](./Executive%20Orders/14147-14199/EO-14158.md)
 
 This order creates a new agency with the sole purpose of consolidating
 and controlling government operations. By obliterating established
@@ -205,7 +205,7 @@ the platform to extensive scrutiny and potential restrictions. It is a
 clear example of the administration's willingness to weaponize
 technology policy in pursuit of its ideological goals.
 
-### [EO 14167: Clarifying the Military\'s Role in Protecting the Territorial Integrity of the United States](./Executive%20Orders/14147-14199/EO-14167.md)
+### [EO 14167: Clarifying the Military's Role in Protecting the Territorial Integrity of the United States](./Executive%20Orders/14147-14199/EO-14167.md)
 
 This order clarifies and expands the domestic responsibilities of the
 military. By defining its role in internal security, it paves the way
@@ -283,7 +283,7 @@ sensitive historical documents. Ostensibly a transparency measure, it
 smacks of political opportunism aimed at stirring conspiracy theories
 and undermining trust in historical institutions.
 
-### [EO 14177: President\'s Council of Advisors on Science and Technology](./Executive%20Orders/14147-14199/EO-14177.md)
+### [EO 14177: President's Council of Advisors on Science and Technology](./Executive%20Orders/14147-14199/EO-14177.md)
 
 This order establishes a council of leading experts to advise the
 president on scientific and technological matters. While this might
@@ -337,14 +337,14 @@ tests and ideological screenings. It purges the armed forces of
 dissenting views and ensures that only those with unwavering allegiance
 remain, thereby compromising the military's operational integrity.
 
-### [EO 14184: Reinstating Service Members Discharged Under the Military\'s COVID-19 Vaccination Mandate](./Executive%20Orders/14147-14199/EO-14184.md)
+### [EO 14184: Reinstating Service Members Discharged Under the Military's COVID-19 Vaccination Mandate](./Executive%20Orders/14147-14199/EO-14184.md)
 
 This order overturns public health protocols by reinstating service
 members previously discharged for refusing COVID-19 vaccinations. It
 rewards blind ideological loyalty over competence and undermines
 military discipline.
 
-### [EO 14185: Restoring America\'s Fighting Force](./Executive%20Orders/14147-14199/EO-14185.md)
+### [EO 14185: Restoring America's Fighting Force](./Executive%20Orders/14147-14199/EO-14185.md)
 
 This order aggressively restructures the armed forces, further
 concentrating power among a small cadre of politically reliable
@@ -373,7 +373,7 @@ regarding anti-Semitism. Its vague and all-encompassing language is
 designed to silence any criticism and control the narrative, leaving no
 room for open debate or dissent.
 
-### [EO 14189: Celebrating America\'s 250th Birthday](./Executive%20Orders/14147-14199/EO-14189.md)
+### [EO 14189: Celebrating America's 250th Birthday](./Executive%20Orders/14147-14199/EO-14189.md)
 
 This order establishes a state-run commission to orchestrate national
 celebrations for America's 250th anniversary. It is a propaganda
@@ -445,7 +445,7 @@ principles, immediate action is required:
     unchecked consolidation of power.
 
 -   **Global Reengagement:** Recommit to international alliances and
-    humanitarian aid programs to restore America\'s leadership and
+    humanitarian aid programs to restore America's leadership and
     credibility on the global stage.
 
 This document, steeped in harsh critique, exposes the authoritarian

@@ -33,7 +33,7 @@ On Day One of a governing majority, UPP prioritizes disarming minority-rule veto
 
 | Platform Proposal | Lead Institution | Role of U.S. Congress (House & Senate) |
 | :--- | :--- | :--- |
-| [**Eight Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Enacting statutory tax-code reforms, wealth/carbon levies & annual progressive appropriations |
+| [**Eleven Big Structural Changes**](../2.%20Big%20Changes.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Enacting statutory tax-code reforms, wealth/carbon levies & annual progressive appropriations |
 | [**Progressive Balanced Federal Budget & Defense Reallocation**](../Federal%20budget.md) | [White House / OMB / OSTP / NSC](../Departments/White_House_EOP.md) | Enacting statutory tax-code reforms, wealth/carbon levies & annual progressive appropriations |
 | [**Dismantling Oligarchic Capture, Cronyism & Privatization**](../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) | [Fed / FTC / SEC / CFPB](../Agencies/Financial_and_Market_Regulators.md) | Enacting statutory tax-code reforms, wealth/carbon levies & annual progressive appropriations |
 | [**Constitutional Guardrails Against Authoritarian & Totalitarian Power**](../1.%20Preface%20End%20facism/9.%20why%20is%20fasicm%20bad.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) | Enacting authorizing legislation, binding appropriations & congressional oversight |

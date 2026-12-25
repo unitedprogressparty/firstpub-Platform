@@ -1,0 +1,89 @@
+{
+  "id": "countries/region-southern-europe",
+  "type": "horizontal-bar",
+  "kicker": "Southern Europe \u00b7 Regional Snapshot",
+  "title": "Southern Europe: Electoral democracy across 12 tracked states (median 0.69)",
+  "subtitle": "V-Dem Electoral Democracy Index (0\u20131 scale; teal \u2265 global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-24",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Portugal",
+      "value": 0.82,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Spain",
+      "value": 0.82,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Malta",
+      "value": 0.78,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Greece",
+      "value": 0.74,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Italy",
+      "value": 0.74,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Croatia",
+      "value": 0.69,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Slovenia",
+      "value": 0.69,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Montenegro",
+      "value": 0.64,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "North Macedonia",
+      "value": 0.56,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Bosnia And Herzegovina",
+      "value": 0.5,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Albania",
+      "value": 0.48,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Serbia",
+      "value": 0.3,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

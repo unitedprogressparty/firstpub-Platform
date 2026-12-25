@@ -161,9 +161,16 @@ FRAME_OVERRIDES: dict[str, tuple[float, float, float]] = {
     "region-southeast-asia": (114.0, 5.5, 2950.0),
     "region-central-asia": (66.5, 43.0, 2150.0),
     "region-western-europe": (5.8, 48.4, 1650.0),
+    "region-northern-europe": (11.0, 61.5, 2250.0),
+    "region-eastern-europe": (26.5, 51.5, 2100.0),
+    "region-southern-europe": (11.5, 41.2, 1950.0),
+    "region-northern-africa": (13.0, 27.0, 2950.0),
     "region-sub-saharan-africa-western-africa": (-4.5, 12.8, 2200.0),
+    "region-sub-saharan-africa-eastern-africa": (38.0, -3.5, 2850.0),
     "region-sub-saharan-africa-central-africa": (18.5, 2.5, 2300.0),
     "region-sub-saharan-africa-southern-africa": (23.0, -25.0, 1750.0),
+    "region-north-america": (-99.0, 44.0, 4850.0),
+    "region-oceania": (152.0, -20.0, 4650.0),
 }
 
 # Explicit display names for capitals & territories missing or ambiguous in ne_10m_populated_places

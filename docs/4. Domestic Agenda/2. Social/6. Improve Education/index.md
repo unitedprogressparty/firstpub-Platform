@@ -16,16 +16,18 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Improve Education
 
-Section overview and linked documents for **Improve Education**.
+Public education is the backbone of equal opportunity and a working democracy—not a profit center for student-loan servicers, predatory degree mills, or private voucher schemes. Today, zip codes still dictate classroom resources, administrative layers absorb money that belongs with teachers, student performance has slipped, and tens of millions of working adults carry $1.7 trillion in student debt simply for trying to learn a trade or earn a degree.
+
+Our education blueprint builds a world-class public system from early childhood through adulthood. We guarantee universal K–12 with equitable per-pupil funding, universal Pre-K, government-funded daycare, and free nutritious school meals, alongside tuition-free public college, community college, and trade apprenticeships. We cancel 100% of federal student debt, shut down for-profit degree mills, and enforce a strict ban on private, religious, and homeschool vouchers—keeping every public dollar inside accountable public schools while cutting administrative bloat to raise teacher pay and classroom quality.
 
 <UppChart id="college-tuition-vs-cpi" />
 
 ## Contents
 
-- [Tuition Free College](./1.%20Tuition%20Free%20College.md)
-- [Universal School](./2.%20Universal%20School.md)
-- [Vouchers](./3.%20Vouchers.md)
-- [Homeschool and Vouchers](./4.%20Homeschool%20and%20Vouchers.md)
-- [Reduce Administrative Bloat](./5.%20Reduce%20Administrative%20Bloat.md)
-- [Falling Performance, Prepare For The Future](./7.%20Falling%20Performance.md)
-- [Student Debt Cancellation and Ending Predatory Colleges](./6.%20Student%20Debt%20Cancellation.md)
+- [**Tuition-Free College & Trade Schools**](./1.%20Tuition%20Free%20College.md) — Eliminate tuition across public universities, community colleges, and trade schools through a permanent federal-state funding partnership.
+- [**Universal K–12 School**](./2.%20Universal%20School.md) — Establish an equitable federal per-pupil funding floor alongside universal Pre-K, government-funded daycare, and free nutritious school meals for every child.
+- [**Prohibiting Private School Vouchers**](./3.%20Vouchers.md) — Enact a total federal ban on diverting public funds or tax shelters to private and religious school vouchers, reinvesting reclaimed money into public classrooms.
+- [**Homeschool Standards & Vouchers**](./4.%20Homeschool%20and%20Vouchers.md) — Bar every public dollar from homeschool ESAs and vouchers while keeping self-funded homeschooling legal with basic enrollment notification, annual academic checks, and child-welfare safeguards.
+- [**Reduce Administrative Bloat**](./5.%20Reduce%20Administrative%20Bloat.md) — Mandate independent administrative audits, classroom-spending ratios, and shared district back-office services so savings flow directly into teacher salaries and instruction.
+- [**Falling Performance & Future Readiness**](./7.%20Falling%20Performance.md) — Reverse learning loss with evidence-based literacy and math tutoring, higher teacher pay, smaller classes, and modernized STEM, civics, media, and AI fluency.
+- [**Student Debt Cancellation & Ending Predatory Colleges**](./6.%20Student%20Debt%20Cancellation.md) — Cancel 100% of federal student debt tax-free, restore bankruptcy rights, buy out predatory private loans, and cut off federal funds to for-profit degree mills.

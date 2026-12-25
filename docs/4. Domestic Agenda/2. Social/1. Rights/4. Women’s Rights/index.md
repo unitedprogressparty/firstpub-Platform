@@ -16,13 +16,14 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Women's Rights
 
-Section overview and linked documents for **Women's Rights**.
+Full freedom begins with sovereignty over your own body, physical safety at home and online, and equal pay for equal work. Since the repeal of *Roe v. Wade*, state abortion bans have caused preventable maternal deaths, driven OB-GYNs out of entire regions, and turned emergency rooms into legal minefields. At the same time, pay secrecy, salary-history anchoring, gutted civil-rights enforcement, and the caregiving penalty continue transferring wealth out of women's pockets over an entire lifetime.
+
+We replace that patchwork of rights with ironclad federal guarantees. We codify an unconditional nationwide right to abortion, contraception, miscarriage care, and IVF, repeal the Hyde, Helms, and 1873 Comstock Acts, enforce EMTALA emergency care, and shield telehealth medication abortion and patient privacy. We pair expanded VAWA funding, survivor housing, and tech-abuse protections with the Paycheck Fairness Act, mandatory job-posting salary ranges, EEOC pay audits, abolition of the tipped sub-minimum wage, and universal public childcare and paid family leave.
 
 <UppChart id="women-parliament-peers" />
 
 ## Contents
 
-- [Body autonomy abortion](./1.%20Body%20autonomy%20abortion.md)
-- [Gender-Based Violence and Abuse](./2.%20Gender-Based%20Violence%20and%20Abuse.md)
-- [Pay inequality](./4.%20Pay%20inequality.md)
-- [Gender Based V2](./2.%20Gender-Based%20Violence%20and%20Abuse.md)
+- [**Bodily Autonomy & Abortion Rights**](./1.%20Body%20autonomy%20abortion.md) — Codify a nationwide right to abortion, contraception, miscarriage care, and IVF, repeal the Hyde, Helms, and Comstock Acts, enforce EMTALA, and protect telehealth medication abortion and clinic privacy.
+- [**Gender-Based Violence and Abuse**](./2.%20Gender-Based%20Violence%20and%20Abuse.md) — Expand VAWA funding, emergency survivor housing, rapid legal aid, coercive-control statutes, and stronger accountability for physical, sexual, economic, and tech-facilitated abuse.
+- [**Closing the Gender & Racial Pay Gap**](./4.%20Pay%20inequality.md) — Pass the Paycheck Fairness Act, ban salary-history questions and forced arbitration, mandate real pay ranges and EEOC audits, end the tipped sub-minimum wage, and eliminate the caregiving penalty.
