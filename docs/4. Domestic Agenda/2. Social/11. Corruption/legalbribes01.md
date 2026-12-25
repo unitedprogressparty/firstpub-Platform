@@ -19,7 +19,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** Zero-Tolerance Official Gift/Travel Ban, Real-Time Lobbyist Disclosure & Super-PAC Abolition · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppChart id="fdic-bank-failures-history" />
+<UppChart id="openfec-cycle-spending-surge" />
 
 > **See also:** [Campaign Finance Reform](../../4.%20Political%20Reform/7.%20Campaign%20Finance.md) for UPP's legislative platform (small-donor matching, FEC restructuring, and constitutional amendment). This page analyzes the broader mechanisms of "legal bribery."
 
@@ -32,7 +32,7 @@ The term “legal bribe” characterizes the provision of monetary or in-kind be
 
 ## II. Legal Contributions as ‘Bribes’
 
-<UppChart id="rsf-press-freedom-subscores-us" />
+<UppChart id="dark-money-outside-spending" />
 
 ### A. Campaign Contributions and Their Influence  
 
@@ -107,7 +107,7 @@ Lobbying organizations may cover expenses such as meals, travel, or lodging for 
 
 ## V. Consulting Contracts and ‘Soft Money’
 
-<UppChart id="imf-sovereign-debt-g7" />
+<UppChart id="top-001-campaign-share" />
 
 ### A. Consulting Fees as Indirect Payments  
 
@@ -165,7 +165,7 @@ Political figures can receive substantial “consulting fees” for services ren
 
 The various forms of “legal bribery”—campaign contributions, permissible gifts, lobbying reimbursements, revolving door practices, consulting contracts, and the manipulation of soft money—demonstrate that formal legality does not necessarily prevent corruption. Though these methods may not always meet the criminal standard of bribery, they collectively exert a corrupting influence on governance and policy outcomes. Scholars, watchdog organizations, and reform-minded legislators have repeatedly called for more stringent regulations and improved enforcement to close the loopholes that allow de facto bribery to persist. Ultimately, meaningful reform requires recognizing that practices in compliance with the law may still contravene the fundamental principles of fairness and transparency upon which democratic institutions rely.
 
-<UppChart id="fedreg-final-rules-by-agency" />
+<UppChart id="top-lobbying-sectors" />
 
 **References (Selected)**  
 - American Bar Association. (2012). *Judicial Disqualification Project: Report*.  

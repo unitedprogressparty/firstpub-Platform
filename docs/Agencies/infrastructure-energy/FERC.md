@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Energy Regulatory Commission (FERC)
 
-<UppChart id="imf-inflation-shock-peers" />
+<UppChart id="grid-interconnection-queue" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Federal Energy Regulatory Commission (FERC) regulates the interstate transmission of electricity, natural gas, and oil, along with wholesale electricity markets, hydroelectric project licensing, and grid reliability standards. Acting as an independent commission under the Federal Power Act and Natural Gas Act, it ensures wholesale rates remain just, reasonable, and non-discriminatory while safeguarding bulk-power system reliability.
 
-<UppChart id="noaa-disasters-cost-by-type" />
+<UppChart id="eia-electricity-price-state-gap" />
 
 ## Forward-Facing UPP Governing Mandate
 

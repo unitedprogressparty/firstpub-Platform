@@ -1,0 +1,62 @@
+{
+  "id": "usaspending-va-budget",
+  "type": "single-area",
+  "kicker": "VA Budget · USAspending.gov",
+  "title": "Department of Veterans Affairs budgetary resources stood at $520.4B in FY2026",
+  "subtitle": "Annual total budgetary resources for Department of Veterans Affairs ($B, FY2017–FY2026, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Budgetary resources ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov (VA 036)",
+  "sourceUrl": "https://www.usaspending.gov/agency/department-of-veterans-affairs",
+  "series": [
+    {
+      "id": "va",
+      "label": "VA resources ($B)",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2017,
+          "y": 213.7
+        },
+        {
+          "x": 2018,
+          "y": 229.9
+        },
+        {
+          "x": 2019,
+          "y": 237.8
+        },
+        {
+          "x": 2020,
+          "y": 266.3
+        },
+        {
+          "x": 2021,
+          "y": 306.3
+        },
+        {
+          "x": 2022,
+          "y": 336.1
+        },
+        {
+          "x": 2023,
+          "y": 377.4
+        },
+        {
+          "x": 2024,
+          "y": 405.8
+        },
+        {
+          "x": 2025,
+          "y": 458.8
+        },
+        {
+          "x": 2026,
+          "y": 520.4
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

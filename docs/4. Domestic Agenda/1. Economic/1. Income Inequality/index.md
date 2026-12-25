@@ -16,13 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Income Inequality
 
-<UppChart id="fdic-bank-failures-history" />
+<UppChart id="wealth-share-top-vs-bottom" />
 
 Extreme wealth concentration is not an unavoidable law of modern markets—it is the predictable result of rigged tax codes, corporate monopoly pricing, offshore profit shifting, and an eroded income floor that leaves working people with zero leverage. When a tiny share of households captures most economic gains, consumer demand weakens, small businesses struggle, and concentrated capital buys political power. Closing that gap directly makes the entire economy stronger and more dynamic.
 
-<UppChart id="min-wage-vs-productivity" />
+<UppChart id="inequality-gini-peers" />
 
-<UppChart id="cfpb-complaints-by-product" />
+<UppChart id="wealth-concentration-gini-peers" />
+
+<UppChart id="us-wealth-by-generation" />
 
 Our strategy attacks inequality from both ends at once. We fund public goods and an unconditional Universal Basic Income (UBI) through steep progressive income, wealth, and corporate taxes—with zero VAT and zero regressive taxes of any kind. Alongside UBI, we curb corporate surplus extraction by expanding employee ownership through a diversified Shared-Risk Employee Equity Pool, enforcing One Public Option per major industry to crush monopoly gouging, and breaking up or nationalizing repeat corporate violators that systematically defraud the public.
 

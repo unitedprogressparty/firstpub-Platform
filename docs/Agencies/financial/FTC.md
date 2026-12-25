@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Trade Commission (FTC)
 
-<UppChart id="nlrb-union-petitions" />
+<UppChart id="ftc-doj-merger-filings-challenges" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Federal Trade Commission enforces federal antitrust and unfair-methods-of-competition statutes alongside core consumer-protection and data-privacy laws. Through administrative rulemaking, civil enforcement, and merger review, the FTC defends open, competitive markets against monopolistic gatekeepers, deceptive pricing, collusion, and exploitative commercial surveillance.
 
-<UppChart id="paid-family-leave-peers" />
+<UppChart id="agribusiness-four-firm-share" />
 
 ## Forward-Facing UPP Governing Mandate
 
@@ -34,6 +34,8 @@ The Federal Trade Commission enforces federal antitrust and unfair-methods-of-co
 - **Strict Revolving-Door & Conflict Walls:** Bar commissioners, economists, and enforcement directors from advising or accepting compensation from firms subject to agency review during a multi-year post-service cooling-off period.
 
 ## Related Platform Planks
+
+<UppChart id="cfpb-consumer-relief" />
 
 - [Consumer Protection, Right to Repair, and Monopoly Breakups](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md)
 - [Private Equity and Corporate Takeovers](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)

@@ -24,7 +24,7 @@ Working people build and maintain every piece of this country, yet federal labor
 
 <UppChart id="childcare-cost-vs-rent" />
 
-<UppChart id="big-three-sp500-voting" />
+<UppChart id="unemployment-rate-peers" />
 
 This section pairs active labor-market investment with honest structural reform. We expand direct federal jobs programs and paid registered apprenticeships, lower everyday consumer costs by rolling back regressive protectionist tariffs while enforcing international labor and environmental baselines, and build a universal public Care Economy with tuition-free public childcare, Pre-K, and 26 weeks of paid family and medical leave. On workplace organizing, we fiercely back private-sector unions, abolish police unions, and protect public servants through direct statutory guarantees.
 

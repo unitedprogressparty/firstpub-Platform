@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Defense Nuclear Facilities Safety Board (DNFSB)
 
-<UppChart id="sipri-milex-gdp-share-peers" />
+<UppChart id="global-nuclear-warheads-1986-2026" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 

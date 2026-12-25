@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # General Services Administration (GSA)
 
-<UppChart id="public-housing-share-peers" />
+<UppChart id="usaspending-top-federal-contractors" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Created by the Federal Property and Administrative Services Act of 1949, the General Services Administration manages federal real estate and civic buildings, operates government-wide procurement schedules, stewards digital-service delivery platforms, and oversees federal fleet and surplus-property disposal. Under the United People's Party (UPP), GSA operates as the federal government's master builder and honest buyer—delivering enduring green public architecture, unlocking surplus federal land for public housing, and running transparent, scam-proof procurement.
 
-<UppChart id="big-tech-sp500-share" />
+<UppChart id="usaspending-civilian-agencies-shift" />
 
 ## Forward-Facing UPP Governing Mandate
 

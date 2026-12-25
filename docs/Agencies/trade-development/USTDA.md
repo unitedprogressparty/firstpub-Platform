@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. Trade and Development Agency (USTDA)
 
-<UppChart id="food-insecurity-snap-trend" />
+<UppChart id="trade-openness-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The U.S. Trade and Development Agency (USTDA) is an independent federal agency operating under the Foreign Assistance Act of 1961 (22 U.S.C. § 2421) that funds early-stage project preparation—feasibility studies, technical assistance, pilot projects, and reverse trade missions—for public infrastructure in emerging economies. By de-risking engineering, regulatory, and bankability design before capital commits, USTDA bridges partner-country infrastructure needs with high-standard engineering solutions and downstream development financing.
 
-<UppChart id="critical-minerals-import-reliance" />
+<UppChart id="global-clean-vs-fossil-invest" />
 
 ## Forward-Facing UPP Governing Mandate
 

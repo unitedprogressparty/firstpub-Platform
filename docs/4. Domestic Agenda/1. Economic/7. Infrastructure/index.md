@@ -16,13 +16,13 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Infrastructure
 
-<UppChart id="effective-tax-rate-billionaires" />
+<UppChart id="highway-vs-transit-spend" />
 
 America cannot build a thriving clean economy on crumbling bridges, stalled local buses, private rail monopolies, and a fragmented 20th-century power grid. Worse, public infrastructure money gets burned on the wrong targets: vanity greenfield high-speed rail boondoggles that eat hundreds of billions over decades while everyday transit starves, billionaire-owned sports stadiums financed by taxpayers, and hyperscale data centers dumping massive grid and water bills onto residential ratepayers. We put public dollars strictly into assets that deliver immediate daily value.
 
-<UppChart id="sec-oil-majors-profit-surge" />
+<UppChart id="us-water-infra-needs" />
 
-<UppChart id="eia-electricity-price-state-gap" />
+<UppChart id="broadband-price-peers" />
 
 <UppChart id="grid-interconnection-queue" />
 

@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Small Business Administration (SBA)
 
-<UppChart id="ed-scorecard-debt-by-sector" />
+<UppChart id="manufacturing-employment" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Small Business Administration delivers guaranteed capital, direct disaster-relief loans, federal procurement access, export support, and entrepreneurial counseling to eligible independent businesses across the United States. Operating as a Cabinet-level independent agency, its core mandate is to counteract big-bank credit rationing and monopoly concentration so small enterprises can launch, innovate, and compete on fair terms.
 
-<UppChart id="student-debt-by-age" />
+<UppChart id="us-lending-interest-rates" />
 
 ## Forward-Facing UPP Governing Mandate
 
@@ -34,6 +34,8 @@ The Small Business Administration delivers guaranteed capital, direct disaster-r
 - **Public Outcome Dashboards:** Publish real-time ZIP-code data tracking loan approvals, survival rates, median worker wages, and cooperative share—separating genuine independent Main Street investments from franchise or investor-backed borrowers.
 
 ## Related Platform Planks
+
+<UppChart id="cfpb-complaints-by-product" />
 
 - [Domestic Manufacturing and Small Business](../../4.%20Domestic%20Agenda/1.%20Economic/9.%20Domestic%20Manufacturing%20and%20Small%20Business.md)
 - [Corporate Surplus Extraction](../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)

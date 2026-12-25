@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. Postal Service (USPS)
 
-<UppChart id="us-renewable-jobs-vs-fossil" />
+<UppChart id="postal-banking-global" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The United States Postal Service (USPS) is an independent establishment of the executive branch mandated to provide prompt, reliable, and efficient postal services to bind the nation together through the written, printed, and parcel correspondence of the people. Reaching every residential and business address six days a week regardless of geography, it anchors civic communications, commerce, vote-by-mail logistics, and rural connectivity.
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="usaspending-civilian-agencies-shift" />
 
 ## Forward-Facing UPP Governing Mandate
 

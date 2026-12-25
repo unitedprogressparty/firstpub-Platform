@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Export-Import Bank of the United States (EXIM)
 
-<UppChart id="imf-inflation-shock-peers" />
+<UppChart id="trade-openness-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Export-Import Bank of the United States (EXIM) is the federal government's official export credit agency, chartered under the Export-Import Bank Act of 1945 (12 U.S.C. § 635 et seq.). It provides loans, loan guarantees, working-capital guarantees, and export credit insurance when private commercial lenders decline to bear sovereign, political, or long-tenor financing risk. Its purpose is to sustain U.S. export competitiveness and domestic manufacturing jobs while charging risk-adjusted fees that protect taxpayers from loss.
 
-<UppChart id="lcoe-clean-vs-fossil-2010-2024" />
+<UppChart id="us-effective-tariff-rate" />
 
 ## Forward-Facing UPP Governing Mandate
 

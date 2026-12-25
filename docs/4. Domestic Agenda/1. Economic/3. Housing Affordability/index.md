@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Housing Affordability
 
-<UppChart id="top-marginal-tax-history" />
+<UppChart id="housing-vs-wages" />
 
 Housing works best when we unleash abundant supply *and* enter the market ourselves as a direct, high-quality public competitor. We like the free market—we intend to build aggressively inside it, remove arbitrary bottlenecks, strip away hidden speculator subsidies, and protect existing tenants from price gouging without chilling a single unit of new private construction.
 
@@ -29,6 +29,8 @@ Housing works best when we unleash abundant supply *and* enter the market oursel
 5. [**Expand Public Housing (ASPHA)**](./6.%20Expand%20Public%20Housing.md) — Compete directly inside the free market by building 100% publicly owned, union-built, permanently affordable mixed-income housing (rent capped at 25% of income), phasing out landlord-enriching vouchers.
 6. [**Shall-Issue Permitting**](./7.%20Shall-Issue%20Permitting.md) — Establish clear, objective building and environmental codes with binding review shot-clocks so compliant private and public housing gets built fast.
 
-<UppChart id="effective-tax-rate-billionaires" />
+<UppChart id="renter-cost-burden-breakdown" />
 
-<UppChart id="oecd-tax-revenue-gdp-peers" />
+<UppChart id="us-median-home-price-income" />
+
+<UppChart id="hmda-mortgage-denial-by-race" />

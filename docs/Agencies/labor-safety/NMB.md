@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Mediation Board (NMB)
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The National Mediation Board administers the Railway Labor Act (RLA), overseeing union representation elections, contract mediation, and grievance arbitration across private-sector interstate railroads and airlines.
 
-<UppChart id="big-three-sp500-voting" />
+<UppChart id="us-vs-peer-rail-transit-share" />
 
 ## Forward-Facing UPP Governing Mandate
 

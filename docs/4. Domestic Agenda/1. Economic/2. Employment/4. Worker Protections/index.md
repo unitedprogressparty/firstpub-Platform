@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Worker Protections
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="private-union-decline" />
 
 Every worker deserves real bargaining power, a wage that covers the actual cost of living, guaranteed paid time off, and a safe workplace—and children belong in school, never on factory floors or hazardous farms. At the same time, serious labor policy requires honesty instead of slogans. The United Progress Party draws a bright line between private-sector unions, general public-sector unions, and police unions, because bargaining against billion-dollar shareholders is fundamentally different from bargaining against taxpayers or shielding armed officers from accountability.
 
-<UppChart id="cfpb-complaints-top-companies" />
+<UppChart id="min-wage-vs-productivity" />
 
-<UppChart id="treasury-avg-debt-interest-rate" />
+<UppChart id="osha-inspector-coverage" />
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="paid-family-leave-peers" />
 
 We are fiercely pro-private-sector union: pass the PRO Act, guarantee card-check recognition and first-contract arbitration, repeal state right-to-work laws, and hit union-busters with revenue-scaled fines. We are uncompromisingly opposed to police unions and will abolish their disciplinary and oversight protections nationwide. And while we strongly support high pay and merit protections for public workers through direct law, we are skeptical-to-negative on public-sector unions sitting on both sides of the electoral bargaining table. Statutory wage, safety, and leave floors back every worker.
 

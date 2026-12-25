@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Social Security Administration (SSA)
 
-<UppChart id="sipri-milex-gdp-share-peers" />
+<UppChart id="ss-taxable-cap-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Social Security Administration administers the nation's foundational earned-benefit social insurance programs—Old-Age, Survivors, and Disability Insurance (OASDI) and Supplemental Security Income (SSI)—delivering inflation-protected income security across retirement, disability, and survivorship.
 
-<UppChart id="usaspending-dod-budget-trajectory" />
+<UppChart id="ssa-admin-cost-comparison" />
 
 ## Forward-Facing UPP Governing Mandate
 
@@ -33,6 +33,8 @@ The Social Security Administration administers the nation's foundational earned-
 - **Modernized Zero-Rent Payment Infrastructure:** Replace legacy mainframe bottlenecks under open-standards public ownership, barring private payment processors or benefit-card vendors from skimming interchange or ATM fees off earned checks.
 
 ## Related Platform Planks
+
+<UppChart id="usaspending-ssa-budget" />
 
 - [Social Security](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/3.%20Social%20Security.md)
 - [Establish Universal Basic Income (UBI)](../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/2.%20Establish%20Ubi.md)

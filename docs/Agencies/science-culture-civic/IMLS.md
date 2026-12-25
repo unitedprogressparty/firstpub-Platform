@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Institute of Museum and Library Services (IMLS)
 
-<UppChart id="federal-rd-share-gdp" />
+<UppChart id="global-literacy-rise" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Operating under the Museum and Library Services Act (`20 U.S.C. § 9101 et seq.`), IMLS is the primary federal source of support for U.S. public libraries and museums. Through formula-based Grants to States under the Library Services and Technology Act (LSTA) and competitive museum grants, it strengthens community learning, information access, digital literacy, and collections stewardship in every state and territory.
 
-<UppChart id="ai-private-investment" />
+<UppChart id="rsf-press-freedom-subscores-us" />
 
 ## Forward-Facing UPP Governing Mandate
 

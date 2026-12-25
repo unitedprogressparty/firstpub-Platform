@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Aeronautics and Space Administration (NASA)
 
-<UppChart id="world-pop-regime-type" />
+<UppChart id="usaspending-nasa-budget" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established under the National Aeronautics and Space Act of 1958 (`51 U.S.C. § 20101 et seq.`), NASA directs peaceful U.S. civil aeronautics, space science, Earth observation, and exploration. Its mandate requires expanding human knowledge of Earth and the universe, advancing non-military aerospace technology, sharing scientific findings publicly, and cooperating with international partners for peaceful purposes.
 
-<UppChart id="nasa-giss-global-temp-anomaly" />
+<UppChart id="nasa-budget-share-history" />
 
 ## Forward-Facing UPP Governing Mandate
 
@@ -56,6 +56,8 @@ Established under the National Aeronautics and Space Act of 1958 (`51 U.S.C. § 
   and Space Force operational programs.
 
 ## Related Platform Planks
+
+<UppChart id="orbital-launches-by-actor" />
 
 - [Space](../../4.%20Domestic%20Agenda/5.%20Technology/5.%20Space.md)
 - [Space Governance](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/7.%20International%20Space%20Governance.md)

@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established by the Legislative Reorganization Act of 1946 and modernized in 1970 (2 U.S.C. § 166), CRS operates within the Library of Congress as Congress's nonpartisan public-policy research arm—producing authoritative legal analyses, historical syntheses, data briefs, and legislative option papers exclusively structured to serve informed lawmaking without advocacy or partisan spin.
 
-<UppChart id="ai-private-investment" />
+<UppChart id="gao-oversight-roi" />
 
 ## Forward-Facing UPP Governing Mandate
 

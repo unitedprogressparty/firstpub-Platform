@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Billionaires & Dynastic Families
 
-<UppChart id="cfpb-complaints-top-companies" />
+<UppChart id="us-billionaire-wealth-surge" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Progressive Tax Code](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) · [Closing Tax Loopholes](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/10.%20Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes.md)
 
@@ -26,7 +26,7 @@ All entries below rely strictly on public records: SEC filings, FEC and OpenSecr
 
 ## Section Guides
 
-<UppChart id="fdic-bank-failures-history" />
+<UppChart id="effective-tax-rate-billionaires" />
 
 - [Tech and Platform Oligarchs (#1–15)](./1.%20Tech%20and%20Platform%20Oligarchs.md)
 - [Wall Street, Private Equity and Hedge Fund Kings (#16–28)](./2.%20Wall%20Street,%20Private%20Equity%20and%20Hedge%20Fund%20Kings.md)
@@ -36,7 +36,7 @@ All entries below rely strictly on public records: SEC filings, FEC and OpenSecr
 
 ## Master Roster
 
-<UppChart id="sec-buybacks-corporate-giants" />
+<UppChart id="wealth-share-top-vs-bottom" />
 
 | Name / Dynasty | Sector & Source of Fortune | Primary Hoarding / Extraction Mechanism | Political Interference Summary | Deep Dive |
 | :--- | :--- | :--- | :--- | :--- |
@@ -93,7 +93,7 @@ All entries below rely strictly on public records: SEC filings, FEC and OpenSecr
 
 ## Core UPP Principles Across All 50 Profiles
 
-<UppChart id="propublica-chamber-vs-phrma-trend" />
+<UppChart id="top-001-campaign-share" />
 
 - **Progressive taxation with zero regressive shifts:** Wealth, income, capital-gains, dividend, and inheritance taxation—paired with sealing Buy-Borrow-Die, stepped-up basis, GRATs, dynasty trusts, and carried interest—with **zero VAT or regressive consumption taxes**.
 - **Free markets + One Public Option:** Markets stay open and competitive, disciplined by aggressive antitrust enforcement (breaking up or nationalizing repeat violators) and a single high-quality public option in every major essential industry.

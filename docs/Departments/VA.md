@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Veterans Affairs (VA)
 
-<UppChart id="mental-health-shortage-gap" />
+<UppChart id="usaspending-va-budget" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**23 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Veterans Affairs (VA) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/VA.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=VA)
 
@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Department of Veterans Affairs operates the nation's largest integrated public healthcare system (VHA) alongside disability compensation, pensions, GI Bill education benefits, and national cemeteries. Repeated privatization pushes threaten to hollow out VA hospitals by siphoning public dollars into fragmented for-profit networks.
 
-<UppChart id="usaspending-top-federal-contractors" />
+<UppChart id="veteran-va-vs-private-satisfaction" />
 
 UPP **preserves, fully staffs, and expands public VA medical centers** while giving every veteran seamless freedom to use both dedicated VA specialists and the new universal Free National Healthcare system without red tape or billing traps. VA pairs zero-copay dental, physical, and behavioral healthcare—including breakthrough PTSD, trauma, and suicide-prevention therapies—with Housing-First social housing allocations to end veteran homelessness permanently and guarantee every earned benefit.
 
@@ -43,6 +43,8 @@ UPP **preserves, fully staffs, and expands public VA medical centers** while giv
 ---
 
 ## Covered Bureaus, Divisions & Statutory Components
+
+<UppChart id="veteran-homelessness-drop" />
 
 - Veterans Health Administration (VHA)
 - Veterans Benefits Administration (VBA)

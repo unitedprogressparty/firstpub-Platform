@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Securities and Exchange Commission (SEC)
 
-<UppChart id="irs-audit-rate-millionaires-vs-eitc" />
+<UppChart id="sec-buybacks-corporate-giants" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -34,6 +34,8 @@ The Securities and Exchange Commission enforces federal securities laws, oversee
 - **Revolving-Door & Self-Funding Safeguards:** Maintain direct SEC fee-offset funding insulated from shutdown threats and impose a strict multi-year cooling-off ban preventing enforcement attorneys and commissioners from joining regulated funds or Wall Street defense practices.
 
 ## Related Platform Planks
+
+<UppChart id="big-three-sp500-voting" />
 
 - [Private Equity and Corporate Takeovers](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)
 - [Closing Corporate and Billionaire Tax Loopholes](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/10.%20Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes.md)

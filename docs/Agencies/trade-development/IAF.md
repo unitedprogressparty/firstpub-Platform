@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Inter-American Foundation (IAF) is an independent federal agency established by the Foreign Assistance Act of 1969 (22 U.S.C. § 290f) to fund community-led development across Latin America and the Caribbean. It provides direct, competitive grants to grassroots civic groups, Indigenous federations, rural cooperatives, and local nonprofit organizations rather than routing funds through central government ministries or international consulting intermediaries.
 
-<UppChart id="us-water-infra-needs" />
+<UppChart id="foreign-aid-peers" />
 
 ## Forward-Facing UPP Governing Mandate
 

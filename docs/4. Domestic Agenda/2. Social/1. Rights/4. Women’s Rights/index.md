@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Women's Rights
 
-<UppChart id="sec-pharma-profit-margins" />
+<UppChart id="gender-pay-gap-trend" />
 
 Full freedom begins with sovereignty over your own body, physical safety at home and online, and equal pay for equal work. Since the repeal of *Roe v. Wade*, state abortion bans have caused preventable maternal deaths, driven OB-GYNs out of entire regions, and turned emergency rooms into legal minefields. At the same time, pay secrecy, salary-history anchoring, gutted civil-rights enforcement, and the caregiving penalty continue transferring wealth out of women's pockets over an entire lifetime.
 
-<UppChart id="min-wage-vs-productivity" />
+<UppChart id="maternal-mortality-peers" />
 
-<UppChart id="us-vs-peer-drug-prices" />
+<UppChart id="women-parliament-peers" />
 
-<UppChart id="health-admin-overhead-peers" />
+<UppChart id="paid-family-leave-peers" />
 
 We replace that patchwork of rights with ironclad federal guarantees. We codify an unconditional nationwide right to abortion, contraception, miscarriage care, and IVF, repeal the Hyde, Helms, and 1873 Comstock Acts, enforce EMTALA emergency care, and shield telehealth medication abortion and patient privacy. We pair expanded VAWA funding, survivor housing, and tech-abuse protections with the Paycheck Fairness Act, mandatory job-posting salary ranges, EEOC pay audits, abolition of the tipped sub-minimum wage, and universal public childcare and paid family leave.
 

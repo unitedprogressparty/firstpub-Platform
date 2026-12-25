@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Science Foundation (NSF)
 
-<UppChart id="mental-health-shortage-gap" />
+<UppChart id="usaspending-nsf-budget" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Chartered by the National Science Foundation Act of 1950 (`42 U.S.C. § 1861 et seq.`), NSF promotes the progress of science, national health, prosperity, and welfare through competitive, merit-reviewed grants in fundamental non-medical science, engineering, mathematics, computing, and STEM education. It is the primary federal steward of curiosity-driven basic research and foundational scientific infrastructure.
 
-<UppChart id="overdose-deaths-by-substance" />
+<UppChart id="federal-rd-share-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 
@@ -55,6 +55,8 @@ Chartered by the National Science Foundation Act of 1950 (`42 U.S.C. § 1861 et 
   reporting for small public institutions.
 
 ## Related Platform Planks
+
+<UppChart id="rd-spending-peers" />
 
 - [Encourage Innovation](../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 - [Research](../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)

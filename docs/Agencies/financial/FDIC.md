@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Deposit Insurance Corporation (FDIC)
 
-<UppChart id="buybacks-vs-wage-growth" />
+<UppChart id="fdic-total-bank-assets-growth" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Federal Deposit Insurance Corporation insures deposits at U.S. commercial banks and savings institutions, directly examines state-chartered non-member banks for safety and soundness, manages systemic resolution authority, and liquidates failed depository institutions to preserve depositor confidence. Funded by risk-based assessments on insured banks rather than general tax revenue, it serves as the backstop separating household savings from banking collapse.
 
-<UppChart id="imf-sovereign-debt-g7" />
+<UppChart id="fdic-bank-failures-history" />
 
 ## Forward-Facing UPP Governing Mandate
 
@@ -28,12 +28,16 @@ The Federal Deposit Insurance Corporation insures deposits at U.S. commercial ba
 
 ## Structural Reforms & Accountability Guardrails
 
+<UppChart id="top4-bank-asset-share" />
+
 - **Independent Board Insulation & Non-Captured Staffing:** Preserve bipartisan, fixed-term leadership independent of White House interference and bar directors or senior examiners from holding individual bank securities or entering revolving-door roles at supervised institutions for multiple years.
 - **Real-Time Loss-Accounting & Interest-Rate Risk Exams:** Mandate mark-to-market transparency on held-to-maturity bond portfolios, concentrated uninsured-deposit flight risk, and shadow-lender credit lines—ending accounting masks that conceal insolvency until runs erupt.
 - **Publicly Audited Resolution Playbooks:** Publish annual plain-language summaries of systemic-bank living-will credibility findings and failed-bank loss-share terms so taxpayers can audit every cent drawn from or returned to the Deposit Insurance Fund.
 - **Progressive Assessment Pricing:** Scale Deposit Insurance Fund premiums progressively toward complex trading affiliates and excessive short-term wholesale funding while lowering baseline burdens on genuinely boring local community banks.
 
 ## Related Platform Planks
+
+<UppChart id="cfpb-complaints-by-product" />
 
 - [Crypto, Banking, and Postal Banking](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/9.%20Crypto,%20Banking%20and%20Postal%20Banking.md)
 - [Federal Reserve Reform](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/5.%20Federal%20reserve.md)

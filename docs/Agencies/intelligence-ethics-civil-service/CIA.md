@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Central Intelligence Agency (CIA)
 
-<UppChart id="sipri-top-military-spenders" />
+<UppChart id="us-defense-vs-diplomacy-budget" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established under the National Security Act of 1947, the Central Intelligence Agency collects, evaluates, and disseminates foreign intelligence, conducts counterintelligence abroad, and executes lawful foreign-facing national security tasks as directed by the President and overseen by Congress. Under the United People's Party (UPP), the CIA operates strictly as a foreign-intelligence and threat-warning service bound by the Constitution, federal statute, and international law.
 
-<UppChart id="electoral-system-turnout" />
+<UppChart id="rsf-press-freedom-peers" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -1,0 +1,62 @@
+{
+  "id": "usaspending-dhs-budget",
+  "type": "single-area",
+  "kicker": "DHS Budget · USAspending.gov",
+  "title": "Department of Homeland Security budgetary resources stood at $616.0B in FY2026",
+  "subtitle": "Annual total budgetary resources for Department of Homeland Security ($B, FY2017–FY2026, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Budgetary resources ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov (DHS 070)",
+  "sourceUrl": "https://www.usaspending.gov/agency/department-of-homeland-security",
+  "series": [
+    {
+      "id": "dhs",
+      "label": "DHS resources ($B)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2017,
+          "y": 101.2
+        },
+        {
+          "x": 2018,
+          "y": 153.0
+        },
+        {
+          "x": 2019,
+          "y": 139.2
+        },
+        {
+          "x": 2020,
+          "y": 195.6
+        },
+        {
+          "x": 2021,
+          "y": 197.9
+        },
+        {
+          "x": 2022,
+          "y": 173.8
+        },
+        {
+          "x": 2023,
+          "y": 169.4
+        },
+        {
+          "x": 2024,
+          "y": 176.2
+        },
+        {
+          "x": 2025,
+          "y": 396.8
+        },
+        {
+          "x": 2026,
+          "y": 616.0
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Civil Rights
 
-<UppChart id="usaspending-agency-outlays-compare" />
+<UppChart id="racial-wealth-gap-history" />
 
 Equal standing under the law is a birthright, not a privilege states can revoke by zip code or court whim. Across the country, coordinated rollbacks have stripped away reproductive freedom, gutted voting protections, targeted LGBTQ+ citizens, and kept disabled Americans trapped in archaic poverty rules just to qualify for healthcare and support. A free republic cannot function when millions of its own residents are treated as second-class citizens in clinics, workplaces, courts, or polling places.
 
-<UppChart id="fedreg-executive-orders-by-year" />
+<UppChart id="gender-pay-gap-trend" />
 
-<UppChart id="competitive-house-seats-decline" />
+<UppChart id="voter-turnout-peers" />
 
-<UppChart id="congress-reelection-vs-approval" />
+<UppChart id="hmda-mortgage-denial-by-race" />
 
 The United Progress Party codifies comprehensive, federally enforceable civil rights across every protected class—race, religion, ethnicity, gender, sexual orientation, gender identity, and disability. We pass the Equality Act and the John Lewis Voting Rights Advancement Act, guarantee automatic registration and broad national ballot access, lock bodily autonomy and pay equity into federal law, abolish the $2,000 SSI asset trap, marriage penalties, and Section 14(c) subminimum wages, and enforce ADA accessibility with wealth-scaled penalties that big corporations cannot shrug off.
 

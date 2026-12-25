@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Police Unions & Carceral Profiteers
 
-<UppChart id="propublica-chamber-vs-phrma-trend" />
+<UppChart id="incarceration-rate-peers" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Unions](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) · [Overhaul Police](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) · [End Mass Incarceration](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md) · [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md)
 
@@ -31,13 +31,13 @@ The United Progress Party draws a sharp, unmistakable line that corporate pundit
 
 Oligarchy is not only sustained by billionaire dynasties and Wall Street asset managers. It also relies on coercive enforcement and captive-market extraction. On one side, police unions use political endorsements, lobbying, and collective bargaining agreements to block independent oversight and insulate armed state agents from the law. On the other, private prison corporations, private-equity-backed telecom duopolies, contracted food and commissary vendors, commercial bail-bond lobbies, and private probation companies turn the criminal legal system into a revenue pipeline—draining both taxpayer budgets and the families of incarcerated people.
 
-<UppChart id="cfpb-complaints-by-product" />
+<UppChart id="private-prison-inmates" />
 
 Like the lobbying and campaign-finance loopholes detailed in [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md), these entities protect their revenue and impunity by shaping the laws meant to govern them.
 
 ## Pages in This Category
 
-<UppChart id="fedreg-final-rules-by-agency" />
+<UppChart id="police-settlement-payouts" />
 
 - [Police Unions and Accountability Obstruction](./1.%20Police%20Unions%20and%20Accountability%20Obstruction.md) — The Fraternal Order of Police (FOP), NYPD Police Benevolent Association (PBA), Los Angeles Police Protective League (LAPPL), and Chicago FOP Lodge 7: Law Enforcement Officers' Bills of Rights (LEOBRs), interrogation waiting periods, misconduct record destruction, arbitration reinstatements, political pressure, and UPP's Federal Police Accountability, Union Abolition, Debundling, and Justice Act (FPAUDJA).
 - [Private Prison and Detention Contractors](./2.%20Private%20Prison%20and%20Detention%20Contractors.md) — The GEO Group, CoreCivic, and Management & Training Corporation (MTC): occupancy lock-in guarantees, SEC-disclosed reliance on harsher sentencing and mass immigration detention, DOJ OIG and state audit findings on understaffing, medical neglect, and in-custody deaths, and UPP's total ban on for-profit prisons and detention.
@@ -45,7 +45,7 @@ Like the lobbying and campaign-finance loopholes detailed in [Legal Bribes](../.
 
 ## Core Platform Remedies
 
-<UppChart id="top-marginal-tax-history" />
+<UppChart id="pretrial-jail-detention-mix" />
 
 - **Labor Distinction:** [Unions (Private vs. Public vs. Police)](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
 - **Policing Overhaul:** [Overhaul Police (FPAUDJA)](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)

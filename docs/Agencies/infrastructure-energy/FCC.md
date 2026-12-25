@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Communications Commission (FCC)
 
-<UppChart id="dark-money-outside-spending" />
+<UppChart id="broadband-price-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Federal Communications Commission (FCC) regulates interstate and international communications by radio, television, wire, satellite, and cable across the United States. Operating under the Communications Act of 1934 and the Telecommunications Act of 1996, it allocates radio spectrum, sets common-carrier service obligations, protects consumer access, and oversees emergency communications infrastructure.
 
-<UppChart id="us-vs-peer-rail-transit-share" />
+<UppChart id="local-tv-consolidation" />
 
 ## Forward-Facing UPP Governing Mandate
 
@@ -42,6 +42,8 @@ The Federal Communications Commission (FCC) regulates interstate and internation
 - **Transparent Rulemaking & Public Record Integrity:** Publish all economic modeling, coverage verification datasets, and technical engineering dockets in open formats prior to final votes, prohibiting undisclosed ex parte side deals that bypass public comment.
 
 ## Related Platform Planks
+
+<UppChart id="broadband-penetration-peers" />
 
 - [Broadband and Net Neutrality](../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/3.%20Broadband%20and%20Net%20Neutrality.md)
 - [Misinformation](../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)

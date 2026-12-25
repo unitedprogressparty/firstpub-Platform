@@ -1,0 +1,62 @@
+{
+  "id": "usaspending-doi-budget",
+  "type": "single-area",
+  "kicker": "DOI Budget · USAspending.gov",
+  "title": "Department of the Interior budgetary resources stood at $94.9B in FY2026",
+  "subtitle": "Annual total budgetary resources for Department of the Interior ($B, FY2017–FY2026, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Budgetary resources ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov (DOI 014)",
+  "sourceUrl": "https://www.usaspending.gov/agency/department-of-the-interior",
+  "series": [
+    {
+      "id": "doi",
+      "label": "DOI resources ($B)",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2017,
+          "y": 36.3
+        },
+        {
+          "x": 2018,
+          "y": 39.1
+        },
+        {
+          "x": 2019,
+          "y": 40.7
+        },
+        {
+          "x": 2020,
+          "y": 45.0
+        },
+        {
+          "x": 2021,
+          "y": 48.8
+        },
+        {
+          "x": 2022,
+          "y": 84.2
+        },
+        {
+          "x": 2023,
+          "y": 92.2
+        },
+        {
+          "x": 2024,
+          "y": 92.9
+        },
+        {
+          "x": 2025,
+          "y": 94.3
+        },
+        {
+          "x": 2026,
+          "y": 94.9
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

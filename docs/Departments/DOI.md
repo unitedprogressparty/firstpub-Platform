@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of the Interior (DOI)
 
-<UppChart id="public-housing-share-peers" />
+<UppChart id="usaspending-doi-budget" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**273 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of the Interior (DOI) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOI.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=INTERIOR)
 
@@ -16,7 +16,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Department of the Interior manages roughly a fifth of all U.S. land, national parks, wildlife habitats, public mineral leases, and the federal government's legal trust obligations to Native American tribes (BIA). Historically, Interior has swung between fossil-fuel giveaways and chronic underfunding of tribal sovereignty and land stewardship.
 
-<UppChart id="renter-cost-burden-breakdown" />
+<UppChart id="usgs-colorado-river-flow-decline" />
+
+<UppChart id="water-withdrawals-peers" />
 
 Under UPP, Interior fully funds and honors every Native American treaty and expands tribal co-management of sacred lands, enforces 30x30 habitat and wildlife corridor conservation, overhauls the 1872 Mining Law with full reclamation bonding and urban e-waste recycling, and executes strictly vetted multi-benefit releases of non-sensitive federal parcels near metro centers for sustainable public housing.
 
@@ -60,3 +62,5 @@ Under UPP, Interior fully funds and honors every Native American treaty and expa
 - Bureau of Indian Affairs (BIA) & Bureau of Indian Education (BIE)
 - Office of Surface Mining Reclamation and Enforcement (OSMRE)
 - Office of Insular Affairs (OIA)
+
+<UppChart id="biodiversity-living-planet" />

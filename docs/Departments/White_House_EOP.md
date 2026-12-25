@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Executive Office of the President (White House, OMB)
 
-<UppChart id="sec-corporate-effective-tax-rates" />
+<UppChart id="fedreg-executive-orders-by-year" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**4,001 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Executive Office of the President (White House & OMB) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/White_House_EOP.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE)
 
@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Executive Office of the President—including OMB, OSTP, the Domestic Policy Council, and the National Security Council—sets whole-of-government priorities, drafts the annual Federal Budget, and executes Day-One administrative direction. Unchecked executive abuse thrives when presidents govern by lawless decree and shield corruption behind sweeping immunity claims.
 
-<UppChart id="unhcr-global-displacement-types" />
+<UppChart id="usaspending-agency-outlays-compare" />
 
 A UPP White House binds itself to constitutional guardrails—supporting narrow presidential immunity and pardon limits—while driving Day-One omnibus rescission of authoritarian orders and launching the **8 Big Structural Changes**. OMB submits a balanced, progressive-revenue budget protecting mandatory safety nets; OSTP defends **Cognitive Liberty** by barring code-level AI speech censorship while taxing automation windfalls and data-center power/water externalities; and the NSC coordinates readiness across climate, nuclear, pandemic, AI, and democratic threats.
 
@@ -52,7 +52,7 @@ A UPP White House binds itself to constitutional guardrails—supporting narrow 
 
 ## Covered Bureaus, Divisions & Statutory Components
 
-<UppChart id="top-marginal-tax-history" />
+<UppChart id="federal-discretionary-mix" />
 
 - White House Office & Office of the White House Counsel
 - Office of Management and Budget (OMB)

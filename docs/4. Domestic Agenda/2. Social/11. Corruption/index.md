@@ -16,13 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Anti-Corruption
 
-<UppChart id="propublica-lobby-trade-assoc-revenue" />
+<UppChart id="political-corruption-peers" />
 
 Corruption is rarely just an envelope of cash passed under a table. In the United States, most self-dealing has been legalized—laundered through Super PACs, lobbyist bundling, revolving-door consulting contracts, stock trading by lawmakers, corporate tax evasion, and donor-rigged university admissions. Every dollar siphoned through rigged contracts or bought legislation drains schools, hospitals, and infrastructure while convincing ordinary citizens that the whole system belongs to insiders rather than the public.
 
-<UppChart id="cfpb-complaints-top-companies" />
+<UppChart id="dark-money-outside-spending" />
 
-<UppChart id="top4-bank-asset-share" />
+<UppChart id="top-lobbying-sectors" />
+
+<UppChart id="propublica-lobby-trade-assoc-revenue" />
 
 We replace weak disclosure theater with radical transparency and real deterrence across government, business, and education. Public officials at every level face strict anti-bribery penalties, mandatory blind trusts, open-ledger municipal and federal procurement, subpoena-backed independent Inspectors General and city ombudsmen, and zero-tolerance bans on official gifts, sponsored travel, and Super PAC dark money. In the private and academic sectors, we enforce executive clawbacks, whistleblower bounties, corporate tax-loophole audits, bans on legacy and donor admissions, and conflict-free research rules.
 

@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Consumer Product Safety Commission (CPSC)
 
-<UppChart id="ceo-worker-pay-ratio" />
+<UppChart id="openfda-recalls-by-year" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Consumer Product Safety Commission protects the public against unreasonable risks of injury or death from thousands of consumer products—setting safety standards, enforcing product bans, ordering recalls, and investigating hazard patterns nationwide.
 
-<UppChart id="local-tv-consolidation" />
+<UppChart id="cfpb-consumer-relief" />
 
 ## Forward-Facing UPP Governing Mandate
 

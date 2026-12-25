@@ -21,13 +21,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** Federal Mineral Leasing & Reclamation Reform, Deep-Sea Mining Moratorium & Methane Enforcement · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppChart id="usgs-colorado-river-flow-decline" />
+<UppChart id="critical-minerals-import-reliance" />
 
 Modern economies run on physical minerals, ocean resources, and transitional fuels—the question is never whether society extracts them, but whether corporations strip ecosystems for short-term payouts while leaving communities with poisoned water and stranded liabilities.
 
-<UppChart id="food-insecurity-snap-trend" />
+<UppChart id="methane-emissions-by-sector" />
 
-<UppChart id="us-water-infra-needs" />
+<UppChart id="usaspending-doi-budget" />
+
+<UppChart id="global-deforestation-by-region" />
 
 The United Progress Party puts resource extraction under strict public stewardship: domestic supply chains for clean energy and infrastructure built with high labor and environmental standards, zero unbonded corporate cleanup dumping, fair public royalties for shared national resources, and durable transition support for extraction communities.
 

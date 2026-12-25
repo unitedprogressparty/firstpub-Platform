@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Amidst the Wonders We Have Made
 
-<UppChart id="us-power-additions-mix" />
+<UppChart id="global-life-expectancy-rise" />
 
 > *"Yet we stand outcast and starving 'midst the wonders we have made."*  
 > — Ralph Chaplin, *Solidarity Forever*
@@ -24,7 +24,7 @@ Every political platform gets judged on one basic question: once you stop the da
 
 We already live inside extraordinary material abundance. Power grids stay up around the clock. Clean water runs into nearly every house. Publicly funded medicine wiped out diseases that killed our great-grandparents. We grow more than enough food to feed the world, move freight and people across continents in hours, and carry the sum of human knowledge in a pocket.
 
-<UppChart id="renter-cost-burden-breakdown" />
+<UppChart id="global-literacy-rise" />
 
 The absurdity is that the people who build and maintain all of it still panic about rent on the first of the month, ration prescriptions, sit in brutal traffic, graduate buried in debt, and worry about going broke when they get sick or old. We are already paying for housing, healthcare, food, and transit—we are just paying twice or three times the real cost so middlemen can skim the difference.
 

@@ -21,13 +21,13 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** FERC Interregional Transmission Siting Authority & Direct Federal Grid Financing · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppChart id="usaspending-civilian-agencies-shift" />
+<UppChart id="grid-interconnection-queue" />
 
 ## Philosophy and Vision
 
 We believe that a modern, resilient, and interconnected national energy grid is fundamental to powering our future economy, integrating renewable energy sources, and ensuring energy security. A "supergrid" utilizing advanced transmission technologies, including underground cables where appropriate, can efficiently transport clean energy from where it is generated to where it is needed, reducing reliance on fossil fuels and enhancing grid stability. Our vision is to build a 21st-century energy infrastructure that supports a clean energy transition, creates high-paying jobs, and provides reliable, affordable electricity to all Americans.
 
-<UppChart id="min-wage-vs-productivity" />
+<UppChart id="us-electricity-mix" />
 
 ## Issues, Causes, and Solutions
 
@@ -45,3 +45,5 @@ The current energy grid is aging, vulnerable to extreme weather events and cyber
 ## Outcome
 
 Building a national supergrid will accelerate the transition to a clean energy economy, significantly reducing greenhouse gas emissions and improving air quality. It will enhance grid reliability and resilience, lower energy costs for consumers by enabling access to the cheapest sources of renewable energy, and create a substantial number of skilled jobs in construction and energy sectors. This infrastructure investment is crucial for both environmental sustainability and long-term economic prosperity.
+
+<UppChart id="eia-electricity-price-state-gap" />

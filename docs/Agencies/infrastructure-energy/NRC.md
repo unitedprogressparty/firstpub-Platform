@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Nuclear Regulatory Commission (NRC)
 
-<UppChart id="data-center-electricity-share" />
+<UppChart id="us-electricity-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Nuclear Regulatory Commission (NRC) licenses and regulates civilian nuclear reactors, nuclear fuel-cycle facilities, radioactive materials, and nuclear waste storage and disposal. Chartered to protect public health, safety, common defense, and the environment, it oversees design certification, construction, reactor operations, decommissioning, and radiation protection standards across the United States.
 
-<UppChart id="grid-interconnection-queue" />
+<UppChart id="lcoe-clean-vs-fossil-2010-2024" />
 
 ## Forward-Facing UPP Governing Mandate
 

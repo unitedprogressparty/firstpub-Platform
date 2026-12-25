@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Endowment for the Arts (NEA)
 
-<UppChart id="rsf-press-freedom-subscores-us" />
+<UppChart id="free-expression-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established by the National Foundation on the Arts and the Humanities Act of 1965 (`20 U.S.C. § 951 et seq.`), the NEA is the independent federal agency charged with nurturing American artistic excellence, creativity, and broad public participation in the arts. It awards competitive grants, state-agency partnership funds, and national initiatives that bring theater, music, visual arts, literature, and folk traditions into everyday civic life.
 
-<UppChart id="world-pop-regime-type" />
+<UppChart id="usaspending-civilian-agencies-shift" />
 
 ## Forward-Facing UPP Governing Mandate
 

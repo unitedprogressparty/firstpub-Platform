@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Equal Employment Opportunity Commission (EEOC)
 
-<UppChart id="racial-wealth-gap-history" />
+<UppChart id="gender-pay-gap-trend" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The Equal Employment Opportunity Commission enforces federal civil-rights laws barring workplace discrimination and retaliation based on race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, or genetic information.
 
-<UppChart id="women-parliament-peers" />
+<UppChart id="racial-wealth-gap-history" />
 
 ## Forward-Facing UPP Governing Mandate
 

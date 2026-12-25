@@ -1,0 +1,62 @@
+{
+  "id": "usaspending-ssa-budget",
+  "type": "single-area",
+  "kicker": "SSA Budget · USAspending.gov",
+  "title": "Social Security Administration budgetary resources stood at $1,824.9B in FY2026",
+  "subtitle": "Annual total budgetary resources for Social Security Administration ($B, FY2017–FY2026, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Budgetary resources ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov (SSA 028)",
+  "sourceUrl": "https://www.usaspending.gov/agency/social-security-administration",
+  "series": [
+    {
+      "id": "ssa",
+      "label": "SSA resources ($B)",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2017,
+          "y": 1064.6
+        },
+        {
+          "x": 2018,
+          "y": 1101.9
+        },
+        {
+          "x": 2019,
+          "y": 1165.0
+        },
+        {
+          "x": 2020,
+          "y": 1222.1
+        },
+        {
+          "x": 2021,
+          "y": 1254.5
+        },
+        {
+          "x": 2022,
+          "y": 1370.5
+        },
+        {
+          "x": 2023,
+          "y": 1511.7
+        },
+        {
+          "x": 2024,
+          "y": 1610.5
+        },
+        {
+          "x": 2025,
+          "y": 1742.1
+        },
+        {
+          "x": 2026,
+          "y": 1824.9
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

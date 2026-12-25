@@ -7,7 +7,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # AmeriCorps (Corporation for National and Community Service)
 
-<UppChart id="ed-scorecard-debt-by-sector" />
+<UppChart id="voter-turnout-peers" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Chartered under the National and Community Service Act of 1990 and the Domestic Volunteer Service Act of 1973 (`42 U.S.C. § 12501 et seq.`), AmeriCorps administers voluntary federal civic, educational, public-health, disaster-response, and conservation service programs—including AmeriCorps State and National, VISTA, NCCC, and AmeriCorps Seniors—in partnership with nonprofits, schools, Tribal nations, and local governments.
 
-<UppChart id="noaa-mauna-loa-co2-ppm" />
+<UppChart id="usaspending-civilian-agencies-shift" />
 
 ## Forward-Facing UPP Governing Mandate
 

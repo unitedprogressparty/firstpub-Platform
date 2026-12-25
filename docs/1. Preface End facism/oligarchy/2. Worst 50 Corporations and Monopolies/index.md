@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Worst Big Corporations & Monopolies
 
-<UppChart id="who-uhc-vs-physicians-peers" />
+<UppChart id="sec-buybacks-corporate-giants" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Consumer Protection & Antitrust](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md) · [Surplus Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
 
@@ -24,7 +24,7 @@ Fifty corporations and tightly knit sector cartels sit at the chokepoints of Ame
 
 ## Deep-Dive Pages
 
-<UppChart id="openfda-recalls-by-year" />
+<UppChart id="sec-corporate-effective-tax-rates" />
 
 - [Big Tech & Surveillance Monopolies (#1–10)](./1.%20Big%20Tech%20and%20Surveillance%20Monopolies.md)
 - [Healthcare, Pharma & Insurance Profiteers (#11–20)](./2.%20Healthcare,%20Pharma%20and%20Insurance%20Profiteers.md)
@@ -36,7 +36,7 @@ Fifty corporations and tightly knit sector cartels sit at the chokepoints of Ame
 
 ## Master Table: Worst Big Corporations & Monopolies
 
-<UppChart id="cms-medicare-drug-price-growth" />
+<UppChart id="cfpb-complaints-top-companies" />
 
 | Company | Sector | Monopoly / Market Power | Documented Offenses Against Workers, Consumers & Environment | Lobbying / Capture |
 | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Fifty corporations and tightly knit sector cartels sit at the chokepoints of Ame
 
 ## Core UPP Remedies Across All 50 Firms
 
-<UppChart id="fdic-bank-failures-history" />
+<UppChart id="agribusiness-four-firm-share" />
 
 - **Free Markets + Real Breakups:** Enforce structural antitrust breakups, outlaw algorithmic collusion and junk fees, and **nationalize repeat antitrust violators** — [Consumer Protection & Antitrust](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md)
 - **One Public Option per Major Industry:** Establish nonprofit, transparently governed public competitors in healthcare, pharma, banking, broadband, rail, and essential infrastructure — [Surplus Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) · [Public Option](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/1.%20Public%20Option.md) · [Public Pharma](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/4.%20Prescription%20Drug%20Pricing%20and%20Public%20Pharma.md)

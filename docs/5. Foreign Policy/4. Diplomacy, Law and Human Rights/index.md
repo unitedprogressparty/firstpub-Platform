@@ -16,15 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Diplomacy, Law & Human Rights
 
-<UppChart id="dark-money-outside-spending" />
+<UppChart id="world-pop-regime-type" />
 
 A stable world requires binding rules, strong diplomatic institutions, and the courage to apply human-rights standards consistently—to allies and adversaries alike. The United Progress Party restores U.S. participation in key international bodies, pays full UN dues, accedes to foundational treaties, ends retaliatory sanctions on International Criminal Court staff, and rebuilds democratic soft power through independent broadcasting, cultural exchanges, and cooperative regional blocs.
 
-<UppChart id="global-extreme-poverty-1990-2025" />
+<UppChart id="rsf-press-freedom-peers" />
 
-<UppChart id="propublica-chamber-vs-phrma-trend" />
+<UppChart id="foreign-aid-peers" />
 
-<UppChart id="rsf-press-freedom-subscores-us" />
+<UppChart id="political-corruption-peers" />
 
 Democratic openness never means surrendering to tyranny. We dismantle shell-company kleptocracy, counter authoritarian disinformation and transnational repression, protect women, ethnic and religious minorities, LGBTQ+ people, and Indigenous sovereignty worldwide, and enforce the 24% / 18-month Anti-Appeasement Doctrine so organized fascist state capture is stopped early.
 
