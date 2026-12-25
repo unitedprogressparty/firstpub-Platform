@@ -29,6 +29,17 @@ function formatY(val, fmt) {
   if (fmt === 'score') return `${val.toFixed(2)}`;
   if (fmt === 'per-100k') return `${Math.round(val).toLocaleString()}`;
   if (fmt === 'hours') return `${Math.round(val).toLocaleString()} hrs`;
+  if (fmt === 'ratio') return `${val >= 10 ? Math.round(val) : val.toFixed(1)}×`;
+  if (fmt === 'weeks') return `${Math.round(val)} wks`;
+  if (fmt === 'years') return `${val.toFixed(1)} yrs`;
+  if (fmt === 'days') return `${Math.round(val)} days`;
+  if (fmt === 'currency-k') return `$${Math.round(val).toLocaleString()}K`;
+  if (fmt === 'currency-m') return `$${Math.round(val).toLocaleString()}M`;
+  if (fmt === 'gw') return `${Math.round(val).toLocaleString()} GW`;
+  if (fmt === 'trillions') return `$${val.toFixed(1)}T`;
+  if (fmt === 'index') return `${Math.round(val).toLocaleString()}`;
+  if (fmt === 'thousands') return `${Math.round(val).toLocaleString()}K`;
+  if (fmt === 'pct-pts') return `${val >= 0 ? '+' : ''}${val.toFixed(1)} pts`;
   return `${Math.round(val).toLocaleString()}`;
 }
 
@@ -84,13 +95,50 @@ function slugHeader(text, fallback) {
 }
 
 function buildCsv(chart) {
-  if (chart.type === 'horizontal-bar') {
+  if (chart.type === 'horizontal-bar' || chart.type === 'lollipop') {
     const header = ['label', 'value', 'year', 'note'];
-    const rows = chart.bars.map((b) => [
+    const rows = (chart.bars || []).map((b) => [
       `"${String(b.label || '').replace(/"/g, '""')}"`,
       b.value,
       b.year ?? '',
       `"${String(b.note || '').replace(/"/g, '""')}"`,
+    ]);
+    return [header.join(','), ...rows.map((r) => r.join(','))].join('\n');
+  }
+  if (chart.type === 'stacked-bar') {
+    const segs = chart.segments || [];
+    const header = ['label', ...segs.map((s) => `"${String(s.label).replace(/"/g, '""')}"`), 'note'];
+    const rows = (chart.rows || []).map((r) => [
+      `"${String(r.label || '').replace(/"/g, '""')}"`,
+      ...segs.map((s) => r.values?.[s.id] ?? 0),
+      `"${String(r.note || '').replace(/"/g, '""')}"`,
+    ]);
+    return [header.join(','), ...rows.map((r) => r.join(','))].join('\n');
+  }
+  if (chart.type === 'dumbbell') {
+    const header = [
+      'label',
+      `"${String(chart.startLabel || 'start').replace(/"/g, '""')}"`,
+      `"${String(chart.endLabel || 'end').replace(/"/g, '""')}"`,
+      'delta',
+      'note',
+    ];
+    const rows = (chart.rows || []).map((r) => [
+      `"${String(r.label || '').replace(/"/g, '""')}"`,
+      r.start,
+      r.end,
+      Number((r.end - r.start).toFixed(4)),
+      `"${String(r.note || '').replace(/"/g, '""')}"`,
+    ]);
+    return [header.join(','), ...rows.map((r) => r.join(','))].join('\n');
+  }
+  if (chart.type === 'grouped-bar') {
+    const sList = chart.series || [];
+    const cats = chart.categories || [];
+    const header = ['category', ...sList.map((s) => `"${String(s.label).replace(/"/g, '""')}"`)];
+    const rows = cats.map((c, idx) => [
+      `"${String(c || '').replace(/"/g, '""')}"`,
+      ...sList.map((s) => chart.values?.[s.id]?.[idx] ?? ''),
     ]);
     return [header.join(','), ...rows.map((r) => r.join(','))].join('\n');
   }
@@ -659,6 +707,451 @@ function HorizontalBarChartSvg({chart}) {
   );
 }
 
+function formatDelta(delta, fmt) {
+  const sign = delta > 0 ? '+' : delta < 0 ? '−' : '';
+  const abs = Math.abs(delta);
+  if (fmt === 'percent' || fmt === 'percent-int') return `${sign}${abs.toFixed(1)} pp`;
+  if (fmt === 'currency') return `${sign}$${Math.round(abs).toLocaleString()}`;
+  if (fmt === 'currency-k') return `${sign}$${Math.round(abs).toLocaleString()}K`;
+  if (fmt === 'currency-usd-b' || fmt === 'billions') return `${sign}$${abs >= 100 ? Math.round(abs).toLocaleString() : abs.toFixed(1)}B`;
+  if (fmt === 'years') return `${sign}${abs.toFixed(1)} yrs`;
+  if (fmt === 'ratio') return `${sign}${abs.toFixed(1)}×`;
+  if (fmt === 'weeks') return `${sign}${Math.round(abs)} wks`;
+  if (fmt === 'decimal' || fmt === 'score') return `${sign}${abs.toFixed(2)}`;
+  if (fmt === 'decimal1') return `${sign}${abs.toFixed(1)}`;
+  return `${sign}${Math.round(abs).toLocaleString()}`;
+}
+
+function StackedBarChartSvg({chart}) {
+  const [hovered, setHovered] = useState(null);
+  const segs = chart.segments || [];
+  const rows = chart.rows || [];
+  const rowCount = rows.length;
+  const maxLabelLen = Math.max(...rows.map((r) => String(r.label || '').length), 10);
+  const SM = {top: 16, right: 86, bottom: 38, left: Math.min(225, Math.max(122, maxLabelLen * 6.5))};
+  const SPW = W - SM.left - SM.right;
+  const stepY = 30;
+  const barH = 20;
+  const SPH = Math.max(120, rowCount * stepY);
+  const SH = SPH + SM.top + SM.bottom;
+
+  const totals = rows.map((r) => segs.reduce((acc, s) => acc + Math.max(0, Number(r.values?.[s.id] || 0)), 0));
+  const rawMax = chart.maxVal != null ? chart.maxVal : Math.max(...totals, 1) * 1.04;
+  const xInfo = niceTicks(0, rawMax, 4);
+  const sx = (v) => SM.left + (v / (xInfo.max || 1)) * SPW;
+
+  return (
+    <div className={styles.svgWrap}>
+      <div className={styles.legend}>
+        {segs.map((s) => (
+          <span key={s.id} className={styles.legendItem}>
+            <span className={styles.legendSwatch} style={{backgroundColor: s.color}} />
+            {s.label}
+          </span>
+        ))}
+      </div>
+      <svg viewBox={`0 0 ${W} ${SH}`} className={styles.svg} role="img" aria-label={chart.title}>
+        {xInfo.ticks.map((t) => (
+          <g key={t}>
+            <line x1={sx(t)} x2={sx(t)} y1={SM.top} y2={SM.top + SPH} className={styles.gridLine} />
+            <text x={sx(t)} y={SM.top + SPH + 20} textAnchor="middle" className={styles.tickText}>
+              {formatY(t, chart.yFormat)}
+            </text>
+          </g>
+        ))}
+        <line x1={SM.left} x2={SM.left} y1={SM.top} y2={SM.top + SPH} className={styles.axisLine} />
+        {rows.map((r, idx) => {
+          const cy = SM.top + idx * stepY + stepY / 2;
+          const by = cy - barH / 2;
+          const isHov = hovered?.label === r.label;
+          let acc = 0;
+          const total = totals[idx];
+          return (
+            <g
+              key={r.label}
+              onMouseEnter={() => setHovered(r)}
+              onMouseLeave={() => setHovered(null)}
+              style={{cursor: 'pointer'}}
+              opacity={hovered && !isHov ? 0.65 : 1}
+            >
+              <text
+                x={SM.left - 10}
+                y={cy + 4}
+                textAnchor="end"
+                className={r.highlight ? styles.barLabelHighlight : styles.barLabel}
+              >
+                {r.label}
+              </text>
+              {segs.map((s, si) => {
+                const val = Math.max(0, Number(r.values?.[s.id] || 0));
+                const x0 = sx(acc);
+                acc += val;
+                const x1 = sx(acc);
+                const w = Math.max(0, x1 - x0);
+                if (w < 0.5) return null;
+                return (
+                  <g key={s.id}>
+                    <rect
+                      x={x0}
+                      y={by}
+                      width={w}
+                      height={barH}
+                      rx={si === segs.length - 1 ? 2 : 0}
+                      fill={s.color}
+                    />
+                    {w >= 42 && (
+                      <text
+                        x={x0 + w / 2}
+                        y={cy + 3.5}
+                        textAnchor="middle"
+                        className={styles.segValue}
+                      >
+                        {formatY(val, chart.yFormat)}
+                      </text>
+                    )}
+                  </g>
+                );
+              })}
+              <text
+                x={sx(total) + 7}
+                y={cy + 4}
+                className={r.highlight ? styles.barLabelHighlight : styles.endValue}
+              >
+                {formatY(total, chart.yFormat)}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+      {hovered && (
+        <div className={styles.tooltip} style={{right: '14px', top: '26px'}}>
+          <div className={styles.tooltipDate}>{hovered.label}</div>
+          {segs.map((s) => (
+            <div key={s.id} className={styles.tooltipRow}>
+              <span style={{display: 'flex', alignItems: 'center', gap: '0.35rem'}}>
+                <span className={styles.dot} style={{backgroundColor: s.color}} />
+                {s.label}
+              </span>
+              <strong>{formatY(Number(hovered.values?.[s.id] || 0), chart.yFormat)}</strong>
+            </div>
+          ))}
+          {hovered.note && (
+            <div style={{fontSize: '0.72rem', opacity: 0.85, marginTop: '0.2rem'}}>
+              {hovered.note}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function DumbbellChartSvg({chart}) {
+  const [hovered, setHovered] = useState(null);
+  const rows = chart.rows || [];
+  const startColor = chart.startColor || '#5b7c8a';
+  const endColor = chart.endColor || '#1d6576';
+  const maxLabelLen = Math.max(...rows.map((r) => String(r.label || '').length), 10);
+  const DM = {top: 16, right: 86, bottom: 38, left: Math.min(225, Math.max(122, maxLabelLen * 6.5))};
+  const DPW = W - DM.left - DM.right;
+  const stepY = 30;
+  const DPH = Math.max(120, rows.length * stepY);
+  const DH = DPH + DM.top + DM.bottom;
+
+  const vals = rows.flatMap((r) => [r.start, r.end]);
+  const vMin = chart.minX != null ? chart.minX : Math.min(...vals, 0);
+  const vMax = chart.maxX != null ? chart.maxX : Math.max(...vals, 1);
+  const pad = (vMax - vMin || 1) * 0.06;
+  const lo = chart.minX != null ? chart.minX : (vMin < 0 ? vMin - pad : Math.max(0, vMin - pad));
+  const hi = chart.maxX != null ? chart.maxX : vMax + pad;
+  const xInfo = niceTicks(lo, hi, 4);
+  const sx = (v) => DM.left + ((v - xInfo.min) / (xInfo.max - xInfo.min || 1)) * DPW;
+
+  return (
+    <div className={styles.svgWrap}>
+      <div className={styles.legend}>
+        <span className={styles.legendItem}>
+          <span className={styles.legendDot} style={{backgroundColor: startColor}} />
+          {chart.startLabel || 'Start'}
+        </span>
+        <span className={styles.legendItem}>
+          <span className={styles.legendDot} style={{backgroundColor: endColor}} />
+          {chart.endLabel || 'Latest'}
+        </span>
+      </div>
+      <svg viewBox={`0 0 ${W} ${DH}`} className={styles.svg} role="img" aria-label={chart.title}>
+        {xInfo.ticks.map((t) => (
+          <g key={t}>
+            <line x1={sx(t)} x2={sx(t)} y1={DM.top} y2={DM.top + DPH} className={styles.gridLine} />
+            <text x={sx(t)} y={DM.top + DPH + 20} textAnchor="middle" className={styles.tickText}>
+              {formatY(t, chart.yFormat)}
+            </text>
+          </g>
+        ))}
+        {rows.map((r, idx) => {
+          const cy = DM.top + idx * stepY + stepY / 2;
+          const x0 = sx(r.start);
+          const x1 = sx(r.end);
+          const delta = r.end - r.start;
+          const isHov = hovered?.label === r.label;
+          const ec = r.highlight ? '#b84a39' : endColor;
+          return (
+            <g
+              key={r.label}
+              onMouseEnter={() => setHovered(r)}
+              onMouseLeave={() => setHovered(null)}
+              style={{cursor: 'pointer'}}
+              opacity={hovered && !isHov ? 0.55 : 1}
+            >
+              <line x1={DM.left} x2={DM.left + DPW} y1={cy} y2={cy} className={styles.rowGuide} />
+              <text
+                x={DM.left - 10}
+                y={cy + 4}
+                textAnchor="end"
+                className={r.highlight ? styles.barLabelHighlight : styles.barLabel}
+              >
+                {r.label}
+              </text>
+              <line x1={x0} x2={x1} y1={cy} y2={cy} stroke={ec} strokeWidth="3.5" strokeLinecap="round" opacity="0.6" />
+              <circle cx={x0} cy={cy} r={r.highlight ? 6 : 5} fill={startColor} stroke="#fff" strokeWidth="1.2" />
+              <circle cx={x1} cy={cy} r={r.highlight ? 6.8 : 5.6} fill={ec} stroke="#fff" strokeWidth="1.2" />
+              <text
+                x={DM.left + DPW + 10}
+                y={cy + 4}
+                className={r.highlight ? styles.barLabelHighlight : styles.deltaLabel}
+              >
+                {formatDelta(delta, chart.yFormat)}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+      {hovered && (
+        <div className={styles.tooltip} style={{right: '14px', top: '26px'}}>
+          <div className={styles.tooltipDate}>{hovered.label}</div>
+          <div className={styles.tooltipRow}>
+            <span>{chart.startLabel || 'Start'}:</span>
+            <strong>{formatY(hovered.start, chart.yFormat)}</strong>
+          </div>
+          <div className={styles.tooltipRow}>
+            <span>{chart.endLabel || 'Latest'}:</span>
+            <strong>{formatY(hovered.end, chart.yFormat)}</strong>
+          </div>
+          <div className={styles.tooltipRow}>
+            <span>Change:</span>
+            <strong>{formatDelta(hovered.end - hovered.start, chart.yFormat)}</strong>
+          </div>
+          {hovered.note && (
+            <div style={{fontSize: '0.72rem', opacity: 0.85, marginTop: '0.2rem'}}>
+              {hovered.note}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function GroupedBarChartSvg({chart}) {
+  const [hoverIdx, setHoverIdx] = useState(null);
+  const sList = chart.series || [];
+  const cats = chart.categories || [];
+  const rotate = cats.length > 6 || cats.some((c) => String(c).length > 13);
+  const GM = {top: 18, right: 24, bottom: rotate ? 66 : 42, left: 66};
+  const GPW = W - GM.left - GM.right;
+  const GPH = 278;
+  const GH = GPH + GM.top + GM.bottom;
+
+  const allVals = sList.flatMap((s) => (chart.values?.[s.id] || []).map((v) => Number(v || 0)));
+  const rawMin = chart.minY != null ? chart.minY : Math.min(0, ...allVals);
+  const rawMax = Math.max(...allVals, 1) * 1.1;
+  const yInfo = niceTicks(rawMin, rawMax, 5);
+  const sy = (v) => GM.top + GPH - ((v - yInfo.min) / (yInfo.max - yInfo.min || 1)) * GPH;
+  const yZero = sy(0);
+
+  const catStep = GPW / Math.max(cats.length, 1);
+  const groupW = catStep * 0.72;
+  const barGap = 3;
+  const barW = Math.max(6, (groupW - barGap * (sList.length - 1)) / Math.max(sList.length, 1));
+
+  return (
+    <div className={styles.svgWrap}>
+      <div className={styles.legend}>
+        {sList.map((s) => (
+          <span key={s.id} className={styles.legendItem}>
+            <span className={styles.legendSwatch} style={{backgroundColor: s.color}} />
+            {s.label}
+          </span>
+        ))}
+      </div>
+      <svg viewBox={`0 0 ${W} ${GH}`} className={styles.svg} role="img" aria-label={chart.title}>
+        {yInfo.ticks.map((t) => (
+          <g key={t}>
+            <line x1={GM.left} x2={GM.left + GPW} y1={sy(t)} y2={sy(t)} className={styles.gridLine} />
+            <text x={GM.left - 10} y={sy(t) + 4} textAnchor="end" className={styles.tickText}>
+              {formatY(t, chart.yFormat)}
+            </text>
+          </g>
+        ))}
+        <line x1={GM.left} x2={GM.left + GPW} y1={yZero} y2={yZero} className={styles.axisLine} />
+        {cats.map((cat, ci) => {
+          const cx = GM.left + ci * catStep + catStep / 2;
+          const gStart = cx - groupW / 2;
+          const isHov = hoverIdx === ci;
+          return (
+            <g
+              key={cat}
+              onMouseEnter={() => setHoverIdx(ci)}
+              onMouseLeave={() => setHoverIdx(null)}
+              style={{cursor: 'pointer'}}
+            >
+              {isHov && (
+                <rect
+                  x={GM.left + ci * catStep + 2}
+                  y={GM.top}
+                  width={catStep - 4}
+                  height={GPH}
+                  rx="3"
+                  className={styles.colHover}
+                />
+              )}
+              {sList.map((s, si) => {
+                const v = Number(chart.values?.[s.id]?.[ci] || 0);
+                const topY = v >= 0 ? sy(v) : yZero;
+                const bh = Math.max(1.5, Math.abs(sy(v) - yZero));
+                const bx = gStart + si * (barW + barGap);
+                return (
+                  <rect
+                    key={s.id}
+                    x={bx}
+                    y={topY}
+                    width={barW}
+                    height={bh}
+                    rx="2"
+                    fill={s.color}
+                    opacity={hoverIdx !== null && !isHov ? 0.65 : 1}
+                  />
+                );
+              })}
+              {rotate ? (
+                <text
+                  x={cx}
+                  y={GM.top + GPH + 14}
+                  textAnchor="end"
+                  transform={`rotate(-28 ${cx} ${GM.top + GPH + 14})`}
+                  className={styles.tickText}
+                >
+                  {cat}
+                </text>
+              ) : (
+                <text x={cx} y={GM.top + GPH + 20} textAnchor="middle" className={styles.tickText}>
+                  {cat}
+                </text>
+              )}
+            </g>
+          );
+        })}
+      </svg>
+      {hoverIdx !== null && (
+        <div className={styles.tooltip} style={{right: '14px', top: '26px'}}>
+          <div className={styles.tooltipDate}>{cats[hoverIdx]}</div>
+          {sList.map((s) => (
+            <div key={s.id} className={styles.tooltipRow}>
+              <span style={{display: 'flex', alignItems: 'center', gap: '0.35rem'}}>
+                <span className={styles.dot} style={{backgroundColor: s.color}} />
+                {s.label}
+              </span>
+              <strong>{formatY(Number(chart.values?.[s.id]?.[hoverIdx] || 0), chart.yFormat)}</strong>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function LollipopChartSvg({chart}) {
+  const [hovered, setHovered] = useState(null);
+  const bars = chart.bars || [];
+  const maxLabelLen = Math.max(...bars.map((b) => String(b.label || '').length), 10);
+  const LM = {top: 18, right: 86, bottom: 38, left: Math.min(225, Math.max(122, maxLabelLen * 6.5))};
+  const LPW = W - LM.left - LM.right;
+  const stepY = 28;
+  const LPH = Math.max(120, bars.length * stepY);
+  const LH = LPH + LM.top + LM.bottom;
+
+  const vals = bars.map((b) => b.value);
+  const maxV = chart.maxVal != null ? chart.maxVal : Math.max(...vals, 1) * 1.1;
+  const xInfo = niceTicks(0, maxV, 4);
+  const sx = (v) => LM.left + (v / (xInfo.max || 1)) * LPW;
+
+  return (
+    <div className={styles.svgWrap}>
+      <svg viewBox={`0 0 ${W} ${LH}`} className={styles.svg} role="img" aria-label={chart.title}>
+        {xInfo.ticks.map((t) => (
+          <g key={t}>
+            <line x1={sx(t)} x2={sx(t)} y1={LM.top} y2={LM.top + LPH} className={styles.gridLine} />
+            <text x={sx(t)} y={LM.top + LPH + 20} textAnchor="middle" className={styles.tickText}>
+              {formatY(t, chart.yFormat)}
+            </text>
+          </g>
+        ))}
+        <line x1={LM.left} x2={LM.left} y1={LM.top} y2={LM.top + LPH} className={styles.axisLine} />
+        {bars.map((b, idx) => {
+          const cy = LM.top + idx * stepY + stepY / 2;
+          const xEnd = sx(b.value);
+          const isHov = hovered?.label === b.label;
+          const color = b.color || (b.highlight ? '#b84a39' : '#1d6576');
+          return (
+            <g
+              key={b.label}
+              onMouseEnter={() => setHovered(b)}
+              onMouseLeave={() => setHovered(null)}
+              style={{cursor: 'pointer'}}
+              opacity={hovered && !isHov ? 0.6 : 1}
+            >
+              <text
+                x={LM.left - 10}
+                y={cy + 4}
+                textAnchor="end"
+                className={b.highlight ? styles.barLabelHighlight : styles.barLabel}
+              >
+                {b.label}
+              </text>
+              <line x1={LM.left} x2={xEnd} y1={cy} y2={cy} stroke={color} strokeWidth={b.highlight ? 3.2 : 2.3} />
+              <circle cx={xEnd} cy={cy} r={b.highlight ? 6.5 : 5.2} fill={color} stroke="#fff" strokeWidth="1.2" />
+              <text
+                x={xEnd + 10}
+                y={cy + 4}
+                className={b.highlight ? styles.barLabelHighlight : styles.endValue}
+              >
+                {formatY(b.value, chart.yFormat)}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+      {hovered && (
+        <div className={styles.tooltip} style={{right: '14px', top: '10px'}}>
+          <div className={styles.tooltipDate}>
+            {hovered.label}
+            {hovered.year ? ` (${hovered.year})` : ''}
+          </div>
+          <div className={styles.tooltipRow}>
+            <span>Value:</span>
+            <strong>{formatY(hovered.value, chart.yFormat)}</strong>
+          </div>
+          {hovered.note && (
+            <div style={{fontSize: '0.72rem', opacity: 0.85, marginTop: '0.2rem'}}>
+              {hovered.note}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function UppChart({id}) {
   const [chart, setChart] = useState(null);
   const [error, setError] = useState('');
@@ -712,6 +1205,14 @@ export default function UppChart({id}) {
         <ScatterChartSvg chart={chart} />
       ) : chart.type === 'horizontal-bar' ? (
         <HorizontalBarChartSvg chart={chart} />
+      ) : chart.type === 'stacked-bar' ? (
+        <StackedBarChartSvg chart={chart} />
+      ) : chart.type === 'dumbbell' ? (
+        <DumbbellChartSvg chart={chart} />
+      ) : chart.type === 'grouped-bar' ? (
+        <GroupedBarChartSvg chart={chart} />
+      ) : chart.type === 'lollipop' ? (
+        <LollipopChartSvg chart={chart} />
       ) : (
         <LineChartSvg chart={chart} />
       )}

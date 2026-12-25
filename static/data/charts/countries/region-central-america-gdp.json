@@ -1,0 +1,55 @@
+{
+  "type": "lollipop",
+  "kicker": "Central America · Prosperity",
+  "title": "Central America: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "Panama",
+      "value": 37.5,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Costa Rica",
+      "value": 28.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Guatemala",
+      "value": 13.0,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Belize",
+      "value": 12.7,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "El Salvador",
+      "value": 12.1,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Nicaragua",
+      "value": 7.9,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Honduras",
+      "value": 6.7,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-central-america-gdp",
+  "updated": "2026-12"
+}

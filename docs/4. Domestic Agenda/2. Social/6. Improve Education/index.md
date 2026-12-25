@@ -16,11 +16,17 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Improve Education
 
+<UppChart id="us-household-debt-mix" />
+
 Public education is the backbone of equal opportunity and a working democracy—not a profit center for student-loan servicers, predatory degree mills, or private voucher schemes. Today, zip codes still dictate classroom resources, administrative layers absorb money that belongs with teachers, student performance has slipped, and tens of millions of working adults carry $1.7 trillion in student debt simply for trying to learn a trade or earn a degree.
 
-Our education blueprint builds a world-class public system from early childhood through adulthood. We guarantee universal K–12 with equitable per-pupil funding, universal Pre-K, government-funded daycare, and free nutritious school meals, alongside tuition-free public college, community college, and trade apprenticeships. We cancel 100% of federal student debt, shut down for-profit degree mills, and enforce a strict ban on private, religious, and homeschool vouchers—keeping every public dollar inside accountable public schools while cutting administrative bloat to raise teacher pay and classroom quality.
+<UppChart id="us-federal-debt-gdp" />
 
-<UppChart id="college-tuition-vs-cpi" />
+<UppChart id="top4-bank-asset-share" />
+
+<UppChart id="buybacks-vs-wage-growth" />
+
+Our education blueprint builds a world-class public system from early childhood through adulthood. We guarantee universal K–12 with equitable per-pupil funding, universal Pre-K, government-funded daycare, and free nutritious school meals, alongside tuition-free public college, community college, and trade apprenticeships. We cancel 100% of federal student debt, shut down for-profit degree mills, and enforce a strict ban on private, religious, and homeschool vouchers—keeping every public dollar inside accountable public schools while cutting administrative bloat to raise teacher pay and classroom quality.
 
 ## Contents
 

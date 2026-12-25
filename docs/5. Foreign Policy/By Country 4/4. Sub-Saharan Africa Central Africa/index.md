@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Kigali_skyline.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -19,9 +20,9 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 4. Sub-Saharan Africa Central Africa · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-sub-saharan-africa-central-africa" />
-
 <UppChart id="countries/region-sub-saharan-africa-central-africa" />
+
+<UppMap id="region-sub-saharan-africa-central-africa" />
 
 ---
 **Sub-Saharan Africa: Central Africa - Strategic U.S. Foreign Policy Analysis**
@@ -45,6 +46,8 @@ Finally, as the region continues to evolve, future risks may arise from the emer
 **Frank Narrative** 
 
 The United States has a vested interest in Central Africa due to its strategic significance for regional stability, natural resources, and counterterrorism efforts. Historically, the U.S. has sought to promote peace and development in the region, recognizing that instability can have far-reaching implications not only for Central Africa but also for global security. The U.S. has engaged in various programs aimed at strengthening governance, supporting civil society, and addressing humanitarian needs. However, as challenges mount, the U.S. must recalibrate its approach to ensure that its foreign policy remains effective in promoting its interests and those of Central African nations.
+
+<UppChart id="countries/region-sub-saharan-africa-central-africa-gdp" />
 
 In the context of counterterrorism, U.S. support has been crucial in training and equipping local security forces to combat armed groups and insurgencies. This cooperation has helped improve security in certain areas, but persistent violence underscores the need for a comprehensive strategy that addresses underlying grievances and promotes socio-economic development. The U.S. should leverage its partnerships with Central African governments to enhance regional security cooperation, focusing on intelligence sharing and joint operations against extremist groups.
 
@@ -216,6 +219,8 @@ Central African nations are experiencing significant refugee flows due to ongoin
 
 ***Corruption, Governance, and Institutional Transparency:***  
 *Assess levels of corruption, judicial independence, and transparency within key institutions. Propose measures to strengthen the rule of law and good governance, thereby fostering a more robust partnership with the U.S.* 
+
+<UppChart id="countries/region-sub-saharan-africa-central-africa-energy" />
 
 Corruption remains a significant challenge in Central Africa, undermining governance and public trust. The U.S. should support anti-corruption initiatives and promote judicial independence to strengthen the rule of law. By providing technical assistance and capacity building for key institutions, the U.S. can help foster a more transparent and accountable governance framework, enhancing bilateral relations.
 

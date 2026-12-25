@@ -15,6 +15,8 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Established under the Congressional Budget and Impoundment Control Act of 1974 (2 U.S.C. § 601 et seq.), CBO supplies Congress with objective, nonpartisan budgetary and economic analyses, statutory cost estimates for reported legislation, baseline fiscal projections, and distributional assessments to inform federal taxing, spending, and debt-management decisions.
 
+<UppChart id="healthcare-spend-vs-life" />
+
 ## Forward-Facing UPP Governing Mandate
 
 - **Honest Long-Horizon Dynamic Scoring:** Replace arbitrary 10-year static windows that distort public investment with paired 10-year and 30-year dynamic assessments capturing **real productivity gains** from infrastructure, R&D, childcare, and workforce education alongside upfront appropriations—ending austerity-biased scoring that ignores long-term GDP expansion and asset creation.

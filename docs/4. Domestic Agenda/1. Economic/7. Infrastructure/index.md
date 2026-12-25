@@ -16,11 +16,17 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Infrastructure
 
+<UppChart id="top-marginal-tax-history" />
+
 America cannot build a thriving clean economy on crumbling bridges, stalled local buses, private rail monopolies, and a fragmented 20th-century power grid. Worse, public infrastructure money gets burned on the wrong targets: vanity greenfield high-speed rail boondoggles that eat hundreds of billions over decades while everyday transit starves, billionaire-owned sports stadiums financed by taxpayers, and hyperscale data centers dumping massive grid and water bills onto residential ratepayers. We put public dollars strictly into assets that deliver immediate daily value.
 
-Our fix-it-first blueprint prioritizes fare-free, high-frequency local transit, modernizing existing Amtrak, commuter, and regional corridors, and steadily reclaiming Class I railroad land grants and rights-of-way into public ownership—with zero public money for sports stadiums. To power the next century, we build an underground-resilient national HVDC supergrid, unleash open-access municipal fiber with statutory Title II net neutrality, force data centers to pay 100% of their grid costs plus clean community power surpluses, and restore in-house public engineering with shall-issue clean permitting.
+<UppChart id="us-power-additions-mix" />
 
-<UppChart id="ghg-by-sector-us" />
+<UppChart id="effective-tax-rate-billionaires" />
+
+<UppChart id="dark-money-outside-spending" />
+
+Our fix-it-first blueprint prioritizes fare-free, high-frequency local transit, modernizing existing Amtrak, commuter, and regional corridors, and steadily reclaiming Class I railroad land grants and rights-of-way into public ownership—with zero public money for sports stadiums. To power the next century, we build an underground-resilient national HVDC supergrid, unleash open-access municipal fiber with statutory Title II net neutrality, force data centers to pay 100% of their grid costs plus clean community power surpluses, and restore in-house public engineering with shall-issue clean permitting.
 
 ## Contents
 

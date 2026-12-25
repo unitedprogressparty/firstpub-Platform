@@ -1,0 +1,89 @@
+{
+  "type": "stacked-bar",
+  "kicker": "South America · Clean Transition",
+  "title": "South America: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption derived from renewable sources.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Paraguay",
+      "values": {
+        "ren": 58.8,
+        "non": 41.2
+      }
+    },
+    {
+      "label": "Uruguay",
+      "values": {
+        "ren": 57.8,
+        "non": 42.2
+      }
+    },
+    {
+      "label": "Brazil",
+      "values": {
+        "ren": 46.5,
+        "non": 53.5
+      }
+    },
+    {
+      "label": "Venezuela",
+      "values": {
+        "ren": 33.7,
+        "non": 66.3
+      }
+    },
+    {
+      "label": "Peru",
+      "values": {
+        "ren": 30.6,
+        "non": 69.4
+      }
+    },
+    {
+      "label": "Colombia",
+      "values": {
+        "ren": 29.7,
+        "non": 70.3
+      }
+    },
+    {
+      "label": "Chile",
+      "values": {
+        "ren": 24.2,
+        "non": 75.8
+      }
+    },
+    {
+      "label": "Ecuador",
+      "values": {
+        "ren": 18.9,
+        "non": 81.1
+      }
+    },
+    {
+      "label": "Suriname",
+      "values": {
+        "ren": 14.5,
+        "non": 85.5
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/region-south-america-energy",
+  "updated": "2026-12"
+}

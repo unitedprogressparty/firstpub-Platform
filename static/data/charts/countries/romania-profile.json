@@ -1,0 +1,66 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Clean Energy · Final Consumption",
+  "title": "Romania: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption from renewables compared to regional peers.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Romania",
+      "highlight": true,
+      "values": {
+        "ren": 23.6,
+        "non": 76.4
+      }
+    },
+    {
+      "label": "Bulgaria",
+      "highlight": false,
+      "values": {
+        "ren": 20.4,
+        "non": 79.6
+      }
+    },
+    {
+      "label": "Czech Republic",
+      "highlight": false,
+      "values": {
+        "ren": 17.2,
+        "non": 82.8
+      }
+    },
+    {
+      "label": "Ukraine",
+      "highlight": false,
+      "values": {
+        "ren": 8.9,
+        "non": 91.1
+      }
+    },
+    {
+      "label": "Belarus",
+      "highlight": false,
+      "values": {
+        "ren": 8.2,
+        "non": 91.8
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/romania-profile",
+  "updated": "2026-12"
+}

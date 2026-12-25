@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Independent Commissions, Labor Boards, SSA, Intelligence
 
-<UppChart id="liberal-democracy-us-peers" />
+<UppChart id="us-power-additions-mix" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**417 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Labor Boards, Civil Rights Commissions, SSA, Intelligence & Cultural Agencies — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/Independent_Commissions_and_IC.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=NLRB)
 
@@ -24,6 +24,8 @@ Each institution in this group now has its own dedicated, forward-facing governi
 ## Positive Platform Mandate & Policy Proposals
 
 America's independent commissions and science agencies—NLRB, SSA, FEC, EEOC, NASA, and NSF—protect the democratic floor of work, retirement, elections, civil rights, and discovery. Starving their budgets or deadlocking their boards paralyzes workers' rights and opens the floodgates to dark money.
+
+<UppChart id="us-federal-debt-gdp" />
 
 UPP fully staffs and empowers every one of these bodies: strengthening NLRB union-organizing protections and swift penalties for union-busting; defending Social Security and integrating it seamlessly with UBI through SSA; overhauling FEC enforcement to end 'legal bribes' and administer public small-donor campaign financing; advancing EEOC workplace civil-rights enforcement; and unleashing NASA and NSF for patient, open-access climate, biomedical, deep-space, and deep-ocean science.
 
@@ -65,6 +67,8 @@ UPP fully staffs and empowers every one of these bodies: strengthening NLRB unio
 ---
 
 ## Covered Bureaus, Divisions & Statutory Components
+
+<UppChart id="us-household-debt-mix" />
 
 - National Labor Relations Board (NLRB), FLRA & FMCS
 - Equal Employment Opportunity Commission (EEOC)

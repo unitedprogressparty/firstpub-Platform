@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Mediation and Conciliation Service (FMCS)
 
-<UppChart id="private-union-decline" />
+<UppChart id="national-debt-gdp" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Federal Mediation and Conciliation Service provides impartial mediation, conciliation, arbitration-panel referrals, and preventive dispute-resolution services to prevent and resolve work stoppages and collective-bargaining deadlocks across private industry.
+
+<UppChart id="private-union-decline" />
 
 ## Forward-Facing UPP Governing Mandate
 

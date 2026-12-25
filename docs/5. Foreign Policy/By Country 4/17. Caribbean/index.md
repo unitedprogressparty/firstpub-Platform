@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Sunset_in_Grace_Bay,
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -19,9 +20,9 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 17. Caribbean · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-caribbean" />
-
 <UppChart id="countries/region-caribbean" />
+
+<UppMap id="region-caribbean" />
 
 **Caribbean: Strategic U.S. Foreign Policy Analysis**
 
@@ -66,6 +67,8 @@ Finally, the U.S. should work with Caribbean nations to enhance educational oppo
 The Caribbean is a diverse region comprising over 30 nations and territories, with a combined population of approximately 44 million people. The political systems vary widely, with some nations being democracies while others are under more authoritarian rule. The region's economic indicators show a mixed picture, with countries like the Bahamas and Barbados exhibiting higher GDP per capita, while others such as Haiti struggle with extreme poverty. The quality of life is also uneven, with many nations facing challenges related to healthcare, education, and infrastructure. Freedom index scores vary, with some nations performing well in terms of civil liberties, while others experience significant restrictions.
 
 **Importance to National/Global Interests:**
+
+<UppChart id="countries/region-caribbean-gdp" />
 
 The Caribbean's location makes it strategically important for U.S. national security and economic interests. The region serves as a critical transit point for drug trafficking and human smuggling, which directly impacts U.S. domestic security. Additionally, the Caribbean is rich in natural resources, including marine biodiversity and minerals, and has the potential to contribute to U.S. energy security through renewable energy partnerships. The region also plays an essential role in trade routes, connecting North America, South America, and Europe.
 
@@ -144,6 +147,8 @@ The U.S. engages with Caribbean nations through various agreements and organizat
 **Economic & Trade Concerns:**
 
 **Trade Imbalances, Sanctions, or Market Access Issues:**
+
+<UppChart id="countries/region-caribbean-energy" />
 
 Caribbean nations often face trade imbalances and barriers to market access, which can hinder economic growth. The U.S. should work to reduce these barriers and promote equitable trade practices to support Caribbean economies.
 

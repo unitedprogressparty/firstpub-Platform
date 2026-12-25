@@ -16,7 +16,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Billionaires & Dynastic Families
 
-<UppChart id="wealth-share-top-vs-bottom" />
+<UppChart id="buybacks-vs-wage-growth" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Progressive Tax Code](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) · [Closing Tax Loopholes](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/10.%20Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes.md)
 
@@ -26,6 +26,8 @@ All entries below rely strictly on public records: SEC filings, FEC and OpenSecr
 
 ## Section Guides
 
+<UppChart id="us-federal-debt-gdp" />
+
 - [Tech and Platform Oligarchs (#1–15)](./1.%20Tech%20and%20Platform%20Oligarchs.md)
 - [Wall Street, Private Equity and Hedge Fund Kings (#16–28)](./2.%20Wall%20Street,%20Private%20Equity%20and%20Hedge%20Fund%20Kings.md)
 - [Retail, Inherited and Consumer Dynasties (#29–39)](./3.%20Retail,%20Inherited%20and%20Consumer%20Dynasties.md)
@@ -33,6 +35,8 @@ All entries below rely strictly on public records: SEC filings, FEC and OpenSecr
 - [How Billionaire Extraction and Political Capture Work](./5.%20How%20Billionaire%20Extraction%20and%20Political%20Capture%20Work.md)
 
 ## Master Roster
+
+<UppChart id="us-household-debt-mix" />
 
 | Name / Dynasty | Sector & Source of Fortune | Primary Hoarding / Extraction Mechanism | Political Interference Summary | Deep Dive |
 | :--- | :--- | :--- | :--- | :--- |
@@ -88,6 +92,8 @@ All entries below rely strictly on public records: SEC filings, FEC and OpenSecr
 | Donald Bren | Irvine Company | Real-estate depreciation, §1031 compounding & California Prop 13 property-tax lock-in | Dominant local land-use, zoning & Orange County political influence over housing supply | [Barons #50](./4.%20Fossil%20Fuel,%20Media%20and%20Real%20Estate%20Barons.md) |
 
 ## Core UPP Principles Across All 50 Profiles
+
+<UppChart id="top4-bank-asset-share" />
 
 - **Progressive taxation with zero regressive shifts:** Wealth, income, capital-gains, dividend, and inheritance taxation—paired with sealing Buy-Borrow-Die, stepped-up basis, GRATs, dynasty trusts, and carried interest—with **zero VAT or regressive consumption taxes**.
 - **Free markets + One Public Option:** Markets stay open and competitive, disciplined by aggressive antitrust enforcement (breaking up or nationalizing repeat violators) and a single high-quality public option in every major essential industry.

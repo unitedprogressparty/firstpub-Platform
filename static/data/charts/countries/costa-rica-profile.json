@@ -1,0 +1,55 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "Costa Rica: Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "Belize",
+      "value": 104.44,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Nicaragua",
+      "value": 96.45,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Honduras",
+      "value": 91.51,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "El Salvador",
+      "value": 88.16,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Panama",
+      "value": 83.53,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Costa Rica",
+      "value": 71.49,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Guatemala",
+      "value": 46.53,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/costa-rica-profile",
+  "updated": "2026-12"
+}

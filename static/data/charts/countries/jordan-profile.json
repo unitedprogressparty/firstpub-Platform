@@ -1,0 +1,74 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Clean Energy · Final Consumption",
+  "title": "Jordan: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption from renewables compared to regional peers.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jordan",
+      "highlight": true,
+      "values": {
+        "ren": 11.5,
+        "non": 88.5
+      }
+    },
+    {
+      "label": "Armenia",
+      "highlight": false,
+      "values": {
+        "ren": 9.1,
+        "non": 90.9
+      }
+    },
+    {
+      "label": "Lebanon",
+      "highlight": false,
+      "values": {
+        "ren": 6.8,
+        "non": 93.2
+      }
+    },
+    {
+      "label": "Kuwait",
+      "highlight": false,
+      "values": {
+        "ren": 0.1,
+        "non": 99.9
+      }
+    },
+    {
+      "label": "Oman",
+      "highlight": false,
+      "values": {
+        "ren": 0.1,
+        "non": 99.9
+      }
+    },
+    {
+      "label": "Qatar",
+      "highlight": false,
+      "values": {
+        "ren": 0.0,
+        "non": 100.0
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/jordan-profile",
+  "updated": "2026-12"
+}

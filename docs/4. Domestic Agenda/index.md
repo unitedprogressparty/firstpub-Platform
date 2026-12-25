@@ -16,11 +16,17 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Domestic Agenda
 
+<UppChart id="healthcare-spend-vs-life" />
+
 The United Progress Party's Domestic Agenda is a complete governing blueprint built to lower everyday costs, break corporate monopolies, and restore constitutional self-government. Rather than choosing between market stagnation and bureaucratic micromanagement, we pair unconditional human rights with direct public competition—entering broken markets with public options in healthcare, housing, pharma, banking, and broadband while keeping honest private enterprise open to compete on quality and price instead of monopoly power.
 
-Across six integrated policy tracks, this agenda tackles root causes instead of symptoms. We replace regressive taxes and tariff hikes with progressive wealth and corporate taxation funding unconditional basic income, defend full civil liberties—including bodily autonomy, digital privacy, cognitive freedom, and the Second Amendment—accelerate clean energy and nuclear power alongside fix-it-first infrastructure, and overhaul Congress, the courts, and campaign finance so democratic institutions answer to citizens again.
+<UppChart id="us-federal-debt-gdp" />
 
-<UppChart id="family-essentials-inflation" />
+<UppChart id="us-household-debt-mix" />
+
+<UppChart id="us-vs-peer-drug-prices" />
+
+Across six integrated policy tracks, this agenda tackles root causes instead of symptoms. We replace regressive taxes and tariff hikes with progressive wealth and corporate taxation funding unconditional basic income, defend full civil liberties—including bodily autonomy, digital privacy, cognitive freedom, and the Second Amendment—accelerate clean energy and nuclear power alongside fix-it-first infrastructure, and overhaul Congress, the courts, and campaign finance so democratic institutions answer to citizens again.
 
 ## Contents
 

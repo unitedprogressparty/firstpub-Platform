@@ -1,0 +1,71 @@
+{
+  "id": "us-median-home-price-income",
+  "type": "single-area",
+  "kicker": "Housing · Affordability Ratio",
+  "title": "U.S. Median Home Price-to-Income Ratio",
+  "subtitle": "Historic rule-of-thumb affordability sits near 3× income; U.S. prices climbed past 5× nationwide.",
+  "yFormat": "ratio",
+  "source": "Harvard JCHS / Census / NAR",
+  "sourceUrl": "https://www.jchs.harvard.edu/",
+  "series": [
+    {
+      "id": "us-median-home-price-income",
+      "label": "U.S. Median Home Price-to-Income",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1970,
+          "y": 2.4,
+          "label": "1970"
+        },
+        {
+          "x": 1980,
+          "y": 3.1,
+          "label": "1980"
+        },
+        {
+          "x": 1990,
+          "y": 3.0,
+          "label": "1990"
+        },
+        {
+          "x": 2000,
+          "y": 3.2,
+          "label": "2000"
+        },
+        {
+          "x": 2006,
+          "y": 4.4,
+          "label": "2006"
+        },
+        {
+          "x": 2012,
+          "y": 3.4,
+          "label": "2012"
+        },
+        {
+          "x": 2019,
+          "y": 4.1,
+          "label": "2019"
+        },
+        {
+          "x": 2022,
+          "y": 5.6,
+          "label": "2022"
+        },
+        {
+          "x": 2024,
+          "y": 5.3,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 5.2,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "us-billionaire-wealth-surge",
+  "type": "single-area",
+  "kicker": "Oligarchy · Wealth Hoarding",
+  "title": "Combined Wealth of U.S. Billionaires ($ Trillions)",
+  "subtitle": "Aggregate U.S. billionaire wealth surged nearly nine-fold in real terms between 2000 and 2025.",
+  "yFormat": "trillions",
+  "source": "Americans for Tax Fairness / Forbes Real-Time Data",
+  "sourceUrl": "https://americansfortaxfairness.org/",
+  "series": [
+    {
+      "id": "us-billionaire-wealth-surge",
+      "label": "Combined Wealth of U.S. Billiona",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1990,
+          "y": 0.24,
+          "label": "1990"
+        },
+        {
+          "x": 2000,
+          "y": 1.2,
+          "label": "2000"
+        },
+        {
+          "x": 2010,
+          "y": 1.5,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 2.4,
+          "label": "2015"
+        },
+        {
+          "x": 2018,
+          "y": 3.0,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 2.95,
+          "label": "2020"
+        },
+        {
+          "x": 2021,
+          "y": 5.0,
+          "label": "2021"
+        },
+        {
+          "x": 2023,
+          "y": 5.2,
+          "label": "2023"
+        },
+        {
+          "x": 2025,
+          "y": 6.7,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

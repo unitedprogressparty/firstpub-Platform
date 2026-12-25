@@ -16,13 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Dark Money, Think Tanks & Lobbying
 
-<UppChart id="political-corruption-peers" />
+<UppChart id="us-household-debt-mix" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Corruption in Government](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) · [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) · [Judicial Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) · [Campaign Finance](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
 
 Wealthy donors and regulated industries rarely write unpopular laws under their own names. Instead, they route money through a coordinated pipeline of tax-deductible charities, untraceable nonprofit pass-throughs, dues-funded trade associations, and unlimited independent-expenditure committees. Every link in that chain exploits a documented gap in federal tax law, lobbying disclosure, judicial ethics, or campaign-finance enforcement.
 
 ## How the Dark-Money Pipeline Works
+
+<UppChart id="us-federal-debt-gdp" />
 
 ```mermaid
 flowchart LR
@@ -45,6 +47,8 @@ flowchart LR
 
 ## Four Sections in This Category
 
+<UppChart id="top4-bank-asset-share" />
+
 - [**Judicial Capture and Legal Networks**](./1.%20Judicial%20Capture%20and%20Legal%20Networks.md) — The Federalist Society pipeline, Leonard Leo's Marble Freedom Trust, 85 Fund, and Concord Fund (formerly Judicial Crisis Network), undisclosed donor hospitality to Supreme Court justices, coordinated amicus briefs, and emergency shadow-docket litigation.
 - [**Ideological Think Tanks and Model-Bill Mills**](./2.%20Ideological%20Think%20Tanks%20and%20Model-Bill%20Mills.md) — Heritage Foundation and Project 2025, ALEC copy-paste state bills, Cato Institute, Manhattan Institute, American Enterprise Institute (AEI), Claremont Institute, and the State Policy Network (SPN).
 - [**Trade Associations and Corporate Lobbies**](./3.%20Trade%20Associations%20and%20Corporate%20Lobbies.md) — U.S. Chamber of Commerce, Business Roundtable, PhRMA, AHIP, American Petroleum Institute (API), National Association of Realtors (NAR), and National Restaurant Association, documenting how anonymous member dues launder corporate lobbying.
@@ -53,6 +57,8 @@ flowchart LR
 ## Core UPP Principle: Defeat Capture Without Censorship
 
 The United Progress Party does **not** censor political viewpoints, ban think tanks, or police ideas. Free expression protects every citizen's right to argue for conservative, libertarian, corporate, or progressive policies. What threatens self-government is **secret money, taxpayer-subsidized capture, undisclosed judicial gifts, and legalized bribery**.
+
+<UppChart id="effective-tax-rate-billionaires" />
 
 The remedy is structural sunlight and equal democratic power:
 

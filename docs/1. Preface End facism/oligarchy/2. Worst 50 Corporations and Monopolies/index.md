@@ -16,13 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Worst Big Corporations & Monopolies
 
-<UppChart id="productivity-vs-pay" />
+<UppChart id="buybacks-vs-wage-growth" />
 
 > **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Consumer Protection & Antitrust](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md) · [Surplus Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md)
 
 Fifty corporations and tightly knit sector cartels sit at the chokepoints of American life—setting the price of groceries, prescriptions, flights, rent software, hospital bills, broadband, concert tickets, and freight. This directory catalogues those 50 offenders using public enforcement actions (DOJ, FTC, CFPB, EPA, OSHA, NLRB, FAA, SEC), court settlements, congressional investigations, and ITEP/GAO findings. Every group links directly to a deep-dive page and to the **United Progress Party** remedies: **free markets backed by real antitrust breakups**, **One Public Option per major industry**, **nationalization of repeat antitrust violators**, **pro-private-sector union rights**, **progressive taxation (zero VAT or regressive taxes)**, and **zero government speech censorship**.
 
 ## Deep-Dive Pages
+
+<UppChart id="us-federal-debt-gdp" />
 
 - [Big Tech & Surveillance Monopolies (#1–10)](./1.%20Big%20Tech%20and%20Surveillance%20Monopolies.md)
 - [Healthcare, Pharma & Insurance Profiteers (#11–20)](./2.%20Healthcare,%20Pharma%20and%20Insurance%20Profiteers.md)
@@ -33,6 +35,8 @@ Fifty corporations and tightly knit sector cartels sit at the chokepoints of Ame
 - [Biggest Corporate Tax Dodgers & Subsidy Queens](./7.%20Biggest%20Corporate%20Tax%20Dodgers%20and%20Subsidy%20Queens.md)
 
 ## Master Table: Worst Big Corporations & Monopolies
+
+<UppChart id="us-household-debt-mix" />
 
 | Company | Sector | Monopoly / Market Power | Documented Offenses Against Workers, Consumers & Environment | Lobbying / Capture |
 | --- | --- | --- | --- | --- |
@@ -88,6 +92,8 @@ Fifty corporations and tightly knit sector cartels sit at the chokepoints of Ame
 | [Aramark / Sysco Foodservice Giants](./5.%20Defense,%20Aerospace,%20Rail%20and%20Industrial%20Profiteers.md#aramark-and-sysco-foodservice-giants) | Institutional Foodservice | Dominant duopoly/oligopoly in school, hospital, stadium & prison food supply | Aramark prison-food contamination, staffing & fine controversies across multiple states; Sysco blocked US Foods merger (FTC win, 2015) & aggressive institutional rebates/pricing | Extensive state procurement lobbying locking captive schools, hospitals, and prisons into long contracts |
 
 ## Core UPP Remedies Across All 50 Firms
+
+<UppChart id="healthcare-spend-vs-life" />
 
 - **Free Markets + Real Breakups:** Enforce structural antitrust breakups, outlaw algorithmic collusion and junk fees, and **nationalize repeat antitrust violators** — [Consumer Protection & Antitrust](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md)
 - **One Public Option per Major Industry:** Establish nonprofit, transparently governed public competitors in healthcare, pharma, banking, broadband, rail, and essential infrastructure — [Surplus Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) · [Public Option](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/1.%20Public%20Option.md) · [Public Pharma](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/4.%20Prescription%20Drug%20Pricing%20and%20Public%20Pharma.md)

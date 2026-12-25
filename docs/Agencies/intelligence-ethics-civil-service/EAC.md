@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. Election Assistance Commission (EAC)
 
-<UppChart id="voter-turnout-peers" />
+<UppChart id="us-household-debt-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Created by the Help America Vote Act of 2002 (HAVA), the U.S. Election Assistance Commission serves as the federal clearinghouse for election administration standards, voluntary voting-system testing and certification, HAVA grant administration, and maintenance of the National Mail Voter Registration Form. Under the United People's Party (UPP), the EAC upgrades U.S. election infrastructure into a transparent, verifiable, universally accessible public utility free of proprietary vendor secrecy.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

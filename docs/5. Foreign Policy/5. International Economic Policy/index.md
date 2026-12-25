@@ -16,11 +16,17 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # International Economic Policy
 
+<UppChart id="buybacks-vs-wage-growth" />
+
 Global trade, finance, and tax rules should raise working-class wages and accelerate clean development—not hand multinational corporations offshore tax shelters, secret ISDS tribunals, or monopolies over essential supply chains. Blanket unilateral tariffs punish households just as badly as corporate free-trade agreements that hollowed out domestic industry.
 
-The United Progress Party builds a fair, transparent global economy: worker- and carbon-conditioned trade agreements, smart strategic competition with China that out-builds rivals instead of bluffing, resilient medical and clean-tech supply chains, global minimum corporate taxation, targeted Magnitsky sanctions (with our explicit nuclear-holdout exception), and honest development partnerships free of predatory debt traps.
+<UppChart id="us-federal-debt-gdp" />
 
-<UppChart id="trade-openness-peers" />
+<UppChart id="us-household-debt-mix" />
+
+<UppChart id="top4-bank-asset-share" />
+
+The United Progress Party builds a fair, transparent global economy: worker- and carbon-conditioned trade agreements, smart strategic competition with China that out-builds rivals instead of bluffing, resilient medical and clean-tech supply chains, global minimum corporate taxation, targeted Magnitsky sanctions (with our explicit nuclear-holdout exception), and honest development partnerships free of predatory debt traps.
 
 ## Contents
 

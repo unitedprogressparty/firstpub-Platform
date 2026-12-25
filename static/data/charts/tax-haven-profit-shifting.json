@@ -1,0 +1,46 @@
+{
+  "id": "tax-haven-profit-shifting",
+  "type": "lollipop",
+  "kicker": "Tax Competition · Havens",
+  "title": "Estimated Corporate Tax Revenue Lost to Profit Shifting ($B/yr)",
+  "subtitle": "Top countries losing public revenue to offshore shell subsidiaries and low-tax conduits.",
+  "yFormat": "billions",
+  "source": "EU Tax Observatory Global Tax Evasion Report",
+  "sourceUrl": "https://www.taxobservatory.eu/publication/global-tax-evasion-report-2024/",
+  "bars": [
+    {
+      "label": "United States",
+      "value": 115,
+      "highlight": true
+    },
+    {
+      "label": "China",
+      "value": 42
+    },
+    {
+      "label": "Germany",
+      "value": 36
+    },
+    {
+      "label": "United Kingdom",
+      "value": 28
+    },
+    {
+      "label": "France",
+      "value": 26
+    },
+    {
+      "label": "India",
+      "value": 22
+    },
+    {
+      "label": "Brazil",
+      "value": 19
+    },
+    {
+      "label": "Japan",
+      "value": 18
+    }
+  ],
+  "updated": "2026-12"
+}

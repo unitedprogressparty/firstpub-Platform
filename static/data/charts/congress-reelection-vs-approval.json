@@ -1,0 +1,99 @@
+{
+  "id": "congress-reelection-vs-approval",
+  "type": "divergence-area",
+  "kicker": "Democracy · Representation",
+  "title": "House Incumbent Reelection Rate vs. Congressional Approval",
+  "subtitle": "Gerrymandered maps and donor money keep incumbent reelection near 95% even when public approval sits under 20%.",
+  "yFormat": "percent-int",
+  "source": "Gallup / OpenSecrets Reelection Statistics",
+  "sourceUrl": "https://www.opensecrets.org/elections-overview/reelection-rates",
+  "series": [
+    {
+      "id": "re",
+      "label": "House reelection rate",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 1998,
+          "y": 98,
+          "label": "1998"
+        },
+        {
+          "x": 2004,
+          "y": 98,
+          "label": "2004"
+        },
+        {
+          "x": 2008,
+          "y": 94,
+          "label": "2008"
+        },
+        {
+          "x": 2012,
+          "y": 90,
+          "label": "2012"
+        },
+        {
+          "x": 2016,
+          "y": 97,
+          "label": "2016"
+        },
+        {
+          "x": 2020,
+          "y": 95,
+          "label": "2020"
+        },
+        {
+          "x": 2024,
+          "y": 96,
+          "label": "2024"
+        }
+      ]
+    },
+    {
+      "id": "ap",
+      "label": "Public approval (avg.)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1998,
+          "y": 46,
+          "label": "1998"
+        },
+        {
+          "x": 2004,
+          "y": 41,
+          "label": "2004"
+        },
+        {
+          "x": 2008,
+          "y": 21,
+          "label": "2008"
+        },
+        {
+          "x": 2012,
+          "y": 15,
+          "label": "2012"
+        },
+        {
+          "x": 2016,
+          "y": 18,
+          "label": "2016"
+        },
+        {
+          "x": 2020,
+          "y": 23,
+          "label": "2020"
+        },
+        {
+          "x": 2024,
+          "y": 17,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "gapLabel": "Accountability gap",
+  "minY": 0,
+  "updated": "2026-12"
+}

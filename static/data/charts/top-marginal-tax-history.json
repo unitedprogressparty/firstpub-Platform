@@ -1,0 +1,51 @@
+{
+  "id": "top-marginal-tax-history",
+  "type": "dumbbell",
+  "kicker": "Tax Policy · Historical Comparison",
+  "title": "Top U.S. Federal Tax Rates: 1955 vs. 2025",
+  "subtitle": "Statutory top rates collapsed on ordinary income, capital gains, corporate profits, and large estates.",
+  "yFormat": "percent-int",
+  "startLabel": "1955",
+  "endLabel": "2025",
+  "startColor": "#5b7c8a",
+  "endColor": "#1d6576",
+  "source": "IRS Statistics of Income & Tax Policy Center",
+  "sourceUrl": "https://www.taxpolicycenter.org/statistics/historical-highest-marginal-income-tax-rates",
+  "rows": [
+    {
+      "label": "Top Ordinary Income",
+      "start": 91,
+      "end": 37,
+      "highlight": true,
+      "note": "Applies above $626K single / $751K joint in 2025"
+    },
+    {
+      "label": "Estate Tax Top Rate",
+      "start": 77,
+      "end": 40,
+      "note": "$13.99M individual exemption shields most dynastic estates"
+    },
+    {
+      "label": "Top Corporate Rate",
+      "start": 52,
+      "end": 21,
+      "highlight": true,
+      "note": "Cut permanently from 35% to 21% by 2017 TCJA"
+    },
+    {
+      "label": "Long-Term Capital Gains",
+      "start": 25,
+      "end": 20,
+      "note": "Plus 3.8% NIIT above $200K/$250K"
+    },
+    {
+      "label": "Payroll Tax Rate (Emp.)",
+      "start": 2,
+      "end": 7.65,
+      "note": "Regressive Social Security cap shields earnings over $176K"
+    }
+  ],
+  "minX": 0,
+  "maxX": 100,
+  "updated": "2026-12"
+}

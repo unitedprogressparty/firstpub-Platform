@@ -16,13 +16,23 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Environmental Policy
 
-Earth is the only living world we know, and protecting its climate, watersheds, and ecosystems is a non-negotiable duty to both current communities and future generations. For too long, environmental debate has been stuck between fossil-fuel denial and scarcity-minded red tape that blocks the very clean-energy infrastructure we need. Our environmental platform pairs hard polluter-pays accountability with technological abundance—pricing carbon honestly, deploying clean baseload power at scale, and building fast under rigorous ecological standards.
-
-We enact an upstream carbon tax and dividend with a Carbon Border Adjustment Mechanism so polluters pay while working families stay ahead, and we aggressively expand modern nuclear energy—standardized Gen-IV reactors, SMRs, closed fuel cycles, and fusion R&D—alongside solar, wind, and geothermal. Beyond energy, we harden communities against floods, heat, and wildfires, enforce circular zero-waste and producer-responsibility rules, protect 30% of lands and waters, shield independent climate science, and deliver 100% lead-pipe removal, class-wide PFAS bans, and public water rights.
-
 <UppChart id="global-temperature-anomaly" />
 
-<UppChart id="clean-energy-cost-drop" />
+Earth is the only living world we know, and protecting its climate, watersheds, and ecosystems is a non-negotiable duty to both current communities and future generations. For too long, environmental debate has been stuck between fossil-fuel denial and scarcity-minded red tape that blocks the very clean-energy infrastructure we need. Our environmental platform pairs hard polluter-pays accountability with technological abundance—pricing carbon honestly, deploying clean baseload power at scale, and building fast under rigorous ecological standards.
+
+<UppChart id="us-ghg-by-sector" />
+
+<UppChart id="lcoe-clean-vs-fossil-2010-2024" />
+
+<UppChart id="us-power-additions-mix" />
+
+<UppChart id="clean-air-pm25-progress" />
+
+<UppChart id="noaa-billion-dollar-disasters" />
+
+<UppChart id="us-water-infra-needs" />
+
+We enact an upstream carbon tax and dividend with a Carbon Border Adjustment Mechanism so polluters pay while working families stay ahead, and we aggressively expand modern nuclear energy—standardized Gen-IV reactors, SMRs, closed fuel cycles, and fusion R&D—alongside solar, wind, and geothermal. Beyond energy, we harden communities against floods, heat, and wildfires, enforce circular zero-waste and producer-responsibility rules, protect 30% of lands and waters, shield independent climate science, and deliver 100% lead-pipe removal, class-wide PFAS bans, and public water rights.
 
 ## Contents
 

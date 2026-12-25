@@ -1,0 +1,46 @@
+{
+  "id": "nih-research-vs-pharma-mkt",
+  "type": "grouped-bar",
+  "kicker": "Pharma · Spending Priorities",
+  "title": "Large Pharma Revenue Allocation: R&D vs. Marketing & Buybacks ($B)",
+  "subtitle": "Major drugmakers spend more on sales, marketing, and shareholder payouts than on discovering new medicines.",
+  "yFormat": "billions",
+  "source": "House Oversight Committee / SEC 10-K Filings (Top 14 Firms)",
+  "sourceUrl": "https://www.gao.gov/",
+  "series": [
+    {
+      "id": "rd",
+      "label": "R&D",
+      "color": "#1d6576"
+    },
+    {
+      "id": "buy",
+      "label": "Buybacks & Dividends",
+      "color": "#b84a39"
+    },
+    {
+      "id": "mkt",
+      "label": "Marketing & Admin",
+      "color": "#c78d2f"
+    }
+  ],
+  "categories": [
+    "2016–2020 Avg./yr",
+    "2021–2024 Avg./yr"
+  ],
+  "values": {
+    "rd": [
+      95,
+      118
+    ],
+    "buy": [
+      108,
+      124
+    ],
+    "mkt": [
+      125,
+      138
+    ]
+  },
+  "updated": "2026-12"
+}

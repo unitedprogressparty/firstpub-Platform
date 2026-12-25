@@ -1,0 +1,35 @@
+{
+  "id": "federal-rd-share-gdp",
+  "type": "dumbbell",
+  "kicker": "Innovation · Public Science",
+  "title": "Federal vs. Private R&D Share of U.S. GDP (%): 1964 vs. Latest",
+  "subtitle": "Public basic research—the foundation of GPS, internet, mRNA, and solar—shrank sharply relative to GDP.",
+  "yFormat": "percent",
+  "startLabel": "1964",
+  "endLabel": "2023–24",
+  "startColor": "#5b7c8a",
+  "endColor": "#1d6576",
+  "source": "NSF National Center for Science & Engineering Statistics",
+  "sourceUrl": "https://ncses.nsf.gov/",
+  "rows": [
+    {
+      "label": "Federal R&D (% GDP)",
+      "start": 1.86,
+      "end": 0.63,
+      "highlight": true
+    },
+    {
+      "label": "Business / Private R&D (% GDP)",
+      "start": 0.89,
+      "end": 2.58
+    },
+    {
+      "label": "University / Other R&D",
+      "start": 0.12,
+      "end": 0.25
+    }
+  ],
+  "minX": 0,
+  "maxX": 3.0,
+  "updated": "2026-12"
+}

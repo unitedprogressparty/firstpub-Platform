@@ -1,0 +1,81 @@
+{
+  "id": "renter-cost-burden-breakdown",
+  "type": "stacked-bar",
+  "kicker": "Housing Affordability · Renters",
+  "title": "Share of Renter Households by Rent-to-Income Burden",
+  "subtitle": "Roughly half of U.S. renter households spend over 30% of income on rent; over a quarter are severely burdened.",
+  "yFormat": "percent-int",
+  "source": "Harvard Joint Center for Housing Studies / ACS",
+  "sourceUrl": "https://www.jchs.harvard.edu/state-nations-housing",
+  "segments": [
+    {
+      "id": "ok",
+      "label": "Under 30% (Affordable)",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "mod",
+      "label": "30–50% (Cost Burdened)",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "sev",
+      "label": "Over 50% (Severely Burdened)",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "U.S. All Renters (2001)",
+      "values": {
+        "ok": 59,
+        "mod": 21,
+        "sev": 20
+      }
+    },
+    {
+      "label": "U.S. All Renters (2010)",
+      "values": {
+        "ok": 50,
+        "mod": 24,
+        "sev": 26
+      }
+    },
+    {
+      "label": "U.S. All Renters (2023)",
+      "values": {
+        "ok": 50,
+        "mod": 23,
+        "sev": 27
+      },
+      "highlight": true
+    },
+    {
+      "label": "Income Under $30K",
+      "values": {
+        "ok": 17,
+        "mod": 19,
+        "sev": 64
+      },
+      "highlight": true
+    },
+    {
+      "label": "Income $30K–$45K",
+      "values": {
+        "ok": 31,
+        "mod": 40,
+        "sev": 29
+      }
+    },
+    {
+      "label": "Income $45K–$75K",
+      "values": {
+        "ok": 61,
+        "mod": 31,
+        "sev": 8
+      }
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

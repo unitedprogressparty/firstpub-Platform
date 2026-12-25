@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Science Foundation (NSF)
 
-<UppChart id="rd-spending-peers" />
+<UppChart id="top4-bank-asset-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Chartered by the National Science Foundation Act of 1950 (`42 U.S.C. § 1861 et seq.`), NSF promotes the progress of science, national health, prosperity, and welfare through competitive, merit-reviewed grants in fundamental non-medical science, engineering, mathematics, computing, and STEM education. It is the primary federal steward of curiosity-driven basic research and foundational scientific infrastructure.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

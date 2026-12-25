@@ -1,0 +1,40 @@
+{
+  "id": "us-incarceration-vs-spending",
+  "type": "lollipop",
+  "kicker": "Mass Incarceration · Cost",
+  "title": "Average Annual Cost per State Prisoner ($K, Select States)",
+  "subtitle": "States spend more locking someone up for a year than on full-time public university tuition and housing.",
+  "yFormat": "currency-k",
+  "source": "Vera Institute of Justice / State DOC Budgets",
+  "sourceUrl": "https://www.vera.org/",
+  "bars": [
+    {
+      "label": "California",
+      "value": 132,
+      "highlight": true
+    },
+    {
+      "label": "New York",
+      "value": 115
+    },
+    {
+      "label": "Massachusetts",
+      "value": 110
+    },
+    {
+      "label": "Washington",
+      "value": 64
+    },
+    {
+      "label": "U.S. State Avg.",
+      "value": 48,
+      "highlight": true
+    },
+    {
+      "label": "Public College Tuition (Avg.)",
+      "value": 11,
+      "note": "In-state 4-year public tuition benchmark"
+    }
+  ],
+  "updated": "2026-12"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "veteran-va-vs-private-satisfaction",
+  "type": "grouped-bar",
+  "kicker": "Veterans Affairs · Public Care",
+  "title": "Patient Satisfaction: VA Hospitals vs. Private Hospitals (%)",
+  "subtitle": "Public, union-staffed VA facilities consistently score higher on overall patient rating and safety than private peers.",
+  "yFormat": "percent-int",
+  "source": "CMS Hospital Compare / VA Office of Quality & Safety",
+  "sourceUrl": "https://www.medicare.gov/care-compare/",
+  "series": [
+    {
+      "id": "va",
+      "label": "VA Medical Centers",
+      "color": "#1d6576"
+    },
+    {
+      "id": "priv",
+      "label": "Private / Non-VA Hospitals",
+      "color": "#5b7c8a"
+    }
+  ],
+  "categories": [
+    "Overall 4–5 Star",
+    "Doctor Comm.",
+    "Nurse Comm.",
+    "Care Transition"
+  ],
+  "values": {
+    "va": [
+      72,
+      82,
+      83,
+      61
+    ],
+    "priv": [
+      64,
+      79,
+      80,
+      52
+    ]
+  },
+  "updated": "2026-12"
+}

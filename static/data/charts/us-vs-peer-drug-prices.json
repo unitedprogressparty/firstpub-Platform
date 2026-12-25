@@ -1,0 +1,45 @@
+{
+  "id": "us-vs-peer-drug-prices",
+  "type": "dumbbell",
+  "kicker": "Prescription Drugs · Price Gouging",
+  "title": "Brand-Name Drug Prices: OECD Peer Median vs. U.S. List Price",
+  "subtitle": "Americans routinely pay 3× to 10× more for identical drugs developed largely with public NIH research.",
+  "yFormat": "currency",
+  "startLabel": "OECD Peer Avg.",
+  "endLabel": "U.S. Price",
+  "startColor": "#1d6576",
+  "endColor": "#b84a39",
+  "source": "RAND Corporation Prescription Drug Price Study",
+  "sourceUrl": "https://www.rand.org/pubs/research_reports/RRA788-3.html",
+  "rows": [
+    {
+      "label": "Insulin (1 vial analog)",
+      "start": 12,
+      "end": 98,
+      "highlight": true
+    },
+    {
+      "label": "Ozempic (monthly)",
+      "start": 140,
+      "end": 936,
+      "highlight": true
+    },
+    {
+      "label": "Eliquis (monthly)",
+      "start": 74,
+      "end": 529
+    },
+    {
+      "label": "Jardiance (monthly)",
+      "start": 88,
+      "end": 570
+    },
+    {
+      "label": "Xarelto (monthly)",
+      "start": 70,
+      "end": 517
+    }
+  ],
+  "minX": 0,
+  "updated": "2026-12"
+}

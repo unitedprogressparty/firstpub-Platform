@@ -16,11 +16,25 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Economic Policy
 
+<UppChart id="family-essentials-inflation" />
+
 An economy works when wealth circulates broadly through working households instead of pooling at the top of corporate monopolies and speculative real-estate shelters. For decades, working families have faced surging housing, grocery, healthcare, and energy costs while stagnant wages, private-equity buyouts, and regressive tax loopholes shifted national output upward. Our economic platform fixes the underlying structure—not through austerity or punitive consumer tariffs, but through progressive taxation, broad worker ownership, and aggressive public competition.
 
-We back free markets that actually stay free by pairing tough antitrust breakups with One Public Option per major industry, expanding housing supply alongside union-built public housing, and shifting from blanket protectionist tariffs to smart industrial investment with public equity strings. From unconditional basic income and strong private-sector unions to regenerative agriculture, clean resource extraction, and fix-it-first transit and grid modernization, every plank puts real purchasing power and national capacity back in the hands of working people.
+<UppChart id="wealth-concentration-gini-peers" />
 
-<UppChart id="family-essentials-inflation" />
+<UppChart id="top-marginal-tax-history" />
+
+<UppChart id="private-union-decline" />
+
+<UppChart id="renter-cost-burden-breakdown" />
+
+<UppChart id="agribusiness-four-firm-share" />
+
+<UppChart id="us-vs-peer-rail-transit-share" />
+
+<UppChart id="us-effective-tariff-rate" />
+
+We back free markets that actually stay free by pairing tough antitrust breakups with One Public Option per major industry, expanding housing supply alongside union-built public housing, and shifting from blanket protectionist tariffs to smart industrial investment with public equity strings. From unconditional basic income and strong private-sector unions to regenerative agriculture, clean resource extraction, and fix-it-first transit and grid modernization, every plank puts real purchasing power and national capacity back in the hands of working people.
 
 ## Contents
 

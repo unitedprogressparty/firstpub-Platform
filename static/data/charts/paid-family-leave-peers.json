@@ -1,0 +1,60 @@
+{
+  "id": "paid-family-leave-peers",
+  "type": "lollipop",
+  "kicker": "Work & Family · OECD Comparison",
+  "title": "Paid Parental Leave Available to Mothers (Weeks)",
+  "subtitle": "Total paid maternity and parental leave weeks among wealthy democracies; the U.S. mandates zero federally.",
+  "yFormat": "weeks",
+  "source": "OECD Family Database (PF2.1)",
+  "sourceUrl": "https://www.oecd.org/en/data/datasets/oecd-family-database.html",
+  "bars": [
+    {
+      "label": "Finland",
+      "value": 160,
+      "note": "Shared flexible parental allowance"
+    },
+    {
+      "label": "Norway",
+      "value": 86
+    },
+    {
+      "label": "Sweden",
+      "value": 55
+    },
+    {
+      "label": "Germany",
+      "value": 58
+    },
+    {
+      "label": "Canada",
+      "value": 51
+    },
+    {
+      "label": "Japan",
+      "value": 58
+    },
+    {
+      "label": "France",
+      "value": 42
+    },
+    {
+      "label": "United Kingdom",
+      "value": 39
+    },
+    {
+      "label": "Netherlands",
+      "value": 25
+    },
+    {
+      "label": "Australia",
+      "value": 20
+    },
+    {
+      "label": "United States",
+      "value": 0,
+      "highlight": true,
+      "note": "Only OECD member with zero federal paid leave"
+    }
+  ],
+  "updated": "2026-12"
+}

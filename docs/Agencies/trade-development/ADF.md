@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. African Development Foundation (ADF)
 
-<UppChart id="foreign-aid-peers" />
+<UppChart id="agribusiness-four-firm-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The U.S. African Development Foundation (ADF) is an independent federal agency established under the African Development Foundation Act of 1980 (22 U.S.C. § 290h et seq.) to invest directly in community-owned enterprises, agricultural cooperatives, and grassroots organizations across sub-Saharan Africa. Unlike large intermediary aid contractors, ADF awards grants directly to African-led entities in local currency, keeping ownership, governance, and revenue inside the communities the projects serve.
+
+<UppChart id="food-insecurity-snap-trend" />
 
 ## Forward-Facing UPP Governing Mandate
 

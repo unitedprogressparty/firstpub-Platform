@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingy
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -19,9 +20,9 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 11. Eastern Asia · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-eastern-asia" />
-
 <UppChart id="countries/region-eastern-asia" />
+
+<UppMap id="region-eastern-asia" />
 
 **Eastern Asia: Strategic U.S. Foreign Policy Analysis**
 
@@ -85,6 +86,8 @@ The U.S. has engaged in various treaties and partnerships in Eastern Asia, inclu
 **Economic Interests:**
 
 **Trade Relationships:**
+
+<UppChart id="countries/region-eastern-asia-gdp" />
 
 The U.S. maintains a significant trade relationship with Eastern Asian countries, with China remaining a major trading partner despite ongoing diversification. U.S.-China bilateral goods trade has contracted from earlier peaks amid successive tariff waves and supply-chain rerouting, though imbalances remain substantial. Japan and South Korea also represent critical trade and investment partners, with major bilateral flows in autos, semiconductors, machinery, energy, and services. However, persistent trade deficits and 2025–2026 tariff negotiations have elevated market access and industrial resilience as central priorities.
 
@@ -164,6 +167,8 @@ Emerging threats, including cyberattacks and military escalations, pose risks to
 Migration trends and cultural exchanges between Eastern Asia and the U.S. are significant. Public opinion towards the U.S. varies across the region, influenced by historical events, economic ties, and cultural connections. Strengthening cultural exchange programs can enhance mutual understanding and cooperation.
 
 **Shared or Divergent Societal Values:**
+
+<UppChart id="countries/region-eastern-asia-energy" />
 
 While Eastern Asia shares certain cultural values with the U.S., significant differences exist, particularly concerning governance and human rights. The U.S. must approach these differences with sensitivity while advocating for shared democratic principles.
 

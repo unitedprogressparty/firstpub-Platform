@@ -1,0 +1,46 @@
+{
+  "type": "grouped-bar",
+  "kicker": "Public Priorities · Guns vs. Health",
+  "title": "Oman: Health vs. Military Spending (% of GDP)",
+  "subtitle": "Current health expenditure compared against military spending across regional peers.",
+  "yFormat": "percent",
+  "series": [
+    {
+      "id": "hl",
+      "label": "Health Spend (% GDP)",
+      "color": "#1d6576"
+    },
+    {
+      "id": "mil",
+      "label": "Military Spend (% GDP)",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "Oman",
+    "Armenia",
+    "Kuwait",
+    "Lebanon",
+    "Qatar"
+  ],
+  "values": {
+    "hl": [
+      3.5,
+      9.3,
+      5.0,
+      5.6,
+      2.5
+    ],
+    "mil": [
+      5.7,
+      6.1,
+      4.7,
+      2.5,
+      6.5
+    ]
+  },
+  "source": "World Bank / WHO & SIPRI",
+  "sourceUrl": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS",
+  "id": "countries/oman-profile",
+  "updated": "2026-12"
+}

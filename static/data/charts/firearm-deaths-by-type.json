@@ -1,0 +1,79 @@
+{
+  "id": "firearm-deaths-by-type",
+  "type": "stacked-bar",
+  "kicker": "Gun Violence · Root Causes",
+  "title": "Annual U.S. Firearm Deaths by Cause (Thousands)",
+  "subtitle": "Suicides account for more than half of all U.S. gun deaths—pointing directly to mental health & crisis response.",
+  "yFormat": "thousands",
+  "source": "CDC WONDER Underlying Cause of Death",
+  "sourceUrl": "https://wonder.cdc.gov/",
+  "segments": [
+    {
+      "id": "sui",
+      "label": "Suicide",
+      "color": "#102b3a"
+    },
+    {
+      "id": "hom",
+      "label": "Homicide",
+      "color": "#b84a39"
+    },
+    {
+      "id": "oth",
+      "label": "Unintentional / Other",
+      "color": "#5b7c8a"
+    }
+  ],
+  "rows": [
+    {
+      "label": "2005",
+      "values": {
+        "sui": 17.0,
+        "hom": 12.4,
+        "oth": 1.3
+      }
+    },
+    {
+      "label": "2010",
+      "values": {
+        "sui": 19.4,
+        "hom": 11.1,
+        "oth": 1.2
+      }
+    },
+    {
+      "label": "2015",
+      "values": {
+        "sui": 22.0,
+        "hom": 13.0,
+        "oth": 1.3
+      }
+    },
+    {
+      "label": "2019",
+      "values": {
+        "sui": 23.9,
+        "hom": 14.4,
+        "oth": 1.4
+      }
+    },
+    {
+      "label": "2021",
+      "values": {
+        "sui": 26.3,
+        "hom": 21.0,
+        "oth": 1.5
+      }
+    },
+    {
+      "label": "2023",
+      "values": {
+        "sui": 27.3,
+        "hom": 17.9,
+        "oth": 1.5
+      },
+      "highlight": true
+    }
+  ],
+  "updated": "2026-12"
+}

@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Defense Nuclear Facilities Safety Board (DNFSB)
 
-<UppChart id="nuclear-warheads-history" />
+<UppChart id="big-tech-sp500-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Defense Nuclear Facilities Safety Board (DNFSB) is an independent executive-branch oversight body tasked with ensuring adequate protection of public health and safety at Department of Energy (DOE) defense nuclear facilities. Established by Congress under the Atomic Energy Act, it conducts technical reviews, issues formal safety recommendations, and evaluates design, construction, operation, and decommissioning hazards across the nuclear weapons complex.
+
+<UppChart id="us-power-additions-mix" />
 
 ## Forward-Facing UPP Governing Mandate
 

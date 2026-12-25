@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. Agency for Global Media (USAGM)
 
-<UppChart id="press-freedom-peers" />
+<UppChart id="buybacks-vs-wage-growth" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Governed by the U.S. International Broadcasting Act of 1994 (`22 U.S.C. § 6201 et seq.`), USAGM oversees federal and grantee-operated international media networks—including Voice of America (VOA), Radio Free Europe/Radio Liberty (RFE/RL), Radio Free Asia (RFA), Middle East Broadcasting Networks (MBN), Office of Cuba Broadcasting (OCB), and the Open Technology Fund (OTF)—tasked with delivering accurate, independent, uncensored news to audiences abroad lacking free press access.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

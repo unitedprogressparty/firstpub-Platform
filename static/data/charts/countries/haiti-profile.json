@@ -1,0 +1,55 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "Haiti: Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "Curaçao",
+      "value": 155.27,
+      "year": 2018,
+      "highlight": false
+    },
+    {
+      "label": "Aruba",
+      "value": 154.78,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Cuba",
+      "value": 124.86,
+      "year": 2024,
+      "highlight": false
+    },
+    {
+      "label": "Antigua and Barbuda",
+      "value": 118.3,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "Bahamas",
+      "value": 76.83,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Dominican Republic",
+      "value": 51.49,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Haiti",
+      "value": 15.89,
+      "year": 2025,
+      "highlight": true
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/haiti-profile",
+  "updated": "2026-12"
+}

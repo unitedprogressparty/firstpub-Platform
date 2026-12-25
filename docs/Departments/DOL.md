@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Labor (DOL)
 
-<UppChart id="private-union-decline" />
+<UppChart id="osha-inspector-coverage" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**72 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Labor (DOL) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOL.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOL)
 
@@ -15,6 +15,10 @@ import UppChart from '@site/src/components/Charts/UppChart';
 ## Positive Platform Mandate & Policy Proposals
 
 The Department of Labor enforces workplace wages, overtime, safety (OSHA), child-labor bans, and national job-training pipelines. Stagnant minimum wages, fissured gig misclassification, union-busting loopholes, and weak OSHA penalties left working people capturing almost none of fifty years of productivity gains.
+
+<UppChart id="private-union-decline" />
+
+<UppChart id="nlrb-union-petitions" />
 
 UPP rebuilds DOL as a fierce defender of working-class bargaining power: establishing a living minimum wage, strict **1.5x overtime pay above 8 hours a day or 40 hours a week** (paired with UBI so nobody is forced to work just to survive), mandatory paid time off and family leave, full-scale Federal Jobs Programs for public works, continuous paid apprenticeship pipelines, pay-equity enforcement, and zero tolerance for child-labor violations.
 
@@ -67,3 +71,7 @@ UPP rebuilds DOL as a fierce defender of working-class bargaining power: establi
 - Office of Labor-Management Standards (OLMS)
 - Office of Disability Employment Policy (ODEP) & Women's Bureau
 - Office of Workers' Compensation Programs (OWCP)
+
+<UppChart id="min-wage-vs-productivity" />
+
+<UppChart id="paid-family-leave-peers" />

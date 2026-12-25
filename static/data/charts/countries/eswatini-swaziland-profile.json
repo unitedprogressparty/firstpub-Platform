@@ -1,0 +1,43 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "Eswatini (Swaziland): Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "Lesotho",
+      "value": 157.32,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Namibia",
+      "value": 108.58,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Eswatini (Swaziland)",
+      "value": 107.59,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Botswana",
+      "value": 68.96,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "South Africa",
+      "value": 57.6,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/eswatini-swaziland-profile",
+  "updated": "2026-12"
+}

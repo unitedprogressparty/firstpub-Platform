@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Merit Systems Protection Board (MSPB)
 
-<UppChart id="political-corruption-peers" />
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Created by the Civil Service Reform Act of 1978, the Merit Systems Protection Board serves as the independent quasi-judicial guardian of the federal merit system, adjudicating employee appeals of adverse personnel actions, reviewing Office of Personnel Management rules, issuing corrective orders, and conducting empirical studies on federal workforce health. Under the United People's Party (UPP), the MSPB delivers fast, fearless, impartial protection to career public servants directly through federal law.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

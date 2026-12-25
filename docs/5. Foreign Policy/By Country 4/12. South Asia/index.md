@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Pokhara_at_dawn.jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -19,9 +20,9 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 12. South Asia · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-south-asia" />
-
 <UppChart id="countries/region-south-asia" />
+
+<UppMap id="region-south-asia" />
 
 **South Asia: Strategic U.S. Foreign Policy Analysis**
 
@@ -47,6 +48,8 @@ Finally, the rise of populism and nationalism in South Asia could lead to furthe
 
 The United States has significant strategic interests in South Asia, primarily focused on countering terrorism, promoting democratic governance, and ensuring regional stability. Historically, the U.S. has relied on Pakistan as a critical partner in its counterterrorism efforts. However, the complex relationship has faced challenges due to Pakistan's internal political dynamics and its ties with China. Recently, the U.S. has increased its partnership with India, recognizing its potential as a regional counterbalance to China and a vital ally in promoting democratic values.
 
+<UppChart id="countries/region-south-asia-gdp" />
+
 In Afghanistan, the U.S. withdrawal has left a power vacuum and a humanitarian crisis that poses risks not only to Afghans but also to neighboring countries. The Taliban's resurgence has raised concerns about the potential for increased terrorist activity and the destabilization of the region. The U.S. must navigate the delicate balance of engaging with Afghanistan to address humanitarian needs while also working to prevent a resurgence of terrorist threats that could impact South Asia and beyond.
 
 The U.S. has also focused on strengthening economic ties with South Asian countries, recognizing their growing markets and strategic resources. By promoting trade agreements and investment opportunities, the U.S. aims to bolster economic resilience in the region. This economic collaboration can serve as a means to foster stability and counter extremist ideologies that thrive in poverty-stricken areas.
@@ -66,6 +69,8 @@ South Asia encompasses several countries, including India, Pakistan, Bangladesh,
 South Asia's strategic location is pivotal for global trade routes and energy security. The region is home to vital shipping lanes, including the Arabian Sea and the Indian Ocean, which are critical for international trade. The U.S. has an interest in ensuring freedom of navigation in these waters, particularly in light of China's expanding influence. Furthermore, South Asia's role in counterterrorism efforts is crucial, as several extremist groups operate within the region, posing threats to both local and global security.
 
 **Democracy Score:**
+
+<UppChart id="countries/region-south-asia-energy" />
 
 The political landscape in South Asia is marked by democratic resilience alongside recurring institutional strain. In India, Prime Minister Narendra Modi's third term heading a BJP-led NDA coalition (since June 2024) has drawn continued debate over press freedom and minority rights. In Pakistan, heavy military influence shapes governance under Prime Minister Shehbaz Sharif's coalition, while Bangladesh transitioned from Sheikh Hasina's ouster in 2024 through an interim government to an elected BNP government under Prime Minister Tarique Rahman in February 2026. Nepal likewise experienced a generational shift in March 2026 following youth-led anti-corruption protests. Overall, the region's democracy scores vary widely, from resilient electoral democracies to Taliban-ruled Afghanistan.
 

@@ -1,0 +1,55 @@
+{
+  "type": "lollipop",
+  "kicker": "Trade Exposure · Regional Context",
+  "title": "Burundi: Trade Openness (% of GDP)",
+  "subtitle": "Combined exports and imports as a share of GDP compared against regional neighbors.",
+  "yFormat": "percent-int",
+  "bars": [
+    {
+      "label": "Djibouti",
+      "value": 238.74,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Seychelles",
+      "value": 172.29,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Mauritius",
+      "value": 134.39,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Somalia",
+      "value": 95.01,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Mozambique",
+      "value": 90.2,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Zambia",
+      "value": 85.36,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "South Sudan",
+      "value": 65.55,
+      "year": 2015,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NE.TRD.GNFS.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+  "id": "countries/burundi-profile",
+  "updated": "2026-12"
+}

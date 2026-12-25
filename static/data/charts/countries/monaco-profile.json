@@ -1,0 +1,39 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "Monaco: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "Austria",
+      "start": 53.5,
+      "end": 64.4,
+      "highlight": false
+    },
+    {
+      "label": "Belgium",
+      "start": 50.5,
+      "end": 63.6,
+      "highlight": false
+    },
+    {
+      "label": "Germany",
+      "start": 50.0,
+      "end": 63.6,
+      "highlight": false
+    },
+    {
+      "label": "France",
+      "start": 45.9,
+      "end": 55.2,
+      "highlight": false
+    }
+  ],
+  "id": "countries/monaco-profile",
+  "updated": "2026-12"
+}

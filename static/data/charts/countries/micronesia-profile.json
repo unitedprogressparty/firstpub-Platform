@@ -1,0 +1,45 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "Micronesia: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "Australia",
+      "start": 45.4,
+      "end": 60.4,
+      "highlight": false
+    },
+    {
+      "label": "New Zealand",
+      "start": 36.0,
+      "end": 48.2,
+      "highlight": false
+    },
+    {
+      "label": "Melanesia",
+      "start": 9.1,
+      "end": 13.9,
+      "highlight": false
+    },
+    {
+      "label": "Polynesia",
+      "start": 4.6,
+      "end": 8.0,
+      "highlight": false
+    },
+    {
+      "label": "Micronesia",
+      "start": 3.6,
+      "end": 4.0,
+      "highlight": true
+    }
+  ],
+  "id": "countries/micronesia-profile",
+  "updated": "2026-12"
+}

@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Mine Safety and Health Review Commission (FMSHRC)
 
-<UppChart id="co2-by-fuel-global" />
+<UppChart id="healthcare-spend-vs-life" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Federal Mine Safety and Health Review Commission is an independent adjudicatory body providing administrative trial and appellate review of contested citations, closure orders, penalty assessments, and miner retaliation claims under the Federal Mine Safety and Health Act.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

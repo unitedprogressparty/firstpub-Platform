@@ -1,0 +1,32 @@
+{
+  "id": "h1b-petition-wage-levels",
+  "type": "lollipop",
+  "kicker": "Immigration · Labor Market",
+  "title": "Share of H-1B Petitions by Wage Level (%)",
+  "subtitle": "Most H-1B petitions cluster in entry/lower wage tiers (Levels I–II), enabling outsourcing firms to undercut domestic salaries.",
+  "yFormat": "percent-int",
+  "source": "DOL Office of Foreign Labor Certification / EPI",
+  "sourceUrl": "https://www.epi.org/publication/h-1b-visas-and-prevailing-wage-levels/",
+  "bars": [
+    {
+      "label": "Level II (Low / Below Median)",
+      "value": 46,
+      "highlight": true
+    },
+    {
+      "label": "Level I (Entry Level)",
+      "value": 14,
+      "highlight": true
+    },
+    {
+      "label": "Level III (Experienced)",
+      "value": 26
+    },
+    {
+      "label": "Level IV (Fully Competent)",
+      "value": 14
+    }
+  ],
+  "maxVal": 60,
+  "updated": "2026-12"
+}

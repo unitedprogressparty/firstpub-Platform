@@ -1,0 +1,51 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "Guatemala: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "Costa Rica",
+      "start": 14.0,
+      "end": 28.4,
+      "highlight": false
+    },
+    {
+      "label": "Guatemala",
+      "start": 8.8,
+      "end": 13.0,
+      "highlight": true
+    },
+    {
+      "label": "Belize",
+      "start": 11.4,
+      "end": 12.7,
+      "highlight": false
+    },
+    {
+      "label": "El Salvador",
+      "start": 7.5,
+      "end": 12.1,
+      "highlight": false
+    },
+    {
+      "label": "Nicaragua",
+      "start": 4.9,
+      "end": 7.9,
+      "highlight": false
+    },
+    {
+      "label": "Honduras",
+      "start": 4.6,
+      "end": 6.7,
+      "highlight": false
+    }
+  ],
+  "id": "countries/guatemala-profile",
+  "updated": "2026-12"
+}

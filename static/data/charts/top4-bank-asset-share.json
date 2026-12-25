@@ -1,0 +1,40 @@
+{
+  "id": "top4-bank-asset-share",
+  "type": "dumbbell",
+  "kicker": "Banking · Concentration",
+  "title": "Top-4 U.S. Banks' Share of Industry Assets: 1990 vs. 2025",
+  "subtitle": "Post-Repeal Glass-Steagall mergers consolidated banking into four systemic giants.",
+  "yFormat": "percent-int",
+  "startLabel": "1990",
+  "endLabel": "2025",
+  "startColor": "#5b7c8a",
+  "endColor": "#1d6576",
+  "source": "FDIC Historical Banking Statistics",
+  "sourceUrl": "https://www.fdic.gov/analysis/quarterly-banking-profile",
+  "rows": [
+    {
+      "label": "Top 4 Commercial Banks",
+      "start": 16,
+      "end": 41,
+      "highlight": true
+    },
+    {
+      "label": "Credit Card Receivables",
+      "start": 34,
+      "end": 62
+    },
+    {
+      "label": "Mortgage Servicing (Top 5)",
+      "start": 21,
+      "end": 39
+    },
+    {
+      "label": "Local Bank Branches Share",
+      "start": 56,
+      "end": 31
+    }
+  ],
+  "minX": 0,
+  "maxX": 75,
+  "updated": "2026-12"
+}

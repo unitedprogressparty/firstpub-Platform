@@ -16,6 +16,10 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 The U.S. Agency for International Development carries out civilian humanitarian relief, global health, clean water, agricultural resilience, and grassroots democratic support abroad. Gutting civilian aid destabilizes entire regions, accelerates preventable disease and famine, and hands strategic influence to authoritarian rivals.
 
+<UppChart id="global-extreme-poverty-1990-2025" />
+
+<UppChart id="global-child-mortality-collapse" />
+
 UPP rebuilds and modernizes USAID around measurable human impact: guaranteeing basic nutrition, clean water (WASH), and primary care for every child worldwide, scaling international clean-energy microgrids and drought-resilient farming, backing local grassroots democracy, women's equality, and Indigenous land rights, and auditing every dollar transparently so aid reaches communities instead of Beltway contractors.
 
 ### Lead Policy Proposals Assigned to USAID (9 Planks)
@@ -64,3 +68,7 @@ UPP rebuilds and modernizes USAID around measurable human impact: guaranteeing b
 - Bureau for Democracy, Human Rights, and Governance
 - Regional Bureaus (Africa, Asia, Europe & Eurasia, Latin America & Caribbean, Middle East)
 - USAID Office of Inspector General
+
+<UppChart id="unhcr-forced-displacement" />
+
+<UppChart id="global-clean-vs-fossil-invest" />

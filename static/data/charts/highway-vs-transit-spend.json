@@ -1,0 +1,58 @@
+{
+  "id": "highway-vs-transit-spend",
+  "type": "grouped-bar",
+  "kicker": "Transportation · Federal Capital",
+  "title": "Federal Surface Transport Spending: Highways vs. Transit ($B)",
+  "subtitle": "Federal outlays still skew roughly 3-to-1 toward highway expansion over local public transit.",
+  "yFormat": "billions",
+  "source": "CBO Public Spending on Transportation & Water Infrastructure",
+  "sourceUrl": "https://www.cbo.gov/topics/transportation-and-infrastructure",
+  "series": [
+    {
+      "id": "hwy",
+      "label": "Highways",
+      "color": "#b84a39"
+    },
+    {
+      "id": "trn",
+      "label": "Public Transit",
+      "color": "#1d6576"
+    },
+    {
+      "id": "rail",
+      "label": "Intercity Rail",
+      "color": "#3f7d58"
+    }
+  ],
+  "categories": [
+    "2010",
+    "2015",
+    "2019",
+    "2022",
+    "2024"
+  ],
+  "values": {
+    "hwy": [
+      41,
+      44,
+      46,
+      51,
+      61
+    ],
+    "trn": [
+      13,
+      12,
+      13,
+      21,
+      18
+    ],
+    "rail": [
+      2,
+      2,
+      2,
+      5,
+      8
+    ]
+  },
+  "updated": "2026-12"
+}

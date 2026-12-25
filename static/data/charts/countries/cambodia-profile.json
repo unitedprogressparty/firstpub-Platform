@@ -1,0 +1,51 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "Cambodia: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "Brunei",
+      "start": 100.3,
+      "end": 79.2,
+      "highlight": false
+    },
+    {
+      "label": "Vietnam",
+      "start": 4.3,
+      "end": 15.5,
+      "highlight": false
+    },
+    {
+      "label": "Indonesia",
+      "start": 6.1,
+      "end": 15.1,
+      "highlight": false
+    },
+    {
+      "label": "Laos",
+      "start": 2.9,
+      "end": 8.9,
+      "highlight": false
+    },
+    {
+      "label": "Cambodia",
+      "start": 1.9,
+      "end": 7.3,
+      "highlight": true
+    },
+    {
+      "label": "Timor-Leste (East Timo",
+      "start": 3.8,
+      "end": 4.2,
+      "highlight": false
+    }
+  ],
+  "id": "countries/cambodia-profile",
+  "updated": "2026-12"
+}

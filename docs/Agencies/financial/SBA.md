@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Small Business Administration (SBA)
 
-<UppChart id="manufacturing-employment" />
+<UppChart id="nlrb-union-petitions" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Small Business Administration delivers guaranteed capital, direct disaster-relief loans, federal procurement access, export support, and entrepreneurial counseling to eligible independent businesses across the United States. Operating as a Cabinet-level independent agency, its core mandate is to counteract big-bank credit rationing and monopoly concentration so small enterprises can launch, innovate, and compete on fair terms.
+
+<UppChart id="us-household-debt-mix" />
 
 ## Forward-Facing UPP Governing Mandate
 

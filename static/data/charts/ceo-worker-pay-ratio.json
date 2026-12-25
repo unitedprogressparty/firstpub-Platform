@@ -1,0 +1,86 @@
+{
+  "id": "ceo-worker-pay-ratio",
+  "type": "single-area",
+  "kicker": "Executive Pay · Distribution",
+  "title": "CEO-to-Typical-Worker Pay Ratio at Top U.S. Firms",
+  "subtitle": "Realized compensation of CEOs at the 350 largest U.S. public companies relative to typical worker pay.",
+  "yFormat": "ratio",
+  "source": "Economic Policy Institute CEO Pay Report",
+  "sourceUrl": "https://www.epi.org/publication/ceo-pay-in-2023/",
+  "series": [
+    {
+      "id": "ceo-worker-pay-ratio",
+      "label": "CEO-to-Typical-Worker Pay Ratio ",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1965,
+          "y": 21,
+          "label": "1965"
+        },
+        {
+          "x": 1973,
+          "y": 22,
+          "label": "1973"
+        },
+        {
+          "x": 1978,
+          "y": 31,
+          "label": "1978"
+        },
+        {
+          "x": 1989,
+          "y": 61,
+          "label": "1989"
+        },
+        {
+          "x": 1995,
+          "y": 121,
+          "label": "1995"
+        },
+        {
+          "x": 2000,
+          "y": 383,
+          "label": "2000"
+        },
+        {
+          "x": 2007,
+          "y": 344,
+          "label": "2007"
+        },
+        {
+          "x": 2010,
+          "y": 215,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 286,
+          "label": "2015"
+        },
+        {
+          "x": 2019,
+          "y": 307,
+          "label": "2019"
+        },
+        {
+          "x": 2021,
+          "y": 399,
+          "label": "2021"
+        },
+        {
+          "x": 2023,
+          "y": 290,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 281,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

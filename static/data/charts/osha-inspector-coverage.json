@@ -1,0 +1,30 @@
+{
+  "id": "osha-inspector-coverage",
+  "type": "dumbbell",
+  "kicker": "DOL / OSHA · Worker Safety",
+  "title": "OSHA Inspectors per Million U.S. Workers: 1980 vs. 2025",
+  "subtitle": "Staffing erosion means OSHA can inspect an average U.S. workplace roughly once every 180+ years.",
+  "yFormat": "decimal1",
+  "startLabel": "1980",
+  "endLabel": "2024–25",
+  "startColor": "#1d6576",
+  "endColor": "#b84a39",
+  "source": "AFL-CIO Death on the Job / DOL OSHA",
+  "sourceUrl": "https://www.osha.gov/data",
+  "rows": [
+    {
+      "label": "Federal OSHA Inspectors / 1M Workers",
+      "start": 14.8,
+      "end": 5.3,
+      "highlight": true
+    },
+    {
+      "label": "Total Fed + State Inspectors / 1M",
+      "start": 29.5,
+      "end": 11.4
+    }
+  ],
+  "minX": 0,
+  "maxX": 32,
+  "updated": "2026-12"
+}

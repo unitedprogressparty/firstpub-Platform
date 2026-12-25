@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. International Trade Commission (USITC)
 
-<UppChart id="tariff-rates-history" />
+<UppChart id="top4-bank-asset-share" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The U.S. International Trade Commission (USITC) is an independent, nonpartisan, quasi-judicial federal agency established under the Tariff Act of 1930 (19 U.S.C. § 1330 et seq.). It adjudicates antidumping, countervailing-duty, global safeguard, and Section 337 unfair-import investigations, maintains the Harmonized Tariff Schedule of the United States, and delivers empirical economic research on trade policy impacts to Congress and the executive branch. Its institutional design centers on objective evidentiary standards rather than partisan protectionism.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

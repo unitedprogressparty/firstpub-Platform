@@ -1,0 +1,66 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Clean Energy · Final Consumption",
+  "title": "Suriname: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption from renewables compared to regional peers.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Uruguay",
+      "highlight": false,
+      "values": {
+        "ren": 57.8,
+        "non": 42.2
+      }
+    },
+    {
+      "label": "Venezuela",
+      "highlight": false,
+      "values": {
+        "ren": 33.7,
+        "non": 66.3
+      }
+    },
+    {
+      "label": "Suriname",
+      "highlight": true,
+      "values": {
+        "ren": 14.5,
+        "non": 85.5
+      }
+    },
+    {
+      "label": "Bolivia",
+      "highlight": false,
+      "values": {
+        "ren": 12.8,
+        "non": 87.2
+      }
+    },
+    {
+      "label": "Argentina",
+      "highlight": false,
+      "values": {
+        "ren": 9.2,
+        "non": 90.8
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/suriname-profile",
+  "updated": "2026-12"
+}

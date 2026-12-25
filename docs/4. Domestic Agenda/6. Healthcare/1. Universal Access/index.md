@@ -16,11 +16,17 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Universal Access
 
+<UppChart id="national-debt-gdp" />
+
 No resident of the United States should ever skip an insulin dose, ignore an infected tooth, or go bankrupt after an emergency room visit. Yet tying care to private insurance monopolies leaves tens of millions underinsured and forces patients to battle prior-authorization denials and inflated drug prices just to stay alive. Universal access means every person can walk into a clinic or pharmacy and get treated promptly—with zero deductibles, zero surprise bills, and zero financial ruin.
 
-We deliver universal care through a practical dual-track design that uses direct public competition to lower prices across the entire market. On Track One, an at-cost federal Public Option competes on exchanges alongside existing private insurance using Medicare-anchored rates to force private premiums down. On Track Two, Free National Healthcare builds federally run public hospitals and community clinics providing care—including full dental services—completely free at the point of use, backed by an at-cost Federal Public Generic and Biosimilar Manufacturer.
-
 <UppChart id="healthcare-spend-vs-life" />
+
+<UppChart id="us-household-debt-mix" />
+
+<UppChart id="us-vs-peer-drug-prices" />
+
+We deliver universal care through a practical dual-track design that uses direct public competition to lower prices across the entire market. On Track One, an at-cost federal Public Option competes on exchanges alongside existing private insurance using Medicare-anchored rates to force private premiums down. On Track Two, Free National Healthcare builds federally run public hospitals and community clinics providing care—including full dental services—completely free at the point of use, backed by an at-cost Federal Public Generic and Biosimilar Manufacturer.
 
 ## Contents
 

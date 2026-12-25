@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. Commission on Civil Rights (USCCR)
 
-<UppChart id="inequality-gini-peers" />
+<UppChart id="competitive-house-seats-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 First established by the Civil Rights Act of 1957 and reauthorized as a bipartisan independent fact-finding commission, the U.S. Commission on Civil Rights investigates allegations of voting deprivation and discrimination, studies federal enforcement of civil-rights laws, monitors equal-protection compliance across public and private life, and issues formal reports and recommendations to the President, Congress, and the public. Under the United People's Party (UPP), the USCCR functions as a fearless, rigorously empirical watchdog armed with real investigative teeth.
+
+<UppChart id="dark-money-outside-spending" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -16,11 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Climate, Environment & Global Commons
 
+<UppChart id="food-prices-vs-cpi" />
+
 Shared planetary systems—the atmosphere, freshwater basins, rainforests, oceans, orbital space, and frontier technologies—cannot survive unilateral retreat or unregulated corporate extraction. Rejoining global climate leadership after the January 2026 Paris Agreement exit is only the starting point.
 
-Our platform pairs rapid decarbonization and clean-energy finance with binding treaties against plastic and chemical pollution, transboundary river agreements, forest protection, a moratorium on reckless deep-sea seabed mining, rules against orbital debris and weaponization, and democratic guardrails for frontier AI and biotechnology.
+<UppChart id="agribusiness-four-firm-share" />
 
-<UppChart id="co2-by-fuel-global" />
+<UppChart id="big-tech-sp500-share" />
+
+Our platform pairs rapid decarbonization and clean-energy finance with binding treaties against plastic and chemical pollution, transboundary river agreements, forest protection, a moratorium on reckless deep-sea seabed mining, rules against orbital debris and weaponization, and democratic guardrails for frontier AI and biotechnology.
 
 ## Contents
 

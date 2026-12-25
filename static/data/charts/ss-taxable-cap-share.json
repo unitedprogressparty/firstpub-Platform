@@ -1,0 +1,49 @@
+{
+  "id": "ss-taxable-cap-share",
+  "type": "grouped-bar",
+  "kicker": "Social Security · Solvency",
+  "title": "Share of Total U.S. Earnings Subject to Payroll Tax",
+  "subtitle": "High-earner wage growth above the cap eroded the share of income funding Social Security from 90% to ~82%.",
+  "yFormat": "percent-int",
+  "source": "Social Security Administration Trustees Report",
+  "sourceUrl": "https://www.ssa.gov/oact/tr/",
+  "series": [
+    {
+      "id": "taxed",
+      "label": "Taxed Below Cap",
+      "color": "#1d6576"
+    },
+    {
+      "id": "exempt",
+      "label": "Exempt Above Cap",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "1983",
+    "1990",
+    "2000",
+    "2010",
+    "2020",
+    "2024"
+  ],
+  "values": {
+    "taxed": [
+      90,
+      87,
+      84,
+      83,
+      82,
+      81
+    ],
+    "exempt": [
+      10,
+      13,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "updated": "2026-12"
+}

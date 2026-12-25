@@ -1,0 +1,45 @@
+{
+  "id": "global-nuclear-warheads-1986-2026",
+  "type": "dumbbell",
+  "kicker": "Nuclear Proliferation · Drawdown",
+  "title": "Estimated Nuclear Warhead Inventories: 1986 Peak vs. 2025–26",
+  "subtitle": "Global stockpiles fell sharply after the Cold War—but ~12,100 warheads remain with New START lapsed in Feb 2026.",
+  "yFormat": "number",
+  "startLabel": "1986 Peak",
+  "endLabel": "2025–26",
+  "startColor": "#5b7c8a",
+  "endColor": "#b84a39",
+  "source": "Federation of American Scientists Status of World Nuclear Forces",
+  "sourceUrl": "https://fas.org/initiative/status-world-nuclear-forces/",
+  "rows": [
+    {
+      "label": "Russia / USSR",
+      "start": 40159,
+      "end": 5449,
+      "highlight": true
+    },
+    {
+      "label": "United States",
+      "start": 23317,
+      "end": 5044,
+      "highlight": true
+    },
+    {
+      "label": "China",
+      "start": 235,
+      "end": 600
+    },
+    {
+      "label": "France",
+      "start": 420,
+      "end": 290
+    },
+    {
+      "label": "United Kingdom",
+      "start": 300,
+      "end": 225
+    }
+  ],
+  "minX": 0,
+  "updated": "2026-12"
+}

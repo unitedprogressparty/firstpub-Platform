@@ -1,0 +1,35 @@
+{
+  "id": "fda-user-fee-share",
+  "type": "dumbbell",
+  "kicker": "FDA · Regulatory Capture",
+  "title": "Industry User-Fee Share of FDA Drug Review Budget (%)",
+  "subtitle": "User fees tie agency payroll directly to the pharma companies it regulates—undermining public independence.",
+  "yFormat": "percent-int",
+  "startLabel": "1993 (Pre-PDUFA)",
+  "endLabel": "FY2024",
+  "startColor": "#1d6576",
+  "endColor": "#b84a39",
+  "source": "FDA Budget Justifications / GAO",
+  "sourceUrl": "https://www.fda.gov/about-fda/reports/budget-reports",
+  "rows": [
+    {
+      "label": "Human Drug Review Budget",
+      "start": 7,
+      "end": 66,
+      "highlight": true
+    },
+    {
+      "label": "Medical Device Review Budget",
+      "start": 0,
+      "end": 41
+    },
+    {
+      "label": "Total FDA Budget (All Centers)",
+      "start": 4,
+      "end": 46
+    }
+  ],
+  "minX": 0,
+  "maxX": 75,
+  "updated": "2026-12"
+}

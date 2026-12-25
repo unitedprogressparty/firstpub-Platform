@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Noor_1_and_2_-_Ouarz
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 # Northern Africa: Strategic U.S. Foreign Policy Analysis
@@ -21,15 +22,17 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 1. Northern Africa · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-northern-africa" />
-
 <UppChart id="countries/region-northern-africa" />
+
+<UppMap id="region-northern-africa" />
 
 ---
 
 ## Preface
 
 Northern Africa is not a buffer zone for Europe or an annex to Middle Eastern security politics. Stretching from the Atlantic through the Strait of Gibraltar, across the Mediterranean, and down the Red Sea, **Algeria, Egypt, Libya, Morocco, Sudan, Tunisia, and Western Sahara** anchor global shipping, European energy diversification, Nile Basin survival, and continental integration—while holding vast solar, wind, and green-hydrogen capacity.
+
+<UppChart id="countries/region-northern-africa-gdp" />
 
 For decades, Washington traded accountability for short-term "stability," underwriting entrenched autocrats while ignoring civic erosion. By late 2026, that bargain has failed visibly. Sudan is fractured by catastrophic civil war; Libya remains divided; Tunisia's democratic opening has closed; and transactional deals over Western Sahara have deepened Algerian–Moroccan rivalry. U.S. policy must replace double standards with consistent human-rights law, humanitarian urgency, clean-energy co-investment, and principled diplomacy.
 
@@ -114,6 +117,8 @@ Between January 2025 and late 2026, Trump's second term inflicted acute humanita
 ## 5. United Progress Party Policy Goals
 
 A United Progress Party administration builds a law-based regional strategy aligned with [Democracy and Human Rights](../../4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md), [Climate Change](../../6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md), and [Rebuilding Trust With Allies](../../2.%20Rebuilding%20Trust%20With%20Allies%20in%20the%20Global%20Order.md):
+
+<UppChart id="countries/region-northern-africa-energy" />
 
 1. **Consistent Human Rights & Leahy Law Enforcement:** Apply Leahy vetting and statutory conditions uniformly—zero double standards. Tie Egypt's $1.3 billion military aid to verified political-prisoner releases, judicial independence, NGO freedom, and economic transparency, and hold Tunisia, Algeria, Morocco, and Libyan factions to the same bar. Counter organized extremist or supremacist state capture under our discretionary [Anti-Appeasement and Early Fascist Containment](../../4.%20Diplomacy,%20Law%20and%20Human%20Rights/3.%20Anti-Appeasement%20Doctrine.md) standards.
 2. **Sudan Humanitarian Surge & Accountability:** Restore USAID food, medical, and DART response corridors across Sudan, Chad, and Egypt. Impose secondary sanctions and arms-embargo enforcement on every external sponsor and gold-smuggling network arming SAF or RSF atrocities, and back AU/UN civilian transition mediation.

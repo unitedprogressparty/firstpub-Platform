@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Office of Government Ethics (OGE)
 
-<UppChart id="political-corruption-peers" />
+<UppChart id="big-three-sp500-voting" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Established by the Ethics in Government Act of 1978, the Office of Government Ethics sets executive-branch conflict-of-interest standards, reviews public financial-disclosure reports of senior officials, oversees Qualified Blind Trusts and divestiture agreements, and coordinates ethics compliance across every federal agency. Under the United People's Party (UPP), OGE enforces strict, loophole-free integrity rules ensuring public office serves exclusively as a public trust.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -16,6 +16,10 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Health and Human Services (CMS, FDA, CDC, NIH, SAMHSA) governs American medicine, drug approvals, biomedical research, and public health. Today, taxpayers fund billions in NIH breakthroughs only to watch pharmaceutical monopolies sell those cures back at four-thousand-dollar markups while private insurers deny care to pad margins.
 
+<UppChart id="us-vs-peer-drug-prices" />
+
+<UppChart id="overdose-deaths-by-substance" />
+
 Our platform builds a **dual-track universal health system**: we keep private insurance, keep public insurance and subsidies, and make the existing system robust—while building an entirely new, totally free national healthcare system with federally constructed hospitals and clinics alongside a sliding-scale Public Option. HHS integrates universal free dental and behavioral care, deploys 24/7 clinical 988 mobile crisis teams independent of police, shifts drug scheduling away from law enforcement to medical science, modernizes FDA review for breakthrough therapies and cultivated foods, and keeps taxpayer-funded cures in the public domain.
 
 ### Lead Policy Proposals Assigned to HHS (CMS, FDA, CDC, NIH, SAMHSA) (18 Planks)
@@ -100,3 +104,7 @@ Our platform builds a **dual-track universal health system**: we keep private in
 - Office for Civil Rights (OCR)
 - Office of Inspector General (OIG)
 - Office of the National Coordinator for Health Information Technology (ONC)
+
+<UppChart id="maternal-mortality-peers" />
+
+<UppChart id="fda-user-fee-share" />

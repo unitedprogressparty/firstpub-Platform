@@ -16,11 +16,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Global Health, Food & Human Mobility
 
+<UppChart id="us-vs-peer-drug-prices" />
+
 Pandemics, famine, prohibition-driven cartel violence, mass displacement, and rapid urban growth are all connected human-scale challenges. Treating them as border-wall problems—or walking out of global health agencies—turns manageable crises into chronic catastrophes.
 
-The United Progress Party puts human survival and dignity first: rejoining the WHO and restoring PEPFAR and primary-care systems, replacing the failed global war on drugs with public-health harm reduction, protecting food systems from speculation and conflict, pairing humane migration rules with root-causes investment, and helping growing cities build clean transit, sanitation, and resilient housing.
+<UppChart id="healthcare-spend-vs-life" />
 
-<UppChart id="global-life-expectancy-rise" />
+<UppChart id="agribusiness-four-firm-share" />
+
+The United Progress Party puts human survival and dignity first: rejoining the WHO and restoring PEPFAR and primary-care systems, replacing the failed global war on drugs with public-health harm reduction, protecting food systems from speculation and conflict, pairing humane migration rules with root-causes investment, and helping growing cities build clean transit, sanitation, and resilient housing.
 
 ## Contents
 

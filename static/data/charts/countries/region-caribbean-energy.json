@@ -1,0 +1,89 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Caribbean · Clean Transition",
+  "title": "Caribbean: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption derived from renewable sources.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Haiti",
+      "values": {
+        "ren": 76.7,
+        "non": 23.3
+      }
+    },
+    {
+      "label": "Cuba",
+      "values": {
+        "ren": 20.9,
+        "non": 79.1
+      }
+    },
+    {
+      "label": "Dominican Republic",
+      "values": {
+        "ren": 14.8,
+        "non": 85.2
+      }
+    },
+    {
+      "label": "Jamaica",
+      "values": {
+        "ren": 10.5,
+        "non": 89.5
+      }
+    },
+    {
+      "label": "Grenada",
+      "values": {
+        "ren": 10.0,
+        "non": 90.0
+      }
+    },
+    {
+      "label": "Saint Lucia",
+      "values": {
+        "ren": 9.7,
+        "non": 90.3
+      }
+    },
+    {
+      "label": "Dominica",
+      "values": {
+        "ren": 8.9,
+        "non": 91.1
+      }
+    },
+    {
+      "label": "Aruba",
+      "values": {
+        "ren": 8.8,
+        "non": 91.2
+      }
+    },
+    {
+      "label": "Barbados",
+      "values": {
+        "ren": 5.5,
+        "non": 94.5
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/region-caribbean-energy",
+  "updated": "2026-12"
+}

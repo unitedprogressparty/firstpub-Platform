@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Independent Financial Watchdogs (CFPB, SEC, FTC, Fed)
 
-<UppChart id="wealth-share-top-vs-bottom" />
+<UppChart id="private-union-decline" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**289 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Independent Financial & Consumer Watchdogs (CFPB, SEC, FTC, Fed) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/Financial_and_Market_Regulators.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=CFPB)
 
@@ -22,6 +22,8 @@ Each regulator in this group now has its own dedicated, forward-facing governing
 ## Positive Platform Mandate & Policy Proposals
 
 The Federal Reserve, FTC, SEC, and CFPB referee money, credit, antitrust, and consumer protection. Decades of deregulation tolerated wave after wave of corporate consolidation, junk fees, Wall Street self-dealing, surveillance-ad data harvesting, and Fed rate hikes that deliberately spiked unemployment to cool wages.
+
+<UppChart id="us-federal-debt-gdp" />
 
 UPP directs these independent watchdogs to put workers and real markets first: aligning Federal Reserve policy with full employment, breaking monopoly choke points through aggressive FTC/DOJ antitrust enforcement, advancing Shared-Risk Employee Equity and **One Public Option per Major Industry** competing transparently alongside private firms, passing strict federal data-privacy protections, and enforcing clawbacks and whistleblower bounties against corporate fraud.
 

@@ -1,0 +1,43 @@
+{
+  "type": "grouped-bar",
+  "kicker": "Public Priorities · Guns vs. Health",
+  "title": "North Korea: Health vs. Military Spending (% of GDP)",
+  "subtitle": "Current health expenditure compared against military spending across regional peers.",
+  "yFormat": "percent",
+  "series": [
+    {
+      "id": "hl",
+      "label": "Health Spend (% GDP)",
+      "color": "#1d6576"
+    },
+    {
+      "id": "mil",
+      "label": "Military Spend (% GDP)",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "China",
+    "Japan",
+    "Mongolia",
+    "South Korea"
+  ],
+  "values": {
+    "hl": [
+      5.9,
+      10.7,
+      6.1,
+      8.7
+    ],
+    "mil": [
+      1.7,
+      1.4,
+      0.9,
+      2.6
+    ]
+  },
+  "source": "World Bank / WHO & SIPRI",
+  "sourceUrl": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS",
+  "id": "countries/north-korea-profile",
+  "updated": "2026-12"
+}

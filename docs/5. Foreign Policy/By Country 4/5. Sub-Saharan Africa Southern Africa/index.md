@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Heading_South_to_Nel
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -19,9 +20,9 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 5. Sub-Saharan Africa Southern Africa · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-sub-saharan-africa-southern-africa" />
-
 <UppChart id="countries/region-sub-saharan-africa-southern-africa" />
+
+<UppMap id="region-sub-saharan-africa-southern-africa" />
 
 **Sub-Saharan Africa: Southern Africa: Strategic U.S. Foreign Policy Analysis**
 
@@ -45,6 +46,8 @@ Lastly, the rise of non-state actors and regional insurgencies poses a growing t
 
 The United States has significant interests in Southern Africa, particularly concerning counterterrorism, energy security, and trade relations. The region is rich in natural resources, including minerals and fossil fuels, making it strategically important for global supply chains. Countries like South Africa and Namibia are vital partners in addressing climate change, renewable energy initiatives, and sustainable development. In recent years, the U.S. has supported various programs aimed at economic growth, health initiatives, and democratic governance, which align with regional priorities.
 
+<UppChart id="countries/region-sub-saharan-africa-southern-africa-gdp" />
+
 In the future, the U.S. would like to see Southern African nations take a more active role in regional security initiatives. This could involve increased collaboration on counterterrorism efforts, particularly in addressing the insurgency in Mozambique. By fostering partnerships that enhance the capacity of local governments to respond to security threats, the U.S. can help stabilize the region while also safeguarding its own strategic interests. Additionally, enhancing trade agreements would provide mutual economic benefits and strengthen ties between the U.S. and Southern Africa.
 
 Southern Africa also needs substantial support from the U.S. to tackle its domestic challenges, particularly in governance and economic diversification. Many countries in the region are navigating commodity downturns—such as Botswana's natural diamond slump—alongside export disruption from 2025–2026 U.S. tariff shifts and recurring drought, requiring investment in technology, infrastructure, and education. The U.S. can play a crucial role by facilitating access to capital, providing technical assistance, and supporting initiatives that promote entrepreneurship and job creation. 
@@ -64,6 +67,8 @@ Southern Africa comprises several countries, with South Africa being the most pr
 Southern Africa holds strategic importance due to its vast natural resources, including gold, diamonds, and platinum, which are critical to global markets. The region's geopolitical position also offers crucial trade routes, particularly for energy supplies from the continent to international markets. U.S. interests in energy security are directly linked to Southern Africa's capacity for renewable energy generation, which has the potential to contribute significantly to global energy needs while combating climate change. Furthermore, Southern Africa is a key player in regional stability, and fostering partnerships is essential for countering terrorism and promoting economic resilience.
 
 **Democracy Score:**
+
+<UppChart id="countries/region-sub-saharan-africa-southern-africa-energy" />
 
 The political landscape in Southern Africa is diverse, with significant variations in governance practices and notable democratic milestones alongside pockets of authoritarian entrenchment. South Africa remains classified as "Free" (Freedom House 2025–2026 score: 81/100) and demonstrated democratic resilience in 2024 when the African National Congress (ANC) lost its outright majority and formed a coalition Government of National Unity (GNU) under President Cyril Ramaphosa with the Democratic Alliance (DA) and smaller parties, though corruption and inequality remain pressing concerns. Botswana achieved a historic peaceful transfer of power in October 2024, ending 58 years of Botswana Democratic Party (BDP) rule under President Duma Boko's Umbrella for Democratic Change (UDC) (Freedom House: 75/100, "Free"), and Namibia inaugurated its first female president, Netumbo Nandi-Ndaitwah (SWAPO), in March 2025 (Freedom House: 73/100, "Free"). Lesotho remains "Free" (67/100 in 2026) despite fragile coalition politics. By contrast, Eswatini remains an absolute monarchy ("Not Free," 17/100), and Zimbabwe's ruling party has intensified authoritarian consolidation—culminating in July 2026 constitutional changes extending President Emmerson Mnangagwa's term to 2030.
 

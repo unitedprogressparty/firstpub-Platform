@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Endowment for the Humanities (NEH)
 
-<UppChart id="schooling-years-progress" />
+<UppChart id="us-household-debt-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Authorized under the National Foundation on the Arts and the Humanities Act of 1965 (`20 U.S.C. § 951 et seq.`), the NEH strengthens democratic citizenship and public understanding through competitive grants and state-council partnerships in history, literature, philosophy, civics, languages, ethics, and cultural preservation. It supports independent scholarship, public programming, archival conservation, and humanities education nationwide.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -16,11 +16,23 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Social Policy
 
+<UppChart id="relative-poverty-peers" />
+
 A free society protects every person's equal rights, constitutional liberties, and material dignity without trading away one freedom to defend another. Our social policy pairs bold material guarantees—Housing First, universal public education with zero voucher diversion, local journalism, and anti-corruption enforcement—with uncompromising defense of civil liberties and the Second Amendment.
 
-That also means breaking cleanly with failed politics on both sides: ending mass incarceration, qualified immunity, and abusive police unions while refusing to disarm ordinary citizens, welcoming orderly legal immigration while abolishing H-1B wage abuse, legalizing cannabis, and rooting out legalized bribery in government and education.
+<UppChart id="us-homelessness-pit" />
 
-<UppChart id="relative-poverty-peers" />
+<UppChart id="incarceration-rate-peers" />
+
+<UppChart id="teacher-pay-penalty" />
+
+<UppChart id="firearm-deaths-by-type" />
+
+<UppChart id="dark-money-outside-spending" />
+
+<UppChart id="local-newsroom-jobs" />
+
+That also means breaking cleanly with failed politics on both sides: ending mass incarceration, qualified immunity, and abusive police unions while refusing to disarm ordinary citizens, welcoming orderly legal immigration while abolishing H-1B wage abuse, legalizing cannabis, and rooting out legalized bribery in government and education.
 
 ## Contents
 

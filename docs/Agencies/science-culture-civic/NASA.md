@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Aeronautics and Space Administration (NASA)
 
-<UppChart id="space-launches-history" />
+<UppChart id="us-defense-vs-diplomacy-budget" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Established under the National Aeronautics and Space Act of 1958 (`51 U.S.C. § 20101 et seq.`), NASA directs peaceful U.S. civil aeronautics, space science, Earth observation, and exploration. Its mandate requires expanding human knowledge of Earth and the universe, advancing non-military aerospace technology, sharing scientific findings publicly, and cooperating with international partners for peaceful purposes.
+
+<UppChart id="big-tech-sp500-share" />
 
 ## Forward-Facing UPP Governing Mandate
 

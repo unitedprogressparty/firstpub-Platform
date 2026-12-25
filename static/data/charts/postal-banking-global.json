@@ -1,0 +1,45 @@
+{
+  "id": "postal-banking-global",
+  "type": "dumbbell",
+  "kicker": "Public Banking · USPS",
+  "title": "Financial Inclusion: Unbanked/Underbanked Adults (%)",
+  "subtitle": "Countries offering simple postal banking at every post office slash payday-lending dependence.",
+  "yFormat": "percent",
+  "startLabel": "Unbanked",
+  "endLabel": "Unbanked + Underbanked",
+  "startColor": "#b84a39",
+  "endColor": "#c78d2f",
+  "source": "World Bank Global Findex / FDIC Unbanked Survey",
+  "sourceUrl": "https://www.fdic.gov/household-survey",
+  "rows": [
+    {
+      "label": "United States (No Postal Bank)",
+      "start": 4.2,
+      "end": 18.4,
+      "highlight": true
+    },
+    {
+      "label": "France (La Banque Postale)",
+      "start": 0.9,
+      "end": 3.5
+    },
+    {
+      "label": "Japan (Japan Post Bank)",
+      "start": 1.5,
+      "end": 4.0
+    },
+    {
+      "label": "United Kingdom (Post Office)",
+      "start": 1.1,
+      "end": 3.2
+    },
+    {
+      "label": "Germany (Postbank)",
+      "start": 0.6,
+      "end": 2.4
+    }
+  ],
+  "minX": 0,
+  "maxX": 22,
+  "updated": "2026-12"
+}

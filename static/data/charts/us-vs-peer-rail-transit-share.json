@@ -1,0 +1,62 @@
+{
+  "id": "us-vs-peer-rail-transit-share",
+  "type": "grouped-bar",
+  "kicker": "Transit · Mode Share",
+  "title": "Urban Commute Mode Share: Car vs. Public Transit (%)",
+  "subtitle": "Decades of highway-only investment locked U.S. commuters into expensive car dependency.",
+  "yFormat": "percent-int",
+  "source": "U.S. Census ACS / Eurostat / Japan Statistics Bureau",
+  "sourceUrl": "https://www.census.gov/topics/employment/commuting.html",
+  "series": [
+    {
+      "id": "car",
+      "label": "Personal Car",
+      "color": "#b84a39"
+    },
+    {
+      "id": "trn",
+      "label": "Transit / Rail",
+      "color": "#1d6576"
+    },
+    {
+      "id": "act",
+      "label": "Walk / Bike",
+      "color": "#3f7d58"
+    }
+  ],
+  "categories": [
+    "U.S. Metro Avg.",
+    "Toronto",
+    "London",
+    "Paris",
+    "Tokyo",
+    "Amsterdam"
+  ],
+  "values": {
+    "car": [
+      84,
+      58,
+      32,
+      26,
+      12,
+      28
+    ],
+    "trn": [
+      5,
+      29,
+      44,
+      48,
+      51,
+      22
+    ],
+    "act": [
+      3,
+      10,
+      24,
+      26,
+      37,
+      50
+    ]
+  },
+  "updated": "2026-12"
+}

@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Transportation Safety Board (NTSB)
 
-<UppChart id="electric-car-sales-boom" />
+<UppChart id="min-wage-vs-productivity" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The National Transportation Safety Board independently investigates civil aviation accidents and major railroad, highway, marine, and pipeline disasters—determining probable cause, examining systemic failures, and issuing safety recommendations to prevent recurrences.
+
+<UppChart id="private-union-decline" />
 
 ## Forward-Facing UPP Governing Mandate
 

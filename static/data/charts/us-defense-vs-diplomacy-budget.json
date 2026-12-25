@@ -1,0 +1,54 @@
+{
+  "id": "us-defense-vs-diplomacy-budget",
+  "type": "stacked-bar",
+  "kicker": "Foreign Policy · Priorities",
+  "title": "U.S. International Security Funding Split ($B)",
+  "subtitle": "Pentagon spending outpaces State, diplomacy, and foreign development assistance by more than 14 to 1.",
+  "yFormat": "billions",
+  "source": "OMB Budget Historical Tables / CBO (FY2025)",
+  "sourceUrl": "https://www.cbo.gov/topics/defense-and-national-security",
+  "segments": [
+    {
+      "id": "dod",
+      "label": "Defense (050)",
+      "color": "#102b3a"
+    },
+    {
+      "id": "dip",
+      "label": "State / Diplomacy / Aid (150)",
+      "color": "#1d6576"
+    }
+  ],
+  "rows": [
+    {
+      "label": "FY2010",
+      "values": {
+        "dod": 694,
+        "dip": 45
+      }
+    },
+    {
+      "label": "FY2018",
+      "values": {
+        "dod": 631,
+        "dip": 49
+      }
+    },
+    {
+      "label": "FY2022",
+      "values": {
+        "dod": 766,
+        "dip": 64
+      }
+    },
+    {
+      "label": "FY2025",
+      "values": {
+        "dod": 895,
+        "dip": 60
+      },
+      "highlight": true
+    }
+  ],
+  "updated": "2026-12"
+}

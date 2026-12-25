@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Amalfi_(Italy).jpg"
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 # Southern Europe: Strategic U.S. Foreign Policy Analysis
@@ -21,15 +22,17 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 9. Southern Europe · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-southern-europe" />
-
 <UppChart id="countries/region-southern-europe" />
+
+<UppMap id="region-southern-europe" />
 
 ---
 
 ## Preface
 
 Southern Europe links the Atlantic, Mediterranean, and Adriatic corridors across fifteen states: seven EU/NATO partners (**Italy, Spain, Portugal, Greece, Croatia, Slovenia, Malta**), five Western Balkan EU candidates (**Albania, Bosnia and Herzegovina, Montenegro, North Macedonia, Serbia**), and three historic microstates (**Andorra, San Marino, Vatican City**). Beyond chokepoints, migration, and clean energy, the region anchors two core United Progress Party commitments: withdrawing forward U.S. tactical **B61 nuclear bombs from Italy** (Aviano and Ghedi) under universal drawdown, and maintaining automatic **24% / 18-month monitoring for Italy and Spain** under our symmetric [Anti-Appeasement Doctrine](../../4.%20Diplomacy,%20Law%20and%20Human%20Rights/3.%20Anti-Appeasement%20Doctrine.md) alongside Germany and Israel.
+
+<UppChart id="countries/region-southern-europe-gdp" />
 
 ## Crises & Flashpoints
 
@@ -112,6 +115,8 @@ In the **Western Balkans**, **2025 USAID cuts** hollowed out anti-corruption, ju
 ## 5. United Progress Party Policy Goals
 
 UPP champions a principled, anti-fascist, climate-forward Mediterranean and Balkan strategy:
+
+<UppChart id="countries/region-southern-europe-energy" />
 
 - **Withdraw Forward Tactical B61 Bombs & Universal Drawdown:** Under [Nuclear Proliferation](../../3.%20Defense,%20Peace%20and%20Security/2.%20Nuclear%20Proliferation.md), withdraw all U.S. tactical **B61 nuclear gravity bombs from Italy** (**Aviano** and **Ghedi** air bases) as part of global battlefield-nuclear elimination under **Megatons-to-Megawatts 2.0** and satellite-verified open-air dismantlement. Maintain ironclad Article 5 deterrence through a small minimum strategic reserve plus overwhelming conventional naval, air, and cyber power.
 - **Symmetric Anti-Appeasement Monitoring (Italy & Spain):** Enforce the **24% / 18-month [Anti-Appeasement Doctrine](../../4.%20Diplomacy,%20Law%20and%20Human%20Rights/3.%20Anti-Appeasement%20Doctrine.md)** automatically across **Italy** (all 20 regions) and **Spain** (all autonomous communities)—identically to Germany and Israel—deterring fascist rehabilitation, ethno-supremacy, forced expulsion, or constitutional subversion while partnering deeply with democratic governments, unions, and courts.

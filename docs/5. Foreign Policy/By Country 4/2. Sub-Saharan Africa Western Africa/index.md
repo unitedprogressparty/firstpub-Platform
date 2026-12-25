@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Dakar_skyline_da_gor
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 # Sub-Saharan Africa: Western Africa - Strategic U.S. Foreign Policy Analysis
@@ -21,9 +22,9 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 2. Sub-Saharan Africa Western Africa · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-sub-saharan-africa-western-africa" />
-
 <UppChart id="countries/region-sub-saharan-africa-western-africa" />
+
+<UppMap id="region-sub-saharan-africa-western-africa" />
 
 ---
 
@@ -46,6 +47,8 @@ Moreover, fiscal pressures, inflation, and external shocks have strained economi
 Looking ahead, climate change poses a significant risk to Western Africa, with increased frequency of droughts and floods threatening agriculture and livelihoods. This environmental crisis is likely to exacerbate existing tensions over resources and could lead to further conflicts. The U.S. has an opportunity to engage in climate resilience initiatives, but proactive measures are essential to mitigate these risks.
 
 **Frank Narrative**
+
+<UppChart id="countries/region-sub-saharan-africa-western-africa-gdp" />
 
 The Western African region has long been a focal point for U.S. foreign policy due to its strategic importance and the myriad challenges it faces. The U.S. has historically aimed to bolster democratic governance and promote economic development in the region, recognizing that stability in West Africa is vital for U.S. interests in counterterrorism, trade, and humanitarian assistance. In recent years, the resurgence of extremist violence has underscored the urgent need for a coordinated international response. The U.S. has been actively involved in training local security forces and providing intelligence support to combat terrorist groups, particularly in Nigeria and the Sahel region.
 
@@ -166,6 +169,8 @@ Environmental degradation, exacerbated by climate change, poses risks to stabili
 Western African nations can play a critical role in helping the U.S. achieve its regional goals by contributing to security initiatives, stabilizing the region, and providing strategic resources. The U.S. seeks to enhance counterterrorism cooperation and promote stability through diplomatic engagement and military assistance. In the future, the U.S. would like to see stronger partnerships that emphasize economic development, democratic governance, and human rights.
 
 **What Does This Country Need from the U.S./World?**
+
+<UppChart id="countries/region-sub-saharan-africa-western-africa-energy" />
 
 Western African countries require support in addressing domestic challenges such as economic diversification, security threats, and governance issues. U.S. assistance in building institutional capacities, providing technological support, and fostering trade relationships can significantly aid in overcoming these challenges.
 

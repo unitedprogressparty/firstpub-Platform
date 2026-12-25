@@ -1,0 +1,66 @@
+{
+  "id": "dark-money-outside-spending",
+  "type": "single-area",
+  "kicker": "Campaign Finance · Dark Money",
+  "title": "Federal Outside Election Spending ($ Billions)",
+  "subtitle": "Total non-candidate independent spending exploded after the 2010 Citizens United ruling.",
+  "yFormat": "billions",
+  "source": "OpenSecrets Outside Spending Database",
+  "sourceUrl": "https://www.opensecrets.org/outsidespending",
+  "series": [
+    {
+      "id": "dark-money-outside-spending",
+      "label": "Federal Outside Election Spendin",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 0.05,
+          "label": "2000"
+        },
+        {
+          "x": 2004,
+          "y": 0.2,
+          "label": "2004"
+        },
+        {
+          "x": 2008,
+          "y": 0.34,
+          "label": "2008"
+        },
+        {
+          "x": 2010,
+          "y": 0.31,
+          "label": "2010"
+        },
+        {
+          "x": 2012,
+          "y": 1.04,
+          "label": "2012"
+        },
+        {
+          "x": 2016,
+          "y": 1.44,
+          "label": "2016"
+        },
+        {
+          "x": 2020,
+          "y": 3.29,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 2.13,
+          "label": "2022"
+        },
+        {
+          "x": 2024,
+          "y": 4.25,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

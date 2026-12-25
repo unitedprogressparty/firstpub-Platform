@@ -43,6 +43,8 @@ Across both Trump administrations (`2016–2021` and `2024–Present`), our [**K
 
 The opening wave of second-term executive orders (`EO 14147–14193`, issued through February 1, 2025) launched an immediate, calculated assault on constitutional checks and balances, civil rights, and nonpartisan governance:
 
+<UppChart id="trump-eo-action-status" />
+
 ### [EO 14147: Ending the Weaponization of the Federal Government](./Executive%20Orders/14147-14199/EO-14147.md)
 
 This order is a direct hit to the heart of professional government
@@ -408,6 +410,8 @@ enforcement at the expense of economic stability and due process.
 
 The initial January–February 2025 wave was only the opening chapter. Keep Track extends that audit across every term, agency, branch, and topic:
 
+<UppChart id="world-pop-regime-type" />
+
 - **Remaining Executive Orders (`EO 14194–14439` & First-Term `EO 13765–13984`):** All **247 subsequent Term-2 orders** and **220 Term-1 orders** are cataloged and cross-referenced in the [**Executive Orders Catalog**](./Executive%20Orders/index.md) and [**Master 513-EO Table**](./keep%20track/every%20eo.md).
 - **21 Department & Agency Ledgers + DOGE Cuts:** Track workforce purges, frozen grants, canceled leases, dropped corporate enforcement cases, and human casualties across all Cabinet Departments and Independent Agencies in [**By Agency**](./keep%20track/by_agency/index.md).
 - **Multi-Year Topic Trackers & Project 2025:** Follow how policies evolved across terms in [**Tariffs & Trade Wars**](./keep%20track/tarrifs.md), [**Public Statements & Conduct**](./keep%20track/Statements%20and%20Behavior.md), the [**Project 2025 Tracker**](./keep%20track/project_2025/index.md), and the [**13 Policy Domain Dossiers**](./keep%20track/domain_dossiers/economy_fiscal_policy.md).
@@ -424,10 +428,14 @@ By bypassing legislative debate and judicial oversight, these measures
 threaten the very foundation of democratic governance and institutional
 integrity.
 
+<UppChart id="dark-money-outside-spending" />
+
 ## Pathways to Reversal
 
 To dismantle this authoritarian framework and restore democratic
 principles, immediate action is required:
+
+<UppChart id="us-effective-tariff-rate" />
 
 -   **Legislative Reassertion:** Congress must pass comprehensive laws
     to reestablish essential protections and constrain executive
@@ -457,6 +465,8 @@ See our full [**Five-Tier Reversal Blueprint**](./keep%20track/by_solution/index
 ---
 
 ## End Fascism Playbook & Strategy
+
+<UppChart id="scotus-public-approval" />
 
 - [**Keep Track Hub**](./keep%20track/index.md)
 - [Post mortem analysis](./1.%20Post%20mortem%20analysis.md)

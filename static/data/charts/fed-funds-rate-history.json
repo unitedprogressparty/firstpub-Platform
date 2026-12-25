@@ -1,0 +1,128 @@
+{
+  "id": "fed-funds-rate-history",
+  "type": "multi-line",
+  "kicker": "Monetary Policy · Interest Rates",
+  "title": "Federal Funds Rate vs. U.S. CPI Inflation (%)",
+  "subtitle": "Rate hikes squeeze housing and small-business credit even when inflation stems from supply shocks and corporate markups.",
+  "yFormat": "percent",
+  "source": "Federal Reserve / BLS via FRED",
+  "sourceUrl": "https://fred.stlouisfed.org/series/FEDFUNDS",
+  "series": [
+    {
+      "id": "ff",
+      "label": "Fed Funds Rate",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2000,
+          "y": 6.2,
+          "label": "2000"
+        },
+        {
+          "x": 2004,
+          "y": 1.3,
+          "label": "2004"
+        },
+        {
+          "x": 2007,
+          "y": 5.0,
+          "label": "2007"
+        },
+        {
+          "x": 2010,
+          "y": 0.2,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 0.1,
+          "label": "2015"
+        },
+        {
+          "x": 2019,
+          "y": 2.2,
+          "label": "2019"
+        },
+        {
+          "x": 2021,
+          "y": 0.1,
+          "label": "2021"
+        },
+        {
+          "x": 2023,
+          "y": 5.0,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 5.1,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 4.2,
+          "label": "2025"
+        }
+      ]
+    },
+    {
+      "id": "cpi",
+      "label": "CPI Inflation",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 3.4,
+          "label": "2000"
+        },
+        {
+          "x": 2004,
+          "y": 2.7,
+          "label": "2004"
+        },
+        {
+          "x": 2007,
+          "y": 2.9,
+          "label": "2007"
+        },
+        {
+          "x": 2010,
+          "y": 1.6,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 0.1,
+          "label": "2015"
+        },
+        {
+          "x": 2019,
+          "y": 1.8,
+          "label": "2019"
+        },
+        {
+          "x": 2021,
+          "y": 4.7,
+          "label": "2021"
+        },
+        {
+          "x": 2023,
+          "y": 4.1,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 2.9,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 2.7,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

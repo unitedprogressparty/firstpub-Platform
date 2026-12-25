@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Credit Union Administration (NCUA)
 
-<UppChart id="us-lending-interest-rates" />
+<UppChart id="big-three-sp500-voting" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The National Credit Union Administration charters, supervises, and insures federal credit unions—and insures eligible state-chartered member-owned credit unions—through the National Credit Union Share Insurance Fund. Operating as an independent agency funded by credit unions rather than taxpayers, it safeguards democratically governed, not-for-profit cooperative finance built to serve members instead of outside shareholders.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

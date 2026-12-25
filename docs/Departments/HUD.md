@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Housing and Urban Development (HUD)
 
-<UppChart id="housing-vs-wages" />
+<UppChart id="renter-cost-burden-breakdown" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**60 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Housing and Urban Development (HUD) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/HUD.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=HUD)
 
@@ -15,6 +15,10 @@ import UppChart from '@site/src/components/Charts/UppChart';
 ## Positive Platform Mandate & Policy Proposals
 
 The Department of Housing and Urban Development sets national housing supply, fair-housing enforcement, and community development rules. For half a century, federal housing policy funneled subsidies straight into private landlords' pockets through voucher leakage while speculative real estate trusts bought up neighborhoods and hiked rents faster than wages.
+
+<UppChart id="public-housing-share-peers" />
+
+<UppChart id="us-homelessness-pit" />
 
 A UPP HUD builds **100% publicly owned, durable mixed-income social housing** under the Affordable and Sustainable Public Housing Act (ASPHA)—competing directly inside the free market to lower rents for everyone without ending private building. Paired with Smart Densification incentives, objective 'shall-issue' building permitting, lower-cap Oregon-style anti-gouging rent stabilization, and Housing-First permanent homes, HUD turns shelter from a speculative casino chip back into a stable foundation.
 
@@ -67,3 +71,7 @@ A UPP HUD builds **100% publicly owned, durable mixed-income social housing** un
 - Office of Policy Development and Research (PD&R)
 - Office of Lead Hazard Control and Healthy Homes
 - Office of Inspector General (OIG)
+
+<UppChart id="us-housing-starts-history" />
+
+<UppChart id="corporate-single-family-share" />

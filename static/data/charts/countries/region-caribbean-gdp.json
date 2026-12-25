@@ -1,0 +1,73 @@
+{
+  "type": "lollipop",
+  "kicker": "Caribbean · Prosperity",
+  "title": "Caribbean: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "Sint Maarten",
+      "value": 48.3,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Aruba",
+      "value": 46.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Bahamas",
+      "value": 39.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Turks and Caicos Islan",
+      "value": 34.6,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Trinidad and Tobago",
+      "value": 31.9,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Saint Kitts and Nevis",
+      "value": 31.3,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Curaçao",
+      "value": 30.1,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Antigua and Barbuda",
+      "value": 29.8,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Dominican Republic",
+      "value": 24.5,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Saint Lucia",
+      "value": 24.5,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-caribbean-gdp",
+  "updated": "2026-12"
+}

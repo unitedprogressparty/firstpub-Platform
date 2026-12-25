@@ -1,0 +1,116 @@
+{
+  "id": "corporate-tax-revenue-share",
+  "type": "single-area",
+  "kicker": "Federal Revenue · Tax Base",
+  "title": "Corporate Income Tax Share of Federal Revenue",
+  "subtitle": "Share of all U.S. federal receipts paid by corporate income taxes, 1950–2025.",
+  "yFormat": "percent",
+  "source": "OMB Historical Tables (Table 2.2)",
+  "sourceUrl": "https://www.whitehouse.gov/omb/budget/historical-tables/",
+  "series": [
+    {
+      "id": "corporate-tax-revenue-share",
+      "label": "Corporate Income Tax Share of Fe",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1950,
+          "y": 26.5,
+          "label": "1950"
+        },
+        {
+          "x": 1955,
+          "y": 27.3,
+          "label": "1955"
+        },
+        {
+          "x": 1960,
+          "y": 23.2,
+          "label": "1960"
+        },
+        {
+          "x": 1965,
+          "y": 21.8,
+          "label": "1965"
+        },
+        {
+          "x": 1970,
+          "y": 17.0,
+          "label": "1970"
+        },
+        {
+          "x": 1975,
+          "y": 14.6,
+          "label": "1975"
+        },
+        {
+          "x": 1980,
+          "y": 12.5,
+          "label": "1980"
+        },
+        {
+          "x": 1985,
+          "y": 8.4,
+          "label": "1985"
+        },
+        {
+          "x": 1990,
+          "y": 9.1,
+          "label": "1990"
+        },
+        {
+          "x": 1995,
+          "y": 11.6,
+          "label": "1995"
+        },
+        {
+          "x": 2000,
+          "y": 10.2,
+          "label": "2000"
+        },
+        {
+          "x": 2005,
+          "y": 12.9,
+          "label": "2005"
+        },
+        {
+          "x": 2010,
+          "y": 8.9,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 10.6,
+          "label": "2015"
+        },
+        {
+          "x": 2018,
+          "y": 6.1,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 6.2,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 8.7,
+          "label": "2022"
+        },
+        {
+          "x": 2024,
+          "y": 10.8,
+          "label": "2024"
+        },
+        {
+          "x": 2025,
+          "y": 9.4,
+          "label": "2025"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

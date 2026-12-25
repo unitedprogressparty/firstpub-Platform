@@ -1,0 +1,74 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Clean Energy · Final Consumption",
+  "title": "Saint Kitts and Nevis: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption from renewables compared to regional peers.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Saint Lucia",
+      "highlight": false,
+      "values": {
+        "ren": 9.7,
+        "non": 90.3
+      }
+    },
+    {
+      "label": "Aruba",
+      "highlight": false,
+      "values": {
+        "ren": 8.8,
+        "non": 91.2
+      }
+    },
+    {
+      "label": "Saint Vincent and the ",
+      "highlight": false,
+      "values": {
+        "ren": 5.1,
+        "non": 94.9
+      }
+    },
+    {
+      "label": "Saint Kitts and Nevis",
+      "highlight": true,
+      "values": {
+        "ren": 1.5,
+        "non": 98.5
+      }
+    },
+    {
+      "label": "Antigua and Barbuda",
+      "highlight": false,
+      "values": {
+        "ren": 0.9,
+        "non": 99.1
+      }
+    },
+    {
+      "label": "Trinidad and Tobago",
+      "highlight": false,
+      "values": {
+        "ren": 0.5,
+        "non": 99.5
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/saint-kitts-and-nevis-profile",
+  "updated": "2026-12"
+}

@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Occupational Safety and Health Review Commission (OSHRC)
 
-<UppChart id="working-hours-peers" />
+<UppChart id="us-vs-peer-drug-prices" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Occupational Safety and Health Review Commission is an independent adjudicatory agency that resolves contested workplace-safety citations, abatement orders, and penalties issued by OSHA under the Occupational Safety and Health Act.
+
+<UppChart id="healthcare-spend-vs-life" />
 
 ## Forward-Facing UPP Governing Mandate
 

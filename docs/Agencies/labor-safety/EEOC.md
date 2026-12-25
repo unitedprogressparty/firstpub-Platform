@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Equal Employment Opportunity Commission (EEOC)
 
-<UppChart id="gender-pay-gap-trend" />
+<UppChart id="nlrb-union-petitions" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Equal Employment Opportunity Commission enforces federal civil-rights laws barring workplace discrimination and retaliation based on race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, or genetic information.
+
+<UppChart id="private-union-decline" />
 
 ## Forward-Facing UPP Governing Mandate
 

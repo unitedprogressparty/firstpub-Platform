@@ -8,13 +8,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Master Platform Implementation Matrix
 
-Every positive policy proposal across [Big Changes](../2.%20Big%20Changes.md), [Vision for Progress](../3.%20Vision%20For%20Progress/index.md), [Domestic Agenda](../4.%20Domestic%20Agenda/index.md), [Foreign Policy](../5.%20Foreign%20Policy/index.md), and the [Federal Budget](../Federal%20budget.md) (**186 core policy planks** plus **19 regional diplomatic portfolios / 195+ country dossiers**) is assigned below to a specific executing [Cabinet Department](../Departments/index.md), [Independent Agency](../Agencies/2.%20Independent%20Agencies.md), [U.S. Congress](./Congress_Legislative_Mandate.md), or [Federal Judiciary & Interstate Compact](./Judiciary_and_State_Compacts.md) owner — alongside our [Two-Term Accountability & Reversal Ledger](https://unitedprogressparty.com/explorer/).
+<UppChart id="healthcare-spend-vs-life" />
 
-<UppChart id="liberal-democracy-us-peers" />
+Every positive policy proposal across [Big Changes](../2.%20Big%20Changes.md), [Vision for Progress](../3.%20Vision%20For%20Progress/index.md), [Domestic Agenda](../4.%20Domestic%20Agenda/index.md), [Foreign Policy](../5.%20Foreign%20Policy/index.md), and the [Federal Budget](../Federal%20budget.md) (**186 core policy planks** plus **19 regional diplomatic portfolios / 195+ country dossiers**) is assigned below to a specific executing [Cabinet Department](../Departments/index.md), [Independent Agency](../Agencies/2.%20Independent%20Agencies.md), [U.S. Congress](./Congress_Legislative_Mandate.md), or [Federal Judiciary & Interstate Compact](./Judiciary_and_State_Compacts.md) owner — alongside our [Two-Term Accountability & Reversal Ledger](https://unitedprogressparty.com/explorer/).
 
 ---
 
 ## 1. Summary by Executing Department, Agency & Constitutional Branch
+
+<UppChart id="us-federal-debt-gdp" />
 
 | Executing Institution | Branch / Type | Lead Planks | Supporting Planks | Core Governing Mandate |
 | :--- | :--- | :---: | :---: | :--- |
@@ -52,6 +54,8 @@ Every positive policy proposal across [Big Changes](../2.%20Big%20Changes.md), [
 ---
 
 ## 2. Complete Policy-to-Agency Assignment Ledger (186 Core Planks)
+
+<UppChart id="agribusiness-four-firm-share" />
 
 | Policy Proposal | Lead Institution | Executing Bureau / Mechanism | Interagency / Branch Partners |
 | :--- | :--- | :--- | :--- |

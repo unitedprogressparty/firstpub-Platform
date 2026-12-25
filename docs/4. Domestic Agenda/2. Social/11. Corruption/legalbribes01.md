@@ -19,7 +19,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** Zero-Tolerance Official Gift/Travel Ban, Real-Time Lobbyist Disclosure & Super-PAC Abolition · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppChart id="political-corruption-peers" />
+<UppChart id="us-household-debt-mix" />
 
 > **See also:** [Campaign Finance Reform](../../4.%20Political%20Reform/7.%20Campaign%20Finance.md) for UPP's legislative platform (small-donor matching, FEC restructuring, and constitutional amendment). This page analyzes the broader mechanisms of "legal bribery."
 
@@ -31,6 +31,8 @@ The term “legal bribe” characterizes the provision of monetary or in-kind be
 ---
 
 ## II. Legal Contributions as ‘Bribes’
+
+<UppChart id="us-federal-debt-gdp" />
 
 ### A. Campaign Contributions and Their Influence  
 
@@ -105,6 +107,8 @@ Lobbying organizations may cover expenses such as meals, travel, or lodging for 
 
 ## V. Consulting Contracts and ‘Soft Money’
 
+<UppChart id="top4-bank-asset-share" />
+
 ### A. Consulting Fees as Indirect Payments  
 
 Political figures can receive substantial “consulting fees” for services rendered to special interest groups, political action committees, or think tanks closely aligned with their legislative interests:
@@ -160,6 +164,8 @@ Political figures can receive substantial “consulting fees” for services ren
 ## VIII. Conclusion  
 
 The various forms of “legal bribery”—campaign contributions, permissible gifts, lobbying reimbursements, revolving door practices, consulting contracts, and the manipulation of soft money—demonstrate that formal legality does not necessarily prevent corruption. Though these methods may not always meet the criminal standard of bribery, they collectively exert a corrupting influence on governance and policy outcomes. Scholars, watchdog organizations, and reform-minded legislators have repeatedly called for more stringent regulations and improved enforcement to close the loopholes that allow de facto bribery to persist. Ultimately, meaningful reform requires recognizing that practices in compliance with the law may still contravene the fundamental principles of fairness and transparency upon which democratic institutions rely.
+
+<UppChart id="buybacks-vs-wage-growth" />
 
 **References (Selected)**  
 - American Bar Association. (2012). *Judicial Disqualification Project: Report*.  
@@ -281,4 +287,3 @@ Legislative Inertia: The fact that members set their own ethical regulations and
 ### How These Examples Fit the Broader Theme
 
 All 15 examples reflect situations in which legally allowable mechanisms or lax enforcement enable public officials to receive benefits—money, gifts, or strategic advantages—without necessarily breaking bribery laws. The overarching pattern is that **public positions are leveraged for private or political gain**, eroding trust in government and blurring the lines between legal compliance and ethical governance. These illustrations reinforce the conclusion that robust disclosure, lower contribution limits, tighter gift restrictions, and stricter enforcement are essential to preserve public confidence and reduce the influence of money on policy outcomes.
-

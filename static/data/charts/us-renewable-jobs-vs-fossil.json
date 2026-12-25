@@ -1,0 +1,34 @@
+{
+  "id": "us-renewable-jobs-vs-fossil",
+  "type": "grouped-bar",
+  "kicker": "Jobs · Clean Transition",
+  "title": "U.S. Energy Sector Employment by Category (Thousands)",
+  "subtitle": "Clean-energy and efficiency jobs already outnumber fossil-fuel extraction jobs nationwide.",
+  "yFormat": "thousands",
+  "source": "DOE U.S. Energy & Employment Report (USEER)",
+  "sourceUrl": "https://www.energy.gov/policy/us-energy-employment-jobs-report-useer",
+  "series": [
+    {
+      "id": "jobs",
+      "label": "2023–24 U.S. Jobs (K)",
+      "color": "#1d6576"
+    }
+  ],
+  "categories": [
+    "Energy Eff.",
+    "Solar+Wind",
+    "Grid/Storage",
+    "Oil & Gas",
+    "Coal"
+  ],
+  "values": {
+    "jobs": [
+      2280,
+      412,
+      680,
+      790,
+      43
+    ]
+  },
+  "updated": "2026-12"
+}

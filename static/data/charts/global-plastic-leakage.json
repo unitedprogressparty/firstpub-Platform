@@ -1,0 +1,38 @@
+{
+  "id": "global-plastic-leakage",
+  "type": "lollipop",
+  "kicker": "Ocean Governance · Pollution",
+  "title": "Mismanaged Plastic Waste Entering Aquatic Ecosystems (Mt/yr)",
+  "subtitle": "Plastic production doubled since 2000; binding global caps and reuse rules are essential.",
+  "yFormat": "m-tonnes",
+  "source": "OECD Global Plastics Outlook",
+  "sourceUrl": "https://www.oecd.org/en/topics/plastics.html",
+  "bars": [
+    {
+      "label": "Asia (excl. China/India)",
+      "value": 4.2
+    },
+    {
+      "label": "Sub-Saharan Africa",
+      "value": 1.9
+    },
+    {
+      "label": "China",
+      "value": 1.4
+    },
+    {
+      "label": "Latin America",
+      "value": 1.3
+    },
+    {
+      "label": "India",
+      "value": 1.1
+    },
+    {
+      "label": "North America & Europe",
+      "value": 0.9,
+      "note": "Per-capita waste generation highest in U.S./OECD"
+    }
+  ],
+  "updated": "2026-12"
+}

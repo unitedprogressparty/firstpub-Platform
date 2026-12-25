@@ -16,13 +16,17 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Oligarchy & Corporate Power
 
-<UppChart id="wealth-share-top-vs-bottom" />
+<UppChart id="us-billionaire-wealth-surge" />
 
 > **Navigation:** [End Fascism](../index.md) · [The Issues Aren't the Problem](../8.%20The%20issues%20aren_t%20the%20problem.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 Isolated policy crises—housing prices, medical bankruptcies, rigged primaries, poisoned water, union-busting, and unaccountable policing—keep coming back because a small network of dynastic fortunes, corporate monopolies, private-equity extractors, dark-money networks, media conglomerates, and carceral profiteers buys the rules that cause them. This section documents that power structure across **six categories**, paired directly with the United Progress Party remedies built to dismantle it.
 
 ## Six Categories
+
+<UppChart id="effective-tax-rate-billionaires" />
+
+<UppChart id="big-three-sp500-voting" />
 
 - [**Billionaires & Dynastic Families**](./1.%20Billionaires%20and%20Dynasties/index.md) — Wealth hoarding, tax-avoidance mechanics, corporate extraction, and political interference across tech, finance, inherited dynasties, fossil fuels, media, and real estate.
 - [**Worst Big Corporations & Monopolies**](./2.%20Worst%2050%20Corporations%20and%20Monopolies/index.md) — Documented offenses against workers, consumers, and ecosystems, plus four-firm sector cartels and the biggest corporate tax dodgers and subsidy queens.
@@ -37,3 +41,13 @@ Isolated policy crises—housing prices, medical bankruptcies, rigged primaries,
 - **Antitrust & Public Options:** [Consumer Protection & Antitrust](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md) · [Surplus Extraction (One Public Option)](../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) · [Private Equity & Corporate Takeovers](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)
 - **Democratic Anti-Capture:** [Campaign Finance](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md) · [Judicial Reform](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) · [Legal Bribes](../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) · [Local Journalism & Public Media](../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md)
 - **Labor & Justice:** [Unions (Private vs. Police/Public)](../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) · [Overhaul Police](../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) · [End Mass Incarceration](../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md)
+
+<UppChart id="top-001-campaign-share" />
+
+<UppChart id="buybacks-vs-wage-growth" />
+
+<UppChart id="agribusiness-four-firm-share" />
+
+<UppChart id="media-conglomerate-share" />
+
+<UppChart id="private-prison-inmates" />

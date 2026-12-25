@@ -1,0 +1,61 @@
+{
+  "id": "rural-hospital-closures",
+  "type": "single-area",
+  "kicker": "Healthcare Access · Rural Care",
+  "title": "Cumulative U.S. Rural Hospital Closures Since 2010",
+  "subtitle": "Profit-driven consolidation and uncompensated care pushed nearly 150 rural hospitals to close since 2010.",
+  "yFormat": "number",
+  "source": "UNC Sheps Center for Health Services Research",
+  "sourceUrl": "https://www.shepscenter.unc.edu/programs-projects/rural-health/rural-hospital-closures/",
+  "series": [
+    {
+      "id": "rural-hospital-closures",
+      "label": "Cumulative U.S. Rural Hospital C",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2010,
+          "y": 4,
+          "label": "2010"
+        },
+        {
+          "x": 2012,
+          "y": 19,
+          "label": "2012"
+        },
+        {
+          "x": 2014,
+          "y": 47,
+          "label": "2014"
+        },
+        {
+          "x": 2016,
+          "y": 74,
+          "label": "2016"
+        },
+        {
+          "x": 2018,
+          "y": 99,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 134,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 141,
+          "label": "2022"
+        },
+        {
+          "x": 2024,
+          "y": 148,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "unhcr-forced-displacement",
+  "type": "single-area",
+  "kicker": "Migration · Humanitarian Crisis",
+  "title": "Forcibly Displaced People Worldwide (Millions)",
+  "subtitle": "War, persecution, and climate shocks pushed global displacement above 122 million by 2024–25.",
+  "yFormat": "millions",
+  "source": "UNHCR Global Trends Report",
+  "sourceUrl": "https://www.unhcr.org/global-trends",
+  "series": [
+    {
+      "id": "unhcr-forced-displacement",
+      "label": "Forcibly Displaced People Worldw",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2005,
+          "y": 37.5,
+          "label": "2005"
+        },
+        {
+          "x": 2010,
+          "y": 41.1,
+          "label": "2010"
+        },
+        {
+          "x": 2015,
+          "y": 65.1,
+          "label": "2015"
+        },
+        {
+          "x": 2018,
+          "y": 70.8,
+          "label": "2018"
+        },
+        {
+          "x": 2020,
+          "y": 82.4,
+          "label": "2020"
+        },
+        {
+          "x": 2022,
+          "y": 108.4,
+          "label": "2022"
+        },
+        {
+          "x": 2023,
+          "y": 117.3,
+          "label": "2023"
+        },
+        {
+          "x": 2024,
+          "y": 122.6,
+          "label": "2024"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

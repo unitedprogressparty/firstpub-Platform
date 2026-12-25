@@ -1,0 +1,61 @@
+{
+  "id": "private-prison-inmates",
+  "type": "single-area",
+  "kicker": "Carceral Profiteering · Privatization",
+  "title": "Federal & State Inmates Held in Private For-Profit Prisons (K)",
+  "subtitle": "Private detention peaked above 137,000 in state/federal prisons; ICE private detention expanded further in 2025–26.",
+  "yFormat": "thousands",
+  "source": "Bureau of Justice Statistics Prisoners Series",
+  "sourceUrl": "https://bjs.ojp.gov/programs/corrections",
+  "series": [
+    {
+      "id": "private-prison-inmates",
+      "label": "Federal & State Inmates Held in ",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1999,
+          "y": 70,
+          "label": "1999"
+        },
+        {
+          "x": 2005,
+          "y": 107,
+          "label": "2005"
+        },
+        {
+          "x": 2010,
+          "y": 128,
+          "label": "2010"
+        },
+        {
+          "x": 2012,
+          "y": 137,
+          "label": "2012"
+        },
+        {
+          "x": 2016,
+          "y": 128,
+          "label": "2016"
+        },
+        {
+          "x": 2019,
+          "y": 116,
+          "label": "2019"
+        },
+        {
+          "x": 2021,
+          "y": 97,
+          "label": "2021"
+        },
+        {
+          "x": 2023,
+          "y": 91,
+          "label": "2023"
+        }
+      ]
+    }
+  ],
+  "minY": 0,
+  "updated": "2026-12"
+}

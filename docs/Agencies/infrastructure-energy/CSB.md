@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # U.S. Chemical Safety and Hazard Investigation Board (CSB)
 
-<UppChart id="ghg-by-sector-us" />
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The U.S. Chemical Safety and Hazard Investigation Board (CSB) is an independent federal agency modeled on the National Transportation Safety Board to investigate accidental chemical releases at fixed industrial facilities. Operating without enforcement or citation authority over individual culpability, it determines root physical, organizational, and regulatory causes of industrial disasters to prevent catastrophic recurrences.
+
+<UppChart id="us-power-additions-mix" />
 
 ## Forward-Facing UPP Governing Mandate
 

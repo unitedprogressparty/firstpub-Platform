@@ -1,0 +1,64 @@
+{
+  "id": "childcare-cost-vs-rent",
+  "type": "dumbbell",
+  "kicker": "Family Costs · Affordability",
+  "title": "Annual Infant Childcare Cost vs. Public College Tuition",
+  "subtitle": "Average full-time center-based infant care exceeds in-state four-year public tuition across major U.S. regions.",
+  "yFormat": "currency",
+  "startLabel": "In-State Tuition",
+  "endLabel": "Infant Childcare",
+  "startColor": "#1d6576",
+  "endColor": "#b84a39",
+  "source": "Child Care Aware of America / College Board",
+  "sourceUrl": "https://www.childcareaware.org/our-issues/research/",
+  "rows": [
+    {
+      "label": "Massachusetts",
+      "start": 16500,
+      "end": 26500,
+      "highlight": true
+    },
+    {
+      "label": "California",
+      "start": 15200,
+      "end": 21800
+    },
+    {
+      "label": "New York",
+      "start": 9200,
+      "end": 20900
+    },
+    {
+      "label": "Washington",
+      "start": 12400,
+      "end": 21500
+    },
+    {
+      "label": "Minnesota",
+      "start": 14600,
+      "end": 19600
+    },
+    {
+      "label": "Illinois",
+      "start": 16100,
+      "end": 17800
+    },
+    {
+      "label": "Colorado",
+      "start": 12800,
+      "end": 19100
+    },
+    {
+      "label": "Texas",
+      "start": 11400,
+      "end": 12200
+    },
+    {
+      "label": "Florida",
+      "start": 6400,
+      "end": 11200
+    }
+  ],
+  "minX": 0,
+  "updated": "2026-12"
+}

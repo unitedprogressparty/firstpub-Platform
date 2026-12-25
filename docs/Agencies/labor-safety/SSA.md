@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Social Security Administration (SSA)
 
-<UppChart id="aging-population-peers" />
+<UppChart id="us-defense-vs-diplomacy-budget" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Social Security Administration administers the nation's foundational earned-benefit social insurance programs—Old-Age, Survivors, and Disability Insurance (OASDI) and Supplemental Security Income (SSI)—delivering inflation-protected income security across retirement, disability, and survivorship.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

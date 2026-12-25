@@ -1,0 +1,35 @@
+{
+  "id": "mental-health-shortage-gap",
+  "type": "dumbbell",
+  "kicker": "Mental Health · Workforce",
+  "title": "U.S. Residents Living in Mental-Health Shortage Areas (Millions)",
+  "subtitle": "More than half of Americans live in federally designated behavioral-health shortage zones.",
+  "yFormat": "millions",
+  "startLabel": "2016",
+  "endLabel": "2024–25",
+  "startColor": "#5b7c8a",
+  "endColor": "#b84a39",
+  "source": "HRSA Health Workforce Shortage Areas / KFF",
+  "sourceUrl": "https://data.hrsa.gov/",
+  "rows": [
+    {
+      "label": "Mental Health Shortage Area Pop.",
+      "start": 108,
+      "end": 169,
+      "highlight": true
+    },
+    {
+      "label": "Primary Care Shortage Area Pop.",
+      "start": 66,
+      "end": 101
+    },
+    {
+      "label": "Dental Shortage Area Pop.",
+      "start": 50,
+      "end": 71
+    }
+  ],
+  "minX": 0,
+  "maxX": 185,
+  "updated": "2026-12"
+}

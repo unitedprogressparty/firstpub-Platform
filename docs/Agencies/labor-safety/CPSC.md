@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Consumer Product Safety Commission (CPSC)
 
-<UppChart id="family-essentials-inflation" />
+<UppChart id="private-union-decline" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Consumer Product Safety Commission protects the public against unreasonable risks of injury or death from thousands of consumer products—setting safety standards, enforcing product bans, ordering recalls, and investigating hazard patterns nationwide.
+
+<UppChart id="nlrb-union-petitions" />
 
 ## Forward-Facing UPP Governing Mandate
 

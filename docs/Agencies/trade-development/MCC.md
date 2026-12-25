@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Millennium Challenge Corporation (MCC)
 
-<UppChart id="foreign-aid-peers" />
+<UppChart id="us-power-additions-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Millennium Challenge Corporation (MCC) is an independent bilateral foreign assistance agency created by the Millennium Challenge Act of 2003 (22 U.S.C. § 7701 et seq.). It delivers large-scale, five-year grant compacts and smaller threshold programs exclusively to low- and lower-middle-income democracies that meet objective third-party indicators across three statutory pillars: ruling justly, investing in people, and economic freedom. Unlike traditional donor-driven aid, MCC funds country-authored development plans designed to reduce poverty through measurable, sustainable growth.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

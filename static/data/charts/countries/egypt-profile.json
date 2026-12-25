@@ -1,0 +1,74 @@
+{
+  "type": "stacked-bar",
+  "kicker": "Clean Energy · Final Consumption",
+  "title": "Egypt: Renewable vs. Non-Renewable Energy Share",
+  "subtitle": "Share of total final energy consumption from renewables compared to regional peers.",
+  "yFormat": "percent-int",
+  "maxVal": 100,
+  "segments": [
+    {
+      "id": "ren",
+      "label": "Renewable",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "non",
+      "label": "Fossil / Other",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Sudan",
+      "highlight": false,
+      "values": {
+        "ren": 61.0,
+        "non": 39.0
+      }
+    },
+    {
+      "label": "Tunisia",
+      "highlight": false,
+      "values": {
+        "ren": 11.6,
+        "non": 88.4
+      }
+    },
+    {
+      "label": "Morocco",
+      "highlight": false,
+      "values": {
+        "ren": 10.9,
+        "non": 89.1
+      }
+    },
+    {
+      "label": "Egypt",
+      "highlight": true,
+      "values": {
+        "ren": 6.1,
+        "non": 93.9
+      }
+    },
+    {
+      "label": "Libya",
+      "highlight": false,
+      "values": {
+        "ren": 3.1,
+        "non": 96.9
+      }
+    },
+    {
+      "label": "Algeria",
+      "highlight": false,
+      "values": {
+        "ren": 0.1,
+        "non": 99.9
+      }
+    }
+  ],
+  "source": "World Bank / IEA (EG.FEC.RNEW.ZS)",
+  "sourceUrl": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+  "id": "countries/egypt-profile",
+  "updated": "2026-12"
+}

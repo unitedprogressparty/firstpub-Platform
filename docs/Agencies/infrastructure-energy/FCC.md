@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Communications Commission (FCC)
 
-<UppChart id="broadband-penetration-peers" />
+<UppChart id="us-federal-debt-gdp" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Federal Communications Commission (FCC) regulates interstate and international communications by radio, television, wire, satellite, and cable across the United States. Operating under the Communications Act of 1934 and the Telecommunications Act of 1996, it allocates radio spectrum, sets common-carrier service obligations, protects consumer access, and oversees emergency communications infrastructure.
+
+<UppChart id="us-household-debt-mix" />
 
 ## Forward-Facing UPP Governing Mandate
 

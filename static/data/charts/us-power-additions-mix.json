@@ -1,0 +1,75 @@
+{
+  "id": "us-power-additions-mix",
+  "type": "grouped-bar",
+  "kicker": "Electric Grid · New Capacity",
+  "title": "New U.S. Utility-Scale Power Capacity Added (GW)",
+  "subtitle": "Over 90% of newly built U.S. electricity capacity in 2024–25 was solar, battery storage, or wind.",
+  "yFormat": "gw",
+  "source": "U.S. Energy Information Administration (EIA)",
+  "sourceUrl": "https://www.eia.gov/electricity/monthly/",
+  "series": [
+    {
+      "id": "sol",
+      "label": "Solar",
+      "color": "#c78d2f"
+    },
+    {
+      "id": "bat",
+      "label": "Battery Storage",
+      "color": "#1d6576"
+    },
+    {
+      "id": "wnd",
+      "label": "Wind",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "gas",
+      "label": "Natural Gas",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "2018",
+    "2020",
+    "2022",
+    "2023",
+    "2024",
+    "2025 (est.)"
+  ],
+  "values": {
+    "sol": [
+      5.1,
+      10.6,
+      10.3,
+      18.8,
+      30.0,
+      32.5
+    ],
+    "bat": [
+      0.2,
+      1.1,
+      4.0,
+      6.4,
+      10.3,
+      18.2
+    ],
+    "wnd": [
+      6.8,
+      14.3,
+      8.5,
+      6.4,
+      5.1,
+      7.7
+    ],
+    "gas": [
+      14.7,
+      6.8,
+      5.7,
+      8.6,
+      2.5,
+      4.4
+    ]
+  },
+  "updated": "2026-12"
+}

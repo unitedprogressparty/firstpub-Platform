@@ -1,0 +1,67 @@
+{
+  "type": "lollipop",
+  "kicker": "Central Africa · Prosperity",
+  "title": "Central Africa: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "Gabon",
+      "value": 19.1,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Equatorial Guinea",
+      "value": 13.8,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Angola",
+      "value": 8.8,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Republic of the Congo",
+      "value": 6.2,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "São Tomé and Príncipe",
+      "value": 5.5,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Cameroon",
+      "value": 5.0,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Chad",
+      "value": 2.5,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Central African Republ",
+      "value": 1.7,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Democratic Republic of",
+      "value": 1.6,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-sub-saharan-africa-central-africa-gdp",
+  "updated": "2026-12"
+}

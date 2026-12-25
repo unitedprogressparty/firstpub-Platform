@@ -1,0 +1,51 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "São Tomé and Príncipe: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "Angola",
+      "start": 6.8,
+      "end": 8.8,
+      "highlight": false
+    },
+    {
+      "label": "Republic of the Congo",
+      "start": 7.6,
+      "end": 6.2,
+      "highlight": false
+    },
+    {
+      "label": "São Tomé and Príncipe",
+      "start": 3.9,
+      "end": 5.5,
+      "highlight": true
+    },
+    {
+      "label": "Cameroon",
+      "start": 3.8,
+      "end": 5.0,
+      "highlight": false
+    },
+    {
+      "label": "Chad",
+      "start": 1.5,
+      "end": 2.5,
+      "highlight": false
+    },
+    {
+      "label": "Central African Republ",
+      "start": 1.8,
+      "end": 1.7,
+      "highlight": false
+    }
+  ],
+  "id": "countries/sao-tome-and-principe-profile",
+  "updated": "2026-12"
+}

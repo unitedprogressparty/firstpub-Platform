@@ -1,0 +1,46 @@
+{
+  "id": "clean-air-pm25-progress",
+  "type": "dumbbell",
+  "kicker": "Environmental Protection · Results",
+  "title": "U.S. Air Pollutant Drops Since 1990 (Indexed to 100)",
+  "subtitle": "Enforcing the Clean Air Act cut deadly particulates, sulfur, and lead dramatically—while saving trillions in health costs.",
+  "yFormat": "index",
+  "startLabel": "1990",
+  "endLabel": "2023–24",
+  "startColor": "#b84a39",
+  "endColor": "#3f7d58",
+  "source": "EPA Air Pollutant Emissions Trends Data",
+  "sourceUrl": "https://www.epa.gov/air-trends",
+  "rows": [
+    {
+      "label": "Sulfur Dioxide (SO₂)",
+      "start": 100,
+      "end": 6,
+      "highlight": true
+    },
+    {
+      "label": "Carbon Monoxide (CO)",
+      "start": 100,
+      "end": 27
+    },
+    {
+      "label": "Nitrogen Oxides (NOₓ)",
+      "start": 100,
+      "end": 29
+    },
+    {
+      "label": "Fine Particulates (PM2.5)",
+      "start": 100,
+      "end": 58,
+      "highlight": true
+    },
+    {
+      "label": "Ozone (8-hr peak)",
+      "start": 100,
+      "end": 78
+    }
+  ],
+  "minX": 0,
+  "maxX": 105,
+  "updated": "2026-12"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "nasa-budget-share-history",
+  "type": "dumbbell",
+  "kicker": "NASA · Public Exploration",
+  "title": "NASA Share of Total Federal Budget (%): 1966 vs. 2025",
+  "subtitle": "America reached the Moon on 4.4% of federal outlays; today NASA runs on less than half of one percent.",
+  "yFormat": "percent",
+  "startLabel": "1966 Peak",
+  "endLabel": "2025",
+  "startColor": "#1d6576",
+  "endColor": "#5b7c8a",
+  "source": "OMB Historical Tables / NASA Budget Office",
+  "sourceUrl": "https://www.nasa.gov/budget/",
+  "rows": [
+    {
+      "label": "NASA (% of Federal Outlays)",
+      "start": 4.41,
+      "end": 0.36,
+      "highlight": true
+    },
+    {
+      "label": "NSF + Basic Science Share",
+      "start": 0.65,
+      "end": 0.14
+    }
+  ],
+  "minX": 0,
+  "maxX": 5.0,
+  "updated": "2026-12"
+}

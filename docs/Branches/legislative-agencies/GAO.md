@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Government Accountability Office (GAO)
 
-<UppChart id="federal-outlays-breakdown" />
+<UppChart id="us-household-debt-mix" />
 
 > **Navigation:** [U.S. Congress Mandate](../Congress_Legislative_Mandate.md) · [Platform Implementation Matrix](../index.md) · [Independent Agencies](../../Agencies/2.%20Independent%20Agencies.md)
 
 ## Statutory Mission
 
 Operating under the Comptroller General as the nonpartisan audit, evaluation, and investigative arm of Congress (31 U.S.C. § 702 et seq.), GAO examines how federal dollars are spent, audits executive-branch financial statements, adjudicates federal bid protests, and issues evidence-based findings to eliminate waste, fraud, abuse, and programmatic failure across every federal agency and federally funded contract.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

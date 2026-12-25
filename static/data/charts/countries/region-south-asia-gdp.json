@@ -1,0 +1,55 @@
+{
+  "type": "lollipop",
+  "kicker": "South Asia · Prosperity",
+  "title": "South Asia: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "Maldives",
+      "value": 24.5,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Bhutan",
+      "value": 16.9,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "India",
+      "value": 10.1,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Bangladesh",
+      "value": 8.7,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Pakistan",
+      "value": 5.6,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Nepal",
+      "value": 5.3,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Afghanistan",
+      "value": 2.0,
+      "year": 2024,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-south-asia-gdp",
+  "updated": "2026-12"
+}

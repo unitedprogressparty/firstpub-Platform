@@ -17,13 +17,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** Annual President's Budget & Congressional Budget Resolution · [Full Platform Implementation Matrix](./Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-## The Federal Budget in Data
-
 <UppChart id="federal-outlays-breakdown" />
 
-<UppChart id="national-debt-gdp" />
-
-<UppChart id="military-spending-global" />
+## The Federal Budget in Data
 
 1. Total Federal Spending  
    1. Mandatory Spending  
@@ -241,3 +237,17 @@ import UppChart from '@site/src/components/Charts/UppChart';
    31. Asset Forfeitures  
    32. Miscellaneous Sources  
    33. Interest on Federal Loans
+
+<UppChart id="federal-discretionary-mix" />
+
+<UppChart id="federal-revenue-sources" />
+
+<UppChart id="corporate-tax-revenue-share" />
+
+<UppChart id="us-federal-debt-gdp" />
+
+<UppChart id="us-defense-vs-diplomacy-budget" />
+
+<UppChart id="irs-audit-rate-millionaires-vs-eitc" />
+
+<UppChart id="gao-oversight-roi" />

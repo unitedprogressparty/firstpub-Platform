@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Environmental Protection Agency (EPA)
 
-<UppChart id="ghg-by-sector-us" />
+<UppChart id="clean-air-pm25-progress" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**442 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Environmental Protection Agency (EPA) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/EPA.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=EPA)
 
@@ -15,6 +15,10 @@ import UppChart from '@site/src/components/Charts/UppChart';
 ## Positive Platform Mandate & Policy Proposals
 
 The Environmental Protection Agency holds the statutory authority to keep industrial poisons out of American air, water, and soil. Industry capture, court rollbacks, and starved enforcement left communities drinking lead and PFAS while chemical plants treated token fines as petty cash.
+
+<UppChart id="us-ghg-by-sector" />
+
+<UppChart id="methane-emissions-by-sector" />
 
 UPP restores a fearless, science-backed EPA: administering emissions accounting for the economy-wide Carbon Tax and Border Carbon Adjustment, mandating Zero-Waste circular packaging, Right-to-Repair durability, and strictly scrubbed waste-to-energy only for non-recyclables, enforcing 'Village Well' commons fees on industrial data-center water and power draw, defending censorship-proof open earth-system science, and stopping the export of U.S. plastic and electronic waste abroad.
 
@@ -61,3 +65,7 @@ UPP restores a fearless, science-backed EPA: administering emissions accounting 
 - Office of Enforcement and Compliance Assurance (OECA)
 - Office of Research and Development (ORD)
 - Office of Environmental Justice and External Civil Rights (Terminated / Restructured)
+
+<UppChart id="us-water-infra-needs" />
+
+<UppChart id="noaa-billion-dollar-disasters" />

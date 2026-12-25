@@ -15,7 +15,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Amidst the Wonders We Have Made
 
-<UppChart id="global-literacy-rise" />
+<UppChart id="us-vs-peer-drug-prices" />
 
 > *"Yet we stand outcast and starving 'midst the wonders we have made."*  
 > — Ralph Chaplin, *Solidarity Forever*
@@ -24,9 +24,13 @@ Every political platform gets judged on one basic question: once you stop the da
 
 We already live inside extraordinary material abundance. Power grids stay up around the clock. Clean water runs into nearly every house. Publicly funded medicine wiped out diseases that killed our great-grandparents. We grow more than enough food to feed the world, move freight and people across continents in hours, and carry the sum of human knowledge in a pocket.
 
+<UppChart id="healthcare-spend-vs-life" />
+
 The absurdity is that the people who build and maintain all of it still panic about rent on the first of the month, ration prescriptions, sit in brutal traffic, graduate buried in debt, and worry about going broke when they get sick or old. We are already paying for housing, healthcare, food, and transit—we are just paying twice or three times the real cost so middlemen can skim the difference.
 
 That isn't scarcity, and it isn't a law of nature. Human beings—and American workers and engineers especially—already reshape whole continents and command more physical power, destructive or constructive, than anything else in the known universe. Like Lennie in *Of Mice and Men*, we wreck things even by accident, let alone when we try. There are no physical blockers here, and no invincible opponents. The ownership class owns what working people built and allows it to hold. Once the public stops treating that arrangement as permanent, the whole thing can be rebuilt on completely different terms.
+
+<UppChart id="agribusiness-four-firm-share" />
 
 These three chapters lay out the plain case: what we've already built and what durable public goods come next, what everyday life, art, and discovery look like once survival isn't a gamble, and why none of what's broken has to last. For the specific laws and budgets behind it, see [Big Changes](../2.%20Big%20Changes.md) and the [Domestic Policy Agenda](../4.%20Domestic%20Agenda/index.md).
 

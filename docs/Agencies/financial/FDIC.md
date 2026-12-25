@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Deposit Insurance Corporation (FDIC)
 
-<UppChart id="us-lending-interest-rates" />
+<UppChart id="us-household-debt-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Federal Deposit Insurance Corporation insures deposits at U.S. commercial banks and savings institutions, directly examines state-chartered non-member banks for safety and soundness, manages systemic resolution authority, and liquidates failed depository institutions to preserve depositor confidence. Funded by risk-based assessments on insured banks rather than general tax revenue, it serves as the backstop separating household savings from banking collapse.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -1,0 +1,89 @@
+{
+  "id": "teacher-pay-penalty",
+  "type": "divergence-area",
+  "kicker": "K–12 Education · Staffing",
+  "title": "Weekly Wage Gap: Public Teachers vs. Comparable Graduates",
+  "subtitle": "The 'teacher pay penalty' widened from ~2% in 1994 to over 26% in 2023–24, driving severe shortages.",
+  "yFormat": "percent",
+  "source": "Economic Policy Institute Teacher Pay Penalty Analysis",
+  "sourceUrl": "https://www.epi.org/publication/teacher-pay-penalty-dips-but-persists-in-2023/",
+  "series": [
+    {
+      "id": "peers",
+      "label": "Comparable college grads",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 1994,
+          "y": 100,
+          "label": "1994"
+        },
+        {
+          "x": 2000,
+          "y": 100,
+          "label": "2000"
+        },
+        {
+          "x": 2008,
+          "y": 100,
+          "label": "2008"
+        },
+        {
+          "x": 2015,
+          "y": 100,
+          "label": "2015"
+        },
+        {
+          "x": 2019,
+          "y": 100,
+          "label": "2019"
+        },
+        {
+          "x": 2023,
+          "y": 100,
+          "label": "2023"
+        }
+      ]
+    },
+    {
+      "id": "teach",
+      "label": "Public K–12 teachers",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1994,
+          "y": 98,
+          "label": "1994"
+        },
+        {
+          "x": 2000,
+          "y": 90,
+          "label": "2000"
+        },
+        {
+          "x": 2008,
+          "y": 87,
+          "label": "2008"
+        },
+        {
+          "x": 2015,
+          "y": 83,
+          "label": "2015"
+        },
+        {
+          "x": 2019,
+          "y": 80,
+          "label": "2019"
+        },
+        {
+          "x": 2023,
+          "y": 74,
+          "label": "2023"
+        }
+      ]
+    }
+  ],
+  "gapLabel": "Pay penalty",
+  "minY": 65,
+  "updated": "2026-12"
+}

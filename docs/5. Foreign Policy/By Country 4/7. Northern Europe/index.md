@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Fiordo_de_Geiranger_
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 # Northern Europe: Strategic U.S. Foreign Policy Analysis
@@ -21,15 +22,17 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 7. Northern Europe · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-northern-europe" />
-
 <UppChart id="countries/region-northern-europe" />
+
+<UppMap id="region-northern-europe" />
 
 ---
 
 ## Preface
 
 Northern Europe—the **United Kingdom, Ireland, the Nordic democracies (Denmark, Finland, Iceland, Norway, Sweden), and the Baltic states (Estonia, Latvia, Lithuania)**—anchors the world's highest-performing democratic institutions, social safety nets, and clean-energy grids. By late 2026, these ten nations also sit on the sharpest front line of transatlantic security. Finland and Sweden's NATO accession turned the Baltic Sea into an allied corridor facing a hostile Russia, while Arctic ice melt elevated Greenland, Svalbard, and the GIUK gap into premier strategic terrain. Yet Trump's second term rattled even these steadfast partners through sovereignty threats toward Denmark over Greenland, sweeping tariffs partially capped by the Turnberry U.S.–EU framework, January 2026 exits from the Paris Agreement and WHO, and February 2026's expiration of New START. Rebuilding durable trust requires treating allies as sovereign equals, not leverage.
+
+<UppChart id="countries/region-northern-europe-gdp" />
 
 ## Crises & Flashpoints
 
@@ -114,6 +117,8 @@ Three 2026 ruptures widened the gap: **uncertain U.S. Ukraine aid** entering the
 ## 5. United Progress Party Policy Goals
 
 UPP resets Northern European policy around sovereign respect, conventional strength, clean industry, and verifiable arms control:
+
+<UppChart id="countries/region-northern-europe-energy" />
 
 - **Unconditional Allied Sovereignty:** Permanently renounce territorial, tariff, or basing coercion against NATO partners—honoring Danish sovereignty and Greenlandic self-determination under the 2026 trilateral framework and reviving consultative Arctic Council governance focused on science, Indigenous rights, and safe shipping.
 - **Conventional Baltic & High-North Deterrence:** Keep Article 5 ironclad via integrated air defense, subsea-cable protection, rotational Baltic brigades, hardened cyber/GPS backups, and munitions co-production with the UK, Sweden, Finland, and Norway. Sustain steady military and reconstruction aid for Ukraine—zero territorial concessions—and enforce shadow-fleet sanctions.

@@ -21,11 +21,13 @@ import UppChart from '@site/src/components/Charts/UppChart';
 > **Execution Mechanism:** FERC Interregional Transmission Siting Authority & Direct Federal Grid Financing · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppChart id="us-electricity-mix" />
+<UppChart id="private-union-decline" />
 
 ## Philosophy and Vision
 
 We believe that a modern, resilient, and interconnected national energy grid is fundamental to powering our future economy, integrating renewable energy sources, and ensuring energy security. A "supergrid" utilizing advanced transmission technologies, including underground cables where appropriate, can efficiently transport clean energy from where it is generated to where it is needed, reducing reliance on fossil fuels and enhancing grid stability. Our vision is to build a 21st-century energy infrastructure that supports a clean energy transition, creates high-paying jobs, and provides reliable, affordable electricity to all Americans.
+
+<UppChart id="us-power-additions-mix" />
 
 ## Issues, Causes, and Solutions
 

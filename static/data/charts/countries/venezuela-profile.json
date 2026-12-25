@@ -1,0 +1,39 @@
+{
+  "type": "dumbbell",
+  "kicker": "Economic Trajectory · GDP per Capita",
+  "title": "Venezuela: Living Standards vs. Regional Peers (PPP)",
+  "subtitle": "GDP per capita in constant $K PPP, early 2000s vs. latest World Bank release.",
+  "yFormat": "currency-k",
+  "startLabel": "Early 2000s",
+  "endLabel": "Latest",
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "rows": [
+    {
+      "label": "Uruguay",
+      "start": 18.8,
+      "end": 32.7,
+      "highlight": false
+    },
+    {
+      "label": "Argentina",
+      "start": 22.3,
+      "end": 27.9,
+      "highlight": false
+    },
+    {
+      "label": "Suriname",
+      "start": 16.2,
+      "end": 19.6,
+      "highlight": false
+    },
+    {
+      "label": "Bolivia",
+      "start": 7.5,
+      "end": 11.0,
+      "highlight": false
+    }
+  ],
+  "id": "countries/venezuela-profile",
+  "updated": "2026-12"
+}

@@ -1,0 +1,73 @@
+{
+  "type": "lollipop",
+  "kicker": "Southern Europe · Prosperity",
+  "title": "Southern Europe: GDP per Capita (PPP, $K)",
+  "subtitle": "Purchasing-power GDP per capita across regional economies (latest World Bank data).",
+  "yFormat": "currency-k",
+  "bars": [
+    {
+      "label": "San Marino",
+      "value": 71.0,
+      "year": 2023,
+      "highlight": true
+    },
+    {
+      "label": "Andorra",
+      "value": 68.0,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Malta",
+      "value": 62.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Italy",
+      "value": 53.7,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Slovenia",
+      "value": 49.5,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Spain",
+      "value": 49.3,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Croatia",
+      "value": 44.7,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Portugal",
+      "value": 40.5,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Greece",
+      "value": 38.4,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Montenegro",
+      "value": 29.1,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "source": "World Bank WDI (NY.GDP.PCAP.PP.KD)",
+  "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+  "id": "countries/region-southern-europe-gdp",
+  "updated": "2026-12"
+}

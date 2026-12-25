@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Transportation (DOT)
 
-<UppChart id="electric-car-sales-boom" />
+<UppChart id="highway-vs-transit-spend" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**114 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Transportation (DOT) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOT.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOT)
 
@@ -15,6 +15,10 @@ import UppChart from '@site/src/components/Charts/UppChart';
 ## Positive Platform Mandate & Policy Proposals
 
 The Department of Transportation oversees national rail corridors, urban transit grants, highways, ports, and aviation safety. For generations, federal transit spending subsidized sprawling car dependency and highway widening while private Class I freight monopolies let track maintenance slide and delayed passenger rail.
+
+<UppChart id="us-vs-peer-rail-transit-share" />
+
+<UppChart id="electric-car-sales-boom" />
 
 UPP's transportation agenda is grounded in hard practicality: **we reject wasteful greenfield high-speed rail boondoggles** that burn decades and hundreds of billions enriching consultants. Instead, DOT leads the **gradual public reclamation of railroad land and rights-of-way over time**, fully funds and modernizes existing Amtrak, commuter, and freight rail so current trains run punctually, restricts new rail expansion to small strictly evidence-based upgrades, funds **zero-fare high-frequency local buses and streetcars**, bans public subsidies for private sports stadiums, and builds climate-resilient bridges and ports.
 
@@ -53,3 +57,5 @@ UPP's transportation agenda is grounded in hard practicality: **we reject wastef
 - Maritime Administration (MARAD)
 - Surface Transportation Board (STB)
 - Office of Inspector General (OIG)
+
+<UppChart id="us-ghg-by-sector" />

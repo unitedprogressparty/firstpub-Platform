@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Capital Planning Commission (NCPC)
 
-<UppChart id="urbanization-trend" />
+<UppChart id="us-defense-vs-diplomacy-budget" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Established by the National Capital Planning Act of 1952, the National Capital Planning Commission serves as the federal government's central planning agency for the National Capital Region—covering the District of Columbia and surrounding federal facilities in Maryland and Virginia. NCPC prepares the Comprehensive Plan for the National Capital, reviews federal master plans, buildings, memorials, and public infrastructure, and approves the Federal Capital Improvements Program. Under the United People's Party (UPP), NCPC transforms federal presence in the capital region into a global model of transit-oriented, walkable, dense, bike-safe, climate-resilient civic urbanism.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

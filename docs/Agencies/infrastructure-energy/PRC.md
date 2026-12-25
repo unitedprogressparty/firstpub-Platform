@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Postal Regulatory Commission (PRC)
 
-<UppChart id="broadband-penetration-peers" />
+<UppChart id="us-household-debt-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Postal Regulatory Commission (PRC) is an independent agency that exercises regulatory oversight over the U.S. Postal Service. Established under the Postal Accountability and Enhancement Act, it reviews postal rate adjustments, evaluates service performance standards, audits financial reporting, hears appeals regarding post office closures, and prevents unlawful cross-subsidization between monopoly mail products and competitive parcel services.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

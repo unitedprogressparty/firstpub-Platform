@@ -4,7 +4,11 @@ sidebar_label: "Executive Orders Overview"
 sidebar_position: 1
 ---
 
+import UppChart from '@site/src/components/Charts/UppChart';
+
 # Trump Executive Orders Catalog
+
+<UppChart id="us-federal-debt-gdp" />
 
 Canonical accountability dossiers for all **513 official Trump Executive Orders** across both terms—**220 First-Term Orders (`EO 13765–EO 13984`, 2017–2021)** and **293 Second-Term Orders (`EO 14147–EO 14439`, 2025–Present)**—all standardized on the same five-section Federal Register primary-source template with explicit late-2026 **Action Status** tags, cross-referenced with [42 Landmark Deep-Dive Audits](#2-comprehensive-in-depth-legal-institutional--fiscal-audits-42-orders), [Accountability by Agency](../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md).
 
@@ -13,6 +17,8 @@ Canonical accountability dossiers for all **513 official Trump Executive Orders*
 ---
 
 ## Action Status Breakdown (All 513 Orders, Late 2026)
+
+<UppChart id="us-household-debt-mix" />
 
 | Action Status | First Term (220) | Second Term (293) | Total (513) | Meaning |
 | :--- | :---: | :---: | :---: | :--- |
@@ -92,6 +98,8 @@ Each order marked with `★` in the sidebar contains an embedded section-by-sect
 ---
 
 ## 3. Distribution by Implementing Department & Agency
+
+<UppChart id="top4-bank-asset-share" />
 
 | Department / Agency Dossier | Executive Orders | Explorer Filter |
 | :--- | :---: | :--- |

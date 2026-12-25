@@ -13,6 +13,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Africa_and_Europe_fr
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 # Country-by-Country Foreign Policy
@@ -21,9 +22,11 @@ Comprehensive bilateral policy dossiers organized across 19 global regions, coor
 
 <UppMap id="world-overview" />
 
-<UppChart id="global-democracy-trend" />
+<UppChart id="us-federal-debt-gdp" />
 
 ## Regions Covered
+
+<UppChart id="us-household-debt-mix" />
 
 - **[Northern Africa](./1.%20Northern%20Africa/1.%20Algeria.md)** (7 dossiers)
 - **[Sub-Saharan Africa Western Africa](./2.%20Sub-Saharan%20Africa%20Western%20Africa/index.md)** (16 dossiers)
@@ -44,3 +47,5 @@ Comprehensive bilateral policy dossiers organized across 19 global regions, coor
 - **[Caribbean](./17.%20Caribbean/index.md)** (20 dossiers)
 - **[South America](./18.%20South%20America/index.md)** (13 dossiers)
 - **[Oceania](./19.%20Oceania/1.%20Australia.md)** (5 dossiers)
+
+<UppChart id="top4-bank-asset-share" />

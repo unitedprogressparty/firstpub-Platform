@@ -16,11 +16,25 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Healthcare
 
+<UppChart id="healthcare-spend-vs-life" />
+
 Americans pay roughly double what citizens of peer democracies spend on healthcare while getting shorter lifespans, crushing medical debt, denied claims, and rural hospital closures. The problem is not a lack of medical talent or technology—it is a middleman-dominated financing system designed to extract monopoly rents from insurers, pharmacy benefit managers, and private-equity hospital chains rather than deliver care. World-class medicine should be a guaranteed public right, never a gamble tied to employment or savings.
 
-The United Progress Party solves healthcare through a bold dual-track universal model rather than forcing every provider into one fragile funnel. We keep private hospitals and insurance legal while launching an at-cost Public Option and building a parallel nationwide network of 100% free federal public hospitals and clinics—complete with free comprehensive dental care and at-cost public generic pharmaceuticals. Around that universal spine, we guarantee full mental-health and addiction care, permanent pandemic preparedness, disease-cure moonshots, and universal home-based eldercare.
+<UppChart id="us-insurance-coverage-status" />
 
-<UppChart id="healthcare-spend-vs-life" />
+<UppChart id="us-vs-peer-drug-prices" />
+
+<UppChart id="health-admin-overhead-peers" />
+
+<UppChart id="maternal-mortality-peers" />
+
+<UppChart id="overdose-deaths-by-substance" />
+
+<UppChart id="mental-health-shortage-gap" />
+
+<UppChart id="rural-hospital-closures" />
+
+The United Progress Party solves healthcare through a bold dual-track universal model rather than forcing every provider into one fragile funnel. We keep private hospitals and insurance legal while launching an at-cost Public Option and building a parallel nationwide network of 100% free federal public hospitals and clinics—complete with free comprehensive dental care and at-cost public generic pharmaceuticals. Around that universal spine, we guarantee full mental-health and addiction care, permanent pandemic preparedness, disease-cure moonshots, and universal home-based eldercare.
 
 ## Contents
 

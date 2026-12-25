@@ -1,0 +1,77 @@
+{
+  "id": "critical-minerals-import-reliance",
+  "type": "stacked-bar",
+  "kicker": "Extraction · Supply Chains",
+  "title": "U.S. Net Import Reliance on Critical Minerals (%)",
+  "subtitle": "Share of U.S. apparent consumption imported from abroad vs. supplied domestically.",
+  "yFormat": "percent-int",
+  "source": "USGS Mineral Commodity Summaries 2025",
+  "sourceUrl": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries",
+  "segments": [
+    {
+      "id": "dom",
+      "label": "Domestic Production",
+      "color": "#1d6576"
+    },
+    {
+      "id": "imp",
+      "label": "Net Imports",
+      "color": "#b84a39"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Graphite (Natural)",
+      "values": {
+        "dom": 0,
+        "imp": 100
+      },
+      "highlight": true
+    },
+    {
+      "label": "Manganese",
+      "values": {
+        "dom": 0,
+        "imp": 100
+      }
+    },
+    {
+      "label": "Rare Earths",
+      "values": {
+        "dom": 20,
+        "imp": 80
+      },
+      "highlight": true
+    },
+    {
+      "label": "Cobalt",
+      "values": {
+        "dom": 24,
+        "imp": 76
+      }
+    },
+    {
+      "label": "Nickel",
+      "values": {
+        "dom": 44,
+        "imp": 56
+      }
+    },
+    {
+      "label": "Lithium",
+      "values": {
+        "dom": 50,
+        "imp": 50
+      }
+    },
+    {
+      "label": "Copper",
+      "values": {
+        "dom": 55,
+        "imp": 45
+      }
+    }
+  ],
+  "maxVal": 100,
+  "updated": "2026-12"
+}

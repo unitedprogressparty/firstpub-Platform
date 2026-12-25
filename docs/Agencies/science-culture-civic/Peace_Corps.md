@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Peace Corps
 
-<UppChart id="foreign-aid-peers" />
+<UppChart id="healthcare-spend-vs-life" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 Established by the Peace Corps Act of 1961 (`22 U.S.C. § 2501 et seq.`), the Peace Corps is an independent federal agency deploying voluntary U.S. citizens abroad at the invitation of host countries to advance locally requested technical assistance in education, health, agriculture, environment, and community development, while fostering mutual cross-cultural understanding between Americans and partner peoples.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # National Labor Relations Board (NLRB)
 
-<UppChart id="private-union-decline" />
+<UppChart id="us-household-debt-mix" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The National Labor Relations Board protects the rights of private-sector workers to organize, join unions, engage in concerted activity, and bargain collectively over wages, hours, and working conditions while adjudicating unfair labor practices.
+
+<UppChart id="us-federal-debt-gdp" />
 
 ## Forward-Facing UPP Governing Mandate
 

@@ -1,0 +1,43 @@
+{
+  "id": "pe-nursing-home-outcomes",
+  "type": "grouped-bar",
+  "kicker": "Private Equity · Elder Care",
+  "title": "Private-Equity vs. Nonprofit Nursing Homes (Relative Index = 100)",
+  "subtitle": "Peer-reviewed studies link private-equity buyouts to higher resident mortality, fewer nurses, and higher Medicare billing.",
+  "yFormat": "index",
+  "source": "NBER / Gupta et al. Private Equity Nursing Home Study",
+  "sourceUrl": "https://www.nber.org/papers/w28474",
+  "series": [
+    {
+      "id": "nonp",
+      "label": "Nonprofit Benchmark",
+      "color": "#3f7d58"
+    },
+    {
+      "id": "pe",
+      "label": "PE-Owned Facilities",
+      "color": "#b84a39"
+    }
+  ],
+  "categories": [
+    "Resident Mortality",
+    "Medicare Billing",
+    "ER Visits",
+    "Nurse Staffing Hrs"
+  ],
+  "values": {
+    "nonp": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "pe": [
+      110,
+      111,
+      108,
+      92
+    ]
+  },
+  "updated": "2026-12"
+}

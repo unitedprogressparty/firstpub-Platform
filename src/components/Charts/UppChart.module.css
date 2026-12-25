@@ -275,3 +275,70 @@
   font-size: 0.88rem;
   opacity: 0.75;
 }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.1rem;
+  margin: 0 0 0.45rem;
+  font-size: 0.76rem;
+  opacity: 0.88;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.legendSwatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.legendDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.segValue {
+  font-size: 10px;
+  font-weight: 700;
+  fill: #ffffff;
+  pointer-events: none;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.rowGuide {
+  stroke: rgba(16, 43, 58, 0.08);
+  stroke-width: 1;
+}
+
+[data-theme='dark'] .rowGuide {
+  stroke: rgba(244, 241, 232, 0.1);
+}
+
+.deltaLabel {
+  font-size: 10.6px;
+  font-weight: 600;
+  fill: #102b3a;
+  opacity: 0.82;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+[data-theme='dark'] .deltaLabel {
+  fill: #f4f1e8;
+}
+
+.colHover {
+  fill: rgba(29, 101, 118, 0.08);
+}
+
+[data-theme='dark'] .colHover {
+  fill: rgba(142, 184, 196, 0.11);
+}

@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Education (ED)
 
-<UppChart id="college-tuition-vs-cpi" />
+<UppChart id="student-debt-by-age" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**149 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Education (ED) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/ED.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=ED)
 
@@ -15,6 +15,10 @@ import UppChart from '@site/src/components/Charts/UppChart';
 ## Positive Platform Mandate & Policy Proposals
 
 The Department of Education administers federal K-12 funding equalization, higher-education student aid, special education, and civil-rights protections on campuses. Tying school quality to local property wealth created separate-and-unequal public districts while trillions in student debt chained young adults to lenders before their careers even started.
+
+<UppChart id="college-tuition-vs-cpi" />
+
+<UppChart id="teacher-pay-penalty" />
 
 A UPP Department of Education makes public universities, community colleges, and accredited trade schools tuition-free while canceling legacy student debt, guarantees universal Pre-K through Grade 12 with federal per-pupil equalization and free school meals, bans public taxpayer dollars and tax shelters from flowing into unaccountable private or religious vouchers, mandates standardized academic and child-safety assessments for homeschooling, slashes administrative bloat in favor of classroom pay, and embeds mental-health clinicians inside every public school.
 
@@ -66,3 +70,5 @@ A UPP Department of Education makes public universities, community colleges, and
 - Office of English Language Acquisition (OELA)
 - Office of Educational Technology (OET)
 - Office of Inspector General (OIG)
+
+<UppChart id="voucher-fiscal-diversion" />

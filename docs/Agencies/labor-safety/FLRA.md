@@ -7,13 +7,15 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Federal Labor Relations Authority (FLRA)
 
-<UppChart id="private-union-decline" />
+<UppChart id="us-federal-debt-gdp" />
 
 > **Navigation:** [Independent Agencies](../2.%20Independent%20Agencies.md) · [Executive Departments](../../Departments/index.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
 ## Statutory Mission
 
 The Federal Labor Relations Authority administers statutory labor-management relations rules for the federal civilian workforce—resolving representation questions, negotiability disputes, unfair-labor-practice charges, and arbitration appeals across federal agencies.
+
+<UppChart id="private-union-decline" />
 
 ## Forward-Facing UPP Governing Mandate
 

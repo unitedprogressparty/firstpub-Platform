@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Camels_in_front_of_t
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -19,9 +20,9 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 14. Middle East · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-middle-east" />
-
 <UppChart id="countries/region-middle-east" />
+
+<UppMap id="region-middle-east" />
 
 **Middle East: Strategic U.S. Foreign Policy Analysis**
 
@@ -38,6 +39,8 @@ The relationship between the United States and the Middle East has been complex 
 The Middle East is currently facing multiple crises, including the fragile post-Assad transition in Syria and protracted conflict in Yemen, which have resulted in severe humanitarian crises and regional instability. In Syria, following the December 2024 collapse of the Assad regime after more than a decade of civil war, competing transitional authorities, Kurdish-led forces, regional neighbors, and ISIS remnants leave stability and minority protections precarious—complicating U.S. diplomatic efforts. Similarly, the conflict in Yemen has devolved into a humanitarian disaster, exacerbated by years of regional intervention and Houthi attacks. This conflict has sparked widespread famine and displacement, drawing attention from international humanitarian organizations and the U.S. government.
 
 In addition to these conflicts, the Middle East is also grappling with the rise of extremism and terrorism, particularly from groups like ISIS and Al-Qaeda. The threat of terrorism continues to pose challenges to regional security and U.S. interests, necessitating ongoing counterterrorism efforts and intelligence-sharing with local partners. Furthermore, although Saudi Arabia and Iran pursued a China-brokered diplomatic détente in 2023, direct U.S./Israel–Iran strikes in 2025–2026 and the unresolved Gaza conflict have created an environment of acute volatility and wider escalation risks, raising the stakes for diplomatic engagement and conflict resolution.
+
+<UppChart id="countries/region-middle-east-gdp" />
 
 Looking ahead, the Middle East faces significant risks, including the potential for renewed violence in Syria, Gaza, Lebanon, and Yemen, the destabilizing effects of inflation, debt stress, and conflict-driven economic shocks, and the evolving geopolitical landscape as nations like Russia and China increase their influence in the region. The U.S. must navigate these challenges carefully, balancing its strategic interests with the need for humanitarian assistance and diplomatic engagement.
 
@@ -56,6 +59,8 @@ In conclusion, the Middle East presents both challenges and opportunities for U.
 ### 1. Overview
 
 **Country Profile:**
+
+<UppChart id="countries/region-middle-east-energy" />
 
 The Middle East encompasses a diverse range of countries, including but not limited to Saudi Arabia, Iran, Israel, Iraq, and the United Arab Emirates. The region is characterized by its strategic location at the crossroads of Europe, Asia, and Africa, as well as its vast reserves of oil and natural gas. The political systems vary widely, with some nations exhibiting democratic governance, while others are ruled by autocratic regimes. The population of the Middle East is approximately 450 million, with significant cultural and religious diversity. The GDP of the region varies significantly, influenced by oil production and economic diversification efforts. Quality of life and freedom index scores also differ greatly, with some countries ranking high in human development, while others face challenges related to governance and human rights.
 

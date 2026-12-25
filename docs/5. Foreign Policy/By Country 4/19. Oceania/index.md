@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:La_Gran_Barrera_1.jp
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 # Oceania: Strategic U.S. Foreign Policy Analysis
@@ -21,15 +22,17 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 19. Oceania · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-oceania" />
-
 <UppChart id="countries/region-oceania" />
+
+<UppMap id="region-oceania" />
 
 ---
 
 ## Preface
 
 Oceania spans a third of Earth's surface, linking treaty allies **Australia and New Zealand** with the sovereign nations and territories of **Melanesia, Micronesia, and Polynesia**. Here, foreign policy is inseparable from physical survival: rising seas, saltwater intrusion, stronger cyclones, and dying reefs already threaten freshwater, fisheries, and land on low-lying atolls. Late-2026 U.S. cuts to aid and climate finance, exits from the Paris Agreement and World Health Organization, and tariff friction with Canberra and Wellington have severely eroded American credibility. Lasting trust requires centering Pacific priorities rather than treating the ocean as a chessboard.
+
+<UppChart id="countries/region-oceania-gdp" />
 
 ## Crises & Flashpoints
 
@@ -119,6 +122,8 @@ In 2025–2026, second-term Trump administration policies severely eroded hard-w
 3. **Global Deep-Sea Mining Moratorium & IUU Fishing Enforcement:** Back an international moratorium on commercial deep-sea seabed mining until rigorous independent science proves ecosystems will not be irreversibly harmed. Expand U.S. Coast Guard shiprider partnerships, satellite tracking, and Pacific-owned fisheries enforcement to halt illegal, unreported, and unregulated (IUU) fishing, alongside targeted coral-reef restoration funding.
 4. **Pacific Islands Forum-Led Diplomacy & Restored Presence:** Anchor U.S. Pacific diplomacy inside **Pacific Islands Forum** leadership rather than unilateral security demands. Fully honor and transparently fund renewed **Compacts of Free Association** commitments, restore **USAID and Peace Corps** programs across island communities, and invest in open-bid digital cables, renewable microgrids, and disaster-resilient infrastructure.
 5. **Respectful Allied Partnership With Australia & New Zealand:** Eliminate punitive tariff friction with Canberra and Wellington, deepen joint clean-energy, critical-mineral processing, and defense-industrial cooperation under ANZUS and Five Eyes, and support constructive Indigenous-reconciliation and democratic-resilience benchmarks across the region.
+
+<UppChart id="countries/region-oceania-energy" />
 
 ---
 

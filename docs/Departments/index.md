@@ -6,9 +6,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Executive Departments — Platform Governing Mandates
 
-Every Cabinet Department mandate below details the **forward-looking United Progress Party governing agenda** mapped across [166 core policy planks & 19 diplomatic regions](../Branches/index.md), with non-agency structural reforms covered in the [U.S. Congress Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) and [Federal Judiciary & Interstate Compacts](../Branches/Judiciary_and_State_Compacts.md). For Trump-era harms, DOGE cuts, and named officials by department, see our separate [**Accountability by Department & Agency**](../1.%20Preface%20End%20facism/keep%20track/by_agency/index.md) ledgers and the [Interactive Public Explorer](https://unitedprogressparty.com/explorer/).
+<UppChart id="healthcare-spend-vs-life" />
 
-<UppChart id="federal-outlays-breakdown" />
+Every Cabinet Department mandate below details the **forward-looking United Progress Party governing agenda** mapped across [166 core policy planks & 19 diplomatic regions](../Branches/index.md), with non-agency structural reforms covered in the [U.S. Congress Legislative Mandate](../Branches/Congress_Legislative_Mandate.md) and [Federal Judiciary & Interstate Compacts](../Branches/Judiciary_and_State_Compacts.md). For Trump-era harms, DOGE cuts, and named officials by department, see our separate [**Accountability by Department & Agency**](../1.%20Preface%20End%20facism/keep%20track/by_agency/index.md) ledgers and the [Interactive Public Explorer](https://unitedprogressparty.com/explorer/).
 
 | Department Governing Mandate | Assigned Planks | Core Governing Mission | Trump Damage Ledger |
 | :--- | :---: | :--- | :--- |
@@ -28,3 +28,7 @@ Every Cabinet Department mandate below details the **forward-looking United Prog
 | [**Department of Labor (DOL)**](./DOL.md) | **8 lead** (+17) | Federal Jobs Programs & public-works employment, continuous national job-training pipelines, living minimum wage, mandatory paid time off (PTO), OSHA workplace safety, child-labor abolition, and pay equity. | [72 events (8 suits) →](../1.%20Preface%20End%20facism/keep%20track/by_agency/DOL.md) |
 | [**Department of Housing and Urban Development (HUD)**](./HUD.md) | **4 lead** (+23) | 100% publicly owned mixed-income housing (ASPHA — competing directly in the free market and ending landlord voucher leakage), Smart Densification incentives, objective 'Shall-Issue' building permitting standards, fair housing enforcement, and ending homelessness. | [60 events (24 suits) →](../1.%20Preface%20End%20facism/keep%20track/by_agency/HUD.md) |
 | [**Department of Veterans Affairs (VA)**](./VA.md) | **1 lead** (+9) | Preserving and strengthening public VA healthcare while allowing veterans full access to all care options, expanding trauma/suicide-prevention behavioral care, and protecting mandatory veterans' benefits. | [23 events (1 suits) →](../1.%20Preface%20End%20facism/keep%20track/by_agency/VA.md) |
+
+<UppChart id="agribusiness-four-firm-share" />
+
+<UppChart id="us-defense-vs-diplomacy-budget" />

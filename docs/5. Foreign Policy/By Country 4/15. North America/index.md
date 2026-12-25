@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:Moraine_Lake_-_36964
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 # North America: Strategic U.S. Foreign Policy Analysis
@@ -21,15 +22,17 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 15. North America · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-north-america" />
-
 <UppChart id="countries/region-north-america" />
+
+<UppMap id="region-north-america" />
 
 ---
 
 ## Preface
 
 The **United States, Canada, and Mexico** form the most deeply integrated continental economy on Earth, linked by shared watersheds, interconnected power grids, family ties, and peaceful land borders. Entering late 2026, that foundation is badly fractured. Sweeping 2025–2026 U.S. tariffs, annexation rhetoric toward Canada, border and security threats toward Mexico, and the July 2026 joint review of the United States–Mexico–Canada Agreement (USMCA)—shifting the pact into mandatory annual reviews instead of a 16-year extension—have damaged workers, supply chains, and allied trust on all three sides. Treating our immediate neighbors as leverage targets rather than sovereign equals weakens American security and raises household costs.
+
+<UppChart id="countries/region-north-america-gdp" />
 
 ## Crises & Flashpoints
 
@@ -117,6 +120,8 @@ Since January 2025, the second Trump administration has treated North American i
 3. **Starve Cartel Revenue Through Public Health & Gun Accountability:** Pair aggressive federal enforcement against southbound U.S.-origin firearms trafficking and cross-border money laundering with a major shift in domestic U.S. drug policy toward evidence-based treatment, overdose prevention, and harm reduction—cutting cartel profit margins at the source while deepening respectful, intelligence-led bilateral policing.
 4. **Humane, Orderly Legal Immigration:** Replace chaotic deterrence theater with adequately staffed, fast, fair asylum adjudication, expanded lawful work and family-reunification pathways aligned with continental labor needs, strong protections against worker exploitation, and restored development assistance addressing the economic and climate drivers of displacement in southern Mexico and Central America.
 5. **Continental Clean-Grid & Watershed Compact:** Rejoin the Paris Agreement and WHO, finance a cross-border high-voltage direct-current (**HVDC**) clean-energy grid connecting Canadian hydropower, U.S. wind and solar, and Mexican solar capacity, expand joint boreal and western wildfire response, and modernize **Great Lakes, Colorado River, and Rio Grande** watershed compacts alongside sustainable critical-mineral supply chains—explicitly requiring free, prior, and informed consent and full respect for **Indigenous sovereignty** across all three nations.
+
+<UppChart id="countries/region-north-america-energy" />
 
 ---
 

@@ -16,6 +16,8 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 Structural court reform, federal sentencing policy, and multi-state constitutional compacts operate outside executive agencies. An unaccountable, ethically unbound Supreme Court majority with lifetime seats can nullify democratically enacted statutes for generations unless checked through Congress's explicit constitutional authority over court size, jurisdiction, and ethics.
 
+<UppChart id="global-temperature-anomaly" />
+
 UPP restores judicial legitimacy and popular sovereignty by expanding the Supreme Court to as many seats as needed to restore durable constitutional balance so no narrow lifetime faction can dominate the Court (no fewer than 24 seats, up to 45+), establishing 18-year active terms with lower-court rotation, creating an independent Judicial Ethics Board with subpoena power, narrowing presidential immunity by statute, modernizing Title 18 sentencing through the U.S. Sentencing Commission, and activating the **National Popular Vote Interstate Compact** so every American's vote counts equally.
 
 ### Lead Policy Proposals Assigned to Supreme Court / Judicial Conference / State Compacts (3 Planks)

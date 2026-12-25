@@ -6,7 +6,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 # Department of Defense (DoD)
 
-<UppChart id="military-spending-global" />
+<UppChart id="us-defense-vs-diplomacy-budget" />
 
 > **Separate Trump-Era Accountability Dossier:** Documented Trump-administration harms (**1,099 events**), named officials, DOGE cuts, and federal lawsuits at this agency are tracked separately in [**Department of Defense (DoD) — Accountability & Damage Ledger**](../1.%20Preface%20End%20facism/keep%20track/by_agency/DoD.md) · [Interactive Public Explorer](https://unitedprogressparty.com/explorer/?dept=DOD)
 
@@ -15,6 +15,10 @@ import UppChart from '@site/src/components/Charts/UppChart';
 ## Positive Platform Mandate & Policy Proposals
 
 The Department of Defense and the U.S. Army Corps of Engineers command the largest discretionary budget in the federal government. Cost-plus contractor bloat, unnecessary overseas legacy postures, and ceremonial waste drain hundreds of billions every year while enlisted troops struggle with housing and pay.
+
+<UppChart id="military-spending-global" />
+
+<UppChart id="global-arms-exports-share" />
 
 UPP audits and modernizes defense posture for real 21st-century deterrence—cutting wasteful overseas sprawl and contractor profiteering, banning taxpayer-funded ceremonial helicopter formations and air shows, raising enlisted pay and family support, modernizing for cyber and asymmetric defense while maintaining a lean U.S. and allied strategic nuclear deterrent, and deploying the Army Corps of Engineers for domestic flood protection and durable civil public works.
 
@@ -57,3 +61,7 @@ UPP audits and modernizes defense posture for real 21st-century deterrence—cut
 - Unified Combatant Commands (SOUTHCOM, CENTCOM, AFRICOM, NORTHCOM, EUCOM, INDOPACOM, SOCOM, CYBERCOM, STRATCOM, SPACECOM, TRANSCOM)
 - Joint Chiefs of Staff & Judge Advocate General (JAG) Corps
 - Defense Agencies (DARPA, DIA, NSA, NGA, NRO, DISA, DLA, MDA, DHA, DCAA, DeCA)
+
+<UppChart id="global-nuclear-warheads-1986-2026" />
+
+<UppChart id="federal-discretionary-mix" />

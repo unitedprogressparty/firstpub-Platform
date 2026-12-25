@@ -12,6 +12,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:An_island_in_Ha_Long
 ---
 
 import UppChart from '@site/src/components/Charts/UppChart';
+
 import UppMap from '@site/src/components/Maps/UppMap';
 
 <!-- IMPLEMENTATION_BANNER_START -->
@@ -19,9 +20,9 @@ import UppMap from '@site/src/components/Maps/UppMap';
 > **Regional Coordination:** 13. Southeast Asia · [Full Platform Implementation Matrix](../../../Branches/index.md)
 <!-- IMPLEMENTATION_BANNER_END -->
 
-<UppMap id="region-southeast-asia" />
-
 <UppChart id="countries/region-southeast-asia" />
+
+<UppMap id="region-southeast-asia" />
 
 **Southeast Asia: Strategic U.S. Foreign Policy Analysis**
 
@@ -88,6 +89,8 @@ The U.S. has established numerous partnerships in Southeast Asia, including secu
 Southeast Asia is a crucial trading partner for the U.S., with total two-way goods and services trade between the U.S. and ASEAN reaching roughly $686 billion in 2025 (including a U.S. goods trade deficit of about $327 billion). The region is a significant source of imports, including electronics, textiles, and agricultural products. Major trade partnerships include those with countries like Vietnam, Singapore, Thailand, Malaysia, and Indonesia. U.S. investments in Southeast Asia have also increased, focusing on technology, semiconductors, infrastructure, and renewable energy sectors.
 
 **Strategic Resources and Economic Partnerships:**
+
+<UppChart id="countries/region-southeast-asia-gdp" />
 
 The region is rich in strategic resources, such as oil, natural gas, and rare earth minerals. U.S. interests in these resources are vital for energy security and technological innovation. Strengthening economic partnerships through trade agreements and sustainable development initiatives will be essential for enhancing U.S. influence and ensuring mutual benefits.
 
@@ -166,6 +169,8 @@ Southeast Asia exhibits diverse societal values, with varying attitudes toward d
 Climate change poses significant challenges for Southeast Asia, including rising sea levels, natural disasters, and resource scarcity. Rebuilding credible U.S. climate cooperation—following the U.S. withdrawal from the Paris Agreement that took effect in January 2026—will be important to collaborating with Southeast Asian nations on these challenges and promoting sustainable practices.
 
 **Opportunities for Joint Climate Initiatives and Renewable Energy Projects:**
+
+<UppChart id="countries/region-southeast-asia-energy" />
 
 Joint climate initiatives and renewable energy projects present opportunities for cooperation between the U.S. and Southeast Asia. By investing in sustainable development, the U.S. can enhance its influence while supporting environmental resilience.
 
