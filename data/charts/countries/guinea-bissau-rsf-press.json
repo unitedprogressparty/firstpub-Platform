@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Guinea-Bissau · Press Freedom (RSF 2025)",
+  "title": "Guinea-Bissau ranked #110 globally in press freedom (51.4/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 36.2,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 41.3,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 51.5
+    },
+    {
+      "label": "Legal",
+      "value": 55.5
+    },
+    {
+      "label": "Safety",
+      "value": 72.3
+    }
+  ],
+  "id": "countries/guinea-bissau-rsf-press",
+  "updated": "2026-12"
+}

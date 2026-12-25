@@ -1,0 +1,43 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Eastern Asia · Press Freedom (RSF 2025)",
+  "title": "Eastern Asia: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Taiwan",
+      "value": 77.0
+    },
+    {
+      "label": "South Korea",
+      "value": 64.1
+    },
+    {
+      "label": "Japan",
+      "value": 63.1
+    },
+    {
+      "label": "Mongolia",
+      "value": 52.6
+    },
+    {
+      "label": "China",
+      "value": 14.8,
+      "highlight": true
+    },
+    {
+      "label": "North Korea",
+      "value": 12.6,
+      "highlight": true
+    }
+  ],
+  "id": "countries/region-eastern-asia-rsf-press",
+  "updated": "2026-12"
+}

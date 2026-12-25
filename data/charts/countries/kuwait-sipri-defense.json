@@ -1,0 +1,122 @@
+{
+  "type": "single-area",
+  "kicker": "Kuwait · SIPRI Defense Data",
+  "title": "Kuwait: Military spending stood at 4.8% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 7.15
+        },
+        {
+          "x": 2001,
+          "y": 7.7
+        },
+        {
+          "x": 2002,
+          "y": 7.4
+        },
+        {
+          "x": 2003,
+          "y": 6.54
+        },
+        {
+          "x": 2004,
+          "y": 5.8
+        },
+        {
+          "x": 2005,
+          "y": 4.34
+        },
+        {
+          "x": 2006,
+          "y": 3.54
+        },
+        {
+          "x": 2007,
+          "y": 3.59
+        },
+        {
+          "x": 2008,
+          "y": 3.01
+        },
+        {
+          "x": 2009,
+          "y": 3.97
+        },
+        {
+          "x": 2010,
+          "y": 3.76
+        },
+        {
+          "x": 2011,
+          "y": 3.5
+        },
+        {
+          "x": 2012,
+          "y": 3.41
+        },
+        {
+          "x": 2013,
+          "y": 3.27
+        },
+        {
+          "x": 2014,
+          "y": 3.59
+        },
+        {
+          "x": 2015,
+          "y": 5.01
+        },
+        {
+          "x": 2016,
+          "y": 5.89
+        },
+        {
+          "x": 2017,
+          "y": 5.61
+        },
+        {
+          "x": 2018,
+          "y": 5.19
+        },
+        {
+          "x": 2019,
+          "y": 5.32
+        },
+        {
+          "x": 2020,
+          "y": 6.47
+        },
+        {
+          "x": 2021,
+          "y": 6.35
+        },
+        {
+          "x": 2022,
+          "y": 4.51
+        },
+        {
+          "x": 2023,
+          "y": 4.77
+        },
+        {
+          "x": 2024,
+          "y": 4.84
+        }
+      ]
+    }
+  ],
+  "id": "countries/kuwait-sipri-defense",
+  "updated": "2026-12"
+}

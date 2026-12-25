@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Israel · Press Freedom (RSF 2025)",
+  "title": "Israel ranked #112 globally in press freedom (51.1/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Safety",
+      "value": 37.4,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 48.7,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 51.9
+    },
+    {
+      "label": "Economic",
+      "value": 56.4
+    },
+    {
+      "label": "Social",
+      "value": 60.9
+    }
+  ],
+  "id": "countries/israel-rsf-press",
+  "updated": "2026-12"
+}

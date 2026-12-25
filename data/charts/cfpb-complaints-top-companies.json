@@ -1,0 +1,63 @@
+{
+  "id": "cfpb-complaints-top-companies",
+  "type": "lollipop",
+  "kicker": "Consumer Harm · CFPB Database",
+  "title": "The three credit bureaus draw millions more CFPB complaints than any bank",
+  "subtitle": "Cumulative consumer complaints filed with the CFPB (thousands, all recorded filings)",
+  "yFormat": "thousands",
+  "source": "Consumer Financial Protection Bureau (Complaint API)",
+  "sourceUrl": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+  "bars": [
+    {
+      "label": "Transunion",
+      "value": 5564.0,
+      "highlight": true
+    },
+    {
+      "label": "Equifax",
+      "value": 5352.0,
+      "highlight": true
+    },
+    {
+      "label": "Experian",
+      "value": 5052.0,
+      "highlight": true
+    },
+    {
+      "label": "Bank of America",
+      "value": 195.0,
+      "highlight": false
+    },
+    {
+      "label": "JPMorgan Chase",
+      "value": 184.0,
+      "highlight": false
+    },
+    {
+      "label": "Capital One",
+      "value": 183.0,
+      "highlight": false
+    },
+    {
+      "label": "Wells Fargo",
+      "value": 181.0,
+      "highlight": false
+    },
+    {
+      "label": "Citibank, N.A.",
+      "value": 150.0,
+      "highlight": false
+    },
+    {
+      "label": "Synchrony Financial",
+      "value": 89.0,
+      "highlight": false
+    },
+    {
+      "label": "Lexisnexis",
+      "value": 80.0,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

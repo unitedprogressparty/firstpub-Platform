@@ -1,0 +1,82 @@
+{
+  "id": "fbi-violent-crime-long-term",
+  "type": "single-area",
+  "kicker": "Public Safety · FBI Crime Data Explorer",
+  "title": "U.S. violent crime fell to 363 per 100K in 2024 after its 2020–21 uptick",
+  "subtitle": "Annualized national violent crime rate per 100,000 residents (2010–2024, FBI CDE)",
+  "yFormat": "per-100k",
+  "yLabel": "Per 100,000 residents",
+  "minY": 0,
+  "source": "FBI Crime Data Explorer (Summarized Offenses API)",
+  "sourceUrl": "https://cde.ucr.cjis.gov/",
+  "series": [
+    {
+      "id": "vc",
+      "label": "Violent crime rate",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2010,
+          "y": 408.1
+        },
+        {
+          "x": 2011,
+          "y": 390.1
+        },
+        {
+          "x": 2012,
+          "y": 390.7
+        },
+        {
+          "x": 2013,
+          "y": 378.1
+        },
+        {
+          "x": 2014,
+          "y": 373.7
+        },
+        {
+          "x": 2015,
+          "y": 384.6
+        },
+        {
+          "x": 2016,
+          "y": 399.5
+        },
+        {
+          "x": 2017,
+          "y": 397.4
+        },
+        {
+          "x": 2018,
+          "y": 384.7
+        },
+        {
+          "x": 2019,
+          "y": 380.9
+        },
+        {
+          "x": 2020,
+          "y": 399.0
+        },
+        {
+          "x": 2021,
+          "y": 359.2
+        },
+        {
+          "x": 2022,
+          "y": 398.5
+        },
+        {
+          "x": 2023,
+          "y": 385.4
+        },
+        {
+          "x": 2024,
+          "y": 362.9
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

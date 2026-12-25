@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Armenia · Press Freedom (RSF 2025)",
+  "title": "Armenia ranked #34 globally in press freedom (74.0/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 52.0,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 65.2,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 76.8
+    },
+    {
+      "label": "Legal",
+      "value": 84.1
+    },
+    {
+      "label": "Safety",
+      "value": 91.7
+    }
+  ],
+  "id": "countries/armenia-rsf-press",
+  "updated": "2026-12"
+}

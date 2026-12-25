@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "Missouri · Federal Prime Awards",
+  "title": "Missouri received $93.7B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/missouri/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 63.21
+        },
+        {
+          "x": 2020,
+          "y": 81.67
+        },
+        {
+          "x": 2021,
+          "y": 85.98
+        },
+        {
+          "x": 2022,
+          "y": 76.55
+        },
+        {
+          "x": 2023,
+          "y": 86.21
+        },
+        {
+          "x": 2024,
+          "y": 92.4
+        },
+        {
+          "x": 2025,
+          "y": 93.73
+        }
+      ]
+    }
+  ],
+  "id": "states/missouri-usaspending",
+  "updated": "2026-12"
+}

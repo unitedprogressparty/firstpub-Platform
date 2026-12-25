@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "China · Press Freedom (RSF 2025)",
+  "title": "China ranked #178 globally in press freedom (14.8/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Political",
+      "value": 9.8,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 11.2,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 15.7
+    },
+    {
+      "label": "Safety",
+      "value": 16.7
+    },
+    {
+      "label": "Economic",
+      "value": 20.5
+    }
+  ],
+  "id": "countries/china-rsf-press",
+  "updated": "2026-12"
+}

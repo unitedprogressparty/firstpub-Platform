@@ -1,0 +1,156 @@
+{
+  "type": "multi-line",
+  "kicker": "Syria · UNHCR Displacement",
+  "title": "Forced displacement originating from Syria (thousands, 2015–2024)",
+  "subtitle": "Refugees, asylum seekers, and internally displaced persons (thousands, UNHCR)",
+  "yFormat": "thousands",
+  "yLabel": "People (thousands)",
+  "minY": 0,
+  "source": "UNHCR Refugee Data Finder API",
+  "sourceUrl": "https://www.unhcr.org/refugee-statistics/",
+  "series": [
+    {
+      "id": "ref",
+      "label": "Refugees (K)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 4873.2
+        },
+        {
+          "x": 2016,
+          "y": 5524.5
+        },
+        {
+          "x": 2017,
+          "y": 6310.5
+        },
+        {
+          "x": 2018,
+          "y": 6654.4
+        },
+        {
+          "x": 2019,
+          "y": 6615.2
+        },
+        {
+          "x": 2020,
+          "y": 6702.9
+        },
+        {
+          "x": 2021,
+          "y": 6848.9
+        },
+        {
+          "x": 2022,
+          "y": 6559.7
+        },
+        {
+          "x": 2023,
+          "y": 6355.8
+        },
+        {
+          "x": 2024,
+          "y": 5952.2
+        }
+      ]
+    },
+    {
+      "id": "idp",
+      "label": "Internally displaced (K)",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2015,
+          "y": 6563.5
+        },
+        {
+          "x": 2016,
+          "y": 6326.0
+        },
+        {
+          "x": 2017,
+          "y": 6150.0
+        },
+        {
+          "x": 2018,
+          "y": 6183.9
+        },
+        {
+          "x": 2019,
+          "y": 6147.0
+        },
+        {
+          "x": 2020,
+          "y": 6702.0
+        },
+        {
+          "x": 2021,
+          "y": 6865.3
+        },
+        {
+          "x": 2022,
+          "y": 6781.0
+        },
+        {
+          "x": 2023,
+          "y": 7248.2
+        },
+        {
+          "x": 2024,
+          "y": 7408.9
+        }
+      ]
+    },
+    {
+      "id": "asy",
+      "label": "Asylum seekers (K)",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 245.9
+        },
+        {
+          "x": 2016,
+          "y": 184.3
+        },
+        {
+          "x": 2017,
+          "y": 147.2
+        },
+        {
+          "x": 2018,
+          "y": 139.6
+        },
+        {
+          "x": 2019,
+          "y": 118.5
+        },
+        {
+          "x": 2020,
+          "y": 107.1
+        },
+        {
+          "x": 2021,
+          "y": 139.8
+        },
+        {
+          "x": 2022,
+          "y": 156.6
+        },
+        {
+          "x": 2023,
+          "y": 183.0
+        },
+        {
+          "x": 2024,
+          "y": 167.3
+        }
+      ]
+    }
+  ],
+  "id": "countries/syria-unhcr-displacement",
+  "updated": "2026-12"
+}

@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Sweden · Press Freedom (RSF 2025)",
+  "title": "Sweden ranked #4 globally in press freedom (88.1/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 82.7,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 85.0,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 90.0
+    },
+    {
+      "label": "Political",
+      "value": 90.1
+    },
+    {
+      "label": "Safety",
+      "value": 92.9
+    }
+  ],
+  "id": "countries/sweden-rsf-press",
+  "updated": "2026-12"
+}

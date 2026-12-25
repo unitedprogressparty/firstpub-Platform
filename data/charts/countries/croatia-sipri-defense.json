@@ -1,0 +1,122 @@
+{
+  "type": "single-area",
+  "kicker": "Croatia · SIPRI Defense Data",
+  "title": "Croatia: Military spending stood at 1.8% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 3.02
+        },
+        {
+          "x": 2001,
+          "y": 2.71
+        },
+        {
+          "x": 2002,
+          "y": 2.71
+        },
+        {
+          "x": 2003,
+          "y": 2.03
+        },
+        {
+          "x": 2004,
+          "y": 1.74
+        },
+        {
+          "x": 2005,
+          "y": 1.74
+        },
+        {
+          "x": 2006,
+          "y": 1.67
+        },
+        {
+          "x": 2007,
+          "y": 1.61
+        },
+        {
+          "x": 2008,
+          "y": 1.82
+        },
+        {
+          "x": 2009,
+          "y": 1.77
+        },
+        {
+          "x": 2010,
+          "y": 1.67
+        },
+        {
+          "x": 2011,
+          "y": 1.74
+        },
+        {
+          "x": 2012,
+          "y": 1.66
+        },
+        {
+          "x": 2013,
+          "y": 1.61
+        },
+        {
+          "x": 2014,
+          "y": 1.81
+        },
+        {
+          "x": 2015,
+          "y": 1.75
+        },
+        {
+          "x": 2016,
+          "y": 1.59
+        },
+        {
+          "x": 2017,
+          "y": 1.63
+        },
+        {
+          "x": 2018,
+          "y": 1.54
+        },
+        {
+          "x": 2019,
+          "y": 1.6
+        },
+        {
+          "x": 2020,
+          "y": 1.7
+        },
+        {
+          "x": 2021,
+          "y": 1.97
+        },
+        {
+          "x": 2022,
+          "y": 1.8
+        },
+        {
+          "x": 2023,
+          "y": 1.71
+        },
+        {
+          "x": 2024,
+          "y": 1.79
+        }
+      ]
+    }
+  ],
+  "id": "countries/croatia-sipri-defense",
+  "updated": "2026-12"
+}

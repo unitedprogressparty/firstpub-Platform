@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Luxembourg · Press Freedom (RSF 2025)",
+  "title": "Luxembourg ranked #13 globally in press freedom (83.0/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 68.0,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 80.9,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 83.3
+    },
+    {
+      "label": "Social",
+      "value": 86.4
+    },
+    {
+      "label": "Safety",
+      "value": 96.6
+    }
+  ],
+  "id": "countries/luxembourg-rsf-press",
+  "updated": "2026-12"
+}

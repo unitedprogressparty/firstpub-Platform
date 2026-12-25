@@ -1,0 +1,44 @@
+{
+  "type": "lollipop",
+  "kicker": "Sub-Saharan Africa Southern Africa · IMF Fiscal Outlook",
+  "title": "Sub-Saharan Africa Southern Africa: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 49.4,
+    "label": "Regional median: 49.4%"
+  },
+  "bars": [
+    {
+      "label": "South Africa",
+      "value": 78.4,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Namibia",
+      "value": 67.5,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Lesotho",
+      "value": 49.4,
+      "year": 2025
+    },
+    {
+      "label": "Eswatini (Swaziland)",
+      "value": 44.8,
+      "year": 2025
+    },
+    {
+      "label": "Botswana",
+      "value": 34.0,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-southern-africa-imf-debt",
+  "updated": "2026-12"
+}

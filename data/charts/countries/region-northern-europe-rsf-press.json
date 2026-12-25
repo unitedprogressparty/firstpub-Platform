@@ -1,0 +1,59 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Northern Europe · Press Freedom (RSF 2025)",
+  "title": "Northern Europe: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Norway",
+      "value": 92.3
+    },
+    {
+      "label": "Estonia",
+      "value": 89.5
+    },
+    {
+      "label": "Sweden",
+      "value": 88.1
+    },
+    {
+      "label": "Finland",
+      "value": 87.2
+    },
+    {
+      "label": "Denmark",
+      "value": 86.9
+    },
+    {
+      "label": "Ireland",
+      "value": 86.9
+    },
+    {
+      "label": "Lithuania",
+      "value": 82.3
+    },
+    {
+      "label": "Latvia",
+      "value": 81.8
+    },
+    {
+      "label": "Iceland",
+      "value": 81.4,
+      "highlight": true
+    },
+    {
+      "label": "United Kingdom",
+      "value": 78.9,
+      "highlight": true
+    }
+  ],
+  "id": "countries/region-northern-europe-rsf-press",
+  "updated": "2026-12"
+}

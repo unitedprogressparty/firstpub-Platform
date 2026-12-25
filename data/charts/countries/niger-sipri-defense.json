@@ -1,0 +1,110 @@
+{
+  "type": "single-area",
+  "kicker": "Niger · SIPRI Defense Data",
+  "title": "Niger: Military spending stood at 2.2% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 1.16
+        },
+        {
+          "x": 2001,
+          "y": 1.32
+        },
+        {
+          "x": 2002,
+          "y": 0.96
+        },
+        {
+          "x": 2003,
+          "y": 0.93
+        },
+        {
+          "x": 2004,
+          "y": 1.09
+        },
+        {
+          "x": 2005,
+          "y": 0.72
+        },
+        {
+          "x": 2008,
+          "y": 0.74
+        },
+        {
+          "x": 2009,
+          "y": 0.74
+        },
+        {
+          "x": 2010,
+          "y": 0.88
+        },
+        {
+          "x": 2011,
+          "y": 0.98
+        },
+        {
+          "x": 2012,
+          "y": 1.62
+        },
+        {
+          "x": 2013,
+          "y": 1.05
+        },
+        {
+          "x": 2014,
+          "y": 1.34
+        },
+        {
+          "x": 2016,
+          "y": 1.6
+        },
+        {
+          "x": 2017,
+          "y": 1.81
+        },
+        {
+          "x": 2018,
+          "y": 1.79
+        },
+        {
+          "x": 2019,
+          "y": 1.92
+        },
+        {
+          "x": 2020,
+          "y": 1.73
+        },
+        {
+          "x": 2021,
+          "y": 1.36
+        },
+        {
+          "x": 2022,
+          "y": 1.57
+        },
+        {
+          "x": 2023,
+          "y": 1.98
+        },
+        {
+          "x": 2024,
+          "y": 2.24
+        }
+      ]
+    }
+  ],
+  "id": "countries/niger-sipri-defense",
+  "updated": "2026-12"
+}

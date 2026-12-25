@@ -1,0 +1,45 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Sub-Saharan Africa Central Africa · SIPRI Defense Spending",
+  "title": "Sub-Saharan Africa Central Africa: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Chad",
+      "value": 2.98,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Central African Repu",
+      "value": 2.52,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Gabon",
+      "value": 1.54,
+      "year": 2024
+    },
+    {
+      "label": "Cameroon",
+      "value": 1.01,
+      "year": 2024
+    },
+    {
+      "label": "Angola",
+      "value": 1.0,
+      "year": 2024
+    },
+    {
+      "label": "Equatorial Guinea",
+      "value": 0.98,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-central-africa-sipri-milex",
+  "updated": "2026-12"
+}

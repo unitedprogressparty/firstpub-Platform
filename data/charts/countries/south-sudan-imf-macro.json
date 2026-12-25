@@ -1,0 +1,136 @@
+{
+  "type": "multi-line",
+  "kicker": "South Sudan · IMF Economic Outlook",
+  "title": "South Sudan: Real GDP growth vs. consumer inflation (2005–2026)",
+  "subtitle": "Annual % change in real GDP and CPI inflation (IMF World Economic Outlook, incl. projections)",
+  "yFormat": "percent",
+  "yLabel": "Annual % change",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/",
+  "series": [
+    {
+      "id": "gdp",
+      "label": "Real GDP growth",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2013,
+          "y": 27.3
+        },
+        {
+          "x": 2014,
+          "y": 1.6
+        },
+        {
+          "x": 2015,
+          "y": -0.2
+        },
+        {
+          "x": 2016,
+          "y": -13.3
+        },
+        {
+          "x": 2017,
+          "y": -5.8
+        },
+        {
+          "x": 2018,
+          "y": -2.1
+        },
+        {
+          "x": 2019,
+          "y": 0.9
+        },
+        {
+          "x": 2020,
+          "y": -6.5
+        },
+        {
+          "x": 2021,
+          "y": 5.3
+        },
+        {
+          "x": 2022,
+          "y": -5.2
+        },
+        {
+          "x": 2023,
+          "y": 5.3
+        },
+        {
+          "x": 2024,
+          "y": -28.1
+        },
+        {
+          "x": 2025,
+          "y": 41.4
+        },
+        {
+          "x": 2026,
+          "y": 10.5
+        }
+      ]
+    },
+    {
+      "id": "infl",
+      "label": "Inflation (CPI)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2012,
+          "y": 42.4
+        },
+        {
+          "x": 2013,
+          "y": -2.7
+        },
+        {
+          "x": 2014,
+          "y": 4.3
+        },
+        {
+          "x": 2015,
+          "y": 53.0
+        },
+        {
+          "x": 2018,
+          "y": 83.4
+        },
+        {
+          "x": 2019,
+          "y": 49.3
+        },
+        {
+          "x": 2020,
+          "y": 24.0
+        },
+        {
+          "x": 2021,
+          "y": 30.2
+        },
+        {
+          "x": 2022,
+          "y": -3.2
+        },
+        {
+          "x": 2023,
+          "y": 39.7
+        },
+        {
+          "x": 2024,
+          "y": 99.8
+        },
+        {
+          "x": 2025,
+          "y": 97.6
+        },
+        {
+          "x": 2026,
+          "y": 27.6
+        }
+      ]
+    }
+  ],
+  "id": "countries/south-sudan-imf-macro",
+  "updated": "2026-12"
+}

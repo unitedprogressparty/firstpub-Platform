@@ -1,0 +1,51 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Western Europe · Press Freedom (RSF 2025)",
+  "title": "Western Europe: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Netherlands",
+      "value": 88.6
+    },
+    {
+      "label": "Switzerland",
+      "value": 84.0
+    },
+    {
+      "label": "Germany",
+      "value": 83.8
+    },
+    {
+      "label": "Liechtenstein",
+      "value": 83.4
+    },
+    {
+      "label": "Luxembourg",
+      "value": 83.0
+    },
+    {
+      "label": "Belgium",
+      "value": 80.1
+    },
+    {
+      "label": "Austria",
+      "value": 78.1,
+      "highlight": true
+    },
+    {
+      "label": "France",
+      "value": 76.6,
+      "highlight": true
+    }
+  ],
+  "id": "countries/region-western-europe-rsf-press",
+  "updated": "2026-12"
+}

@@ -1,0 +1,28 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Utah · EPA Clean Air Enforcement",
+  "title": "Utah: 6,186 facilities with Clean Air Act violations in EPA ECHO",
+  "subtitle": "Active facilities in violation (QIV), High-Priority Violators (HPV), and formal enforcement actions",
+  "yFormat": "number",
+  "source": "U.S. EPA ECHO (Enforcement & Compliance History Online)",
+  "sourceUrl": "https://echo.epa.gov/facilities/facility-search?p_st=UT",
+  "bars": [
+    {
+      "label": "Any Violation (QIV)",
+      "value": 6186,
+      "highlight": false
+    },
+    {
+      "label": "Formal Enforcement",
+      "value": 6186,
+      "highlight": false
+    },
+    {
+      "label": "High-Priority Violator",
+      "value": 6186,
+      "highlight": true
+    }
+  ],
+  "id": "states/utah-epa-violations",
+  "updated": "2026-12"
+}

@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "New Jersey · Federal Prime Awards",
+  "title": "New Jersey received $96.6B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/new-jersey/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 66.9
+        },
+        {
+          "x": 2020,
+          "y": 94.99
+        },
+        {
+          "x": 2021,
+          "y": 106.77
+        },
+        {
+          "x": 2022,
+          "y": 89.17
+        },
+        {
+          "x": 2023,
+          "y": 86.43
+        },
+        {
+          "x": 2024,
+          "y": 88.36
+        },
+        {
+          "x": 2025,
+          "y": 96.56
+        }
+      ]
+    }
+  ],
+  "id": "states/new-jersey-usaspending",
+  "updated": "2026-12"
+}

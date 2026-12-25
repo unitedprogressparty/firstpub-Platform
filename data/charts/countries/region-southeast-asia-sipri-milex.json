@@ -1,0 +1,70 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Southeast Asia · SIPRI Defense Spending",
+  "title": "Southeast Asia: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Myanmar (Burma)",
+      "value": 6.79,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Brunei",
+      "value": 3.58,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Singapore",
+      "value": 2.84,
+      "year": 2024
+    },
+    {
+      "label": "Timor-Leste (East Ti",
+      "value": 2.66,
+      "year": 2024
+    },
+    {
+      "label": "Vietnam",
+      "value": 1.81,
+      "year": 2018
+    },
+    {
+      "label": "Cambodia",
+      "value": 1.52,
+      "year": 2024
+    },
+    {
+      "label": "Philippines",
+      "value": 1.32,
+      "year": 2024
+    },
+    {
+      "label": "Thailand",
+      "value": 1.08,
+      "year": 2024
+    },
+    {
+      "label": "Malaysia",
+      "value": 0.99,
+      "year": 2024
+    },
+    {
+      "label": "Indonesia",
+      "value": 0.78,
+      "year": 2024
+    },
+    {
+      "label": "Laos",
+      "value": 0.19,
+      "year": 2013
+    }
+  ],
+  "id": "countries/region-southeast-asia-sipri-milex",
+  "updated": "2026-12"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hmda-mortgage-denial-by-race",
+  "type": "lollipop",
+  "kicker": "Housing Equity · HMDA Lending Data",
+  "title": "Black and Native applicants face far higher mortgage denial rates",
+  "subtitle": "2023 mortgage denial rate (% denied out of originated + denied, 5 largest U.S. states combined)",
+  "yFormat": "percent",
+  "source": "FFIEC / CFPB Home Mortgage Disclosure Act (HMDA 2023)",
+  "sourceUrl": "https://ffiec.cfpb.gov/data-browser/",
+  "bars": [
+    {
+      "label": "Native American",
+      "value": 43.2,
+      "highlight": true
+    },
+    {
+      "label": "Black",
+      "value": 39.5,
+      "highlight": true
+    },
+    {
+      "label": "White",
+      "value": 26.8,
+      "highlight": false
+    },
+    {
+      "label": "Asian",
+      "value": 23.8,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

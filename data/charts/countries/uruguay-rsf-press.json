@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Uruguay · Press Freedom (RSF 2025)",
+  "title": "Uruguay ranked #59 globally in press freedom (65.2/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 42.5,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 48.6,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 67.2
+    },
+    {
+      "label": "Legal",
+      "value": 76.7
+    },
+    {
+      "label": "Safety",
+      "value": 90.9
+    }
+  ],
+  "id": "countries/uruguay-rsf-press",
+  "updated": "2026-12"
+}

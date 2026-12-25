@@ -1,0 +1,133 @@
+{
+  "id": "openfda-recalls-by-year",
+  "type": "multi-line",
+  "kicker": "Safety Oversight · openFDA",
+  "title": "Annual FDA food and drug recall enforcement actions",
+  "subtitle": "Number of FDA recall enforcement actions by report year (2013–2025)",
+  "yFormat": "number",
+  "yLabel": "Recall actions",
+  "minY": 0,
+  "source": "U.S. Food and Drug Administration (openFDA Enforcement API)",
+  "sourceUrl": "https://open.fda.gov/apis/drug/enforcement/",
+  "series": [
+    {
+      "id": "food",
+      "label": "Food recalls",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2013,
+          "y": 2111
+        },
+        {
+          "x": 2014,
+          "y": 2259
+        },
+        {
+          "x": 2015,
+          "y": 2834
+        },
+        {
+          "x": 2016,
+          "y": 3011
+        },
+        {
+          "x": 2017,
+          "y": 3203
+        },
+        {
+          "x": 2018,
+          "y": 1958
+        },
+        {
+          "x": 2019,
+          "y": 1863
+        },
+        {
+          "x": 2020,
+          "y": 1286
+        },
+        {
+          "x": 2021,
+          "y": 1181
+        },
+        {
+          "x": 2022,
+          "y": 1652
+        },
+        {
+          "x": 2023,
+          "y": 2155
+        },
+        {
+          "x": 2024,
+          "y": 1409
+        },
+        {
+          "x": 2025,
+          "y": 1617
+        }
+      ]
+    },
+    {
+      "id": "drug",
+      "label": "Drug recalls",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2013,
+          "y": 1377
+        },
+        {
+          "x": 2014,
+          "y": 1562
+        },
+        {
+          "x": 2015,
+          "y": 2020
+        },
+        {
+          "x": 2016,
+          "y": 1254
+        },
+        {
+          "x": 2017,
+          "y": 1073
+        },
+        {
+          "x": 2018,
+          "y": 1426
+        },
+        {
+          "x": 2019,
+          "y": 2152
+        },
+        {
+          "x": 2020,
+          "y": 1035
+        },
+        {
+          "x": 2021,
+          "y": 1016
+        },
+        {
+          "x": 2022,
+          "y": 1349
+        },
+        {
+          "x": 2023,
+          "y": 1252
+        },
+        {
+          "x": 2024,
+          "y": 657
+        },
+        {
+          "x": 2025,
+          "y": 765
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

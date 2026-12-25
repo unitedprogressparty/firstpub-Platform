@@ -1,0 +1,82 @@
+{
+  "type": "single-area",
+  "kicker": "United Arab Emirates · SIPRI Defense Data",
+  "title": "United Arab Emirates: Military spending stood at 5.6% of GDP (2014)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 8.32
+        },
+        {
+          "x": 2001,
+          "y": 5.61
+        },
+        {
+          "x": 2002,
+          "y": 4.88
+        },
+        {
+          "x": 2003,
+          "y": 4.69
+        },
+        {
+          "x": 2004,
+          "y": 4.61
+        },
+        {
+          "x": 2005,
+          "y": 3.66
+        },
+        {
+          "x": 2006,
+          "y": 3.23
+        },
+        {
+          "x": 2007,
+          "y": 3.28
+        },
+        {
+          "x": 2008,
+          "y": 3.67
+        },
+        {
+          "x": 2009,
+          "y": 5.46
+        },
+        {
+          "x": 2010,
+          "y": 6.04
+        },
+        {
+          "x": 2011,
+          "y": 5.47
+        },
+        {
+          "x": 2012,
+          "y": 5.08
+        },
+        {
+          "x": 2013,
+          "y": 6.03
+        },
+        {
+          "x": 2014,
+          "y": 5.64
+        }
+      ]
+    }
+  ],
+  "id": "countries/united-arab-emirates-sipri-defense",
+  "updated": "2026-12"
+}

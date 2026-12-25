@@ -1,0 +1,40 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Sub-Saharan Africa Southern Africa · SIPRI Defense Spending",
+  "title": "Sub-Saharan Africa Southern Africa: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Botswana",
+      "value": 2.83,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Namibia",
+      "value": 2.73,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Lesotho",
+      "value": 1.57,
+      "year": 2024
+    },
+    {
+      "label": "Eswatini (Swaziland)",
+      "value": 1.44,
+      "year": 2024
+    },
+    {
+      "label": "South Africa",
+      "value": 0.7,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-southern-africa-sipri-milex",
+  "updated": "2026-12"
+}

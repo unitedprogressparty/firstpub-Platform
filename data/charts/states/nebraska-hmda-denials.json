@@ -1,0 +1,33 @@
+{
+  "type": "lollipop",
+  "kicker": "Nebraska · HMDA Mortgage Equity",
+  "title": "Nebraska: 2023 mortgage denial rates by applicant race",
+  "subtitle": "Percent of mortgage applications denied (denied / [originated + denied], HMDA 2023)",
+  "yFormat": "percent",
+  "source": "FFIEC / CFPB Home Mortgage Disclosure Act (HMDA 2023)",
+  "sourceUrl": "https://ffiec.cfpb.gov/data-browser/",
+  "bars": [
+    {
+      "label": "Native American",
+      "value": 35.6,
+      "highlight": true
+    },
+    {
+      "label": "Black",
+      "value": 31.1,
+      "highlight": true
+    },
+    {
+      "label": "Asian",
+      "value": 17.5,
+      "highlight": false
+    },
+    {
+      "label": "White",
+      "value": 15.9,
+      "highlight": false
+    }
+  ],
+  "id": "states/nebraska-hmda-denials",
+  "updated": "2026-12"
+}

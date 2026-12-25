@@ -1,0 +1,37 @@
+{
+  "type": "grouped-bar",
+  "kicker": "Minnesota · EIA Electricity Prices",
+  "title": "Minnesota: Residential power rates rose from 12.1¢ to 15.8¢/kWh (2015–2025)",
+  "subtitle": "Average residential retail electricity price (cents/kWh): state vs. U.S. average",
+  "yFormat": "decimal1",
+  "source": "U.S. Energy Information Administration (EIA API v2)",
+  "sourceUrl": "https://www.eia.gov/electricity/data.php",
+  "series": [
+    {
+      "id": "st",
+      "label": "Minnesota",
+      "color": "#1d6576"
+    },
+    {
+      "id": "us",
+      "label": "U.S. Avg.",
+      "color": "#5b7c8a"
+    }
+  ],
+  "categories": [
+    "2015",
+    "2025"
+  ],
+  "values": {
+    "st": [
+      12.12,
+      15.83
+    ],
+    "us": [
+      12.65,
+      17.23
+    ]
+  },
+  "id": "states/minnesota-eia-power-price",
+  "updated": "2026-12"
+}

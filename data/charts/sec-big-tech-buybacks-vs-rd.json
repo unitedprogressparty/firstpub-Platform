@@ -1,0 +1,46 @@
+{
+  "id": "sec-big-tech-buybacks-vs-rd",
+  "type": "grouped-bar",
+  "kicker": "Corporate Power · SEC 10-K Filings",
+  "title": "Big Tech spent billions more on stock buybacks than R&D at the top",
+  "subtitle": "Latest annual share repurchases vs. R&D expense ($B, official SEC EDGAR XBRL 10-K filings)",
+  "yFormat": "currency-usd-b",
+  "source": "SEC EDGAR XBRL Company Facts (10-K Filings)",
+  "sourceUrl": "https://www.sec.gov/edgar/searchedgar/companysearch",
+  "series": [
+    {
+      "id": "buyback",
+      "label": "Stock buybacks ($B)",
+      "color": "#b84a39"
+    },
+    {
+      "id": "rd",
+      "label": "R&D spending ($B)",
+      "color": "#1d6576"
+    }
+  ],
+  "categories": [
+    "Apple (2026)",
+    "Alphabet (2025)",
+    "Microsoft (2026)",
+    "Meta (2025)",
+    "Nvidia (2025)"
+  ],
+  "values": {
+    "buyback": [
+      86.4,
+      45.7,
+      22.3,
+      26.2,
+      40.1
+    ],
+    "rd": [
+      45.8,
+      61.1,
+      35.6,
+      57.4,
+      18.5
+    ]
+  },
+  "updated": "2026-12"
+}

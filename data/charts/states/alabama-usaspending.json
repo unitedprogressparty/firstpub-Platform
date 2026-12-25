@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "Alabama · Federal Prime Awards",
+  "title": "Alabama received $71.6B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/alabama/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 52.74
+        },
+        {
+          "x": 2020,
+          "y": 63.42
+        },
+        {
+          "x": 2021,
+          "y": 70.23
+        },
+        {
+          "x": 2022,
+          "y": 60.77
+        },
+        {
+          "x": 2023,
+          "y": 64.25
+        },
+        {
+          "x": 2024,
+          "y": 66.41
+        },
+        {
+          "x": 2025,
+          "y": 71.58
+        }
+      ]
+    }
+  ],
+  "id": "states/alabama-usaspending",
+  "updated": "2026-12"
+}

@@ -1,0 +1,37 @@
+{
+  "type": "grouped-bar",
+  "kicker": "Illinois · EIA Electricity Prices",
+  "title": "Illinois: Residential power rates rose from 12.5¢ to 17.7¢/kWh (2015–2025)",
+  "subtitle": "Average residential retail electricity price (cents/kWh): state vs. U.S. average",
+  "yFormat": "decimal1",
+  "source": "U.S. Energy Information Administration (EIA API v2)",
+  "sourceUrl": "https://www.eia.gov/electricity/data.php",
+  "series": [
+    {
+      "id": "st",
+      "label": "Illinois",
+      "color": "#b84a39"
+    },
+    {
+      "id": "us",
+      "label": "U.S. Avg.",
+      "color": "#5b7c8a"
+    }
+  ],
+  "categories": [
+    "2015",
+    "2025"
+  ],
+  "values": {
+    "st": [
+      12.5,
+      17.67
+    ],
+    "us": [
+      12.65,
+      17.23
+    ]
+  },
+  "id": "states/illinois-eia-power-price",
+  "updated": "2026-12"
+}

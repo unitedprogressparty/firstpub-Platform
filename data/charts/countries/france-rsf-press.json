@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "France · Press Freedom (RSF 2025)",
+  "title": "France ranked #25 globally in press freedom (76.6/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 63.1,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 75.4,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 77.8
+    },
+    {
+      "label": "Legal",
+      "value": 80.9
+    },
+    {
+      "label": "Safety",
+      "value": 85.8
+    }
+  ],
+  "id": "countries/france-rsf-press",
+  "updated": "2026-12"
+}

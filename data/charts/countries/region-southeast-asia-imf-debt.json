@@ -1,0 +1,74 @@
+{
+  "type": "lollipop",
+  "kicker": "Southeast Asia · IMF Fiscal Outlook",
+  "title": "Southeast Asia: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 51.9,
+    "label": "Regional median: 51.9%"
+  },
+  "bars": [
+    {
+      "label": "Singapore",
+      "value": 165.7,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Laos",
+      "value": 88.8,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Malaysia",
+      "value": 70.5,
+      "year": 2025
+    },
+    {
+      "label": "Thailand",
+      "value": 64.7,
+      "year": 2025
+    },
+    {
+      "label": "Philippines",
+      "value": 59.1,
+      "year": 2025
+    },
+    {
+      "label": "Myanmar (Burma)",
+      "value": 51.9,
+      "year": 2025
+    },
+    {
+      "label": "Indonesia",
+      "value": 40.9,
+      "year": 2025
+    },
+    {
+      "label": "Vietnam",
+      "value": 30.5,
+      "year": 2025
+    },
+    {
+      "label": "Cambodia",
+      "value": 25.5,
+      "year": 2025
+    },
+    {
+      "label": "Timor-Leste (East Ti",
+      "value": 13.3,
+      "year": 2025
+    },
+    {
+      "label": "Brunei",
+      "value": 1.6,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-southeast-asia-imf-debt",
+  "updated": "2026-12"
+}

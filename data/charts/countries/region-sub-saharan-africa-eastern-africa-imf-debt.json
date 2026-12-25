@@ -1,0 +1,79 @@
+{
+  "type": "lollipop",
+  "kicker": "Sub-Saharan Africa Eastern Africa · IMF Fiscal Outlook",
+  "title": "Sub-Saharan Africa Eastern Africa: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 52.2,
+    "label": "Regional median: 52.2%"
+  },
+  "bars": [
+    {
+      "label": "Zambia",
+      "value": 100.6,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Malawi",
+      "value": 96.6,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Mozambique",
+      "value": 90.3,
+      "year": 2025
+    },
+    {
+      "label": "Mauritius",
+      "value": 86.8,
+      "year": 2025
+    },
+    {
+      "label": "Kenya",
+      "value": 71.3,
+      "year": 2025
+    },
+    {
+      "label": "Rwanda",
+      "value": 64.7,
+      "year": 2025
+    },
+    {
+      "label": "South Sudan",
+      "value": 64.2,
+      "year": 2025
+    },
+    {
+      "label": "Uganda",
+      "value": 53.2,
+      "year": 2025
+    },
+    {
+      "label": "Seychelles",
+      "value": 51.2,
+      "year": 2025
+    },
+    {
+      "label": "Tanzania",
+      "value": 49.8,
+      "year": 2025
+    },
+    {
+      "label": "Madagascar",
+      "value": 47.7,
+      "year": 2025
+    },
+    {
+      "label": "Ethiopia",
+      "value": 43.3,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-eastern-africa-imf-debt",
+  "updated": "2026-12"
+}

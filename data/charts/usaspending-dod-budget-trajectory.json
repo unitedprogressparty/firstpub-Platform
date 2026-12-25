@@ -1,0 +1,62 @@
+{
+  "id": "usaspending-dod-budget-trajectory",
+  "type": "single-area",
+  "kicker": "Pentagon Budget · USAspending.gov",
+  "title": "DoD total budgetary resources reached $2,243B in FY2026",
+  "subtitle": "Annual Department of Defense budgetary resources including carryover & supplements ($B)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Budgetary resources ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov (DoD 097)",
+  "sourceUrl": "https://www.usaspending.gov/agency/department-of-defense",
+  "series": [
+    {
+      "id": "dod",
+      "label": "DoD resources ($B)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2017,
+          "y": 1163.4
+        },
+        {
+          "x": 2018,
+          "y": 1261.9
+        },
+        {
+          "x": 2019,
+          "y": 1252.6
+        },
+        {
+          "x": 2020,
+          "y": 1278.9
+        },
+        {
+          "x": 2021,
+          "y": 1514.3
+        },
+        {
+          "x": 2022,
+          "y": 1635.1
+        },
+        {
+          "x": 2023,
+          "y": 1523.4
+        },
+        {
+          "x": 2024,
+          "y": 1991.8
+        },
+        {
+          "x": 2025,
+          "y": 2213.2
+        },
+        {
+          "x": 2026,
+          "y": 2243.4
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

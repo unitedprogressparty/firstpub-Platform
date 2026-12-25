@@ -1,0 +1,192 @@
+{
+  "type": "multi-line",
+  "kicker": "Sudan · IMF Economic Outlook",
+  "title": "Sudan: Real GDP growth vs. consumer inflation (2005–2026)",
+  "subtitle": "Annual % change in real GDP and CPI inflation (IMF World Economic Outlook, incl. projections)",
+  "yFormat": "percent",
+  "yLabel": "Annual % change",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/",
+  "series": [
+    {
+      "id": "gdp",
+      "label": "Real GDP growth",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2005,
+          "y": 5.6
+        },
+        {
+          "x": 2006,
+          "y": 6.5
+        },
+        {
+          "x": 2007,
+          "y": 5.7
+        },
+        {
+          "x": 2008,
+          "y": 3.8
+        },
+        {
+          "x": 2009,
+          "y": -2.8
+        },
+        {
+          "x": 2010,
+          "y": 3.9
+        },
+        {
+          "x": 2011,
+          "y": -3.2
+        },
+        {
+          "x": 2012,
+          "y": -17.0
+        },
+        {
+          "x": 2013,
+          "y": 2.0
+        },
+        {
+          "x": 2014,
+          "y": 4.7
+        },
+        {
+          "x": 2015,
+          "y": 4.9
+        },
+        {
+          "x": 2016,
+          "y": 4.7
+        },
+        {
+          "x": 2017,
+          "y": 0.8
+        },
+        {
+          "x": 2018,
+          "y": -2.3
+        },
+        {
+          "x": 2019,
+          "y": -2.5
+        },
+        {
+          "x": 2020,
+          "y": -3.6
+        },
+        {
+          "x": 2021,
+          "y": 0.5
+        },
+        {
+          "x": 2022,
+          "y": -2.5
+        },
+        {
+          "x": 2023,
+          "y": -23.5
+        },
+        {
+          "x": 2024,
+          "y": -19.3
+        },
+        {
+          "x": 2025,
+          "y": 0.0
+        },
+        {
+          "x": 2026,
+          "y": 7.0
+        }
+      ]
+    },
+    {
+      "id": "infl",
+      "label": "Inflation (CPI)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2005,
+          "y": 8.5
+        },
+        {
+          "x": 2006,
+          "y": 7.2
+        },
+        {
+          "x": 2007,
+          "y": 14.8
+        },
+        {
+          "x": 2008,
+          "y": 14.3
+        },
+        {
+          "x": 2009,
+          "y": 11.3
+        },
+        {
+          "x": 2010,
+          "y": 13.0
+        },
+        {
+          "x": 2011,
+          "y": 18.1
+        },
+        {
+          "x": 2012,
+          "y": 35.6
+        },
+        {
+          "x": 2013,
+          "y": 36.5
+        },
+        {
+          "x": 2014,
+          "y": 36.9
+        },
+        {
+          "x": 2015,
+          "y": 16.9
+        },
+        {
+          "x": 2016,
+          "y": 17.8
+        },
+        {
+          "x": 2017,
+          "y": 32.4
+        },
+        {
+          "x": 2018,
+          "y": 63.3
+        },
+        {
+          "x": 2019,
+          "y": 51.0
+        },
+        {
+          "x": 2022,
+          "y": 138.8
+        },
+        {
+          "x": 2023,
+          "y": 66.6
+        },
+        {
+          "x": 2025,
+          "y": 99.9
+        },
+        {
+          "x": 2026,
+          "y": 41.3
+        }
+      ]
+    }
+  ],
+  "id": "countries/sudan-imf-macro",
+  "updated": "2026-12"
+}

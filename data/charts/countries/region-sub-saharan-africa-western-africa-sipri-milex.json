@@ -1,0 +1,75 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Sub-Saharan Africa Western Africa · SIPRI Defense Spending",
+  "title": "Sub-Saharan Africa Western Africa: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Burkina Faso",
+      "value": 4.68,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Mali",
+      "value": 4.2,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Niger",
+      "value": 2.24,
+      "year": 2024
+    },
+    {
+      "label": "Mauritania",
+      "value": 2.16,
+      "year": 2024
+    },
+    {
+      "label": "Guinea",
+      "value": 2.05,
+      "year": 2024
+    },
+    {
+      "label": "Togo",
+      "value": 2.0,
+      "year": 2024
+    },
+    {
+      "label": "Senegal",
+      "value": 1.57,
+      "year": 2024
+    },
+    {
+      "label": "Guinea-Bissau",
+      "value": 1.23,
+      "year": 2023
+    },
+    {
+      "label": "Côte d'Ivoire",
+      "value": 0.76,
+      "year": 2024
+    },
+    {
+      "label": "Benin",
+      "value": 0.72,
+      "year": 2024
+    },
+    {
+      "label": "Liberia",
+      "value": 0.71,
+      "year": 2024
+    },
+    {
+      "label": "Cape Verde",
+      "value": 0.62,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-western-africa-sipri-milex",
+  "updated": "2026-12"
+}

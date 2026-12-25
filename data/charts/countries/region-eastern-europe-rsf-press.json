@@ -1,0 +1,63 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Eastern Europe · Press Freedom (RSF 2025)",
+  "title": "Eastern Europe: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Czech Republic",
+      "value": 84.0
+    },
+    {
+      "label": "Poland",
+      "value": 74.8
+    },
+    {
+      "label": "Moldova",
+      "value": 73.4
+    },
+    {
+      "label": "Slovakia",
+      "value": 71.9
+    },
+    {
+      "label": "Romania",
+      "value": 66.4
+    },
+    {
+      "label": "Ukraine",
+      "value": 63.9
+    },
+    {
+      "label": "Hungary",
+      "value": 62.8
+    },
+    {
+      "label": "Bulgaria",
+      "value": 60.8
+    },
+    {
+      "label": "Kosovo",
+      "value": 52.7
+    },
+    {
+      "label": "Belarus",
+      "value": 25.7,
+      "highlight": true
+    },
+    {
+      "label": "Russia",
+      "value": 24.6,
+      "highlight": true
+    }
+  ],
+  "id": "countries/region-eastern-europe-rsf-press",
+  "updated": "2026-12"
+}

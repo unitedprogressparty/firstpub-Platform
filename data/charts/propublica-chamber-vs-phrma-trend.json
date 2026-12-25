@@ -1,0 +1,180 @@
+{
+  "id": "propublica-chamber-vs-phrma-trend",
+  "type": "multi-line",
+  "kicker": "Dark-Money & Lobbying · IRS Form 990",
+  "title": "Multi-year revenue trajectory of major business lobbies and Heritage Foundation",
+  "subtitle": "Total annual revenue ($M, 2013–latest Form 990 filing) from IRS exempt-organization returns",
+  "yFormat": "currency-m",
+  "yLabel": "Total revenue ($M)",
+  "minY": 0,
+  "source": "IRS Form 990 via ProPublica Nonprofit Explorer API",
+  "sourceUrl": "https://projects.propublica.org/nonprofits/",
+  "series": [
+    {
+      "id": "u_s_chamber_of_commerce",
+      "label": "U.S. Chamber of Commerce",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2013,
+          "y": 164.9
+        },
+        {
+          "x": 2014,
+          "y": 206.0
+        },
+        {
+          "x": 2015,
+          "y": 174.1
+        },
+        {
+          "x": 2016,
+          "y": 178.1
+        },
+        {
+          "x": 2017,
+          "y": 159.1
+        },
+        {
+          "x": 2018,
+          "y": 167.8
+        },
+        {
+          "x": 2019,
+          "y": 173.2
+        },
+        {
+          "x": 2020,
+          "y": 229.7
+        },
+        {
+          "x": 2021,
+          "y": 203.9
+        },
+        {
+          "x": 2022,
+          "y": 209.5
+        },
+        {
+          "x": 2023,
+          "y": 196.5
+        },
+        {
+          "x": 2024,
+          "y": 225.8
+        }
+      ]
+    },
+    {
+      "id": "american_petroleum_inst",
+      "label": "American Petroleum Inst.",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2013,
+          "y": 225.5
+        },
+        {
+          "x": 2014,
+          "y": 232.9
+        },
+        {
+          "x": 2015,
+          "y": 216.3
+        },
+        {
+          "x": 2016,
+          "y": 229.7
+        },
+        {
+          "x": 2017,
+          "y": 206.7
+        },
+        {
+          "x": 2018,
+          "y": 234.3
+        },
+        {
+          "x": 2019,
+          "y": 238.5
+        },
+        {
+          "x": 2020,
+          "y": 213.6
+        },
+        {
+          "x": 2021,
+          "y": 228.8
+        },
+        {
+          "x": 2022,
+          "y": 239.4
+        },
+        {
+          "x": 2023,
+          "y": 267.6
+        },
+        {
+          "x": 2024,
+          "y": 252.3
+        }
+      ]
+    },
+    {
+      "id": "heritage_foundation",
+      "label": "Heritage Foundation",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2013,
+          "y": 112.7
+        },
+        {
+          "x": 2014,
+          "y": 97.0
+        },
+        {
+          "x": 2015,
+          "y": 92.0
+        },
+        {
+          "x": 2016,
+          "y": 82.2
+        },
+        {
+          "x": 2017,
+          "y": 82.2
+        },
+        {
+          "x": 2018,
+          "y": 81.1
+        },
+        {
+          "x": 2019,
+          "y": 122.9
+        },
+        {
+          "x": 2020,
+          "y": 119.1
+        },
+        {
+          "x": 2021,
+          "y": 101.8
+        },
+        {
+          "x": 2022,
+          "y": 106.3
+        },
+        {
+          "x": 2023,
+          "y": 101.0
+        },
+        {
+          "x": 2024,
+          "y": 133.9
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

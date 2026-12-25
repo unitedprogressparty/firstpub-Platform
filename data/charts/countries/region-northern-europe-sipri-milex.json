@@ -1,0 +1,60 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Northern Europe · SIPRI Defense Spending",
+  "title": "Northern Europe: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Estonia",
+      "value": 3.37,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Latvia",
+      "value": 3.26,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Lithuania",
+      "value": 3.12,
+      "year": 2024
+    },
+    {
+      "label": "Denmark",
+      "value": 2.42,
+      "year": 2024
+    },
+    {
+      "label": "Finland",
+      "value": 2.3,
+      "year": 2024
+    },
+    {
+      "label": "United Kingdom",
+      "value": 2.28,
+      "year": 2024
+    },
+    {
+      "label": "Norway",
+      "value": 2.09,
+      "year": 2024
+    },
+    {
+      "label": "Sweden",
+      "value": 2.0,
+      "year": 2024
+    },
+    {
+      "label": "Ireland",
+      "value": 0.24,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-northern-europe-sipri-milex",
+  "updated": "2026-12"
+}

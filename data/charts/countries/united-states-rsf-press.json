@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "United States · Press Freedom (RSF 2025)",
+  "title": "United States ranked #57 globally in press freedom (65.5/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 55.6,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 62.4,
+      "highlight": true
+    },
+    {
+      "label": "Social",
+      "value": 62.6
+    },
+    {
+      "label": "Legal",
+      "value": 68.8
+    },
+    {
+      "label": "Safety",
+      "value": 78.0
+    }
+  ],
+  "id": "countries/united-states-rsf-press",
+  "updated": "2026-12"
+}

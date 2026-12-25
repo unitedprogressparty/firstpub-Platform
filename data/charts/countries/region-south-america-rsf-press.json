@@ -1,0 +1,67 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "South America · Press Freedom (RSF 2025)",
+  "title": "South America: Press freedom scores vary widely across the region",
+  "subtitle": "RSF 2025 World Press Freedom Index (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Suriname",
+      "value": 74.5
+    },
+    {
+      "label": "Uruguay",
+      "value": 65.2
+    },
+    {
+      "label": "Brazil",
+      "value": 63.8
+    },
+    {
+      "label": "Chile",
+      "value": 62.2
+    },
+    {
+      "label": "Guyana",
+      "value": 60.1
+    },
+    {
+      "label": "Paraguay",
+      "value": 56.8
+    },
+    {
+      "label": "Argentina",
+      "value": 56.1
+    },
+    {
+      "label": "Bolivia",
+      "value": 54.1
+    },
+    {
+      "label": "Ecuador",
+      "value": 53.8
+    },
+    {
+      "label": "Colombia",
+      "value": 49.8
+    },
+    {
+      "label": "Peru",
+      "value": 42.9,
+      "highlight": true
+    },
+    {
+      "label": "Venezuela",
+      "value": 29.2,
+      "highlight": true
+    }
+  ],
+  "id": "countries/region-south-america-rsf-press",
+  "updated": "2026-12"
+}

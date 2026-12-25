@@ -1,0 +1,30 @@
+{
+  "type": "horizontal-bar",
+  "kicker": "Central Asia · SIPRI Defense Spending",
+  "title": "Central Asia: Military spending as % of GDP across regional states",
+  "subtitle": "Latest defense expenditure as % of GDP (SIPRI Military Expenditure Database)",
+  "yFormat": "percent",
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "bars": [
+    {
+      "label": "Uzbekistan",
+      "value": 2.87,
+      "year": 2018,
+      "highlight": true
+    },
+    {
+      "label": "Tajikistan",
+      "value": 1.85,
+      "year": 2024,
+      "highlight": true
+    },
+    {
+      "label": "Kazakhstan",
+      "value": 0.43,
+      "year": 2024
+    }
+  ],
+  "id": "countries/region-central-asia-sipri-milex",
+  "updated": "2026-12"
+}

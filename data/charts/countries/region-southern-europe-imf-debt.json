@@ -1,0 +1,79 @@
+{
+  "type": "lollipop",
+  "kicker": "Southern Europe · IMF Fiscal Outlook",
+  "title": "Southern Europe: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 58.0,
+    "label": "Regional median: 58.0%"
+  },
+  "bars": [
+    {
+      "label": "Greece",
+      "value": 146.6,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Italy",
+      "value": 137.1,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Spain",
+      "value": 100.5,
+      "year": 2025
+    },
+    {
+      "label": "Portugal",
+      "value": 89.7,
+      "year": 2025
+    },
+    {
+      "label": "Slovenia",
+      "value": 65.1,
+      "year": 2025
+    },
+    {
+      "label": "Montenegro",
+      "value": 63.5,
+      "year": 2025
+    },
+    {
+      "label": "San Marino",
+      "value": 59.8,
+      "year": 2025
+    },
+    {
+      "label": "Croatia",
+      "value": 56.3,
+      "year": 2025
+    },
+    {
+      "label": "Albania",
+      "value": 53.8,
+      "year": 2025
+    },
+    {
+      "label": "North Macedonia",
+      "value": 52.6,
+      "year": 2025
+    },
+    {
+      "label": "Malta",
+      "value": 46.2,
+      "year": 2025
+    },
+    {
+      "label": "Serbia",
+      "value": 42.2,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-southern-europe-imf-debt",
+  "updated": "2026-12"
+}

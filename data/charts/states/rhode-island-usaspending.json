@@ -1,0 +1,50 @@
+{
+  "type": "single-area",
+  "kicker": "Rhode Island · Federal Prime Awards",
+  "title": "Rhode Island received $15.1B in federal prime awards in FY2025",
+  "subtitle": "Annual federal contracts and grants obligated to recipients in the state ($B, USAspending.gov)",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Prime awards ($B)",
+  "minY": 0,
+  "source": "U.S. Treasury / USAspending.gov State Profile API",
+  "sourceUrl": "https://www.usaspending.gov/state/rhode-island/latest",
+  "series": [
+    {
+      "id": "awards",
+      "label": "Federal prime awards",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2019,
+          "y": 10.13
+        },
+        {
+          "x": 2020,
+          "y": 15.11
+        },
+        {
+          "x": 2021,
+          "y": 16.75
+        },
+        {
+          "x": 2022,
+          "y": 13.77
+        },
+        {
+          "x": 2023,
+          "y": 13.97
+        },
+        {
+          "x": 2024,
+          "y": 14.5
+        },
+        {
+          "x": 2025,
+          "y": 15.14
+        }
+      ]
+    }
+  ],
+  "id": "states/rhode-island-usaspending",
+  "updated": "2026-12"
+}

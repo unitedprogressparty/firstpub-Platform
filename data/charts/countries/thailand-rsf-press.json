@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Thailand · Press Freedom (RSF 2025)",
+  "title": "Thailand ranked #85 globally in press freedom (56.7/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Economic",
+      "value": 45.9,
+      "highlight": true
+    },
+    {
+      "label": "Legal",
+      "value": 49.6,
+      "highlight": true
+    },
+    {
+      "label": "Political",
+      "value": 51.9
+    },
+    {
+      "label": "Social",
+      "value": 55.4
+    },
+    {
+      "label": "Safety",
+      "value": 80.8
+    }
+  ],
+  "id": "countries/thailand-rsf-press",
+  "updated": "2026-12"
+}

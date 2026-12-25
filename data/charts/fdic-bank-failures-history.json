@@ -1,0 +1,186 @@
+{
+  "id": "fdic-bank-failures-history",
+  "type": "single-area",
+  "kicker": "Financial Stability · FDIC Failures",
+  "title": "Deregulation triggered waves of bank failures in 1989 and 2009–2010",
+  "subtitle": "Annual number of FDIC-insured bank failures across the United States (1985–2025)",
+  "yFormat": "number",
+  "yLabel": "Failed banks",
+  "minY": 0,
+  "source": "Federal Deposit Insurance Corporation (Failures API)",
+  "sourceUrl": "https://banks.data.fdic.gov/bankfind-suite/failures",
+  "series": [
+    {
+      "id": "fails",
+      "label": "Bank failures",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 1985,
+          "y": 180
+        },
+        {
+          "x": 1986,
+          "y": 204
+        },
+        {
+          "x": 1987,
+          "y": 262
+        },
+        {
+          "x": 1988,
+          "y": 470
+        },
+        {
+          "x": 1989,
+          "y": 534
+        },
+        {
+          "x": 1990,
+          "y": 382
+        },
+        {
+          "x": 1991,
+          "y": 271
+        },
+        {
+          "x": 1992,
+          "y": 181
+        },
+        {
+          "x": 1993,
+          "y": 50
+        },
+        {
+          "x": 1994,
+          "y": 15
+        },
+        {
+          "x": 1995,
+          "y": 8
+        },
+        {
+          "x": 1996,
+          "y": 6
+        },
+        {
+          "x": 1997,
+          "y": 1
+        },
+        {
+          "x": 1998,
+          "y": 3
+        },
+        {
+          "x": 1999,
+          "y": 8
+        },
+        {
+          "x": 2000,
+          "y": 7
+        },
+        {
+          "x": 2001,
+          "y": 4
+        },
+        {
+          "x": 2002,
+          "y": 11
+        },
+        {
+          "x": 2003,
+          "y": 3
+        },
+        {
+          "x": 2004,
+          "y": 4
+        },
+        {
+          "x": 2005,
+          "y": 0
+        },
+        {
+          "x": 2006,
+          "y": 0
+        },
+        {
+          "x": 2007,
+          "y": 3
+        },
+        {
+          "x": 2008,
+          "y": 30
+        },
+        {
+          "x": 2009,
+          "y": 148
+        },
+        {
+          "x": 2010,
+          "y": 157
+        },
+        {
+          "x": 2011,
+          "y": 92
+        },
+        {
+          "x": 2012,
+          "y": 51
+        },
+        {
+          "x": 2013,
+          "y": 24
+        },
+        {
+          "x": 2014,
+          "y": 18
+        },
+        {
+          "x": 2015,
+          "y": 8
+        },
+        {
+          "x": 2016,
+          "y": 5
+        },
+        {
+          "x": 2017,
+          "y": 8
+        },
+        {
+          "x": 2018,
+          "y": 0
+        },
+        {
+          "x": 2019,
+          "y": 4
+        },
+        {
+          "x": 2020,
+          "y": 4
+        },
+        {
+          "x": 2021,
+          "y": 0
+        },
+        {
+          "x": 2022,
+          "y": 0
+        },
+        {
+          "x": 2023,
+          "y": 5
+        },
+        {
+          "x": 2024,
+          "y": 2
+        },
+        {
+          "x": 2025,
+          "y": 2
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

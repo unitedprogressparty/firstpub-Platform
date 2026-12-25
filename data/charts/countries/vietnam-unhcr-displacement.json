@@ -1,0 +1,109 @@
+{
+  "type": "multi-line",
+  "kicker": "Vietnam · UNHCR Displacement",
+  "title": "Forced displacement originating from Vietnam (thousands, 2015–2024)",
+  "subtitle": "Refugees, asylum seekers, and internally displaced persons (thousands, UNHCR)",
+  "yFormat": "thousands",
+  "yLabel": "People (thousands)",
+  "minY": 0,
+  "source": "UNHCR Refugee Data Finder API",
+  "sourceUrl": "https://www.unhcr.org/refugee-statistics/",
+  "series": [
+    {
+      "id": "ref",
+      "label": "Refugees (K)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 313.2
+        },
+        {
+          "x": 2016,
+          "y": 329.3
+        },
+        {
+          "x": 2017,
+          "y": 334.1
+        },
+        {
+          "x": 2018,
+          "y": 334.5
+        },
+        {
+          "x": 2019,
+          "y": 316.4
+        },
+        {
+          "x": 2020,
+          "y": 316.7
+        },
+        {
+          "x": 2021,
+          "y": 317.7
+        },
+        {
+          "x": 2022,
+          "y": 17.5
+        },
+        {
+          "x": 2023,
+          "y": 18.3
+        },
+        {
+          "x": 2024,
+          "y": 20.0
+        }
+      ]
+    },
+    {
+      "id": "asy",
+      "label": "Asylum seekers (K)",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 4.4
+        },
+        {
+          "x": 2016,
+          "y": 4.5
+        },
+        {
+          "x": 2017,
+          "y": 7.1
+        },
+        {
+          "x": 2018,
+          "y": 5.6
+        },
+        {
+          "x": 2019,
+          "y": 8.1
+        },
+        {
+          "x": 2020,
+          "y": 9.4
+        },
+        {
+          "x": 2021,
+          "y": 10.3
+        },
+        {
+          "x": 2022,
+          "y": 10.6
+        },
+        {
+          "x": 2023,
+          "y": 13.2
+        },
+        {
+          "x": 2024,
+          "y": 22.6
+        }
+      ]
+    }
+  ],
+  "id": "countries/vietnam-unhcr-displacement",
+  "updated": "2026-12"
+}

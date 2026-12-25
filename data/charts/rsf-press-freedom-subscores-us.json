@@ -1,0 +1,35 @@
+{
+  "id": "rsf-press-freedom-subscores-us",
+  "type": "horizontal-bar",
+  "kicker": "Media Independence · RSF 2025",
+  "title": "Economic and political pressures drag down the U.S. press freedom score (65.5/100)",
+  "subtitle": "United States 5-pillar subscores (0–100, higher = freer) in RSF's 2025 World Press Freedom Index",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/country/united-states",
+  "bars": [
+    {
+      "label": "Economic Context",
+      "value": 55.6,
+      "highlight": true
+    },
+    {
+      "label": "Political Context",
+      "value": 62.4,
+      "highlight": true
+    },
+    {
+      "label": "Social Context",
+      "value": 62.6
+    },
+    {
+      "label": "Legal Context",
+      "value": 68.8
+    },
+    {
+      "label": "Journalist Safety",
+      "value": 78.0
+    }
+  ],
+  "updated": "2026-12"
+}

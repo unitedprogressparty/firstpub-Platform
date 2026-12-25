@@ -1,0 +1,64 @@
+{
+  "type": "lollipop",
+  "kicker": "Sub-Saharan Africa Central Africa · IMF Fiscal Outlook",
+  "title": "Sub-Saharan Africa Central Africa: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 42.6,
+    "label": "Regional median: 42.6%"
+  },
+  "bars": [
+    {
+      "label": "Republic of the Cong",
+      "value": 100.4,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Gabon",
+      "value": 84.2,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "São Tomé and Príncip",
+      "value": 59.1,
+      "year": 2025
+    },
+    {
+      "label": "Angola",
+      "value": 52.9,
+      "year": 2025
+    },
+    {
+      "label": "Central African Repu",
+      "value": 42.6,
+      "year": 2025
+    },
+    {
+      "label": "Cameroon",
+      "value": 40.5,
+      "year": 2025
+    },
+    {
+      "label": "Equatorial Guinea",
+      "value": 35.4,
+      "year": 2025
+    },
+    {
+      "label": "Chad",
+      "value": 33.3,
+      "year": 2025
+    },
+    {
+      "label": "Democratic Republic ",
+      "value": 20.4,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-sub-saharan-africa-central-africa-imf-debt",
+  "updated": "2026-12"
+}

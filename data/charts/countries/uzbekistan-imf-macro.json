@@ -1,0 +1,204 @@
+{
+  "type": "multi-line",
+  "kicker": "Uzbekistan · IMF Economic Outlook",
+  "title": "Uzbekistan: Real GDP growth vs. consumer inflation (2005–2026)",
+  "subtitle": "Annual % change in real GDP and CPI inflation (IMF World Economic Outlook, incl. projections)",
+  "yFormat": "percent",
+  "yLabel": "Annual % change",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/",
+  "series": [
+    {
+      "id": "gdp",
+      "label": "Real GDP growth",
+      "color": "#1d6576",
+      "data": [
+        {
+          "x": 2005,
+          "y": 7.0
+        },
+        {
+          "x": 2006,
+          "y": 7.5
+        },
+        {
+          "x": 2007,
+          "y": 9.5
+        },
+        {
+          "x": 2008,
+          "y": 9.0
+        },
+        {
+          "x": 2009,
+          "y": 8.1
+        },
+        {
+          "x": 2010,
+          "y": 7.7
+        },
+        {
+          "x": 2011,
+          "y": 8.1
+        },
+        {
+          "x": 2012,
+          "y": 7.4
+        },
+        {
+          "x": 2013,
+          "y": 7.9
+        },
+        {
+          "x": 2014,
+          "y": 7.7
+        },
+        {
+          "x": 2015,
+          "y": 7.9
+        },
+        {
+          "x": 2016,
+          "y": 6.7
+        },
+        {
+          "x": 2017,
+          "y": 4.7
+        },
+        {
+          "x": 2018,
+          "y": 5.7
+        },
+        {
+          "x": 2019,
+          "y": 6.8
+        },
+        {
+          "x": 2020,
+          "y": 1.6
+        },
+        {
+          "x": 2021,
+          "y": 8.2
+        },
+        {
+          "x": 2022,
+          "y": 6.1
+        },
+        {
+          "x": 2023,
+          "y": 6.3
+        },
+        {
+          "x": 2024,
+          "y": 6.7
+        },
+        {
+          "x": 2025,
+          "y": 7.7
+        },
+        {
+          "x": 2026,
+          "y": 7.8
+        }
+      ]
+    },
+    {
+      "id": "infl",
+      "label": "Inflation (CPI)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2005,
+          "y": 10.7
+        },
+        {
+          "x": 2006,
+          "y": 13.1
+        },
+        {
+          "x": 2007,
+          "y": 11.2
+        },
+        {
+          "x": 2008,
+          "y": 13.1
+        },
+        {
+          "x": 2009,
+          "y": 12.3
+        },
+        {
+          "x": 2010,
+          "y": 12.3
+        },
+        {
+          "x": 2011,
+          "y": 12.4
+        },
+        {
+          "x": 2012,
+          "y": 11.9
+        },
+        {
+          "x": 2013,
+          "y": 11.7
+        },
+        {
+          "x": 2014,
+          "y": 9.1
+        },
+        {
+          "x": 2015,
+          "y": 8.5
+        },
+        {
+          "x": 2016,
+          "y": 8.8
+        },
+        {
+          "x": 2017,
+          "y": 13.9
+        },
+        {
+          "x": 2018,
+          "y": 17.5
+        },
+        {
+          "x": 2019,
+          "y": 14.5
+        },
+        {
+          "x": 2020,
+          "y": 12.9
+        },
+        {
+          "x": 2021,
+          "y": 10.8
+        },
+        {
+          "x": 2022,
+          "y": 11.4
+        },
+        {
+          "x": 2023,
+          "y": 10.0
+        },
+        {
+          "x": 2024,
+          "y": 9.6
+        },
+        {
+          "x": 2025,
+          "y": 8.8
+        },
+        {
+          "x": 2026,
+          "y": 6.9
+        }
+      ]
+    }
+  ],
+  "id": "countries/uzbekistan-imf-macro",
+  "updated": "2026-12"
+}

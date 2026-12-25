@@ -1,0 +1,167 @@
+{
+  "id": "sec-oil-majors-profit-surge",
+  "type": "multi-line",
+  "kicker": "Fossil Profiteering · SEC 10-K Filings",
+  "title": "U.S. oil majors posted record post-2021 windfall profits",
+  "subtitle": "Annual net income ($B, 2015–latest fiscal year) from audited SEC 10-K filings",
+  "yFormat": "currency-usd-b",
+  "yLabel": "Net income ($B)",
+  "source": "SEC EDGAR XBRL (NetIncomeLoss, 10-K Filings)",
+  "sourceUrl": "https://www.sec.gov/edgar/searchedgar/companysearch",
+  "series": [
+    {
+      "id": "exxonmobil",
+      "label": "ExxonMobil",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 16.1
+        },
+        {
+          "x": 2016,
+          "y": 7.8
+        },
+        {
+          "x": 2017,
+          "y": 19.7
+        },
+        {
+          "x": 2018,
+          "y": 20.8
+        },
+        {
+          "x": 2019,
+          "y": 14.3
+        },
+        {
+          "x": 2020,
+          "y": -22.4
+        },
+        {
+          "x": 2021,
+          "y": 23.0
+        },
+        {
+          "x": 2022,
+          "y": 55.7
+        },
+        {
+          "x": 2023,
+          "y": 36.0
+        },
+        {
+          "x": 2024,
+          "y": 33.7
+        },
+        {
+          "x": 2025,
+          "y": 28.8
+        }
+      ]
+    },
+    {
+      "id": "chevron",
+      "label": "Chevron",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 4.6
+        },
+        {
+          "x": 2016,
+          "y": -0.5
+        },
+        {
+          "x": 2017,
+          "y": 9.2
+        },
+        {
+          "x": 2018,
+          "y": 14.8
+        },
+        {
+          "x": 2019,
+          "y": 2.9
+        },
+        {
+          "x": 2020,
+          "y": -5.5
+        },
+        {
+          "x": 2021,
+          "y": 15.6
+        },
+        {
+          "x": 2022,
+          "y": 35.5
+        },
+        {
+          "x": 2023,
+          "y": 21.4
+        },
+        {
+          "x": 2024,
+          "y": 17.7
+        },
+        {
+          "x": 2025,
+          "y": 12.3
+        }
+      ]
+    },
+    {
+      "id": "conocophillips",
+      "label": "ConocoPhillips",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2015,
+          "y": -4.4
+        },
+        {
+          "x": 2016,
+          "y": -3.6
+        },
+        {
+          "x": 2017,
+          "y": -0.9
+        },
+        {
+          "x": 2018,
+          "y": 6.3
+        },
+        {
+          "x": 2019,
+          "y": 7.2
+        },
+        {
+          "x": 2020,
+          "y": -2.7
+        },
+        {
+          "x": 2021,
+          "y": 8.1
+        },
+        {
+          "x": 2022,
+          "y": 18.7
+        },
+        {
+          "x": 2023,
+          "y": 11.0
+        },
+        {
+          "x": 2024,
+          "y": 9.2
+        },
+        {
+          "x": 2025,
+          "y": 8.0
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

@@ -1,0 +1,33 @@
+{
+  "type": "lollipop",
+  "kicker": "Washington · HMDA Mortgage Equity",
+  "title": "Washington: 2023 mortgage denial rates by applicant race",
+  "subtitle": "Percent of mortgage applications denied (denied / [originated + denied], HMDA 2023)",
+  "yFormat": "percent",
+  "source": "FFIEC / CFPB Home Mortgage Disclosure Act (HMDA 2023)",
+  "sourceUrl": "https://ffiec.cfpb.gov/data-browser/",
+  "bars": [
+    {
+      "label": "Native American",
+      "value": 34.3,
+      "highlight": true
+    },
+    {
+      "label": "Black",
+      "value": 33.2,
+      "highlight": true
+    },
+    {
+      "label": "Asian",
+      "value": 23.3,
+      "highlight": false
+    },
+    {
+      "label": "White",
+      "value": 22.6,
+      "highlight": false
+    }
+  ],
+  "id": "states/washington-hmda-denials",
+  "updated": "2026-12"
+}

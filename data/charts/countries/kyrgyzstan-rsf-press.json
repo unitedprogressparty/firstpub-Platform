@@ -1,0 +1,39 @@
+{
+  "type": "lollipop",
+  "kicker": "Kyrgyzstan · Press Freedom (RSF 2025)",
+  "title": "Kyrgyzstan ranked #144 globally in press freedom (37.5/100)",
+  "subtitle": "RSF 2025 World Press Freedom pillar scores (0–100, higher = freer press)",
+  "yFormat": "decimal1",
+  "source": "Reporters Without Borders (RSF World Press Freedom Index 2025)",
+  "sourceUrl": "https://rsf.org/en/index",
+  "referenceLine": {
+    "value": 55.0,
+    "label": "Global median: 55.0"
+  },
+  "bars": [
+    {
+      "label": "Political",
+      "value": 26.0,
+      "highlight": true
+    },
+    {
+      "label": "Safety",
+      "value": 33.8,
+      "highlight": true
+    },
+    {
+      "label": "Economic",
+      "value": 40.1
+    },
+    {
+      "label": "Social",
+      "value": 43.4
+    },
+    {
+      "label": "Legal",
+      "value": 44.0
+    }
+  ],
+  "id": "countries/kyrgyzstan-rsf-press",
+  "updated": "2026-12"
+}

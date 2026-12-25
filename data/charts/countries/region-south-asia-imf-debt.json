@@ -1,0 +1,54 @@
+{
+  "type": "lollipop",
+  "kicker": "South Asia · IMF Fiscal Outlook",
+  "title": "South Asia: Government gross debt as % of GDP across regional economies",
+  "subtitle": "Latest general government gross debt (% of GDP, IMF World Economic Outlook)",
+  "yFormat": "percent",
+  "source": "International Monetary Fund (World Economic Outlook)",
+  "sourceUrl": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+  "referenceLine": {
+    "value": 72.8,
+    "label": "Regional median: 72.8%"
+  },
+  "bars": [
+    {
+      "label": "Maldives",
+      "value": 129.4,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Bhutan",
+      "value": 102.6,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "India",
+      "value": 84.3,
+      "year": 2025
+    },
+    {
+      "label": "Pakistan",
+      "value": 72.8,
+      "year": 2025
+    },
+    {
+      "label": "Nepal",
+      "value": 47.4,
+      "year": 2025
+    },
+    {
+      "label": "Bangladesh",
+      "value": 42.0,
+      "year": 2025
+    },
+    {
+      "label": "Afghanistan",
+      "value": 7.6,
+      "year": 2025
+    }
+  ],
+  "id": "countries/region-south-asia-imf-debt",
+  "updated": "2026-12"
+}

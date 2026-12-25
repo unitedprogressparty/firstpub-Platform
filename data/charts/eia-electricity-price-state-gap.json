@@ -1,0 +1,53 @@
+{
+  "id": "eia-electricity-price-state-gap",
+  "type": "dumbbell",
+  "kicker": "Energy Affordability · U.S. EIA",
+  "title": "Residential power costs more than 3.1× as much in Hawaii vs. Montana",
+  "subtitle": "2025 average residential electricity price (cents/kWh): 6 lowest-cost vs. 6 highest-cost states",
+  "yFormat": "decimal1",
+  "startLabel": "Lowest-cost state",
+  "endLabel": "Highest-cost state",
+  "startColor": "#3f7d58",
+  "endColor": "#b84a39",
+  "source": "U.S. Energy Information Administration (EIA API v2, 2025)",
+  "sourceUrl": "https://www.eia.gov/electricity/data.php",
+  "rows": [
+    {
+      "label": "Montana → Hawaii",
+      "start": 13.0,
+      "end": 40.4,
+      "highlight": true
+    },
+    {
+      "label": "Arkansas → California",
+      "start": 12.9,
+      "end": 31.4,
+      "highlight": false
+    },
+    {
+      "label": "Louisiana → Massachusetts",
+      "start": 12.5,
+      "end": 30.4,
+      "highlight": false
+    },
+    {
+      "label": "Nebraska → Rhode Island",
+      "start": 12.1,
+      "end": 29.5,
+      "highlight": false
+    },
+    {
+      "label": "Idaho → Connecticut",
+      "start": 11.8,
+      "end": 29.3,
+      "highlight": false
+    },
+    {
+      "label": "North Dakota → Maine",
+      "start": 11.8,
+      "end": 27.7,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

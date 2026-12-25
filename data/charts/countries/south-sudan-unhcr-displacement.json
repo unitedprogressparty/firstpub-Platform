@@ -1,0 +1,156 @@
+{
+  "type": "multi-line",
+  "kicker": "South Sudan · UNHCR Displacement",
+  "title": "Forced displacement originating from South Sudan (thousands, 2015–2024)",
+  "subtitle": "Refugees, asylum seekers, and internally displaced persons (thousands, UNHCR)",
+  "yFormat": "thousands",
+  "yLabel": "People (thousands)",
+  "minY": 0,
+  "source": "UNHCR Refugee Data Finder API",
+  "sourceUrl": "https://www.unhcr.org/refugee-statistics/",
+  "series": [
+    {
+      "id": "ref",
+      "label": "Refugees (K)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2015,
+          "y": 778.7
+        },
+        {
+          "x": 2016,
+          "y": 1436.7
+        },
+        {
+          "x": 2017,
+          "y": 2439.9
+        },
+        {
+          "x": 2018,
+          "y": 2285.3
+        },
+        {
+          "x": 2019,
+          "y": 2234.8
+        },
+        {
+          "x": 2020,
+          "y": 2188.8
+        },
+        {
+          "x": 2021,
+          "y": 2362.8
+        },
+        {
+          "x": 2022,
+          "y": 2295.1
+        },
+        {
+          "x": 2023,
+          "y": 2292.5
+        },
+        {
+          "x": 2024,
+          "y": 2290.6
+        }
+      ]
+    },
+    {
+      "id": "idp",
+      "label": "Internally displaced (K)",
+      "color": "#102b3a",
+      "data": [
+        {
+          "x": 2015,
+          "y": 1790.4
+        },
+        {
+          "x": 2016,
+          "y": 1853.9
+        },
+        {
+          "x": 2017,
+          "y": 1904.0
+        },
+        {
+          "x": 2018,
+          "y": 1878.2
+        },
+        {
+          "x": 2019,
+          "y": 1665.8
+        },
+        {
+          "x": 2020,
+          "y": 1600.3
+        },
+        {
+          "x": 2021,
+          "y": 2017.2
+        },
+        {
+          "x": 2022,
+          "y": 1474.7
+        },
+        {
+          "x": 2023,
+          "y": 1236.7
+        },
+        {
+          "x": 2024,
+          "y": 944.6
+        }
+      ]
+    },
+    {
+      "id": "asy",
+      "label": "Asylum seekers (K)",
+      "color": "#c78d2f",
+      "data": [
+        {
+          "x": 2015,
+          "y": 4.1
+        },
+        {
+          "x": 2016,
+          "y": 5.8
+        },
+        {
+          "x": 2017,
+          "y": 6.5
+        },
+        {
+          "x": 2018,
+          "y": 12.7
+        },
+        {
+          "x": 2019,
+          "y": 5.6
+        },
+        {
+          "x": 2020,
+          "y": 4.9
+        },
+        {
+          "x": 2021,
+          "y": 5.0
+        },
+        {
+          "x": 2022,
+          "y": 5.2
+        },
+        {
+          "x": 2023,
+          "y": 24.6
+        },
+        {
+          "x": 2024,
+          "y": 32.8
+        }
+      ]
+    }
+  ],
+  "id": "countries/south-sudan-unhcr-displacement",
+  "updated": "2026-12"
+}

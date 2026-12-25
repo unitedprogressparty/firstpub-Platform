@@ -1,0 +1,48 @@
+{
+  "id": "noaa-disasters-cost-by-type",
+  "type": "horizontal-bar",
+  "kicker": "Climate Damages · NOAA NCEI",
+  "title": "Tropical cyclones alone caused $1,543B in U.S. billion-dollar damages (1980–2024)",
+  "subtitle": "Cumulative CPI-adjusted cost ($B) of U.S. billion-dollar weather & climate disasters by category",
+  "yFormat": "currency-usd-b",
+  "source": "NOAA National Centers for Environmental Information (NCEI)",
+  "sourceUrl": "https://www.ncei.noaa.gov/access/billions/",
+  "bars": [
+    {
+      "label": "Tropical Cyclone",
+      "value": 1543.0,
+      "highlight": true
+    },
+    {
+      "label": "Severe Storm",
+      "value": 514.0,
+      "highlight": false
+    },
+    {
+      "label": "Drought",
+      "value": 367.8,
+      "highlight": true
+    },
+    {
+      "label": "Flooding",
+      "value": 203.0,
+      "highlight": false
+    },
+    {
+      "label": "Wildfire",
+      "value": 148.0,
+      "highlight": false
+    },
+    {
+      "label": "Winter Storm",
+      "value": 104.4,
+      "highlight": false
+    },
+    {
+      "label": "Freeze",
+      "value": 37.3,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

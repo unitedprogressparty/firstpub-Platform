@@ -1,0 +1,106 @@
+{
+  "type": "single-area",
+  "kicker": "Tajikistan · SIPRI Defense Data",
+  "title": "Tajikistan: Military spending stood at 1.9% of GDP (2024)",
+  "subtitle": "Annual military expenditure as % of GDP (2000–2024, SIPRI)",
+  "yFormat": "percent",
+  "yLabel": "% of GDP",
+  "minY": 0,
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "sourceUrl": "https://www.sipri.org/databases/milex",
+  "series": [
+    {
+      "id": "mil",
+      "label": "Military (% GDP)",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2000,
+          "y": 0.6
+        },
+        {
+          "x": 2001,
+          "y": 0.58
+        },
+        {
+          "x": 2002,
+          "y": 1.05
+        },
+        {
+          "x": 2003,
+          "y": 1.12
+        },
+        {
+          "x": 2004,
+          "y": 1.13
+        },
+        {
+          "x": 2008,
+          "y": 1.02
+        },
+        {
+          "x": 2009,
+          "y": 0.95
+        },
+        {
+          "x": 2010,
+          "y": 0.95
+        },
+        {
+          "x": 2011,
+          "y": 1.09
+        },
+        {
+          "x": 2012,
+          "y": 1.0
+        },
+        {
+          "x": 2014,
+          "y": 1.13
+        },
+        {
+          "x": 2015,
+          "y": 1.28
+        },
+        {
+          "x": 2016,
+          "y": 1.21
+        },
+        {
+          "x": 2017,
+          "y": 1.04
+        },
+        {
+          "x": 2018,
+          "y": 1.05
+        },
+        {
+          "x": 2019,
+          "y": 1.0
+        },
+        {
+          "x": 2020,
+          "y": 0.95
+        },
+        {
+          "x": 2021,
+          "y": 1.0
+        },
+        {
+          "x": 2022,
+          "y": 1.93
+        },
+        {
+          "x": 2023,
+          "y": 2.4
+        },
+        {
+          "x": 2024,
+          "y": 1.85
+        }
+      ]
+    }
+  ],
+  "id": "countries/tajikistan-sipri-defense",
+  "updated": "2026-12"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "oecd-tax-revenue-gdp-peers",
+  "type": "horizontal-bar",
+  "kicker": "Progressive Taxation · OECD SDMX",
+  "title": "Taxes on income, profits, and capital gains as % of GDP across peer democracies",
+  "subtitle": "General government revenue from income, profits & capital gains (latest year, OECD Revenue Statistics)",
+  "yFormat": "percent",
+  "source": "OECD Global Revenue Statistics Database (SDMX API)",
+  "sourceUrl": "https://data-explorer.oecd.org/",
+  "referenceLine": {
+    "value": 14.2,
+    "label": "Peer median: 14.2%"
+  },
+  "bars": [
+    {
+      "label": "Denmark",
+      "value": 27.0,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "Norway",
+      "value": 26.8,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "Australia",
+      "value": 18.1,
+      "year": 2021,
+      "highlight": false
+    },
+    {
+      "label": "Canada",
+      "value": 16.9,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "Sweden",
+      "value": 14.7,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "United States",
+      "value": 14.3,
+      "year": 2022,
+      "highlight": true
+    },
+    {
+      "label": "Italy",
+      "value": 14.1,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "United Kingdom",
+      "value": 13.3,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "Germany",
+      "value": 13.1,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "France",
+      "value": 12.9,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "Korea",
+      "value": 11.9,
+      "year": 2022,
+      "highlight": false
+    },
+    {
+      "label": "Japan",
+      "value": 11.0,
+      "year": 2022,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}

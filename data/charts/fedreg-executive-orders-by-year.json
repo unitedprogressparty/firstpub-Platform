@@ -1,0 +1,94 @@
+{
+  "id": "fedreg-executive-orders-by-year",
+  "type": "single-area",
+  "kicker": "Executive Power · Federal Register",
+  "title": "Annual Executive Orders spiked to 239 in peak transition years",
+  "subtitle": "Official annual count of published Presidential Executive Orders (2009–2026)",
+  "yFormat": "number",
+  "yLabel": "Executive orders",
+  "minY": 0,
+  "source": "National Archives / Federal Register API v1",
+  "sourceUrl": "https://www.federalregister.gov/presidential-documents/executive-orders",
+  "series": [
+    {
+      "id": "eo",
+      "label": "Executive Orders",
+      "color": "#b84a39",
+      "data": [
+        {
+          "x": 2009,
+          "y": 44
+        },
+        {
+          "x": 2010,
+          "y": 43
+        },
+        {
+          "x": 2011,
+          "y": 34
+        },
+        {
+          "x": 2012,
+          "y": 39
+        },
+        {
+          "x": 2013,
+          "y": 24
+        },
+        {
+          "x": 2014,
+          "y": 34
+        },
+        {
+          "x": 2015,
+          "y": 29
+        },
+        {
+          "x": 2016,
+          "y": 44
+        },
+        {
+          "x": 2017,
+          "y": 63
+        },
+        {
+          "x": 2018,
+          "y": 35
+        },
+        {
+          "x": 2019,
+          "y": 47
+        },
+        {
+          "x": 2020,
+          "y": 68
+        },
+        {
+          "x": 2021,
+          "y": 93
+        },
+        {
+          "x": 2022,
+          "y": 29
+        },
+        {
+          "x": 2023,
+          "y": 24
+        },
+        {
+          "x": 2024,
+          "y": 18
+        },
+        {
+          "x": 2025,
+          "y": 239
+        },
+        {
+          "x": 2026,
+          "y": 74
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12"
+}

@@ -1,0 +1,43 @@
+{
+  "type": "lollipop",
+  "kicker": "Oklahoma · CFPB Consumer Complaints",
+  "title": "Oklahoma: Credit reporting drives the bulk of CFPB consumer complaints",
+  "subtitle": "Cumulative consumer finance complaints filed by state residents (thousands, CFPB)",
+  "yFormat": "thousands",
+  "source": "Consumer Financial Protection Bureau (Complaint API)",
+  "sourceUrl": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+  "bars": [
+    {
+      "label": "Credit Reporting",
+      "value": 66.5,
+      "highlight": true
+    },
+    {
+      "label": "Debt Collection",
+      "value": 9.9,
+      "highlight": false
+    },
+    {
+      "label": "Credit Cards",
+      "value": 3.5,
+      "highlight": false
+    },
+    {
+      "label": "Mortgages",
+      "value": 2.9,
+      "highlight": false
+    },
+    {
+      "label": "Bank Accounts",
+      "value": 2.9,
+      "highlight": false
+    },
+    {
+      "label": "Student Loans",
+      "value": 1.0,
+      "highlight": false
+    }
+  ],
+  "id": "states/oklahoma-cfpb-complaints",
+  "updated": "2026-12"
+}

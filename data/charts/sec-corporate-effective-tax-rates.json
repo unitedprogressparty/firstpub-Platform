@@ -1,0 +1,77 @@
+{
+  "id": "sec-corporate-effective-tax-rates",
+  "type": "lollipop",
+  "kicker": "Corporate Taxes · 10-K Filings",
+  "title": "Effective tax rates vary sharply beneath the 21% statutory corporate rate",
+  "subtitle": "3-year cash income taxes paid (or provision) as % of pre-tax income, latest 10-K filings",
+  "yFormat": "percent",
+  "source": "SEC EDGAR XBRL Company Facts (10-K Filings)",
+  "sourceUrl": "https://www.sec.gov/edgar/searchedgar/companysearch",
+  "referenceLine": {
+    "value": 21.0,
+    "label": "21% statutory rate"
+  },
+  "bars": [
+    {
+      "label": "JPMorgan Chase",
+      "value": 12.9,
+      "year": 2025,
+      "highlight": true
+    },
+    {
+      "label": "Amazon",
+      "value": 15.6,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Alphabet",
+      "value": 18.7,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Lockheed Martin",
+      "value": 19.2,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Walmart",
+      "value": 22.1,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "UnitedHealth",
+      "value": 22.6,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Apple",
+      "value": 23.8,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "ExxonMobil",
+      "value": 28.2,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Chevron",
+      "value": 32.8,
+      "year": 2025,
+      "highlight": false
+    },
+    {
+      "label": "Pfizer",
+      "value": 60.0,
+      "year": 2025,
+      "highlight": false
+    }
+  ],
+  "updated": "2026-12"
+}
