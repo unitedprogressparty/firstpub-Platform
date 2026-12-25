@@ -56,6 +56,6 @@ Established by the Peace Corps Act of 1961 (`22 U.S.C. § 2501 et seq.`), the Pe
 ## Related Platform Planks
 
 - [National Service and Civic Renewal](../../4.%20Domestic%20Agenda/2.%20Social/14.%20National%20Service%20and%20Civic%20Renewal.md)
-- [Soft Power](../../5.%20Foreign%20Policy/5.%20Political%20Issues/8.%20Soft%20Power.md)
-- [Climate Change](../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
-- [Democracy And Human Rights](../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
+- [Soft Power](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/7.%20Soft%20Power%20and%20Public%20Diplomacy.md)
+- [Climate Change](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md)
+- [Democracy And Human Rights](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md)

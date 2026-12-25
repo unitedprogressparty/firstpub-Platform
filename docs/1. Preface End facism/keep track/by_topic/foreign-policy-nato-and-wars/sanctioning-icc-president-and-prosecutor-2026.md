@@ -20,7 +20,7 @@ On August 18, 2026, the Trump administration imposed personal sanctions directly
 | :--- | :--- |
 | **By Department & Agency** | [Department of the Treasury](../../by_agency/Treasury.md) · [Department of State (DOS)](../../by_agency/DOS.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2026-08-18**](../../chronological_timeline/2026-08.md#d-2026-08-18) |
-| **By Solution (UPP Policy)** | [**Back International Courts & End Retaliatory Sanctions**](../../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Back International Courts & End Retaliatory Sanctions**](../../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/4.%20Upholding%20International%20Law.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Lift All ICC Sanctions & Rejoin Rule-of-Law Coalitions** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of the Treasury Mandate](../../../../Departments/Treasury.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Marco Rubio](../../../../Officials/Term-2-Cabinet/marco-rubio.md) · [Scott Bessent](../../../../Officials/Term-2-Cabinet/scott-bessent.md) · [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) |

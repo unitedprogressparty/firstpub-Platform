@@ -56,7 +56,7 @@ Established under the National Aeronautics and Space Act of 1958 (`51 U.S.C. § 
 ## Related Platform Planks
 
 - [Space](../../4.%20Domestic%20Agenda/5.%20Technology/5.%20Space.md)
-- [Space Governance](../../5.%20Foreign%20Policy/4.%20Economic/12.%20Space%20Governance.md)
+- [Space Governance](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/7.%20International%20Space%20Governance.md)
 - [Research](../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
-- [Climate Change](../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
+- [Climate Change](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md)
 - [Civil Service and Anti-Privatization](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/9.%20Civil%20Service%20and%20Anti-Privatization.md)

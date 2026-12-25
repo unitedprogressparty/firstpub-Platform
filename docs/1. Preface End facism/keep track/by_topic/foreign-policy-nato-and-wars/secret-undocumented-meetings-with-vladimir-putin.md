@@ -20,7 +20,7 @@ Met repeatedly with Russian President Vladimir Putin with no U.S. note-takers or
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2018-07-16**](../../chronological_timeline/2018-07.md#d-2018-07-16) · [**2017-07-07**](../../chronological_timeline/2017-07.md#d-2017-07-07) |
-| **By Solution (UPP Policy)** | [**Mandate Official Readouts & Congressional Oversight of Foreign Summits**](../../../../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Mandate Official Readouts & Congressional Oversight of Foreign Summits**](../../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/3.%20Anti-Appeasement%20Doctrine.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) |

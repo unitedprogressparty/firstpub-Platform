@@ -20,7 +20,7 @@ On February 5, 2025, Attorney General Bondi disbanded the FBI's Foreign Influenc
 | :--- | :--- |
 | **By Department & Agency** | [Department of Justice (DOJ)](../../by_agency/DOJ.md) · [Independent Commissions, SSA, Intelligence & Cultural Agencies](../../by_agency/Independent_Commissions_and_IC.md) |
 | **By Date (Timeline)** | [**2025-02-05**](../../chronological_timeline/2025-02.md#d-2025-02-05) |
-| **By Solution (UPP Policy)** | [**Rebuild Nonpartisan Counterintelligence Defenses Against Foreign Interference**](../../../../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Rebuild Nonpartisan Counterintelligence Defenses Against Foreign Interference**](../../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/3.%20Anti-Appeasement%20Doctrine.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/3/4 — DOJ Restoration & Court Reform** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Justice (DOJ) Mandate](../../../../Departments/DOJ.md) · [Independent Commissions, SSA, Intelligence & Cultural Agencies Mandate](../../../../Agencies/Independent_Commissions_and_IC.md) |
 | **Key Officials Involved** | [Pam Bondi](../../../../Officials/Term-2-Cabinet/pam-bondi.md) · [Kash Patel](../../../../Officials/Term-2-Cabinet/kash-patel.md) · [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) |

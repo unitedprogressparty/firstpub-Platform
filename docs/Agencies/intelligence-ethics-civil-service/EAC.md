@@ -35,5 +35,5 @@ Created by the Help America Vote Act of 2002 (HAVA), the U.S. Election Assistanc
 
 - [Voting Rights (Political Reform)](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/6.%20Electoral%20Systems%20and%20Ballot%20Access.md)
 - [Voting Rights (Social Rights)](../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md)
-- [Cybersecurity](../../5.%20Foreign%20Policy/5.%20Political%20Issues/6.%20Cybersecurity.md)
+- [Cybersecurity](../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/6.%20Cyber%20Warfare%20and%20Global%20Cybersecurity.md)
 - [Campaign Finance](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)

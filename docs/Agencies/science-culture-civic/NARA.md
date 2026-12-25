@@ -55,5 +55,5 @@ Operating under the Federal Records Act (`44 U.S.C. chs. 21, 29, 31, 33`), the P
 ## Related Platform Planks
 
 - [Civil Service and Anti-Privatization](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/9.%20Civil%20Service%20and%20Anti-Privatization.md)
-- [Democracy And Human Rights](../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
+- [Democracy And Human Rights](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md)
 - [Local Journalism, Public Media, and Libraries](../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md)

@@ -41,6 +41,6 @@ The Federal Maritime Commission (FMC) is the independent federal agency responsi
 
 ## Related Platform Planks
 
-- [Supply Chains](../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
+- [Supply Chains](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md)
 - [Consumer Protection and Antitrust](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md)
 - [Transportation](../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md)

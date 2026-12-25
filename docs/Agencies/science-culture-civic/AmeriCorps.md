@@ -54,5 +54,5 @@ Chartered under the National and Community Service Act of 1990 and the Domestic 
 ## Related Platform Planks
 
 - [National Service and Civic Renewal](../../4.%20Domestic%20Agenda/2.%20Social/14.%20National%20Service%20and%20Civic%20Renewal.md)
-- [Climate Change](../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
+- [Climate Change](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md)
 - [Civil Service and Anti-Privatization](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/9.%20Civil%20Service%20and%20Anti-Privatization.md)

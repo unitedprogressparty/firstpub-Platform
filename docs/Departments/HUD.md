@@ -53,7 +53,7 @@ A UPP HUD builds **100% publicly owned, durable mixed-income social housing** un
 | [**Proactive Natural-Disaster Early Warning, Pre-Mitigation & Equitable FEMA Recovery**](../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md) | [DHS (USCIS, FEMA, CISA)](./DHS.md) | Climate-resilient public housing construction, flood-hardened neighborhood grants & cool urban blocks |
 | [**Dignified Community-First Long-Term Mental Healthcare & Olmstead Enforcement**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/7.%20Long%20Term%20Care.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Fair-housing enforcement, community-development grants & public housing coordination |
 | [**Specialized 24/7 Behavioral Health & Stabilization Emergency Centers**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/9.%20Mental%20Health%20Emergency%20Centers.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Fair-housing enforcement, community-development grants & public housing coordination |
-| [**Supporting Sustainable, Transit-Rich & Climate-Resilient Global Cities**](../5.%20Foreign%20Policy/5.%20Political%20Issues/10.%20Urbanization.md) | [USAID](../Agencies/USAID.md) | Aligning mixed-income ASPHA public housing around fare-free transit corridors & walkable stations |
+| [**Supporting Sustainable, Transit-Rich & Climate-Resilient Global Cities**](../5.%20Foreign%20Policy/7.%20Global%20Health,%20Food%20and%20Human%20Mobility/6.%20Global%20Urbanization.md) | [USAID](../Agencies/USAID.md) | Aligning mixed-income ASPHA public housing around fare-free transit corridors & walkable stations |
 
 ---
 

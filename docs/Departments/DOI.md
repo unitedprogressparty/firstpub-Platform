@@ -42,7 +42,7 @@ Under UPP, Interior fully funds and honors every Native American treaty and expa
 | [**Federal Earth-System Science, Open Environmental Data & Emerging-Contaminant R&D**](../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md) | [EPA](../Agencies/EPA.md) | Public-land conservation, wildlife corridors, watershed restoration & renewable siting |
 | [**Admission of Washington, D.C. and U.S. Territories as Equal States**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/1.%20Statehood.md) | [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md) | Federal public-lands stewardship, USGS earth science & tribal trust coordination |
 | [**Territorial Statehood Economic & Democratic Integration Analysis**](../4.%20Domestic%20Agenda/4.%20Political%20Reform/1.%20Statehood.md) | [U.S. Congress (House & Senate)](../Branches/Congress_Legislative_Mandate.md) | Federal public-lands stewardship, USGS earth science & tribal trust coordination |
-| [**Implementing UNDRIP & Defending Indigenous Land and Cultural Rights Globally**](../5.%20Foreign%20Policy/6.%20Social%20Issues/12.%20Indigenous%20Rights.md) | [State Department](./DOS.md) | Public-land conservation, wildlife corridors, watershed restoration & renewable siting |
+| [**Implementing UNDRIP & Defending Indigenous Land and Cultural Rights Globally**](../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/10.%20Indigenous%20Peoples%20Rights.md) | [State Department](./DOS.md) | Public-land conservation, wildlife corridors, watershed restoration & renewable siting |
 
 ---
 

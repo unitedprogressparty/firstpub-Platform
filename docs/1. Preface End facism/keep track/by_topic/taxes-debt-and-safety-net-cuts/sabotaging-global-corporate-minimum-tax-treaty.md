@@ -20,7 +20,7 @@ Issued a Day-1 memorandum repudiating the 140-nation OECD 15% global corporate m
 | :--- | :--- |
 | **By Department & Agency** | [Department of the Treasury](../../by_agency/Treasury.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2025-01-20**](../../chronological_timeline/2025-01.md#d-2025-01-20) |
-| **By Solution (UPP Policy)** | [**Enforce Global Corporate Minimum Taxes & Shut Down Tax Havens**](../../../../5.%20Foreign%20Policy/4.%20Economic/9.%20Tax%20Competition.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Enforce Global Corporate Minimum Taxes & Shut Down Tax Havens**](../../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/6.%20International%20Tax%20Competition.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 4 — Congressional Fiscal Repeal & Progressive Revenue Enactment** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of the Treasury Mandate](../../../../Departments/Treasury.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Scott Bessent](../../../../Officials/Term-2-Cabinet/scott-bessent.md) |

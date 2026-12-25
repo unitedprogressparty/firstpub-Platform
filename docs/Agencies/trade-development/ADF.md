@@ -39,8 +39,8 @@ The U.S. African Development Foundation (ADF) is an independent federal agency e
 
 ## Related Platform Planks
 
-- [Development Assistance](../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
-- [Poverty and Inequality](../../5.%20Foreign%20Policy/4.%20Economic/11.%20Poverty%20And%20Inequality.md)
-- [Soft Power](../../5.%20Foreign%20Policy/5.%20Political%20Issues/8.%20Soft%20Power.md)
-- [Democracy and Human Rights](../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
-- [Climate Change](../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
+- [Development Assistance](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/9.%20Development%20Assistance.md)
+- [Poverty and Inequality](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/10.%20Global%20Poverty%20and%20Inequality.md)
+- [Soft Power](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/7.%20Soft%20Power%20and%20Public%20Diplomacy.md)
+- [Democracy and Human Rights](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md)
+- [Climate Change](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md)

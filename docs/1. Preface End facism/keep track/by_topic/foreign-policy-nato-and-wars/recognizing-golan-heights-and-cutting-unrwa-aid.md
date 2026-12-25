@@ -20,7 +20,7 @@ Ended all U.S. funding—roughly \$360 million a year—to UNRWA, starving schoo
 | :--- | :--- |
 | **By Department & Agency** | [Department of State (DOS)](../../by_agency/DOS.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2019-03-25**](../../chronological_timeline/2019-03.md#d-2019-03-25) · [**2018-08-31**](../../chronological_timeline/2018-08.md#d-2018-08-31) |
-| **By Solution (UPP Policy)** | [**Uphold International Law & Fund Humanitarian Refugee Relief**](../../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Uphold International Law & Fund Humanitarian Refugee Relief**](../../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/4.%20Upholding%20International%20Law.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Mike Pompeo](../../../../Officials/Term-1-Cabinet/mike-pompeo.md) · [Nikki Haley](https://unitedprogressparty.com/explorer/?official=Nikki%20Haley) |

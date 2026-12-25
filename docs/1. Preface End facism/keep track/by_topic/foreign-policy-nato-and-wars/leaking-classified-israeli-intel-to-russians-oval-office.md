@@ -20,7 +20,7 @@ One day after firing James Comey, Trump boasted to Russian Foreign Minister Serg
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Independent Commissions, SSA, Intelligence & Cultural Agencies](../../by_agency/Independent_Commissions_and_IC.md) |
 | **By Date (Timeline)** | [**2017-05-10**](../../chronological_timeline/2017-05.md#d-2017-05-10) |
-| **By Solution (UPP Policy)** | [**Enforce Strict Classification & Intelligence-Sharing Discipline**](../../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Enforce Strict Classification & Intelligence-Sharing Discipline**](../../../../5.%20Foreign%20Policy/2.%20Rebuilding%20Trust%20With%20Allies%20in%20the%20Global%20Order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Independent Commissions, SSA, Intelligence & Cultural Agencies Mandate](../../../../Agencies/Independent_Commissions_and_IC.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) |

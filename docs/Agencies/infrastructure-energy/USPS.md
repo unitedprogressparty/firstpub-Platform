@@ -44,4 +44,4 @@ The United States Postal Service (USPS) is an independent establishment of the e
 - [Crypto, Banking and Postal Banking](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/9.%20Crypto,%20Banking%20and%20Postal%20Banking.md)
 - [Consumer Protection and Antitrust](../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/6.%20Consumer%20Protection%20and%20Antitrust.md)
 - [State Capacity and Clean Permitting](../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/5.%20State%20Capacity%20and%20Clean%20Permitting.md)
-- [Supply Chains](../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
+- [Supply Chains](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md)

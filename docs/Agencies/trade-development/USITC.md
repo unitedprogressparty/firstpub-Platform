@@ -43,6 +43,6 @@ The U.S. International Trade Commission (USITC) is an independent, nonpartisan, 
 
 - [Reduce Protectionism](../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/3.%20Reduce%20Protectionism.md)
 - [Carbon Tax](../../4.%20Domestic%20Agenda/3.%20Environmental/2.%20Carbon%20Tax.md)
-- [Trade Agreements](../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md)
-- [Supply Chains](../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
-- [Climate Change](../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
+- [Trade Agreements](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/1.%20Trade%20Agreements.md)
+- [Supply Chains](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md)
+- [Climate Change](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md)

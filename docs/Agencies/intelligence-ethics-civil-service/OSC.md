@@ -36,4 +36,4 @@ Operating as an independent investigative and prosecutorial federal agency estab
 - [Civil Service and Anti-Privatization](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/9.%20Civil%20Service%20and%20Anti-Privatization.md)
 - [Corruption in Government](../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md)
 - [Unions and Worker Protections](../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
-- [Honor the Military](../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md)
+- [Honor the Military](../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/1.%20Honor%20the%20Military.md)

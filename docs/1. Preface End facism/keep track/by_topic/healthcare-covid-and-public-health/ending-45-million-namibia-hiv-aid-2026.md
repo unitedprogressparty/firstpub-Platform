@@ -20,7 +20,7 @@ In September 2026, the administration abruptly terminated \$45 million in U.S. f
 | :--- | :--- |
 | **By Department & Agency** | [Department of State (DOS)](../../by_agency/DOS.md) · [U.S. Agency for International Development (USAID)](../../by_agency/USAID.md) · [Department of Health and Human Services (HHS)](../../by_agency/HHS.md) |
 | **By Date (Timeline)** | [**2026-09-05**](../../chronological_timeline/2026-09.md#d-2026-09-05) |
-| **By Solution (UPP Policy)** | [**Restore PEPFAR & Global Life-Saving Health Aid**](../../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Restore PEPFAR & Global Life-Saving Health Aid**](../../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/9.%20Development%20Assistance.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Immediately Restore Global HIV Treatment Funding** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [U.S. Agency for International Development (USAID) Mandate](../../../../Agencies/USAID.md) · [Department of Health and Human Services (HHS) Mandate](../../../../Departments/HHS.md) |
 | **Key Officials Involved** | [Marco Rubio](../../../../Officials/Term-2-Cabinet/marco-rubio.md) |

@@ -40,6 +40,6 @@ Established under the National Security Act of 1947, the Central Intelligence Ag
 
 - [Domestic Surveillance and Fourth Amendment](../../4.%20Domestic%20Agenda/5.%20Technology/9.%20Domestic%20Surveillance%20and%20Fourth%20Amendment.md)
 - [Protect Privacy](../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
-- [Nuclear Proliferation](../../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md)
-- [Cyber Warfare](../../5.%20Foreign%20Policy/3.%20Military/3.%20Cyber%20Warfare.md)
-- [Preventing Future Wars](../../5.%20Foreign%20Policy/5.%20Political%20Issues/3.%20Preventing%20Future%20Wars.md)
+- [Nuclear Proliferation](../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/2.%20Nuclear%20Proliferation.md)
+- [Cyber Warfare](../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/6.%20Cyber%20Warfare%20and%20Global%20Cybersecurity.md)
+- [Preventing Future Wars](../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/4.%20Preventing%20Future%20Wars.md)

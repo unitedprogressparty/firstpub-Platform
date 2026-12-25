@@ -20,7 +20,7 @@ At the Singapore summit, Trump granted dictator Kim Jong Un global prestige and 
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of State (DOS)](../../by_agency/DOS.md) · [Department of Defense (DoD)](../../by_agency/DoD.md) |
 | **By Date (Timeline)** | [**2019-02-28**](../../chronological_timeline/2019-02.md#d-2019-02-28) · [**2018-06-12**](../../chronological_timeline/2018-06.md#d-2018-06-12) |
-| **By Solution (UPP Policy)** | [**Pursue Verifiable Arms Control & Allied Deterrence**](../../../../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Pursue Verifiable Arms Control & Allied Deterrence**](../../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/2.%20Nuclear%20Proliferation.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Mike Pompeo](../../../../Officials/Term-1-Cabinet/mike-pompeo.md) |

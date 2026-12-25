@@ -20,7 +20,7 @@ On his first full weekday in office, January 23, 2017, Trump unilaterally withdr
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of Commerce](../../by_agency/Commerce.md) · [Department of State (DOS)](../../by_agency/DOS.md) |
 | **By Date (Timeline)** | [**2017-01-23**](../../chronological_timeline/2017-01.md#d-2017-01-23) |
-| **By Solution (UPP Policy)** | [**Rebuild Fair Multilateral Trade Alliances**](../../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Rebuild Fair Multilateral Trade Alliances**](../../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/1.%20Trade%20Agreements.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus Tariff Rescission** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of Commerce Mandate](../../../../Departments/Commerce.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Peter Navarro](../../../../Officials/Term-1-Cabinet/peter-navarro.md) |

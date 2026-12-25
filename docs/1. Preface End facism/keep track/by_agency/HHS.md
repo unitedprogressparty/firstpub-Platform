@@ -420,7 +420,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 
 ### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md)
 
-- [**2025–2026 Sectoral Tariffs on Autos, Steel, Aluminum, Copper & Generic Drugs**](../by_topic/tariffs-and-trade-wars/term2-sectoral-auto-metals-pharma-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Public Domestic Generic-Drug Manufacturing Instead of Medicine Tariffs](../../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
+- [**2025–2026 Sectoral Tariffs on Autos, Steel, Aluminum, Copper & Generic Drugs**](../by_topic/tariffs-and-trade-wars/term2-sectoral-auto-metals-pharma-tariffs.md) *(Term 2 (2025–Present))* — Solution: [Public Domestic Generic-Drug Manufacturing Instead of Medicine Tariffs](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md)
 
 ### [Weaponized DOJ & Rule-of-Law Collapse](../by_topic/weaponized-doj-and-rule-of-law/index.md)
 
@@ -429,7 +429,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 ### [Healthcare, COVID-19 & Public Health Sabotage](../by_topic/healthcare-covid-and-public-health/index.md)
 
 - [**EOs 14407 & 14420: RFK Jr. Dismantling Core U.S. Childhood Vaccine Standards**](../by_topic/healthcare-covid-and-public-health/eo-14407-14420-rfk-jr-gutting-childhood-vaccine-schedule-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore Evidence-Based CDC/FDA Vaccine Science](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md)
-- [**Killing \$45 Million in Life-Saving U.S. HIV Response Aid to Namibia**](../by_topic/healthcare-covid-and-public-health/ending-45-million-namibia-hiv-aid-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore PEPFAR & Global Life-Saving Health Aid](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [**Killing \$45 Million in Life-Saving U.S. HIV Response Aid to Namibia**](../by_topic/healthcare-covid-and-public-health/ending-45-million-namibia-hiv-aid-2026.md) *(Term 2 (2025–Present))* — Solution: [Restore PEPFAR & Global Life-Saving Health Aid](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/9.%20Development%20Assistance.md)
 - [**Restricting Respiratory & COVID Vaccine Access for Uninsured Families**](../by_topic/healthcare-covid-and-public-health/ending-uninsured-respiratory-and-covid-vaccine-access.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Free, Evidence-Based Vaccine Access Regardless of Insurance](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
 - [**Firing CDC Director Susan Monarez & Mass Infectious-Disease Leadership Exodus**](../by_topic/healthcare-covid-and-public-health/firing-cdc-director-susan-monarez-and-leadership-exodus.md) *(Term 2 (2025–Present))* — Solution: [Shield CDC Leadership & Vaccine Science from Political Interference](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md)
 - [**Squeezing Rural Hospitals & Community Health Center Grants**](../by_topic/healthcare-covid-and-public-health/defunding-rural-hospital-and-community-health-center-grants.md) *(Term 2 (2025–Present))* — Solution: [Guarantee Universal Healthcare & Stabilize Rural Hospital Funding](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md)
@@ -507,4 +507,4 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 
 ### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
-- [**Withdrawing From Global Health, Climate & UN Human-Rights Bodies (EO 14199)**](../by_topic/foreign-policy-nato-and-wars/withdrawing-from-unhrc-who-and-rights-treaties.md) *(Term 2 (2025–Present))* — Solution: [Rejoin WHO, UN Human-Rights Bodies & Multilateral Treaties](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/4.%20International%20Institutions.md)
+- [**Withdrawing From Global Health, Climate & UN Human-Rights Bodies (EO 14199)**](../by_topic/foreign-policy-nato-and-wars/withdrawing-from-unhrc-who-and-rights-treaties.md) *(Term 2 (2025–Present))* — Solution: [Rejoin WHO, UN Human-Rights Bodies & Multilateral Treaties](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/5.%20Reforming%20International%20Institutions.md)

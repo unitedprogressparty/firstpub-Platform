@@ -34,5 +34,5 @@ As the nation's oldest federal cultural institution and the research library of 
 
 - [Local Journalism, Public Media, and Libraries](../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md)
 - [Encourage Innovation](../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
-- [Intellectual Property](../../5.%20Foreign%20Policy/4.%20Economic/8.%20Intellectual%20Property.md)
+- [Intellectual Property](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/7.%20International%20Intellectual%20Property%20Reform.md)
 - [Legislative Reform](../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md)

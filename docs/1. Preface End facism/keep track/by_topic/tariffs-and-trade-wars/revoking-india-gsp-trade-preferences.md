@@ -20,7 +20,7 @@ Effective June 5, 2019, Trump terminated India's decades-old status under the Ge
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of Commerce](../../by_agency/Commerce.md) |
 | **By Date (Timeline)** | [**2019-06-05**](../../chronological_timeline/2019-06.md#d-2019-06-05) · [**2019-05-31**](../../chronological_timeline/2019-05.md#d-2019-05-31) |
-| **By Solution (UPP Policy)** | [**Strategic Indo-Pacific Trade Cooperation**](../../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Strategic Indo-Pacific Trade Cooperation**](../../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/1.%20Trade%20Agreements.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus Tariff Rescission** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of Commerce Mandate](../../../../Departments/Commerce.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Robert Lighthizer](https://unitedprogressparty.com/explorer/?official=Robert%20Lighthizer) |

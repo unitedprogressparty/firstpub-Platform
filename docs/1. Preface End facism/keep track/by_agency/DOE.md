@@ -363,4 +363,4 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 
 ### [Foreign Policy Recklessness, NATO Sabotage & Wars](../by_topic/foreign-policy-nato-and-wars/index.md)
 
-- [**Unauthorized Caracas Raid Capturing Maduro & Claiming 65B Barrels of Venezuelan Oil**](../by_topic/foreign-policy-nato-and-wars/unauthorized-caracas-raid-capturing-maduro-and-venezuelan-oil-seizure-2026.md) *(Term 2 (2025–Present))* — Solution: [Ban Regime-Change Raids & Resource-Extraction Imperialism](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/3.%20Preventing%20Future%20Wars.md)
+- [**Unauthorized Caracas Raid Capturing Maduro & Claiming 65B Barrels of Venezuelan Oil**](../by_topic/foreign-policy-nato-and-wars/unauthorized-caracas-raid-capturing-maduro-and-venezuelan-oil-seizure-2026.md) *(Term 2 (2025–Present))* — Solution: [Ban Regime-Change Raids & Resource-Extraction Imperialism](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/4.%20Preventing%20Future%20Wars.md)

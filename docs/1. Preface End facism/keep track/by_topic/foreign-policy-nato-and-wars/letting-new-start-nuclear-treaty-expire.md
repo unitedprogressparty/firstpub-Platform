@@ -20,7 +20,7 @@ Allowed the New START treaty—the last binding agreement capping U.S. and Russi
 | :--- | :--- |
 | **By Department & Agency** | [Department of State (DOS)](../../by_agency/DOS.md) · [Department of Defense (DoD)](../../by_agency/DoD.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2026-02-05**](../../chronological_timeline/2026-02.md#d-2026-02-05) |
-| **By Solution (UPP Policy)** | [**Negotiate Binding Multilateral Nuclear Caps & Verification**](../../../../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Negotiate Binding Multilateral Nuclear Caps & Verification**](../../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/2.%20Nuclear%20Proliferation.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Marco Rubio](../../../../Officials/Term-2-Cabinet/marco-rubio.md) · [Pete Hegseth](../../../../Officials/Term-2-Cabinet/pete-hegseth.md) |

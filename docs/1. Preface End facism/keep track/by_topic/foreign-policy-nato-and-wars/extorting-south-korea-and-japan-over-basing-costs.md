@@ -20,7 +20,7 @@ Demanded South Korea hike its host-nation payment more than 400% to roughly \$5 
 | :--- | :--- |
 | **By Department & Agency** | [Department of State (DOS)](../../by_agency/DOS.md) · [Department of Defense (DoD)](../../by_agency/DoD.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2019-11-19**](../../chronological_timeline/2019-11.md#d-2019-11-19) |
-| **By Solution (UPP Policy)** | [**Rebuild Respectful Indo-Pacific Security Alliances**](../../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Rebuild Respectful Indo-Pacific Security Alliances**](../../../../5.%20Foreign%20Policy/2.%20Rebuilding%20Trust%20With%20Allies%20in%20the%20Global%20Order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of State (DOS) Mandate](../../../../Departments/DOS.md) · [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Mike Pompeo](../../../../Officials/Term-1-Cabinet/mike-pompeo.md) · [Mark Esper](../../../../Officials/Term-1-Cabinet/mark-esper.md) |

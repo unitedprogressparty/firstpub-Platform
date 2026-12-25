@@ -20,7 +20,7 @@ Abruptly withdrew U.S. endorsement of the 2018 G7 joint communiqué from Air For
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of State (DOS)](../../by_agency/DOS.md) |
 | **By Date (Timeline)** | [**2018-06-09**](../../chronological_timeline/2018-06.md#d-2018-06-09) |
-| **By Solution (UPP Policy)** | [**Restore Democratic Coalition Leadership & Allied Diplomacy**](../../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Restore Democratic Coalition Leadership & Allied Diplomacy**](../../../../5.%20Foreign%20Policy/2.%20Rebuilding%20Trust%20With%20Allies%20in%20the%20Global%20Order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) |

@@ -34,6 +34,6 @@ Established under the Military Selective Service Act, the Selective Service Syst
 ## Related Platform Planks
 
 - [National Service and Civic Renewal](../../4.%20Domestic%20Agenda/2.%20Social/14.%20National%20Service%20and%20Civic%20Renewal.md)
-- [Preventing Future Wars](../../5.%20Foreign%20Policy/5.%20Political%20Issues/3.%20Preventing%20Future%20Wars.md)
-- [Honor the Military](../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md)
+- [Preventing Future Wars](../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/4.%20Preventing%20Future%20Wars.md)
+- [Honor the Military](../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/1.%20Honor%20the%20Military.md)
 - [Protect Privacy](../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)

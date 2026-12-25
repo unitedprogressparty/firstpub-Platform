@@ -55,4 +55,4 @@ Established by the National Foundation on the Arts and the Humanities Act of 196
 
 - [Local Journalism, Public Media, and Libraries](../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md)
 - [National Service and Civic Renewal](../../4.%20Domestic%20Agenda/2.%20Social/14.%20National%20Service%20and%20Civic%20Renewal.md)
-- [Soft Power](../../5.%20Foreign%20Policy/5.%20Political%20Issues/8.%20Soft%20Power.md)
+- [Soft Power](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/7.%20Soft%20Power%20and%20Public%20Diplomacy.md)

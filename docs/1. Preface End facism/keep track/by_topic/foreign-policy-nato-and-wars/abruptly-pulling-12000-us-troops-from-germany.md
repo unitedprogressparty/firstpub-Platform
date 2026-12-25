@@ -20,7 +20,7 @@ Ordered the withdrawal of nearly 12,000 U.S. troops from Germany—without consu
 | :--- | :--- |
 | **By Department & Agency** | [Department of Defense (DoD)](../../by_agency/DoD.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2020-07-29**](../../chronological_timeline/2020-07.md#d-2020-07-29) · [**2020-06-15**](../../chronological_timeline/2020-06.md#d-2020-06-15) |
-| **By Solution (UPP Policy)** | [**Strengthen NATO Collective Defense & Allied Consultation**](../../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Strengthen NATO Collective Defense & Allied Consultation**](../../../../5.%20Foreign%20Policy/2.%20Rebuilding%20Trust%20With%20Allies%20in%20the%20Global%20Order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Defense (DoD) Mandate](../../../../Departments/DoD.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Mark Esper](../../../../Officials/Term-1-Cabinet/mark-esper.md) · [Richard Grenell](../../../../Officials/Term-1-Cabinet/richard-grenell.md) |

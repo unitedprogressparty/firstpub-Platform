@@ -50,7 +50,7 @@ A UPP Department of Education makes public universities, community colleges, and
 | [**Countering Disinformation & Cyber Manipulation via Transparency & Media Literacy (Not Censorship)**](../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md) | [NLRB / SSA / FEC / NASA / NSF / EEOC](../Agencies/Independent_Commissions_and_IC.md) | K-12/college civic, digital & media-literacy curricula and open educational resources |
 | [**Universal Free Dental & Oral Healthcare for Every Resident**](../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/3.%20Dental%20Care%20Free%20To%20All.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Embedding school counselors, nurses & universal free nutrition across public schools |
 | [**Full Mental & Behavioral Healthcare Parity Under Universal Healthcare**](../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/1.%20See%20Universal%20Health%20Care.md) | [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./HHS.md) | Embedding school counselors, nurses & universal free nutrition across public schools |
-| [**Expanding Cultural, Scientific & Educational Soft Power (Fulbright, Peace Corps, Independent Media)**](../5.%20Foreign%20Policy/5.%20Political%20Issues/8.%20Soft%20Power.md) | [State Department](./DOS.md) | Office for Civil Rights Title VI/Title IX enforcement & equitable district funding |
+| [**Expanding Cultural, Scientific & Educational Soft Power (Fulbright, Peace Corps, Independent Media)**](../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/7.%20Soft%20Power%20and%20Public%20Diplomacy.md) | [State Department](./DOS.md) | Office for Civil Rights Title VI/Title IX enforcement & equitable district funding |
 
 ---
 

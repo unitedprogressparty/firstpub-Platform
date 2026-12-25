@@ -20,7 +20,7 @@ On December 22, 2020, Trump pardoned four Blackwater mercenaries—founded by al
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of Justice (DOJ)](../../by_agency/DOJ.md) · [Department of State (DOS)](../../by_agency/DOS.md) |
 | **By Date (Timeline)** | [**2020-12-22**](../../chronological_timeline/2020-12.md#d-2020-12-22) |
-| **By Solution (UPP Policy)** | [**Enforce Accountability for War Crimes & Private Contractors**](../../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Enforce Accountability for War Crimes & Private Contractors**](../../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/4.%20Upholding%20International%20Law.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/3/4 — DOJ Restoration & Court Reform** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of Justice (DOJ) Mandate](../../../../Departments/DOJ.md) · [Department of State (DOS) Mandate](../../../../Departments/DOS.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Erik Prince](https://unitedprogressparty.com/explorer/?official=Erik%20Prince) |

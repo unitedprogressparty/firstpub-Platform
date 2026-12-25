@@ -40,6 +40,6 @@ Created by the Intelligence Reform and Terrorism Prevention Act of 2004, the Off
 
 - [Domestic Surveillance and Fourth Amendment](../../4.%20Domestic%20Agenda/5.%20Technology/9.%20Domestic%20Surveillance%20and%20Fourth%20Amendment.md)
 - [Protect Privacy](../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md)
-- [Cybersecurity](../../5.%20Foreign%20Policy/5.%20Political%20Issues/6.%20Cybersecurity.md)
-- [International Law](../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md)
-- [Democracy And Human Rights](../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
+- [Cybersecurity](../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/6.%20Cyber%20Warfare%20and%20Global%20Cybersecurity.md)
+- [International Law](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/4.%20Upholding%20International%20Law.md)
+- [Democracy And Human Rights](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md)

@@ -20,7 +20,7 @@ Under Secretary of State Rex Tillerson, a hiring freeze, proposed 30% budget cut
 | :--- | :--- |
 | **By Department & Agency** | [Department of State (DOS)](../../by_agency/DOS.md) |
 | **By Date (Timeline)** | [**2018-03-13**](../../chronological_timeline/2018-03.md#d-2018-03-13) · [**2017-11-08**](../../chronological_timeline/2017-11.md#d-2017-11-08) |
-| **By Solution (UPP Policy)** | [**Rebuild Nonpartisan Diplomatic Capacity & Foreign Service**](../../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Rebuild Nonpartisan Diplomatic Capacity & Foreign Service**](../../../../5.%20Foreign%20Policy/2.%20Rebuilding%20Trust%20With%20Allies%20in%20the%20Global%20Order.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1/2 — Reinstatement & Statutory Restoration** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of State (DOS) Mandate](../../../../Departments/DOS.md) |
 | **Key Officials Involved** | [Rex Tillerson](../../../../Officials/Term-1-Cabinet/rex-tillerson.md) · [Mike Pompeo](../../../../Officials/Term-1-Cabinet/mike-pompeo.md) · [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) |

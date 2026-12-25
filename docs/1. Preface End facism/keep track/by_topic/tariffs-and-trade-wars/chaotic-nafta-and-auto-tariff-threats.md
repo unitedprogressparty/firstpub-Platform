@@ -20,7 +20,7 @@ Throughout 2017–2019, Trump repeatedly drafted orders to abruptly terminate NA
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) · [Department of Commerce](../../by_agency/Commerce.md) |
 | **By Date (Timeline)** | [**2019-05-17**](../../chronological_timeline/2019-05.md#d-2019-05-17) · [**2018-05-23**](../../chronological_timeline/2018-05.md#d-2018-05-23) · [**2017-04-26**](../../chronological_timeline/2017-04.md#d-2017-04-26) |
-| **By Solution (UPP Policy)** | [**Stable Allied Supply Chains & Congressional Trade Oversight**](../../../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Stable Allied Supply Chains & Congressional Trade Oversight**](../../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus Tariff Rescission** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) · [Department of Commerce Mandate](../../../../Departments/Commerce.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) · [Wilbur Ross](../../../../Officials/Term-1-Cabinet/wilbur-ross.md) · [Robert Lighthizer](https://unitedprogressparty.com/explorer/?official=Robert%20Lighthizer) |

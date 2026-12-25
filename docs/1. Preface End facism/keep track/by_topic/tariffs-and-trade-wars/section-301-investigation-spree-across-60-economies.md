@@ -20,7 +20,7 @@ Alongside sweeping reciprocal tariffs targeting roughly 60 trading partners, UST
 | :--- | :--- |
 | **By Department & Agency** | [Department of Commerce](../../by_agency/Commerce.md) · [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2026-03-10**](../../chronological_timeline/2026-03.md#d-2026-03-10) · [**2025-07-15**](../../chronological_timeline/2025-07.md#d-2025-07-15) · [**2025-04-02**](../../chronological_timeline/2025-04.md#d-2025-04-02) |
-| **By Solution (UPP Policy)** | [**Target Strategic Supply Chains Through Lawful, Narrow Trade Policy**](../../../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Target Strategic Supply Chains Through Lawful, Narrow Trade Policy**](../../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 — Day-One Omnibus Tariff Rescission** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of Commerce Mandate](../../../../Departments/Commerce.md) · [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Jamieson Greer](../../../../Officials/Term-2-Cabinet/jamieson-greer.md) · [Howard Lutnick](../../../../Officials/Term-2-Cabinet/howard-lutnick.md) · [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) |

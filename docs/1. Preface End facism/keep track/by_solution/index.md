@@ -402,7 +402,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Purging Civil-Rights & Diversity Plaques, Exhibits & Monuments Across Federal Sites**](../by_topic/civil-rights-women-and-lgbtq/purging-diversity-and-history-plaques-federal-sites.md) — *Protect Honest Public History & Veterans' Memorials*
 - [**Seizing the Kennedy Center & Ordering Ideological Purges at the Smithsonian**](../by_topic/press-freedom-and-censorship/seizing-kennedy-center-and-attacking-smithsonian-museums.md) — *Guarantee Nonpartisan Governance for Public Museums & Cultural Institutions*
 
-### [Rebuilding Trust With Allies in the Global Order](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md) (9)
+### [Rebuilding Trust With Allies in the Global Order](../../../5.%20Foreign%20Policy/2.%20Rebuilding%20Trust%20With%20Allies%20in%20the%20Global%20Order.md) (9)
 
 - [**Hollowing Out the State Department's Career Foreign Service**](../by_topic/doge-and-civil-service-purges/hollowing-out-state-dept-foreign-service.md) — *Rebuild Nonpartisan Diplomatic Capacity & Foreign Service*
 - [**Threatening 200% Tariffs on French & European Wine and Spirits**](../by_topic/tariffs-and-trade-wars/eu-and-french-wine-200-percent-tariff-threat.md) — *Rebuild Predictable Allied Trade Rules & End Escalatory Tariff Wars*
@@ -414,7 +414,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Leaking Classified Israeli Intelligence to Russian Officials in the Oval Office**](../by_topic/foreign-policy-nato-and-wars/leaking-classified-israeli-intel-to-russians-oval-office.md) — *Enforce Strict Classification & Intelligence-Sharing Discipline*
 - [**Pulling U.S. Staff & Commitments From NATO European Deterrence Planning**](../by_topic/foreign-policy-nato-and-wars/pulling-us-personnel-from-nato-deterrence-planning.md) — *Reaffirm NATO Article 5 & Allied Deterrence Commitments*
 
-### [Reforming Trade Agreements for Workers, Environment, Fair Competition](../../../5.%20Foreign%20Policy/4.%20Economic/2.%20Trade%20Agreements.md) (9)
+### [Reforming Trade Agreements for Workers, Environment, Fair Competition](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/1.%20Trade%20Agreements.md) (9)
 
 - [**Term 1 Section 232 Steel & Aluminum Tariffs on Democratic Allies**](../by_topic/tariffs-and-trade-wars/term1-section-232-steel-aluminum-tariffs.md) — *End Abusive Section 232 Tariffs on Allies & Negotiate Green-Steel Standards*
 - [**50% Coercive Tariffs on Canada Tied to '51st State' Annexation Threats**](../by_topic/tariffs-and-trade-wars/canada-50-percent-tariff-coercion-and-51st-state.md) — *Restore Respectful North American Trade & Labor/Climate Standards*
@@ -426,7 +426,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**India 25% Secondary-Sanctions Tariffs & Diplomatic Whiplash**](../by_topic/tariffs-and-trade-wars/india-25-percent-secondary-sanctions-tariffs.md) — *Replace Unilateral Tariff Coercion with Multilateral Trade Diplomacy*
 - [**Alienating South Korea, Japan & Taiwan With Transactional Tariffs & Shakedowns**](../by_topic/foreign-policy-nato-and-wars/alienating-japan-south-korea-taiwan-protectionism.md) — *Rebuild Trusted Indo-Pacific Trade & Defense Alliances*
 
-### [Upholding International Law](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/7.%20International%20Law.md) (9)
+### [Upholding International Law](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/4.%20Upholding%20International%20Law.md) (9)
 
 - [**Third-Country Deportation Renditions to South Sudan, Libya, Eswatini & Panama**](../by_topic/immigration-and-border-abuses/third-country-renditions-south-sudan-libya-eswatini-panama.md) — *Ban Unlawful Third-Country Renditions & Enforce Anti-Torture Law*
 - [**Pardoning Blackwater Contractors Who Massacred 14 Iraqi Civilians**](../by_topic/weaponized-doj-and-rule-of-law/pardoning-blackwater-nisour-square-contractors.md) — *Enforce Accountability for War Crimes & Private Contractors*
@@ -482,7 +482,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Repeatedly Threatening to Invoke the Insurrection Act Against U.S. Protests**](../by_topic/weaponized-doj-and-rule-of-law/threatening-to-invoke-insurrection-act-domestically.md) — *Reform the Insurrection Act to Require Rapid Congressional Approval*
 - [**Labeling Democratic Cities 'Anarchist Jurisdictions' to Cut Grants**](../by_topic/civil-rights-women-and-lgbtq/designating-democratic-cities-anarchist-jurisdictions.md) — *Bar Partisan Impoundment & Punitive Federal Grant Cuts*
 
-### [Honor the military](../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md) (8)
+### [Honor the military](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/1.%20Honor%20the%20Military.md) (8)
 
 - [**Arlington National Cemetery Politicization & Historical Purges**](../by_topic/corruption-and-self-dealing/arlington-national-cemetery-politicization-and-purges.md) — *Protect Military Cemeteries from Partisan Misuse & Historical Erasure*
 - [**Purging Joint Chiefs Chair Gen. CQ Brown & Top Pentagon JAG Legal Officers**](../by_topic/weaponized-doj-and-rule-of-law/purging-joint-chiefs-and-top-military-jag-lawyers.md) — *Protect Apolitical Military Leadership & Independent JAG Legal Review*
@@ -616,7 +616,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Term 1 NLRB Rollbacks Gutting Organizing and Joint-Employer Rules**](../by_topic/labor-unions-and-consumer-protection/anti-union-term-1-nlrb-rollbacks.md) — *Pass the PRO Act & Restore Independent NLRB Enforcement*
 - [**Repealing the Union-Buster Persuader Disclosure Rule**](../by_topic/labor-unions-and-consumer-protection/repealing-union-buster-persuader-disclosure-rule.md) — *Require Full Disclosure of Anti-Union Consultant Spending*
 
-### [Anti-Appeasement — Early Fascist Containment Doctrine](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/11.%20Anti-Appeasement%20and%20Early%20Fascist%20Containment.md) (5)
+### [Anti-Appeasement — Early Fascist Containment Doctrine](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/3.%20Anti-Appeasement%20Doctrine.md) (5)
 
 - [**Disbanding the FBI Foreign Influence Task Force**](../by_topic/weaponized-doj-and-rule-of-law/disbanding-fbi-foreign-influence-task-force.md) — *Rebuild Nonpartisan Counterintelligence Defenses Against Foreign Interference*
 - [**Helsinki Summit: Siding With Vladimir Putin Over U.S. Intelligence Agencies**](../by_topic/foreign-policy-nato-and-wars/helsinki-summit-siding-with-putin-over-us-intelligence.md) — *Firm Anti-Appeasement Strategy & Democratic Counter-Intelligence*
@@ -624,7 +624,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Holding Secret, Undocumented One-on-One Meetings with Putin**](../by_topic/foreign-policy-nato-and-wars/secret-undocumented-meetings-with-vladimir-putin.md) — *Mandate Official Readouts & Congressional Oversight of Foreign Summits*
 - [**Coercing Wartime Ukraine Into Harsh Critical-Minerals Extraction Terms**](../by_topic/foreign-policy-nato-and-wars/coercing-ukraine-over-critical-minerals-terms.md) — *Back Ukraine With Unconditional Security & Fair Reconstruction*
 
-### [Global Democracy, Human Rights](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md) (5)
+### [Global Democracy, Human Rights](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md) (5)
 
 - [**Punitive Tariffs on Brazil to Intimidate Courts Prosecuting Bolsonaro**](../by_topic/tariffs-and-trade-wars/brazil-punitive-tariffs-over-bolsonaro-prosecution.md) — *Ban Using U.S. Trade Taxes to Shield Foreign Authoritarian Allies*
 - [**Dismantling Voice of America, Radio Free Europe & Radio Free Asia**](../by_topic/press-freedom-and-censorship/dismantling-voice-of-america-and-radio-free-asia.md) — *Protect Firewall-Protected Independent International Broadcasting*
@@ -656,7 +656,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Capping the SALT Deduction to Punish Blue-State Taxpayers**](../by_topic/taxes-debt-and-safety-net-cuts/salt-deduction-cap-punishing-blue-state-families.md) — *Restore Fair, Non-Partisan Progressive Tax Deductions*
 - [**Opportunity Zone Tax Shelters Enriching Billionaire Real Estate Developers**](../by_topic/taxes-debt-and-safety-net-cuts/opportunity-zone-billionaire-real-estate-shelters.md) — *Close Capital-Gains Tax Shelters & Require Community Accountability*
 
-### [Reforming U.S. Development Assistance](../../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md) (5)
+### [Reforming U.S. Development Assistance](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/9.%20Development%20Assistance.md) (5)
 
 - [**Unlawful Shutdown & Dismantling of USAID**](../by_topic/doge-and-civil-service-purges/unlawful-dismantling-of-usaid.md) — *Restore Statutory USAID & Rebuild Global Humanitarian Relief*
 - [**Gutting the Woodrow Wilson Center & U.S. African Development Foundation**](../by_topic/doge-and-civil-service-purges/dismantling-woodrow-wilson-center-and-african-development-foundation.md) — *Protect Congressionally Chartered Research & Grassroots Aid Agencies*
@@ -664,7 +664,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Cutting Hundreds of Millions in Central America Humanitarian Aid**](../by_topic/foreign-policy-nato-and-wars/cutting-central-america-humanitarian-aid-2019.md) — *Invest in Root-Cause Stability & Anti-Corruption Aid*
 - [**Dismantling USAID Disaster-Response (DART) Teams Worldwide**](../by_topic/foreign-policy-nato-and-wars/dismantling-usaid-dart-disaster-response-teams.md) — *Rebuild USAID DART Rapid-Response Humanitarian Capacity*
 
-### [Responsibly Ending Current Wars](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/2.%20Ending%20Current%20Wars.md) (5)
+### [Responsibly Ending Current Wars](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/3.%20Ending%20Current%20Wars.md) (5)
 
 - [**Term 2 Ukraine Aid & Intelligence Freeze, Oval Office Ambush & Kremlin Alignment**](../by_topic/foreign-policy-nato-and-wars/term-2-ukraine-aid-freeze-and-oval-office-ambush.md) — *Unwavering Support for Democratic Sovereignty & Just Peace in Ukraine*
 - [**Signing the Doha Deal With the Taliban & Freeing 5,000 Taliban Fighters**](../by_topic/foreign-policy-nato-and-wars/doha-taliban-deal-bypassing-afghan-government.md) — *Responsible Diplomatic Transitions Protecting Allies & Refugees*
@@ -715,7 +715,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Gutting SBA Staff & Restricting Small-Business and Disaster Lending**](../by_topic/taxes-debt-and-safety-net-cuts/gutting-sba-lending-staff-and-disaster-loan-access.md) — *Rebuild SBA Field Offices & Expand Small-Business Capital*
 - [**Attempting to Shut Down Job Corps Youth-Training Centers Nationwide**](../by_topic/labor-unions-and-consumer-protection/attempting-to-shut-down-job-corps-nationwide.md) — *Protect Job Corps & Invest in Free Youth Trades Training*
 
-### [Nuclear Proliferation — Strategic Drawdown](../../../5.%20Foreign%20Policy/3.%20Military/2.%20Nuclear%20Proliferation.md) (4)
+### [Nuclear Proliferation — Strategic Drawdown](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/2.%20Nuclear%20Proliferation.md) (4)
 
 - [**Tearing Up the Iran Nuclear Deal (JCPOA) & Enabling Breakout Enrichment**](../by_topic/foreign-policy-nato-and-wars/withdrawing-from-iran-nuclear-deal-jcpoa.md) — *Verifiable Diplomatic Non-Proliferation & Multilateral Arms Control*
 - [**Withdrawing from the INF & Open Skies Nuclear Arms-Control Treaties**](../by_topic/foreign-policy-nato-and-wars/tearing-up-inf-and-open-skies-arms-control-treaties.md) — *Revive Verifiable Arms Control & Nuclear De-Escalation Treaties*
@@ -759,19 +759,19 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Targeting Student Journalists & Suppressing Campus Free Assembly**](../by_topic/education-and-campus-attacks/targeting-student-journalists-and-campus-assembly.md) — *Safeguard First Amendment Speech & Campus Assembly Rights*
 - [**Retaliating Against Whistleblowers & Gutting the Office of Special Counsel**](../by_topic/press-freedom-and-censorship/retaliating-against-government-whistleblowers.md) — *Ironclad Whistleblower Protections & Independent Special Counsel*
 
-### [Preventing Future Wars Through Diplomacy, Arms Control](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/3.%20Preventing%20Future%20Wars.md) (3)
+### [Preventing Future Wars Through Diplomacy, Arms Control](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/4.%20Preventing%20Future%20Wars.md) (3)
 
 - [**Assassinating Iranian Gen. Qasem Soleimani Without Congressional Authorization**](../by_topic/foreign-policy-nato-and-wars/soleimani-assassination-and-escalation-without-congress.md) — *Strict War Powers Enforcement & Congressional Consent for Force*
 - [**Unauthorized Military Strikes on Iran & Lethal Strikes on Unverified Maritime Vessels**](../by_topic/foreign-policy-nato-and-wars/unilateral-strikes-on-iran-and-unauthorized-caribbean-strikes.md) — *Strict War Powers Enforcement, Repeal Zombie AUMFs & Enforce Maritime Law*
 - [**Threatening Unilateral Military Intervention in Mexico & Escalating in Venezuela**](../by_topic/foreign-policy-nato-and-wars/threatening-military-intervention-mexico-and-venezuela.md) — *Respect Sovereignty & End Unilateral Hemispheric Force*
 
-### [Reforming International Institutions](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/4.%20International%20Institutions.md) (3)
+### [Reforming International Institutions](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/5.%20Reforming%20International%20Institutions.md) (3)
 
 - [**Sanctioning International Criminal Court Prosecutors & Quitting UN Rights Bodies**](../by_topic/foreign-policy-nato-and-wars/sanctioning-international-criminal-court-and-quitting-un-bodies.md) — *Support International War-Crimes Accountability & Strengthen UN Institutions*
 - [**Withdrawing from UNESCO and the UN Human Rights Council**](../by_topic/foreign-policy-nato-and-wars/quitting-unesco-and-un-human-rights-council.md) — *Rejoin & Reform Multilateral Human-Rights Institutions*
 - [**Withdrawing From Global Health, Climate & UN Human-Rights Bodies (EO 14199)**](../by_topic/foreign-policy-nato-and-wars/withdrawing-from-unhrc-who-and-rights-treaties.md) — *Rejoin WHO, UN Human-Rights Bodies & Multilateral Treaties*
 
-### [Resilient, Sustainable, Ethical Global Supply Chains](../../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md) (3)
+### [Resilient, Sustainable, Ethical Global Supply Chains](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md) (3)
 
 - [**2025–2026 Sectoral Tariffs on Autos, Steel, Aluminum, Copper & Generic Drugs**](../by_topic/tariffs-and-trade-wars/term2-sectoral-auto-metals-pharma-tariffs.md) — *Public Domestic Generic-Drug Manufacturing Instead of Medicine Tariffs*
 - [**Chaotic NAFTA Withdrawal & Auto-Parts Tariff Threats**](../by_topic/tariffs-and-trade-wars/chaotic-nafta-and-auto-tariff-threats.md) — *Stable Allied Supply Chains & Congressional Trade Oversight*
@@ -808,7 +808,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Fast-Tracking the Dakota Access Pipeline Over Tribal Objections**](../by_topic/climate-epa-and-public-lands/fast-tracking-dakota-access-pipeline.md) — *Honor Tribal Treaties & Require Full Environmental Reviews*
 - [**Undermining Indigenous Treaties, Sacred Sites & Tribal Sovereignty**](../by_topic/civil-rights-women-and-lgbtq/undermining-indigenous-treaties-and-tribal-sovereignty.md) — *Honor All Tribal Treaties, Sacred Lands & Fully Fund Tribal Services*
 
-### [Leading the Global Response to the Climate Change Crisis](../../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md) (2)
+### [Leading the Global Response to the Climate Change Crisis](../../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md) (2)
 
 - [**Withdrawing the United States from the Paris Climate Agreement (Twice)**](../by_topic/climate-epa-and-public-lands/withdrawing-from-paris-climate-agreement-twice.md) — *Rejoin Global Climate Treaties & Binding Carbon Commitments*
 - [**Undermining Global Plastics Treaty & International Climate-Finance Commitments**](../by_topic/climate-epa-and-public-lands/withdrawing-from-global-plastics-and-climate-finance-talks.md) — *Back Binding Global Climate Finance & Plastics Treaties*
@@ -827,11 +827,11 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 
 - [**Pausing Coal-Miner Black-Lung Silica Protections & Closing MSHA Safety Offices**](../by_topic/labor-unions-and-consumer-protection/weakening-mine-safety-silica-rules-and-child-labor-enforcement.md) — *Enforce Strict Mine Safety, Black-Lung Care & Zero-Tolerance Child-Labor Laws*
 
-### [Combating Harmful International Tax Competition](../../../5.%20Foreign%20Policy/4.%20Economic/9.%20Tax%20Competition.md) (1)
+### [Combating Harmful International Tax Competition](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/6.%20International%20Tax%20Competition.md) (1)
 
 - [**Withdrawing from the OECD Global Corporate Minimum Tax Accord**](../by_topic/taxes-debt-and-safety-net-cuts/sabotaging-global-corporate-minimum-tax-treaty.md) — *Enforce Global Corporate Minimum Taxes & Shut Down Tax Havens*
 
-### [Countering Global Authoritarianism](../../../5.%20Foreign%20Policy/5.%20Political%20Issues/9.%20Authoritarianism.md) (1)
+### [Countering Global Authoritarianism](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/2.%20Countering%20Global%20Authoritarianism.md) (1)
 
 - [**Embracing Dictators & Shielding Mohammed bin Salman After Khashoggi's Murder**](../by_topic/foreign-policy-nato-and-wars/embracing-autocrats-and-shielding-khashoggi-murder.md) — *End Autocrat Appeasement & Condition Partnerships on Human Rights*
 

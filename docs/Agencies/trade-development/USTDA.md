@@ -39,8 +39,8 @@ The U.S. Trade and Development Agency (USTDA) is an independent federal agency o
 
 ## Related Platform Planks
 
-- [Lots of Profit to Be Made Competing with China](../../5.%20Foreign%20Policy/4.%20Economic/4.%20Investment%20And%20Debt/1.%20Lots%20of%20profit%20to%20be%20made%20competing%20with%20china.md)
-- [Energy](../../5.%20Foreign%20Policy/6.%20Social%20Issues/14.%20Energy.md)
-- [Climate Change](../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
-- [Supply Chains](../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
-- [Development Assistance](../../5.%20Foreign%20Policy/4.%20Economic/7.%20Development%20Assistance.md)
+- [Lots of Profit to Be Made Competing with China](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/2.%20Strategic%20Economic%20Competition%20With%20China.md)
+- [Energy](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/2.%20Global%20Clean%20Energy%20and%20Security.md)
+- [Climate Change](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md)
+- [Supply Chains](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md)
+- [Development Assistance](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/9.%20Development%20Assistance.md)

@@ -20,7 +20,7 @@ Delayed and heavily rewrote the State Department's annual Country Reports on Hum
 | :--- | :--- |
 | **By Department & Agency** | [Department of State (DOS)](../../by_agency/DOS.md) |
 | **By Date (Timeline)** | [**2025-08-12**](../../chronological_timeline/2025-08.md#d-2025-08-12) |
-| **By Solution (UPP Policy)** | [**Restore Objective, Nonpartisan Human-Rights Reporting**](../../../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Restore Objective, Nonpartisan Human-Rights Reporting**](../../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Department of State (DOS) Mandate](../../../../Departments/DOS.md) |
 | **Key Officials Involved** | [Marco Rubio](../../../../Officials/Term-2-Cabinet/marco-rubio.md) |

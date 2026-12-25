@@ -55,5 +55,5 @@ Authorized under the National Foundation on the Arts and the Humanities Act of 1
 
 - [Local Journalism, Public Media, and Libraries](../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md)
 - [Misinformation](../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)
-- [Democracy And Human Rights](../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
-- [Soft Power](../../5.%20Foreign%20Policy/5.%20Political%20Issues/8.%20Soft%20Power.md)
+- [Democracy And Human Rights](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md)
+- [Soft Power](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/7.%20Soft%20Power%20and%20Public%20Diplomacy.md)

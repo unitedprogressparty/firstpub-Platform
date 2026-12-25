@@ -20,7 +20,7 @@ Canceled a 2018 visit to France's Aisne-Marne American Cemetery and—later corr
 | :--- | :--- |
 | **By Department & Agency** | [Executive Office of the President (White House & OMB)](../../by_agency/White_House_EOP.md) |
 | **By Date (Timeline)** | [**2018-11-10**](../../chronological_timeline/2018-11.md) |
-| **By Solution (UPP Policy)** | [**Honor Veterans, Fallen Service Members & Gold Star Families**](../../../../5.%20Foreign%20Policy/3.%20Military/1.%20Honor%20the%20military.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
+| **By Solution (UPP Policy)** | [**Honor Veterans, Fallen Service Members & Gold Star Families**](../../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/1.%20Honor%20the%20Military.md) · [By Solution & Reversal Hub](../../by_solution/index.md) |
 | **Reversal Mechanism** | **Tier 1 & 4 — Restore Alliances, War Powers Enforcement & Treaties** · [Day-One Omnibus EOs](../../transition_blueprints/day_one_omnibus_executive_orders.md) · [Agency Rulemaking Manual](../../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
 | **UPP Agency Mandates** | [Executive Office of the President (White House & OMB) Mandate](../../../../Departments/White_House_EOP.md) |
 | **Key Officials Involved** | [Donald Trump](../../../../Officials/Term-2-Cabinet/donald-trump.md) |

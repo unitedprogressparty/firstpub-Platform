@@ -41,8 +41,8 @@ The Export-Import Bank of the United States (EXIM) is the federal government's o
 
 ## Related Platform Planks
 
-- [Lots of Profit to Be Made Competing with China](../../5.%20Foreign%20Policy/4.%20Economic/4.%20Investment%20And%20Debt/1.%20Lots%20of%20profit%20to%20be%20made%20competing%20with%20china.md)
-- [Climate Change](../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
-- [Energy](../../5.%20Foreign%20Policy/6.%20Social%20Issues/14.%20Energy.md)
-- [Supply Chains](../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
-- [Democracy and Human Rights](../../5.%20Foreign%20Policy/5.%20Political%20Issues/1.%20Democracy%20And%20Human%20Rights.md)
+- [Lots of Profit to Be Made Competing with China](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/2.%20Strategic%20Economic%20Competition%20With%20China.md)
+- [Climate Change](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md)
+- [Energy](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/2.%20Global%20Clean%20Energy%20and%20Security.md)
+- [Supply Chains](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md)
+- [Democracy and Human Rights](../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md)

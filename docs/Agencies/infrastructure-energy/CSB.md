@@ -44,4 +44,4 @@ The U.S. Chemical Safety and Hazard Investigation Board (CSB) is an independent 
 - [Water Infrastructure and PFAS](../../4.%20Domestic%20Agenda/3.%20Environmental/8.%20Water%20Infrastructure%20and%20PFAS.md)
 - [Waste Management](../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md)
 - [State Capacity and Clean Permitting](../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/5.%20State%20Capacity%20and%20Clean%20Permitting.md)
-- [Supply Chains](../../5.%20Foreign%20Policy/4.%20Economic/6.%20Supply%20Chains.md)
+- [Supply Chains](../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md)

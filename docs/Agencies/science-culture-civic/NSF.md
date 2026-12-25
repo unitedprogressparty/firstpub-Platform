@@ -57,4 +57,4 @@ Chartered by the National Science Foundation Act of 1950 (`42 U.S.C. § 1861 et 
 - [Encourage Innovation](../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md)
 - [Research](../../4.%20Domestic%20Agenda/3.%20Environmental/7.%20Research.md)
 - [Genetic Engineering](../../4.%20Domestic%20Agenda/5.%20Technology/6.%20Genetic%20Engineering.md)
-- [Climate Change](../../5.%20Foreign%20Policy/6.%20Social%20Issues/1.%20Climate%20Change.md)
+- [Climate Change](../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md)

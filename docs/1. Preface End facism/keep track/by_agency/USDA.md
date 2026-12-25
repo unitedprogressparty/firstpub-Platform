@@ -366,7 +366,7 @@ Every individual harm page involving this agency, grouped by topic and paired wi
 
 ### [Tariffs, Trade Wars & Price Spikes](../by_topic/tariffs-and-trade-wars/index.md)
 
-- [**Threatening 200% Tariffs on French & European Wine and Spirits**](../by_topic/tariffs-and-trade-wars/eu-and-french-wine-200-percent-tariff-threat.md) *(Term 2 (2025–Present))* — Solution: [Rebuild Predictable Allied Trade Rules & End Escalatory Tariff Wars](../../../5.%20Foreign%20Policy/1.%20Rebuilding%20trust%20with%20allies%20and%20faith%20in%20global%20order.md)
+- [**Threatening 200% Tariffs on French & European Wine and Spirits**](../by_topic/tariffs-and-trade-wars/eu-and-french-wine-200-percent-tariff-threat.md) *(Term 2 (2025–Present))* — Solution: [Rebuild Predictable Allied Trade Rules & End Escalatory Tariff Wars](../../../5.%20Foreign%20Policy/2.%20Rebuilding%20Trust%20With%20Allies%20in%20the%20Global%20Order.md)
 - [**Retaliatory Farm Export Collapse & \$28 Billion Taxpayer Bailouts**](../by_topic/tariffs-and-trade-wars/term1-farm-retaliation-and-28-billion-bailouts.md) *(Term 1 (2017–2021))* — Solution: [Stable Family-Farm Parity & Predictable Export Trade Policy](../../../4.%20Domestic%20Agenda/1.%20Economic/4.%20Food%20Insecurity/1.%20Agricultural%20Subsidies.md)
 
 ### [Climate Sabotage, EPA Rollbacks & Public Lands](../by_topic/climate-epa-and-public-lands/index.md)
