@@ -1,0 +1,77 @@
+{
+  "id": "countries/region-northern-europe",
+  "type": "horizontal-bar",
+  "kicker": "Northern Europe \u00b7 Regional Snapshot",
+  "title": "Northern Europe: Electoral democracy across 10 tracked states (median 0.87)",
+  "subtitle": "V-Dem Electoral Democracy Index (0\u20131 scale; teal \u2265 global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-24",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Denmark",
+      "value": 0.91,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Estonia",
+      "value": 0.89,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Ireland",
+      "value": 0.89,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Norway",
+      "value": 0.89,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Sweden",
+      "value": 0.89,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Finland",
+      "value": 0.85,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Latvia",
+      "value": 0.83,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Iceland",
+      "value": 0.81,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Lithuania",
+      "value": 0.79,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "United Kingdom",
+      "value": 0.77,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "countries/region-eastern-europe",
+  "type": "horizontal-bar",
+  "kicker": "Eastern Europe \u00b7 Regional Snapshot",
+  "title": "Eastern Europe: Electoral democracy across 11 tracked states (median 0.60)",
+  "subtitle": "V-Dem Electoral Democracy Index (0\u20131 scale; teal \u2265 global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-24",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Czech Republic",
+      "value": 0.85,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Poland",
+      "value": 0.77,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Slovakia",
+      "value": 0.73,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Kosovo",
+      "value": 0.63,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Bulgaria",
+      "value": 0.6,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Romania",
+      "value": 0.6,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Moldova",
+      "value": 0.55,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Hungary",
+      "value": 0.42,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Ukraine",
+      "value": 0.39,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Russia",
+      "value": 0.17,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Belarus",
+      "value": 0.16,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "us-homelessness-pit",
+  "type": "single-area",
+  "kicker": "Housing Crisis · Homelessness",
+  "title": "U.S. homelessness surged 40% from its 2016 low to a record 771,480 in 2024",
+  "subtitle": "HUD Annual Homeless Assessment Report (AHAR) Point-in-Time single-night count nationwide (2007–2025; 2021 omitted due to COVID-19 disruption)",
+  "source": "U.S. Department of Housing and Urban Development (HUD AHAR Part 1)",
+  "sourceUrl": "https://www.huduser.gov/portal/datasets/ahar.html",
+  "updated": "2026-12-24",
+  "yFormat": "number",
+  "yLabel": "People experiencing homelessness",
+  "minY": 0,
+  "series": [
+    {
+      "id": "pit",
+      "label": "Total homeless (PIT count)",
+      "color": "#b84a39",
+      "data": [
+        { "x": 2007, "y": 647258 },
+        { "x": 2008, "y": 639784 },
+        { "x": 2009, "y": 630227 },
+        { "x": 2010, "y": 637077 },
+        { "x": 2011, "y": 623788 },
+        { "x": 2012, "y": 621553 },
+        { "x": 2013, "y": 590364 },
+        { "x": 2014, "y": 576450 },
+        { "x": 2015, "y": 564708 },
+        { "x": 2016, "y": 549928 },
+        { "x": 2017, "y": 550996 },
+        { "x": 2018, "y": 552830 },
+        { "x": 2019, "y": 567715 },
+        { "x": 2020, "y": 580466 },
+        { "x": 2022, "y": 582462 },
+        { "x": 2023, "y": 653104 },
+        { "x": 2024, "y": 771480 },
+        { "x": 2025, "y": 745652 }
+      ]
+    }
+  ],
+  "annotations": [
+    { "x": 2016, "label": "2016 low (550k)" },
+    { "x": 2024, "label": "2024 record (771k)" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "countries/region-oceania",
+  "type": "horizontal-bar",
+  "kicker": "Oceania \u00b7 Regional Snapshot",
+  "title": "Oceania: Electoral democracy across 3 tracked states (median 0.84)",
+  "subtitle": "V-Dem Electoral Democracy Index (0\u20131 scale; teal \u2265 global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-24",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "New Zealand",
+      "value": 0.85,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Australia",
+      "value": 0.84,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Melanesia",
+      "value": 0.51,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}

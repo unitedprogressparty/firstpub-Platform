@@ -1,0 +1,53 @@
+{
+  "id": "countries/region-northern-africa",
+  "type": "horizontal-bar",
+  "kicker": "Northern Africa \u00b7 Regional Snapshot",
+  "title": "Northern Africa: Electoral democracy across 6 tracked states (median 0.23)",
+  "subtitle": "V-Dem Electoral Democracy Index (0\u20131 scale; teal \u2265 global avg 0.48, rust < global avg)",
+  "source": "Our World in Data (V-Dem Institute)",
+  "sourceUrl": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12-24",
+  "yFormat": "score",
+  "referenceLine": {
+    "value": 0.48,
+    "label": "World avg: 0.48"
+  },
+  "bars": [
+    {
+      "label": "Tunisia",
+      "value": 0.4,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Algeria",
+      "value": 0.27,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Morocco",
+      "value": 0.26,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Egypt",
+      "value": 0.19,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Libya",
+      "value": 0.19,
+      "highlight": false,
+      "year": 2025
+    },
+    {
+      "label": "Sudan",
+      "value": 0.13,
+      "highlight": false,
+      "year": 2025
+    }
+  ]
+}
