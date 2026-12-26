@@ -79,12 +79,12 @@ const config = {
                 label: 'The United Progress Party',
               },
               {
-                to: '/docs/The Wonders We Have Made',
-                label: 'The Wonders We Have Made',
-              },
-              {
                 to: '/docs/Vision For Progress',
                 label: 'Vision for Progress',
+              },
+              {
+                to: '/docs/The Wonders We Have Made',
+                label: 'The Wonders We Have Made',
               },
               {
                 to: '/docs/Existential threats to us quality of life and global hegemony',
