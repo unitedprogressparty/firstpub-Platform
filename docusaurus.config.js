@@ -79,10 +79,6 @@ const config = {
                 label: 'The United Progress Party',
               },
               {
-                to: '/docs/Vision For Progress',
-                label: 'Vision for Progress',
-              },
-              {
                 to: '/docs/The Wonders We Have Made',
                 label: 'The Wonders We Have Made',
               },
@@ -93,6 +89,10 @@ const config = {
               {
                 to: '/docs/SEE Comparison To Other Parties',
                 label: 'Comparison to Other Parties',
+              },
+              {
+                to: '/docs/Vision For Progress/Political Philosophy',
+                label: 'Political Philosophy',
               },
             ],
           },
@@ -264,8 +264,8 @@ const config = {
                 to: '/docs/The Wonders We Have Made',
               },
               {
-                label: 'Vision for Progress',
-                to: '/docs/Vision For Progress',
+                label: 'Political Philosophy',
+                to: '/docs/Vision For Progress/Political Philosophy',
               },
               {
                 label: 'How to Win',

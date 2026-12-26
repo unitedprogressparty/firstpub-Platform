@@ -11,7 +11,7 @@ const PILLARS = [
       'What working hands have already built, our economic and social vision for progress, and what we refuse to surrender.',
     links: [
       {label: 'Wonders We Have Made', to: '/docs/The Wonders We Have Made'},
-      {label: 'Vision for Progress', to: '/docs/Vision For Progress'},
+      {label: 'Political Philosophy', to: '/docs/Vision For Progress/Political Philosophy'},
       {label: 'Compare Parties', to: '/docs/SEE Comparison To Other Parties'},
     ],
   },

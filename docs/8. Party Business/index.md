@@ -18,3 +18,4 @@ Every internal system is engineered for radical accountability and permanence. W
 - [**Polling & Voter Research**](./5.%20Intelligence/index.md) — Reality-check polling, candid focus groups, clean official voter lists, and our party-owned open-source database.
 - [**Compliance**](./2.%20Compliance.md) — Strict FEC and 50-state reporting, 527/501(c)(4)/501(c)(3) legal firewalls, foreign and corporate-money screening, CPA audits, and whistleblower protection.
 - [**Party Budget**](./4.%20Party%20budget.md) — Zero-based annual budgeting putting 35–40% into field organizing and ballot access while capping overhead at 7% on a live public ledger.
+- [**Founder's Personal Notebook (Non-Platform)**](./7.%20Founders%20Personal%20Notebook.md) — Personal background reflections on physics, open scientific access, and human limits—explicitly separate from binding party policy.

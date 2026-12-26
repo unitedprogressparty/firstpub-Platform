@@ -1,9 +1,5 @@
 {
   "label": "Vision for Progress",
   "position": 3,
-  "collapsed": true,
-  "link": {
-    "type": "doc",
-    "id": "Vision For Progress/index"
-  }
+  "collapsed": true
 }

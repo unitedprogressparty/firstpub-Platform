@@ -36,7 +36,7 @@ Under UPP, Interior fully funds and honors every Native American treaty and expa
 
 | Platform Proposal | Lead Institution | Role of Interior (BLM, BIA, USFWS, NPS) |
 | :--- | :--- | :--- |
-| [**Vision for Ecological Stewardship & a Habitable Planet**](../3.%20Vision%20For%20Progress/3.%20Environmental.md) | [EPA](../Agencies/EPA.md) | Public-land conservation, wildlife corridors, watershed restoration & renewable siting |
+| [**Vision for Ecological Stewardship & a Habitable Planet**](../7.%20The%20Wonders%20We%20Have%20Made/index.md#power-clean-abundance-and-protecting-the-flame-of-consciousness) | [EPA](../Agencies/EPA.md) | Public-land conservation, wildlife corridors, watershed restoration & renewable siting |
 | [**Federal Public-Works & Community Jobs Programs**](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md) | [DOL (OSHA, WHD, ETA)](./DOL.md) | Vetted multi-benefit release of non-sensitive public parcels near metros for affordable social housing |
 | [**Regenerative Agriculture, Soil Restoration & Water-Smart Farming**](../4.%20Domestic%20Agenda/1.%20Economic/4.%20Food%20Insecurity/3.%20Sustainable%20Farming.md) | [USDA (USFS, ARS, SNAP, APHIS)](./USDA.md) | Public-land conservation, wildlife corridors, watershed restoration & renewable siting |
 | [**Precautionary Ocean Resource Stewardship & Marine Sanctuary Protection**](../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](./Commerce.md) | Public-land conservation, wildlife corridors, watershed restoration & renewable siting |
