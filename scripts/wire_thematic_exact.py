@@ -181,16 +181,17 @@ EXACT_THEMATIC_CHARTS: dict[str, list[str]] = {
     # Root Platform Pages, Vision & Wonders
     # ------------------------------------------------------------------
     "12. SEE Comparison To Other Parties.md": [
-        "oecd-tax-revenue-gdp-peers", "who-uhc-vs-physicians-peers", "lcoe-clean-vs-fossil-2010-2024",
+        "oecd-tax-revenue-gdp-peers", "who-uhc-vs-physicians-peers", "paid-family-leave-peers",
         "electoral-system-turnout", "sipri-milex-gdp-share-peers",
     ],
     "13. Existential threats to us quality of life and global hegemony.md": [
-        "nasa-giss-global-temp-anomaly", "noaa-disasters-cost-by-type", "global-nuclear-warheads-1986-2026",
-        "who-uhc-vs-physicians-peers", "ai-private-investment", "world-pop-regime-type",
+        "nasa-giss-global-temp-anomaly", "noaa-mauna-loa-co2-ppm", "global-nuclear-warheads-1986-2026",
+        "noaa-disasters-cost-by-type", "rsf-press-freedom-peers", "climatewatch-top-emitters-history",
     ],
     "2. Big Changes.md": [
         "sec-buybacks-corporate-giants", "housing-vs-wages", "cms-medicare-top-drugs-spend",
-        "private-union-decline", "oecd-tax-revenue-gdp-peers",
+        "eia-electricity-price-state-gap", "oecd-tax-revenue-gdp-peers", "private-union-decline",
+        "sipri-top-military-spenders", "imf-sovereign-debt-g7",
     ],
     "Federal budget.md": [
         "usaspending-agency-outlays-compare", "usaspending-dod-budget-trajectory", "federal-revenue-sources",
@@ -198,11 +199,23 @@ EXACT_THEMATIC_CHARTS: dict[str, list[str]] = {
         "irs-audit-rate-millionaires-vs-eitc", "gao-oversight-roi",
     ],
 
+    "3. Vision For Progress/1. Economic.md": [
+        "productivity-vs-pay", "oecd-tax-revenue-gdp-peers", "private-union-decline",
+    ],
     "3. Vision For Progress/11. Political Philosophy.md": [
         "world-pop-regime-type", "voter-turnout-peers", "free-expression-peers",
     ],
+    "3. Vision For Progress/2. Social.md": [
+        "relative-poverty-peers", "schooling-years-progress", "healthcare-spend-vs-life",
+    ],
+    "3. Vision For Progress/3. Environmental.md": [
+        "nasa-giss-global-temp-anomaly", "clean-air-pm25-progress", "global-clean-vs-fossil-invest",
+    ],
+    "3. Vision For Progress/Personal notes on political philosophy.md": [
+        "global-democracy-trend", "global-literacy-rise",
+    ],
     "3. Vision For Progress/index.md": [
-        "wealth-share-top-vs-bottom", "oecd-tax-revenue-gdp-peers", "healthcare-spend-vs-life",
+        "wealth-share-top-vs-bottom", "liberal-democracy-us-peers", "global-life-expectancy-rise",
         "lcoe-clean-vs-fossil-2010-2024",
     ],
 
@@ -211,7 +224,7 @@ EXACT_THEMATIC_CHARTS: dict[str, list[str]] = {
     ],
     "7. The Wonders We Have Made/index.md": [
         "global-life-expectancy-rise", "lcoe-clean-vs-fossil-2010-2024", "working-hours-peers",
-        "paid-family-leave-peers", "federal-rd-share-gdp",
+        "paid-family-leave-peers",
     ],
 
     # ------------------------------------------------------------------

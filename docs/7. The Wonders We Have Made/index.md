@@ -26,7 +26,7 @@ We already live inside extraordinary material abundance. Power grids stay up aro
 
 The absurdity is that the people who build and maintain all of it still panic about rent on the first of the month, ration prescriptions, sit in brutal traffic, graduate buried in debt, and worry about going broke when they get sick or old. We are already paying for housing, healthcare, food, and transit—we are just paying twice or three times the real cost so middlemen can skim the difference.
 
-That isn't scarcity, and it isn't a law of nature. Human beings—and American workers and engineers especially—already reshape whole continents and command more physical power, destructive or constructive, than anything else in the known universe. None of our core problems are waiting on some futuristic invention. What we're fighting over is the middleman tollbooths bolted onto systems the public already built and paid for—and fifty years of replacing durable public works with cheap, disposable junk built for a five-year refinance flip.
+That isn't scarcity, and it isn't a law of nature. Human beings—and American workers and engineers especially—already reshape whole continents and command more physical power, destructive or constructive, than anything else in the known universe. Like Lennie in *Of Mice and Men*, we wreck things even by accident, let alone when we try. None of our core problems are waiting on some futuristic invention. What we're fighting over is the middleman tollbooths bolted onto systems the public already built and paid for—and fifty years of replacing durable public works with cheap, disposable junk built for a five-year refinance flip.
 
 ## Power and Clean Energy Abundance
 
@@ -93,15 +93,15 @@ Over the last century, productivity exploded through automation, tooling, and co
 - **Mid-Career Shifts:** Decoupling healthcare from work and pairing free tuition with paid retraining lets a line cook retrain as a nurse, a retail manager learn HVAC and heat-pump work, or a veteran driver move into transit planning.
 - **Old Age:** Accessible housing, step-free transit, neighborhood clinics, and well-paid home-health aides let older adults stay independent and close to family instead of getting stranded in car-dependent suburbs or warehoused in understaffed private-equity nursing homes.
 
-Almost every space between home and work has been turned into a transaction. Free neighborhood plazas, parks, concerts, lit courts, year-round pools, and shared sports gear bring everyday community life back without a ticket stub—and knowing the people on your block does more for real safety and social trust than another round of pundits yelling online. Reasonable workweeks paired with no-billing-desk neighborhood clinics give people time to cook real food, catch health problems early, walk outside, and sleep through the night.
+Almost every space between home and work has been turned into a transaction. Free neighborhood spaces fix that without complicated apps: late-night libraries, community centers, workshops, parks, free summer concerts, lit courts, year-round pools, shared sports gear, public plazas, and low-cost public canteens where you actually meet the people on your block. Knowing your neighbors does more for real safety and social trust than another round of pundits yelling online.
 
-<UppChart id="paid-family-leave-peers" />
+Health works the same way. Free, no-billing-desk clinics covering dental, vision, hearing, physical therapy, and mental health catch problems early, giving doctors time to talk to patients instead of fighting insurance pre-authorizations. Reasonable workweeks give people time to cook real food, walk outside, and sleep through the night.
 
 ## Art, Patient Science, Exploration, and Repair
 
 The "starving artist" myth is nonsense. Working two side jobs just to make rent narrows what gets made down to safe sequels and quick internet hooks built to chase ad clicks. When artists have housing, healthcare, UBI, and affordable public studios—kilns, welding bays, darkrooms, rehearsal rooms, editing suites—people take their time on ambitious work again, and small towns keep their writers, musicians, filmmakers, and craftspeople. Financial breathing room also hands people back control of their own attention. Not everything worthwhile has to be monetized.
 
-<UppChart id="federal-rd-share-gdp" />
+<UppChart id="paid-family-leave-peers" />
 
 Breakthroughs rarely fit a 90-day earnings call. Penicillin, mRNA vaccines, GPS, solar panels, MRI scanners, and the backbone of modern computing all grew out of patient, publicly funded research where people were allowed to follow dead ends for years. Stable public research careers, default open publication of data and negative results, and long-horizon funding let scientists focus on practical breakthroughs—better grid storage, cleaner chemistry, phage therapy, non-opioid pain relief, and hardier crops—instead of patentable tweaks on existing drugs.
 

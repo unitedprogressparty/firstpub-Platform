@@ -43,7 +43,7 @@ UPP directs these independent watchdogs to put workers and real markets first: a
 
 | Platform Proposal | Lead Institution | Role of Fed / FTC / SEC / CFPB |
 | :--- | :--- | :--- |
-| [**Vision for Economic Fairness & Shared Prosperity**](../3.%20Vision%20For%20Progress/index.md#economic-vision) | [Treasury / IRS](../Departments/Treasury.md) | Fed full-employment monetary alignment & FTC bans on non-compete / wage-fixing collusion |
+| [**Vision for Economic Fairness & Shared Prosperity**](../3.%20Vision%20For%20Progress/1.%20Economic.md) | [Treasury / IRS](../Departments/Treasury.md) | Fed full-employment monetary alignment & FTC bans on non-compete / wage-fixing collusion |
 | [**Progressive Wealth and Income Tax Plan**](../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) | [Treasury / IRS](../Departments/Treasury.md) | Antitrust (FTC), market anti-fraud (SEC), consumer protection (CFPB) & Fed macro alignment |
 | [**Reducing Regressive Tariffs, Distorting Subsidies & Licensing Barriers**](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/3.%20Reduce%20Protectionism.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](../Departments/Commerce.md) | CFPB fair-lending/anti-junk-fee enforcement & FTC scrutiny of corporate landlord price-fixing |
 | [**Cracking Down on Online Scams, Ransomware, Deepfake Fraud & Crypto Crime**](../4.%20Domestic%20Agenda/5.%20Technology/7.%20Enforcement.md) | [DOJ (Civil Rights, BOP, DEA, ATF)](../Departments/DOJ.md) | SEC corporate-fraud enforcement, clawbacks, FTC antitrust & CFPB consumer restitution |

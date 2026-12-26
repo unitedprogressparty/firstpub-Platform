@@ -35,7 +35,7 @@ UPP redirects agricultural subsidies toward living topsoil, drought resilience, 
 
 | Platform Proposal | Lead Institution | Role of USDA (USFS, ARS, SNAP, APHIS) |
 | :--- | :--- | :--- |
-| [**Vision for Ecological Stewardship & a Habitable Planet**](../3.%20Vision%20For%20Progress/index.md#environmental-vision) | [EPA](../Agencies/EPA.md) | SNAP nutrition expansion, food-safety inspection & farm-to-clinic fresh-produce access |
+| [**Vision for Ecological Stewardship & a Habitable Planet**](../3.%20Vision%20For%20Progress/3.%20Environmental.md) | [EPA](../Agencies/EPA.md) | SNAP nutrition expansion, food-safety inspection & farm-to-clinic fresh-produce access |
 | [**Targeted Regional Economic Equity ('SEE by State')**](../4.%20Domestic%20Agenda/1.%20Economic/8.%20Regional,%20SEE%20by%20state.md) | [Commerce (EDA, NOAA, NIST, USPTO) & USTR](./Commerce.md) | Rural development grants, agricultural research (ARS) & nutrition-program alignment |
 | [**Federal Public-Works & Community Jobs Programs**](../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/1.%20Jobs%20Programs.md) | [DOL (OSHA, WHD, ETA)](./DOL.md) | Rural development grants, agricultural research (ARS) & nutrition-program alignment |
 | [**Upzoning Non-Sensitive Resource Lands for Sustainable Communities**](../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/2.%20Upzone%20Resource%20Land.md) | [Interior (BLM, BIA, USFWS, NPS)](./DOI.md) | SNAP nutrition expansion, food-safety inspection & farm-to-clinic fresh-produce access |
