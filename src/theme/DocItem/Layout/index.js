@@ -18,10 +18,19 @@ export default function LayoutWrapper(props) {
   const credit = frontMatter.spread_credit;
   const license = frontMatter.spread_license;
   const sourceUrl = frontMatter.spread_source_url;
+  const isBanner = frontMatter.spread_layout === 'banner';
 
   return (
-    <div className={clsx('upp-textbook-spread', styles.spreadGrid)}>
-      <aside className={styles.spreadLeft} aria-label={alt}>
+    <div
+      className={clsx(
+        'upp-textbook-spread',
+        isBanner ? styles.bannerWrap : styles.spreadGrid,
+      )}
+    >
+      <aside
+        className={isBanner ? styles.bannerHero : styles.spreadLeft}
+        aria-label={alt}
+      >
         <img
           src={img}
           alt={alt}
@@ -49,7 +58,7 @@ export default function LayoutWrapper(props) {
           </div>
         )}
       </aside>
-      <div className={styles.spreadRight}>
+      <div className={isBanner ? styles.bannerBody : styles.spreadRight}>
         <Layout {...props} />
       </div>
     </div>

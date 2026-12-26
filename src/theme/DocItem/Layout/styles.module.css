@@ -95,3 +95,39 @@
     max-width: 840px;
   }
 }
+
+/* Full-width banner layout for wide data-explorer pages (spread_layout: "banner") */
+.bannerWrap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.bannerHero {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  background: #102b3a;
+}
+
+.bannerHero .spreadImage {
+  object-position: center 32%;
+}
+
+.bannerHero .spreadOverlay {
+  padding: 2.5rem 2rem 1.15rem;
+}
+
+.bannerBody {
+  width: 100%;
+  max-width: 1480px;
+  padding: 1.5rem 1.75rem 3.5rem;
+  min-width: 0;
+}
+
+.bannerBody :global(.col--3),
+.bannerBody :global([class*='docItemCol']) {
+  max-width: 100% !important;
+  flex: 1 1 100% !important;
+}
