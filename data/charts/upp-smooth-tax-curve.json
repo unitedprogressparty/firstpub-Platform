@@ -1,0 +1,21 @@
+{
+  "id": "upp-smooth-tax-curve",
+  "type": "grouped-bar",
+  "kicker": "UPP Continuous Progressive Tax Curve · Zero Deductions, Zero Cliffs",
+  "title": "Smooth-Curve Federal Income Tax Rates Across Income Levels",
+  "subtitle": "Effective and marginal federal rates under UPP's continuous formula m(x) = 70% × x / (x + $200,000)—expanding the tax base from dollar one with no standard deduction, EITC, or Child Tax Credit, paired with universal direct UBI and public goods.",
+  "yFormat": "percent",
+  "yLabel": "Tax Rate (%)",
+  "categories": ["$10K", "$15K", "$30K", "$50K", "$75K", "$100K", "$250K", "$500K", "$1M", "$10M"],
+  "series": [
+    {"id": "effective", "label": "Effective Tax Rate (% of Gross Income)", "color": "#1d6576"},
+    {"id": "marginal", "label": "Marginal Rate (Next Dollar Earned)", "color": "#b84a39"}
+  ],
+  "values": {
+    "effective": [1.7, 2.5, 4.8, 7.5, 10.6, 13.2, 24.6, 34.9, 44.9, 64.5],
+    "marginal": [3.3, 4.9, 9.1, 14.0, 19.1, 23.3, 38.9, 50.0, 58.3, 68.6]
+  },
+  "source": "United Progress Party Progressive Tax Code Formula: T(x) = 0.70 × [x − $200,000 × ln(1 + x / $200,000)]",
+  "sourceUrl": "https://unitedprogressparty.com/docs/Domestic%20Agenda/Economic/Income%20Inequality/Progressive%20Tax%20Code",
+  "updated": "2026-12"
+}
