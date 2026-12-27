@@ -311,6 +311,13 @@ def main():
                     "note": "Funds high-return IRS billionaire audit divisions, permanent watchdog independence, expanded federal judiciary, and democratic diplomacy.",
                     "policyUrl": "/docs/Domestic%20Agenda/Political%20Reform/Judicial",
                 },
+                {
+                    "id": "jus-trump-restore",
+                    "label": "Temporary Civic & Institutional Restoration Fund (FY 2028–2030; Sunsets to $0 by FY 2032)",
+                    "delta": 45.0,
+                    "note": "Rehires purged scientists/IGs & pays Schedule F/DOGE backpay ($8B), rebuilds USAID/EPA/NOAA/CFPB/IRS/Parks ($14B), restarts terminated research/clean grants ($12B), fixes DOGE IT/security breaches ($6B), and funds civil-rights/detention remedies ($5B).",
+                    "policyUrl": "/docs/Preface%20End%20facism/Civic%20Restoration",
+                },
             ],
         },
     ]
@@ -510,6 +517,13 @@ def main():
                     "delta": 15.0,
                     "note": "Fines scaled to corporate/billionaire net worth plus aggressive recovery of contractor fraud.",
                 },
+                {
+                    "id": "tax-trump-clawback",
+                    "label": "Clawback of Dropped Trump-Era Corporate Penalties & Contract Fraud Recoupment",
+                    "delta": 20.0,
+                    "note": "Recovers $18.5B+ in unlawfully dropped SEC, CFPB, EPA, and DOJ corporate assessments plus corrupt sole-source contract overcharges to help offset institutional restoration.",
+                    "policyUrl": "/docs/Preface%20End%20facism/keep%20track/transition_blueprints/agency_rulemaking_and_judicial_reversal_manual",
+                },
             ],
         },
     ]
@@ -574,12 +588,12 @@ def main():
         {"id": "wf-base", "label": "FY 2028 Status-Quo Baseline Deficit", "shortLines": ["FY28 Base", "Deficit"], "value": balance["fy28Baseline"], "type": "total"},
         {"id": "wf-indiv", "label": "Top Income, Cap Gains & IRS Audits", "shortLines": ["Income &", "Cap Gains"], "value": 590.0, "type": "pos"},
         {"id": "wf-wealth", "label": "Progressive Wealth Tax & Land Value Tax", "shortLines": ["Wealth &", "Land Tax"], "value": 395.0, "type": "pos"},
-        {"id": "wf-corp-pay", "label": "Payroll Cap, Corp Loopholes, Estate & Carbon (net of Tariff/Excise Cuts)", "shortLines": ["Payroll, Corp", "& Carbon"], "value": 605.0, "type": "pos"},
+        {"id": "wf-corp-pay", "label": "Payroll Cap, Corp Loopholes, Estate, Carbon & Penalty Clawbacks (net of Tariffs)", "shortLines": ["Payroll, Corp", "& Clawbacks"], "value": 625.0, "type": "pos"},
         {"id": "wf-defense", "label": "$300B National Defense Cap & Nationalized Public Arsenal (net of Enlisted Pay)", "shortLines": ["$300B Def.", "Cap & Arsenal"], "value": 755.0, "type": "pos"},
         {"id": "wf-cuts", "label": "Zero Housing Assist, Retire EITC/CTC, Drug Negotiation, Interest & Decarceration", "shortLines": ["Retire Credits", "& Waste Cuts"], "value": 318.0, "type": "pos"},
         {"id": "wf-ubi-house", "label": "UBI/Climate Dividend, 100% Public Housing & Paid Leave", "shortLines": ["UBI & Pub.", "Housing"], "value": -585.0, "type": "neg"},
         {"id": "wf-hlth-ed", "label": "Free National Healthcare/Dental, Free College, K–12 & VA Staffing", "shortLines": ["Healthcare", "& Ed"], "value": -470.0, "type": "neg"},
-        {"id": "wf-infra-va", "label": "Nuclear/Grid, Rail/Transit, Science, Resilience & Watchdogs", "shortLines": ["Grid, Rail", "& Science"], "value": -175.0, "type": "neg"},
+        {"id": "wf-infra-va", "label": "Nuclear/Grid, Rail/Transit, Science, Watchdogs & Trump-Damage Restoration", "shortLines": ["Grid, Rail &", "Restoration"], "value": -220.0, "type": "neg"},
         {"id": "wf-prop", "label": "FY 2028 UPP Proposed Deficit", "shortLines": ["FY28 UPP", "Deficit"], "value": balance["fy28Proposed"], "type": "total"},
     ]
 

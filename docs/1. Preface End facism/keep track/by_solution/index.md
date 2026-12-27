@@ -43,6 +43,8 @@ Instead of treating accountability and positive policy as disconnected lists, th
 | **Tier 4: Congressional Legislation** | Statutory repeals, appropriation guardrails & structural enactments | **231** | [**Congressional Legislative Mandate**](../../../Branches/Congress_Legislative_Mandate.md) |
 | **Tier 5: Structural & Constitutional Safeguards** | Judiciary reform, Presidential Accountability & Interstate Compacts | **17** | [**Judiciary & State Compacts**](../../../Branches/Judiciary_and_State_Compacts.md) |
 
+> **Dedicated Restoration Funding (FY 2028–FY 2030):** Undoing these harms is explicitly budgeted inside our [**Proposed FY 2028 Federal Budget**](../../../Federal%20budget.md) and itemized in [**Civic Restoration — Institutional Restoration Budget**](../../6.%20Civic%20Restoration.md#6-federal-institutional-restoration-budget-fy-2028fy-2030): **\$45B/yr** over three years (sunsetting to \$0 by FY 2032) for civil-service rehiring/backpay, agency rebuilding, restarted grants, and DOGE IT remediation—offset by **\$20B/yr** in recouped dropped corporate penalties and fraud clawbacks.
+
 ---
 
 ## 3. All 649 Individual Harms Organized by UPP Solution
