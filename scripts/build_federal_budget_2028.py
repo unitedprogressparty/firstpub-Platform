@@ -152,8 +152,8 @@ def main():
             "color": "#d9822b",
             "fy26": fy26("fn-600"),
             "fy28Baseline": 736.0,
-            "baselineDriver": "Inflation/COLA on federal retirement, SNAP, SSI, UI & status-quo HUD rental vouchers (~3%/yr)",
-            "fy32Proposed": 1765.0,
+            "baselineDriver": "Inflation/COLA on federal retirement, SNAP, SSI, UI, refundable EITC/CTC & HUD rental vouchers (~3%/yr)",
+            "fy32Proposed": 1655.0,
             "items": [
                 {
                     "id": "inc-zero-assist",
@@ -161,6 +161,13 @@ def main():
                     "delta": -68.0,
                     "note": "Absolutely zero public money goes to housing assistance, vouchers, rental checks, or private-landlord subsidies of any kind whatsoever.",
                     "policyUrl": "/docs/Domestic%20Agenda/Economic/Housing%20Affordability/Expand%20Public%20Housing",
+                },
+                {
+                    "id": "inc-retire-eitc",
+                    "label": "Retire EITC & Refundable Child Tax Credit (Replaced by Universal Direct UBI)",
+                    "delta": -100.0,
+                    "note": "Eliminates means-tested IRS tax-credit cliffs and working-class EITC audits completely; replaced cleanly by universal unconditional cash & public goods.",
+                    "policyUrl": "/docs/Domestic%20Agenda/Economic/Income%20Inequality/Progressive%20Tax%20Code",
                 },
                 {
                     "id": "inc-pub-housing",
@@ -173,7 +180,7 @@ def main():
                     "id": "inc-ubi",
                     "label": "Universal Basic Income & Climate Dividend — Year-1 Launch ($1,500/Adult, $750/Child)",
                     "delta": 435.0,
-                    "note": "Unconditional monthly direct cash floor paid to ~260M adults and ~70M children via IRS/SSA rails; scales higher through FY 2032 as wealth & automation revenues mature.",
+                    "note": "Unconditional monthly direct cash floor paid to ~260M adults and ~70M children via IRS/SSA rails; scales higher through FY 2032 as wealth & broader workforce revenues mature.",
                     "policyUrl": "/docs/Domestic%20Agenda/Economic/Income%20Inequality/Establish%20Ubi",
                 },
                 {
@@ -319,18 +326,18 @@ def main():
             "fy26": fy26("rev-indiv"),
             "fy28Baseline": 3190.0,
             "baselineDriver": "Nominal wage & capital-income growth (~5.9%/yr) under current post-TCJA tax law",
-            "fy32Proposed": 4560.0,
+            "fy32Proposed": 4780.0,
             "items": [
                 {
                     "id": "tax-brackets",
-                    "label": "Progressive Top Income Brackets (40% >$250k, 55% >$500k, 70% >$1M)",
+                    "label": "Smooth-Curve Progressive Income Tax & Base Broadening (Zero Deductions/Credits; up to 70%)",
                     "delta": 295.0,
-                    "note": "Restores progressive upper brackets while shielding working-class wages; scored net of behavioral elasticity.",
+                    "note": "Expands the tax base in both directions (zero standard/itemized deductions, tiny bottom rate rising smoothly to 70%); removing work barriers grows future taxpayers & wages by FY 2032.",
                     "policyUrl": "/docs/Domestic%20Agenda/Economic/Income%20Inequality/Progressive%20Tax%20Code",
                 },
                 {
                     "id": "tax-capgains",
-                    "label": "Tax Capital Gains & Dividends at Ordinary Progressive Rates + Repeal Stepped-Up Basis",
+                    "label": "Tax Capital Gains & Dividends on the Same Smooth Curve + Repeal Stepped-Up Basis",
                     "delta": 215.0,
                     "note": "Ends preferential investor rates, taxes buy-borrow-die loans above $10M, and closes carried interest & §199A above $400k.",
                     "policyUrl": "/docs/Domestic%20Agenda/Economic/Financial/Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes",
@@ -351,7 +358,7 @@ def main():
             "fy26": fy26("rev-payroll"),
             "fy28Baseline": 1985.0,
             "baselineDriver": "Payroll wage base growth (~4.7%/yr) under current capped FICA ceiling",
-            "fy32Proposed": 2690.0,
+            "fy32Proposed": 2740.0,
             "items": [
                 {
                     "id": "tax-fica-cap",
@@ -569,7 +576,7 @@ def main():
         {"id": "wf-wealth", "label": "Progressive Wealth Tax & Land Value Tax", "shortLines": ["Wealth &", "Land Tax"], "value": 395.0, "type": "pos"},
         {"id": "wf-corp-pay", "label": "Payroll Cap, Corp Loopholes, Estate & Carbon (net of Tariff/Excise Cuts)", "shortLines": ["Payroll, Corp", "& Carbon"], "value": 605.0, "type": "pos"},
         {"id": "wf-defense", "label": "$300B National Defense Cap & Nationalized Public Arsenal (net of Enlisted Pay)", "shortLines": ["$300B Def.", "Cap & Arsenal"], "value": 755.0, "type": "pos"},
-        {"id": "wf-cuts", "label": "Zero Housing Assistance, Drug Negotiation, Debt Interest & Decarceration", "shortLines": ["Zero Vouchers", "& Waste Cuts"], "value": 218.0, "type": "pos"},
+        {"id": "wf-cuts", "label": "Zero Housing Assist, Retire EITC/CTC, Drug Negotiation, Interest & Decarceration", "shortLines": ["Retire Credits", "& Waste Cuts"], "value": 318.0, "type": "pos"},
         {"id": "wf-ubi-house", "label": "UBI/Climate Dividend, 100% Public Housing & Paid Leave", "shortLines": ["UBI & Pub.", "Housing"], "value": -585.0, "type": "neg"},
         {"id": "wf-hlth-ed", "label": "Free National Healthcare/Dental, Free College, K–12 & VA Staffing", "shortLines": ["Healthcare", "& Ed"], "value": -470.0, "type": "neg"},
         {"id": "wf-infra-va", "label": "Nuclear/Grid, Rail/Transit, Science, Resilience & Watchdogs", "shortLines": ["Grid, Rail", "& Science"], "value": -175.0, "type": "neg"},
