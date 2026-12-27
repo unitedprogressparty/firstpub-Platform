@@ -18,7 +18,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="big-three-sp500-voting" />
 
-> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Curbing Private Equity Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)
+> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../0.%20The%20Ownership%20Class.md) · [Curbing Private Equity Extraction](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/8.%20Private%20Equity%20and%20Corporate%20Takeovers.md)
 
 Unlike traditional manufacturers or small businesses that earn revenue by building goods or serving customers, modern alternative asset managers, corporate landlord vehicles, and index giants extract wealth through **financial structure**—leveraged debt loaded onto target companies, real-estate sale-leasebacks, stealth roll-ups beneath antitrust thresholds, algorithmic rent coordination, carried-interest tax breaks, and concentrated proxy voting over competing Fortune 500 firms.
 

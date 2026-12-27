@@ -18,7 +18,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="incarceration-rate-peers" />
 
-> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Unions](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) · [Overhaul Police](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) · [End Mass Incarceration](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md) · [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md)
+> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../0.%20The%20Ownership%20Class.md) · [Unions](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) · [Overhaul Police](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) · [End Mass Incarceration](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md) · [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md)
 
 The United Progress Party draws a sharp, unmistakable line that corporate pundits and bad-faith critics deliberately blur. Before documenting the organizations and profiteers in this section, our position is stated plainly:
 
@@ -50,4 +50,4 @@ Like the lobbying and campaign-finance loopholes detailed in [Legal Bribes](../.
 - **Labor Distinction:** [Unions (Private vs. Public vs. Police)](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md)
 - **Policing Overhaul:** [Overhaul Police (FPAUDJA)](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md)
 - **Decarceration & Ending Carceral Profit:** [End Mass Incarceration (FDCEA)](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md)
-- **Ending Captured Influence:** [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md)
+- **Ending Captured Influence:** [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) · [The Issues Aren't the Problem](../0.%20The%20Ownership%20Class.md)

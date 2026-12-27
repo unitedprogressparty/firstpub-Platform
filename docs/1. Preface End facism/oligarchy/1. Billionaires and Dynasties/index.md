@@ -18,7 +18,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="us-billionaire-wealth-surge" />
 
-> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Progressive Tax Code](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) · [Closing Tax Loopholes](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/10.%20Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes.md)
+> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../0.%20The%20Ownership%20Class.md) · [Progressive Tax Code](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/1.%20Progressive%20Tax%20Code.md) · [Closing Tax Loopholes](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/10.%20Closing%20Corporate%20and%20Billionaire%20Tax%20Loopholes.md)
 
 The United States does not suffer from a shortage of taxable wealth or productive labor. It suffers from extreme wealth concentration paired with statutory loopholes that let the richest 50 individuals and dynastic families pay lower effective "true tax rates" than nurses and teachers—while converting untaxed fortunes into Super-PACs, judicial capture, think-tank networks, and monopoly protection.
 

@@ -18,7 +18,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="openfec-cycle-spending-surge" />
 
-> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Corruption in Government](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) · [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) · [Judicial Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) · [Campaign Finance](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
+> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../0.%20The%20Ownership%20Class.md) · [Corruption in Government](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) · [Legal Bribes](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/legalbribes01.md) · [Judicial Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) · [Campaign Finance](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md)
 
 Wealthy donors and regulated industries rarely write unpopular laws under their own names. Instead, they route money through a coordinated pipeline of tax-deductible charities, untraceable nonprofit pass-throughs, dues-funded trade associations, and unlimited independent-expenditure committees. Every link in that chain exploits a documented gap in federal tax law, lobbying disclosure, judicial ethics, or campaign-finance enforcement.
 

@@ -18,7 +18,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="media-conglomerate-share" />
 
-> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../../../1.%20Preface%20End%20facism/8.%20The%20issues%20aren_t%20the%20problem.md) · [Local Journalism, Public Media & Libraries](../../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md) · [Combating Misinformation Without Censorship](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)
+> **Navigation:** [Oligarchy & Corporate Power](../index.md) · [The Issues Aren't the Problem](../0.%20The%20Ownership%20Class.md) · [Local Journalism, Public Media & Libraries](../../../4.%20Domestic%20Agenda/2.%20Social/13.%20Local%20Journalism,%20Public%20Media,%20and%20Libraries.md) · [Combating Misinformation Without Censorship](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md)
 
 The United Progress Party's position on information power begins with a bright, non-negotiable line: **zero government speech censorship and Absolute Cognitive Liberty.** The federal government must never police lawful speech, create speech or "truth" boards, or ban viewpoints—regardless of which party holds office. When the information ecosystem fails democracy, the cause is not too much free speech; it is **too few owners, too much hidden surveillance, and profit models wired to extract outrage.**
 

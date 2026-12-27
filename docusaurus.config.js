@@ -106,40 +106,32 @@ const config = {
                 label: 'Overview',
               },
               {
-                to: '/docs/Preface End facism/keep track',
-                label: 'Keep Track',
+                to: '/docs/Preface End facism/why-is-fascism-bad',
+                label: 'Why Fascism Is Bad',
               },
               {
                 to: '/docs/Preface End facism/Post mortem analysis',
                 label: '2024 Post-Mortem',
               },
               {
-                to: '/docs/Preface End facism/How to win',
-                label: 'How to Win',
+                to: '/docs/Preface End facism/Top Urgent Priorities Based on Election Sweep',
+                label: 'How to Win & Day-One Priorities',
               },
               {
-                to: '/docs/Preface End facism/Top Urgent Priorities Based on Election Sweep',
-                label: 'Top Urgent Priorities',
+                to: '/docs/Preface End facism/Peaceful Resistance Guide',
+                label: 'Peaceful Resistance Playbook',
               },
               {
                 to: '/docs/Preface End facism/Civic Restoration',
                 label: 'Civic Restoration',
               },
               {
+                to: '/docs/Preface End facism/keep track',
+                label: 'Keep Track',
+              },
+              {
                 to: '/docs/Preface End facism/oligarchy',
                 label: 'Oligarchy & Corporate Power',
-              },
-              {
-                to: '/docs/Preface End facism/The issues aren_t the problem',
-                label: "The Issues Aren't the Problem",
-              },
-              {
-                to: '/docs/Preface End facism/why-is-fascism-bad',
-                label: 'Why Is Fascism Bad',
-              },
-              {
-                to: '/docs/Preface End facism/Peaceful Resistance Guide',
-                label: 'Peaceful Resistance Guide',
               },
             ],
           },
@@ -268,8 +260,8 @@ const config = {
                 to: '/docs/Vision For Progress/Political Philosophy',
               },
               {
-                label: 'How to Win',
-                to: '/docs/Preface End facism/How to win',
+                label: 'How to Win & Day-One Priorities',
+                to: '/docs/Preface End facism/Top Urgent Priorities Based on Election Sweep',
               },
               {
                 label: 'Oligarchy & Corporate Power',

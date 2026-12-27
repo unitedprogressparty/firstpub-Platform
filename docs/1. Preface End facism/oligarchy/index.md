@@ -18,9 +18,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="sec-buybacks-corporate-giants" />
 
-> **Navigation:** [End Fascism](../index.md) · [The Issues Aren't the Problem](../8.%20The%20issues%20aren_t%20the%20problem.md) · [Platform Implementation Matrix](../../Branches/index.md)
+> **Navigation:** [End Fascism](../index.md) · [The Ownership Class (Lead Essay)](./0.%20The%20Ownership%20Class.md) · [Platform Implementation Matrix](../../Branches/index.md)
 
-Isolated policy crises—housing prices, medical bankruptcies, rigged primaries, poisoned water, union-busting, and unaccountable policing—keep coming back because a small network of dynastic fortunes, corporate monopolies, private-equity extractors, dark-money networks, media conglomerates, and carceral profiteers buys the rules that cause them. This section documents that power structure across **six categories**, paired directly with the United Progress Party remedies built to dismantle it.
+Isolated policy crises—housing prices, medical bankruptcies, rigged primaries, poisoned water, union-busting, and unaccountable policing—keep coming back because a small network of dynastic fortunes, corporate monopolies, private-equity extractors, dark-money networks, media conglomerates, and carceral profiteers buys the rules that cause them. Start with our foundational thesis essay, [**The Ownership Class: Why the Issues Aren't the Problem**](./0.%20The%20Ownership%20Class.md), then explore the power structure across **six categories**, paired directly with the United Progress Party remedies built to dismantle it.
 
 ## Six Categories
 
