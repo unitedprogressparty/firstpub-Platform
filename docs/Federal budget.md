@@ -13,6 +13,7 @@ spread_source_url: "https://commons.wikimedia.org/wiki/File:U.S._Treasury_Buildi
 
 import UppChart from '@site/src/components/Charts/UppChart';
 import FederalBudgetChart from '@site/src/components/Charts/FederalBudgetChart';
+import FederalBudget2028Chart from '@site/src/components/Charts/FederalBudget2028Chart';
 
 <!-- IMPLEMENTATION_BANNER_START -->
 > **Assigned Implementing Agency / Branch:** [**Executive Office of the President (White House, OMB, OSTP, NSC)**](./Departments/White_House_EOP.md) (*Office of Management and Budget (OMB)*) · **Partners:** [Treasury / IRS](./Departments/Treasury.md) · [Defense (DoD & Army Corps)](./Departments/DoD.md) · [HHS (CMS, FDA, CDC, NIH, SAMHSA)](./Departments/HHS.md) · [Education (ED)](./Departments/ED.md) · [Veterans Affairs (VA)](./Departments/VA.md) · [U.S. Congress (House & Senate)](./Branches/Congress_Legislative_Mandate.md)  
@@ -26,6 +27,23 @@ A federal budget is not a household checkbook, and it is not a blank check for d
 Explore the full twenty-year ledger below. Start with the major categories, click **▸** on any row to expand hidden sub-programs, military branches, bureaus, and tax streams, or switch between **By Function**, **By Department**, **Nominal \$**, **2026 Inflation-Adjusted \$**, **% of Budget**, and **% of GDP**.
 
 <FederalBudgetChart />
+
+---
+
+## Proposed FY 2028 United Progress Party Budget
+
+A serious platform cannot just criticize the status quo—it has to publish honest numbers starting from where federal costs are actually heading. Between **FY 2026 actuals** and **FY 2028**, known demographic and interest pressures alone add roughly **\$900 billion** to status-quo outlays before Congress passes a single new bill: aging baby-boomer rolls push **Social Security** toward **\$1.88 trillion**, enrollment and medical inflation push **Medicare and Health** to **\$2.36 trillion**, PACT Act claims push **Veterans** toward **\$490 billion**, and refinancing maturing debt at higher rates lifts **Net Interest** to **\$1.20 trillion**—driving the status-quo FY 2028 deficit to **\$2.32 trillion (6.5% of GDP)**.
+
+Our **FY 2028 Proposed Budget** faces that trajectory head-on. Rather than pretending decade-long hospital, reactor, and public-housing buildouts finish on Day One—or hiding steady-state costs—the ledger below scores **Year-1 FY 2028 launch outlays and conservative phased revenue collections** alongside the **FY 2032 full steady-state run-rate**. Every policy guardrail holds: **zero Value-Added Tax**, **zero government money for housing assistance of any kind** (vouchers and private rent subsidies drop to \$0 while we build 100% publicly owned housing), **\$110 billion in broad consumer tariff relief**, and a **\$693 billion smaller FY 2028 deficit** than status-quo law (**4.5% of GDP in FY 2028**, narrowing to **3.7% of GDP by FY 2032**—below nominal GDP growth so debt-to-GDP finally bends downward).
+
+<FederalBudget2028Chart />
+
+### Key Assumptions & Scoring Transparency
+
+- **Why Year-1 UBI launches at \$1,500/adult + \$750/child (\$435B):** Matching our [Carbon Tax](./4.%20Domestic%20Agenda/3.%20Environmental/2.%20Carbon%20Tax.md) and [Establish UBI](./4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/2.%20Establish%20Ubi.md) platform, Year 1 establishes the universal monthly IRS/SSA direct-payment rail funded by carbon, land-value, wealth, and automation revenues, then scales the cash floor upward through FY 2032 as top-end revenue administration reaches full yield.
+- **Why Housing Assistance is cut by \$68B while Public Housing adds \$110B:** Zero taxpayer dollars go to Section 8 vouchers, rent checks, or private-landlord/developer tax credits. Every public dollar builds and operates **100% publicly owned mixed-income and permanent supportive housing** competing directly alongside private rentals.
+- **How Student Debt Cancellation is scored honestly (\$50B/yr cash flow):** Canceling all \$1.7 trillion in federal student loans writes off future Treasury loan repayments rather than writing a \$1.7 trillion check in FY 2028—scored transparently at \$50 billion per year in forgone federal repayments alongside \$85 billion for tuition-free public college/trade schools and \$65 billion for universal K–12 funding and free school meals (zero private or homeschool vouchers).
+- **Conservative top-end revenue scoring:** High-bracket income, ordinary-rate capital gains, the 0.5%–2.0% wealth tax, the 22% corporate rate with all seven multinational loopholes closed, lifting the payroll cap, the low federal land value tax, and \$50/ton carbon pricing are scored net of behavioral elasticity and Year-1 audit ramp—bringing federal revenue to **21.1% of GDP** in FY 2028 (still well below peer democracies).
 
 ---
 
