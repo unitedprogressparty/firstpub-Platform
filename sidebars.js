@@ -9,11 +9,11 @@ const sidebars = {
       link: {type: 'doc', id: 'Big Changes'},
       collapsed: false,
       items: [
+        'Vision For Progress/Political Philosophy',
         'The Wonders We Have Made/index',
         'The Wonders We Have Made/Why Nothing Rotten Is Permanent',
         'Existential threats to us quality of life and global hegemony',
         'SEE Comparison To Other Parties',
-        'Vision For Progress/Political Philosophy',
       ],
     },
     {
