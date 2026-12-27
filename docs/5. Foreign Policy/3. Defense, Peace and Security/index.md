@@ -18,7 +18,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="sipri-top-military-spenders" />
 
-True national defense means taking care of the people who wear the uniform, ending reckless wars of choice, and deterring 21st-century threats—not subsidizing cost-plus defense contractors, bloated Cold War bases, or taxpayer-funded stadium flyovers. The United Progress Party raises enlisted pay, strengthens the public VA, repeals outdated open-ended war authorizations, and puts military engineering to work on domestic resilience and disaster defense.
+True national defense starts by honoring the people who wear the uniform—above all by stopping the endless wars that manufacture generations of disabled veterans. Pulling back bloated peacetime military spending and closing obsolete overseas sprawl lowers global hostility, wins international goodwill, and shrinks the threats facing us in the first place. The United Progress Party pairs soft-power leadership with a lean, well-paid volunteer force, nationalizes one or more prime defense contractors into an open-book public federal arsenal, strengthens the public VA, repeals open-ended war authorizations, and puts military engineering to work on domestic resilience—while keeping rapid wartime industrial mobilization ready if a real threat ever forces our hand.
 
 <UppChart id="sipri-milex-gdp-share-peers" />
 
@@ -26,11 +26,11 @@ True national defense means taking care of the people who wear the uniform, endi
 
 <UppChart id="armed-conflict-deaths" />
 
-We pair overwhelming conventional deterrence with a Day-One satellite-verified nuclear drawdown ("Megatons to Megawatts 2.0"), modern diplomacy to prevent future conflicts before shots are fired, a broader definition of security covering climate and pandemic risks, and hard peacetime restraint norms in cyberspace backed by allied attribution and defensive resilience.
+We pair lean peacetime posture and unmistakable mobilization readiness with a Day-One satellite-verified nuclear drawdown ("Megatons to Megawatts 2.0"), modern diplomacy to prevent future conflicts before shots are fired, a broader definition of security covering climate and pandemic risks, and hard peacetime restraint norms in cyberspace backed by allied attribution and defensive resilience.
 
 ## Contents
 
-- [**Honor the Military**](./1.%20Honor%20the%20Military.md) — Raise enlisted pay, cut contractor bloat and stadium flyovers, strengthen the VA, and expand Army Corps civil works.
+- [**Honor the Military**](./1.%20Honor%20the%20Military.md) — Honor troops first by not creating disabled veterans, slash bloated peacetime sprawl, nationalize a prime defense contractor into a public arsenal, raise enlisted pay, strengthen the VA, and expand Army Corps civil works.
 - [**Nuclear Proliferation — Strategic Drawdown**](./2.%20Nuclear%20Proliferation.md) — Universal satellite-verified "Megatons to Megawatts 2.0," unilateral surplus scrapping, European B61 pullout, and holdout enforcement.
 - [**Ending Current Wars**](./3.%20Ending%20Current%20Wars.md) — Repeal outdated 2001/2002 AUMFs, halt destabilizing proxy pipelines, and surge diplomatic mediation across active conflicts.
 - [**Preventing Future Wars**](./4.%20Preventing%20Future%20Wars.md) — Invest in diplomacy, post-New START arms control, atrocity early warning, and tackling root causes of conflict.

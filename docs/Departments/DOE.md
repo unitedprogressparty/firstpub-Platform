@@ -20,7 +20,7 @@ The Department of Energy oversees the nation's electrical grid strategy, nuclear
 
 <UppChart id="lcoe-clean-vs-fossil-2010-2024" />
 
-UPP transforms DOE into an engine of clean energy abundance too cheap to hoard: building an interconnected national HVDC and underground Supergrid, deploying standardized next-generation nuclear reactors and SMRs with closed-fuel-cycle recycling, managing a fair phaseout of fossil gas with strict methane rules, pricing industrial data-center grid demand fairly, and leading global nuclear risk reduction while maintaining a lean U.S. and allied strategic deterrent.
+UPP transforms DOE into an engine of clean energy abundance too cheap to hoard: building an interconnected national HVDC and underground Supergrid, deploying standardized next-generation nuclear reactors and SMRs with closed-fuel-cycle recycling, managing a fair phaseout of fossil gas with strict methane rules, pricing industrial data-center grid demand fairly, and trimming NNSA Cold War weapons bloat while maintaining a lean, ultra-safe minimal strategic deterrent.
 
 ### Lead Policy Proposals Assigned to DOE (Nuclear, Grid, NNSA) (4 Planks)
 

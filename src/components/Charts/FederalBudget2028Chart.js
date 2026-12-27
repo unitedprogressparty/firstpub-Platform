@@ -231,7 +231,10 @@ function WaterfallSvg({data, unit}) {
         </span>
         <span className={styles.legendItem}>
           <span className={styles.swatch} style={{background: '#1d6576'}} />
-          <span>FY 2028 UPP Proposed Deficit ($693B Smaller)</span>
+          <span>
+            FY 2028 UPP Proposed Deficit (
+            {fmtVal(data.totals.balance.delta, unit, gdp28, true)} Smaller)
+          </span>
         </span>
       </div>
     </div>
@@ -693,10 +696,11 @@ export default function FederalBudget2028Chart() {
 
         <div className={styles.kpiCard}>
           <div className={styles.kpiLabel}>Hard Platform Guardrails</div>
-          <div className={styles.kpiMain}>$0 VAT · $0 Vouchers</div>
+          <div className={styles.kpiMain}>$300B Def · $0 VAT</div>
           <div className={styles.kpiSub}>
-            Zero housing assistance, zero regressive VAT, and{' '}
-            <span className={styles.posText}>−$110B</span> broad tariff relief.
+            Zero housing assistance or vouchers,{' '}
+            <span className={styles.posText}>−$755B</span> defense cap, and{' '}
+            <span className={styles.posText}>−$110B</span> tariff relief.
           </div>
         </div>
       </div>
