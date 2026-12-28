@@ -22,6 +22,7 @@ Every documented harm across all six years of the Trump presidency (**649 indivi
 | **By Date** | Month-by-month, day-by-day chronological audit trail across `2016–2021` and `2024–Present` | [**Two-Term Chronological Timeline**](./chronological_timeline/index.md) |
 | **By Official & Orbit** | Individual dossiers for **125 Term-1, Term-2 & Presidential Orbit figures** (Wikipedia bio, watchdog investigations, lawsuits & agency links) | [**Officials & Presidential Orbit Directory**](../../Officials/index.md) · [**Cabinet & Agency Roster**](./cabniet.md) |
 | **By Solution & Reversal** | The exact same harms grouped by which UPP Platform Solution & 5-Tier Reversal Mechanism undoes and prevents them | [**By Solution & Reversal Hub**](./by_solution/index.md) · [**Day-One Omnibus EOs**](./transition_blueprints/day_one_omnibus_executive_orders.md) |
+| **Heroes & Defenders** | The people who stood up—lawmakers who flew to El Salvador, State AGs who filed ~200 lawsuits, cross-partisan rebels, resigning prosecutors, judges, whistleblowers, and modern labor, climate & global democracy heroes | [**Heroes & Defenders Hub**](./heroes/index.md) · [**Elected Defenders**](./heroes/1.%20Lawmakers,%20Governors%20and%20State%20AGs%20Who%20Fought%20Back.md) · [**Global & Civic Heroes**](./heroes/4.%20Labor,%20Climate,%20Civil%20Rights%20and%20Global%20Democracy%20Heroes.md) |
 
 ---
 
