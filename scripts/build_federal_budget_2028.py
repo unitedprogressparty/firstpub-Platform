@@ -101,9 +101,9 @@ def main():
             "items": [
                 {
                     "id": "int-save",
-                    "label": "Lower Debt-Service Costs from $1.33T Smaller FY 2028 Deficit",
+                    "label": "Lower Debt-Service Costs from $1.41T Smaller FY 2028 Deficit",
                     "delta": -50.0,
-                    "note": "Slashing FY 2028 borrowing by $1.33T trims first-year Treasury interest immediately and compounds into $250B+/yr in debt-service savings by FY 2032.",
+                    "note": "Slashing FY 2028 borrowing by $1.41T trims first-year Treasury interest immediately and compounds into $250B+/yr in debt-service savings by FY 2032.",
                 },
             ],
         },
@@ -120,7 +120,7 @@ def main():
                     "id": "def-bloat",
                     "label": "Close Overseas Sprawl, Shrink Standing Force & Constitutional Downsizing After Unlawful Abuses",
                     "delta": -480.0,
-                    "note": "Pulls back imperial bases that manufacture resentment, honors troops by stopping wars that produce disabled veterans, and keeps two-ocean homeland defense plus rapid wartime mobilization capacity.",
+                    "note": "Pulls back imperial bases that manufacture resentment, honors troops by refusing needless corporate wars that send them home broken, and keeps two-ocean homeland defense plus rapid wartime mobilization capacity.",
                     "policyUrl": "/docs/Foreign%20Policy/Defense,%20Peace%20and%20Security/Honor%20the%20Military",
                 },
                 {
