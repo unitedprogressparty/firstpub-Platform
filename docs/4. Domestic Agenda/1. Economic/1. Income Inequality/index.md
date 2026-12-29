@@ -18,7 +18,9 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="wealth-share-top-vs-bottom" />
 
-Extreme wealth concentration is not an unavoidable law of modern markets—it is the predictable result of rigged tax codes, corporate monopoly pricing, offshore profit shifting, and an eroded income floor that leaves working people with zero leverage. When a tiny share of households captures most economic gains, consumer demand weakens, small businesses struggle, and concentrated capital buys political power. Closing that gap directly makes the entire economy stronger and more dynamic.
+A worker who cannot afford to miss a paycheck has little power to challenge an abusive boss. A tenant with nowhere else to move has little power to challenge a rent hike. When a handful of corporations control whole industries and the tax code favors wealth over work, extreme concentration is not an accident of nature—it is a policy choice.
+
+We will change who pays taxes, who owns productive wealth, and who has the freedom to walk away from a bad deal.
 
 <UppChart id="inequality-gini-peers" />
 
@@ -26,10 +28,10 @@ Extreme wealth concentration is not an unavoidable law of modern markets—it is
 
 <UppChart id="us-wealth-by-generation" />
 
-Our strategy attacks inequality from both ends at once. We fund public goods and an unconditional Universal Basic Income (UBI) through steep progressive income, wealth, and corporate taxes—with zero VAT and zero regressive taxes of any kind. Alongside UBI, we curb corporate surplus extraction by expanding employee ownership through a diversified Shared-Risk Employee Equity Pool, enforcing One Public Option per major industry to crush monopoly gouging, and breaking up or nationalizing repeat corporate violators that systematically defraud the public.
+Our plan attacks inequality from both ends at once. A continuous progressive income tax, graduated wealth tax, and airtight 22% corporate tax with zero VAT fund public goods and unconditional Universal Basic Income (UBI). Basic income gives workers leverage to leave a bad job; diversified employee equity pools give them a share of the wealth they create; one public option in every major industry gives customers somewhere else to go. Corporations that repeatedly break competition law and systematically defraud the public face breakup or nationalization.
 
 ## Contents
 
-- [**Progressive Tax Code**](./1.%20Progressive%20Tax%20Code.md) — Steep progressive income, wealth, and corporate brackets with strict loophole limits, scaled evasion fines, and zero VAT or regressive taxes.
-- [**Establish UBI**](./2.%20Establish%20Ubi.md) — Unconditional, regular cash income for every adult citizen without means-testing cliffs, eliminating extreme poverty and strengthening worker bargaining power.
-- [**Corporate Surplus Extraction**](./3.%20Surplus%20extraction%20%28corporate%29.md) — Broadened worker ownership via ESOPs, cooperatives, and a Shared-Risk Employee Equity Pool, One Public Option per industry, antitrust enforcement, repeat-violator nationalization, and financial-transaction taxes.
+- [**Progressive Tax Code**](./1.%20Progressive%20Tax%20Code.md) — One continuous progressive income-tax formula, graduated taxes on large fortunes, a 22% corporate rate with a binding book-income minimum, strict loophole closures, and zero VAT or regressive taxes.
+- [**Establish UBI**](./2.%20Establish%20Ubi.md) — Monthly unconditional basic income launching in FY 2028 at \$1,500/year per adult (\$125/month) and \$750/year per child (\$62.50/month) and scaling upward through FY 2032, replacing means-tested tax cliffs.
+- [**Ending Corporate Surplus Extraction**](./3.%20Surplus%20extraction%20%28corporate%29.md) — Broadened worker ownership through ESOPs, cooperatives, and a Shared-Risk Employee Equity Pool, one public option per major industry, stronger antitrust enforcement, repeat-violator nationalization, and financial-transaction taxes.

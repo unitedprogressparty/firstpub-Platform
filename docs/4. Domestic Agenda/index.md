@@ -6,7 +6,7 @@ hide_table_of_contents: true
 spread_image: "/img/agenda/domestic-agenda-opener.jpg"
 spread_alt: "United States Capitol dome illuminated against a vivid pink and gold sunrise sky"
 spread_kicker: "United Progress Party"
-spread_caption: "A complete, concrete domestic blueprint grounded in human rights, public competition, and shared abundance."
+spread_caption: "Lower everyday costs, real public competition, and rights you never have to pay a corporation to exercise."
 spread_credit: "Anthony Quintano from Mount Laurel, United States"
 spread_license: "CC BY 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Sunrise_at_the_United_States_Capitol_(50668065918).jpg"
@@ -18,7 +18,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="wealth-share-top-vs-bottom" />
 
-The United Progress Party's Domestic Agenda is a complete governing blueprint built to lower everyday costs, break corporate monopolies, and restore constitutional self-government. Rather than choosing between market stagnation and bureaucratic micromanagement, we pair unconditional human rights with direct public competition—entering broken markets with public options in healthcare, housing, pharma, banking, and broadband while keeping honest private enterprise open to compete on quality and price instead of monopoly power.
+You should be able to afford a home, see a doctor, change jobs, and speak your mind without asking a corporation's permission. Where a monopoly controls an essential service, we give people another place to take their business—building public competitors in healthcare, housing, prescription drugs, banking, and broadband while keeping honest private businesses free to compete on price and quality.
 
 <UppChart id="housing-vs-wages" />
 
@@ -26,7 +26,7 @@ The United Progress Party's Domestic Agenda is a complete governing blueprint bu
 
 <UppChart id="lcoe-clean-vs-fossil-2010-2024" />
 
-Across six integrated policy tracks, this agenda tackles root causes instead of symptoms. We replace regressive taxes and tariff hikes with progressive wealth and corporate taxation funding unconditional basic income, defend full civil liberties—including bodily autonomy, digital privacy, cognitive freedom, and the Second Amendment—accelerate clean energy and nuclear power alongside fix-it-first infrastructure, and overhaul Congress, the courts, and campaign finance so democratic institutions answer to citizens again.
+Our domestic agenda starts from one principle: people deserve control over their own lives, the material security to use that freedom, and a democratic government strong enough to stand up to concentrated wealth. We back progressive income, wealth, and corporate taxes funding universal basic income with zero VAT, defend full civil liberties—bodily autonomy, digital privacy, cognitive liberty, and the Second Amendment—build clean power and modern public infrastructure, and overhaul Congress, the courts, and campaign finance so the government answers to voters again.
 
 ## Contents
 

@@ -6,7 +6,7 @@ hide_table_of_contents: true
 spread_image: "/img/agenda/economic/worker-protections-opener.jpg"
 spread_alt: "Heavy interlocking cast-iron bridge trusses rising in crisp geometric bracing"
 spread_kicker: "Labor · Worker Protections"
-spread_caption: "Strong statutory protections keep workplaces safe, fair, and structurally sound under load."
+spread_caption: "A living wage, paid leave, and enforceable safety rules protect the people who keep the country running."
 spread_credit: "Stephen Craven"
 spread_license: "CC BY-SA 2.0"
 spread_source_url: "https://commons.wikimedia.org/wiki/File:Ironwork_detail_of_the_Iron_Bridge_-_geograph.org.uk_-_8402797.jpg"
@@ -18,7 +18,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="private-union-decline" />
 
-Every worker deserves real bargaining power, a wage that covers the actual cost of living, guaranteed paid time off, and a safe workplace—and children belong in school, never on factory floors or hazardous farms. At the same time, serious labor policy requires honesty instead of slogans. The United Progress Party draws a bright line between private-sector unions, general public-sector unions, and police unions, because bargaining against billion-dollar shareholders is fundamentally different from bargaining against taxpayers or shielding armed officers from accountability.
+Every worker should know the minimum they must be paid, when overtime begins, how much paid leave they can take, and who will back them up if they report a dangerous workplace—and children belong in classrooms, never on factory floors or hazardous farms.
 
 <UppChart id="min-wage-vs-productivity" />
 
@@ -26,11 +26,11 @@ Every worker deserves real bargaining power, a wage that covers the actual cost 
 
 <UppChart id="paid-family-leave-peers" />
 
-We are fiercely pro-private-sector union: pass the PRO Act, guarantee card-check recognition and first-contract arbitration, repeal state right-to-work laws, and hit union-busters with revenue-scaled fines. We are uncompromisingly opposed to police unions and will abolish their disciplinary and oversight protections nationwide. And while we strongly support high pay and merit protections for public workers through direct law, we are skeptical-to-negative on public-sector unions sitting on both sides of the electoral bargaining table. Statutory wage, safety, and leave floors back every worker.
+We raise the federal wage floor toward \$20 an hour, guarantee paid time off and 1.5x daily and weekly overtime, expand OSHA inspections, and draw a clear structural line on collective bargaining. In the private sector, we strengthen unions aggressively through the PRO Act, card-check recognition, right-to-work repeal, and revenue-scaled union-busting penalties. For public employees, we favor generous statutory pay scales, automatic inflation raises, pensions, safe staffing, and merit civil-service rules written directly into law over public-sector collective bargaining. And we abolish police unions nationwide so armed officers can never bargain away misconduct accountability.
 
 ## Contents
 
-- [**Unions**](./1.%20Unions.md) — PRO Act, card-check, and right-to-work repeal for private-sector workers; direct statutory pay and merit rules over public-sector unions; nationwide abolition of police unions.
-- [**Minimum Wage**](./2.%20Minimum%20Wage.md) — Raise the federal minimum wage toward a ~$20/hour living floor indexed automatically to essential living costs and eliminate the tipped sub-minimum wage.
-- [**Child Protections**](./3.%20Child%20Protections.md) — Close child-labor loopholes across agriculture, domestic work, and entertainment, backed by rigorous supply-chain audits and felony corporate penalties.
-- [**Paid Time Off & Workplace Safety**](./4.%20PTO,%20Safety.md) — Federal guarantees for paid sick leave, vacation, and family leave, strict 1.5x overtime enforcement, worker safety committees, and expanded OSHA inspections.
+- [**Unions**](./1.%20Unions.md) — Pass the PRO Act, card-check recognition, and right-to-work repeal for private-sector workers; protect public employees through direct statutory pay and merit laws; abolish police unions nationwide.
+- [**Minimum Wage**](./2.%20Minimum%20Wage.md) — Raise the federal minimum wage toward \$20 an hour, adjust it automatically for essential living costs, and guarantee tipped workers the full minimum wage before tips.
+- [**Child Protections**](./3.%20Child%20Protections.md) — Close child-labor loopholes across agriculture, domestic work, and industry, set strict rules for child performers, and enforce supply-chain audits with felony corporate penalties.
+- [**Paid Time Off and Workplace Safety**](./4.%20PTO,%20Safety.md) — Guarantee paid sick days, vacation, and 26-week family leave, enforce 1.5x daily and weekly overtime, back worker safety committees, and expand OSHA heat and ergonomics enforcement.

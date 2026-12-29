@@ -18,16 +18,18 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="housing-vs-wages" />
 
-Housing works best when we unleash abundant supply *and* enter the market ourselves as a direct, high-quality public competitor. We like the free market—we intend to build aggressively inside it, remove arbitrary bottlenecks, strip away hidden speculator subsidies, and protect existing tenants from price gouging without chilling a single unit of new private construction.
+The best protection against a bad landlord is the ability to move somewhere better. That takes abundant housing supply, rents ordinary households can actually afford, and a public housing system large enough to give every family a real alternative.
 
-## Six-Pillar Housing Architecture
+We legalize far more private construction where people want to live, build **one million permanently affordable public homes**, tax speculative landholding, and cap extreme annual rent hikes on existing tenants while keeping newly built homes exempt for 15 years. Zero taxpayer dollars go to private housing assistance, vouchers, or developer tax breaks—every public housing dollar builds homes the public owns and maintains.
 
-1. [**Smart Densification**](./1.%20Smart%20Densification.md) — Urban and suburban infill first: end exclusionary single-family zoning, add mixed-income mid-rise housing along transit corridors, and build walkable neighborhoods.
-2. [**Upzone Resource Land**](./2.%20Upzone%20Resource%20Land.md) — Responsibly upzone low-sensitivity peripheral resource parcels near existing towns and transit corridors as a structured complement to urban infill.
-3. [**Federal Ownership Of State Lands**](./3.%20Federal%20Ownership%20Of%20State%20Lands.md) — Release targeted, non-critical federal Western parcels bound by strict environmental and permanent affordability covenants.
-4. [**Eliminate Subsidies For Landowners**](./4.%20Eliminate%20Subsidies%20For%20Landowners.md) — Replace speculator tax shelters and landowner subsidies with a low Land Value Tax (LVT), plus national Oregon-style anti-gouging rent stabilization (preserving the 15-year new-construction exemption with a tighter annual cap).
-5. [**Expand Public Housing**](./6.%20Expand%20Public%20Housing.md) — **Zero government money for housing assistance of any kind whatsoever** (no Section 8 vouchers, rent checks, or private-landlord subsidies); instead, compete directly inside the free market by building 100% publicly owned, union-built, permanently affordable mixed-income housing (rent capped at 25% of income).
-6. [**Shall-Issue Permitting**](./7.%20Shall-Issue%20Permitting.md) — Establish clear, objective building and environmental codes with binding review shot-clocks so compliant private and public housing gets built fast.
+## Six Ways We Bring Housing Costs Down
+
+1. [**Smart Densification**](./1.%20Smart%20Densification.md) — Build inside existing neighborhoods first: end single-family-only zoning, legalize apartments, townhouses, and backyard cottages near jobs and transit, and upgrade neighborhood parks and utilities alongside growth.
+2. [**Upzone Resource Land**](./2.%20Upzone%20Resource%20Land.md) — Open suitable, lower-sensitivity parcels near existing towns and transit corridors for compact housing when infill alone is not enough, with environmental remediation and paid-upfront infrastructure.
+3. [**Federal Land for Affordable Housing**](./3.%20Federal%20Ownership%20Of%20State%20Lands.md) — Launch tightly safeguarded Western pilot projects in Oregon and Nevada on carefully screened federal parcels, bound by water-supply verification, Tribal consent, and permanent affordability.
+4. [**Eliminate Subsidies for Landowners & Land Value Tax**](./4.%20Eliminate%20Subsidies%20For%20Landowners.md) — Tax speculative land value rather than homebuilding, repeal real-estate tax shelters and private housing giveaways, and enact national Oregon-style rent stabilization (lower annual cap, 15-year new-build exemption).
+5. [**Expand Public Housing (ASPHA)**](./6.%20Expand%20Public%20Housing.md) — End Section 8 vouchers, private rent checks, buyer subsidies, and private-developer tax credits completely; instead, build one million 100% publicly owned, union-built, mixed-income homes with rent capped at 25% of tenant income.
+6. [**Shall-Issue Permitting**](./7.%20Shall-Issue%20Permitting.md) — Publish clear, objective building, safety, and environmental standards with binding review deadlines so projects that follow the rules get approved fast.
 
 <UppChart id="renter-cost-burden-breakdown" />
 
