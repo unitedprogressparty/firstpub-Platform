@@ -21,7 +21,7 @@ Democracy survives because real people take real risks when the pressure is high
 
 ---
 
-## Four Dossiers of Courage & Accountability
+## Six Dossiers of Courage & Accountability
 
 | Dossier | Who It Covers | Read Full Dossier |
 | :--- | :--- | :--- |
@@ -29,6 +29,8 @@ Democracy survives because real people take real risks when the pressure is high
 | **2. Inside the Machine** | Federal prosecutors who resigned rather than drop corruption cases, DOJ and Treasury whistleblowers, purged Inspectors General, independent watchdogs, and antitrust/consumer enforcers who took on monopolies | [**Prosecutors, Whistleblowers & Civil Servants**](./2.%20Prosecutors,%20Whistleblowers%20and%20Civil%20Servants%20Who%20Refused%20Unlawful%20Orders.md) |
 | **3. Courts, Ballots & Press** | Federal judges who struck down unconstitutional orders, the four law firms and newsrooms that refused to kneel, election workers who survived intimidation, Capitol Police defenders, and conservative constitutionalists who refused to overturn an election | [**Judges, Election Workers & Cross-Partisan Constitutionalists**](./3.%20Judges,%20Election%20Workers%20and%20Cross-Partisan%20Constitutionalists.md) |
 | **4. Labor, Climate, Rights & Global Heroes** | Modern organizers, human-rights defenders, Nobel laureates, union builders, and moral voices fighting climate collapse, corporate poisoning, authoritarianism, and oligarchy at home and worldwide | [**Labor, Climate, Civil Rights & Global Democracy Heroes**](./4.%20Labor,%20Climate,%20Civil%20Rights%20and%20Global%20Democracy%20Heroes.md) |
+| **5. Arrested & Injured Protesters** | Labor leaders, students, journalists, bystanders, and peaceful demonstrators detained, shot with less-lethal rounds, maimed, or killed for protesting raids, police violence, and white supremacy | [**Arrested, Detained & Injured Protesters**](./5.%20Arrested,%20Detained%20and%20Injured%20Protesters.md) |
+| **6. Fired Federal Employees** | FBI, Social Security, USAID, BLS, FDA, CDC, EPA, National Archives, Library of Congress, Park Service, and VOA public servants who refused illegal orders, defended honest data and science, and took the firing | [**Fired Federal Employees Who Stood Up**](./6.%20Fired%20Federal%20Employees%20Who%20Stood%20Up.md) |
 
 ---
 
@@ -58,5 +60,10 @@ Democracy survives because real people take real risks when the pressure is high
 | **Shawn Fain, Christian Smalls & Dolores Huerta** | Labor Organizers | Proved working people can beat corporate union-busting—from the UAW Stand Up Strike and Amazon's JFK8 warehouse to seven decades with the UFW | [Global & Civic Heroes](./4.%20Labor,%20Climate,%20Civil%20Rights%20and%20Global%20Democracy%20Heroes.md#shawn-fain-christian-smalls-and-dolores-huerta) |
 | **Maria Ressa, Alexei Navalny, Yulia Navalnaya & Narges Mohammadi** | Global Press & Democracy Defenders | Confronted authoritarian kleptocrats, state disinformation, prison, and political violence rather than surrender press freedom and human rights | [Global & Civic Heroes](./4.%20Labor,%20Climate,%20Civil%20Rights%20and%20Global%20Democracy%20Heroes.md#maria-ressa) |
 | **Bishop Mariann Edgar Budde, Bryan Stevenson & Dr. Mona Hanna-Attisha** | Moral, Legal & Public-Health Defenders | Spoke truth to presidential power at the National Cathedral, freed wrongfully condemned people on death row, and exposed the Flint water cover-up | [Global & Civic Heroes](./4.%20Labor,%20Climate,%20Civil%20Rights%20and%20Global%20Democracy%20Heroes.md#bishop-mariann-edgar-budde) |
+| **David Huerta, Mahmoud Khalil, Mohsen Mahdawi, Rümeysa Öztürk & Jeanette Vizguerra** | Labor & Student Protesters / Organizers (2025–2026) | Injured or detained by ICE for observing raids or exercising First Amendment speech—winning federal court releases and case dismissals | [Arrested & Injured Protesters](./5.%20Arrested,%20Detained%20and%20Injured%20Protesters.md#david-huerta-and-los-angeles-raid-observers) |
+| **Donavan La Bella, Linda Tirado, Martin Gugino, Brad Ayala, Justin Howell & Heather Heyer** | Injured & Killed Peaceful Demonstrators & Journalists | Shot, blinded, skull-fractured, or murdered while protesting federal street squads, police violence, and white supremacy | [Arrested & Injured Protesters](./5.%20Arrested,%20Detained%20and%20Injured%20Protesters.md#donavan-la-bella-and-the-2020-portland-and-lafayette-square-protesters) |
+| **Brian Driscoll, Michelle King, John Voorhees, Brian McGill & Nicholas Enrich** | Fired / Pushed-Out FBI, SSA & USAID Officials (2025) | Refused Jan. 6 retribution lists, unvetted DOGE data seizures, and silent dismantling of global health programs | [Fired Federal Employees](./6.%20Fired%20Federal%20Employees%20Who%20Stood%20Up.md#brian-driscoll-acting-fbi-director) |
+| **Dr. Erika McEntarfer, Dr. Peter Marks, Dr. Susan Monarez & EPA Dissent Signatories** | Fired Economists, Vaccine Regulators & EPA Scientists (2025) | Published honest jobs data, defended vaccine safety, and signed the EPA Declaration of Dissent despite firings and retaliation | [Fired Federal Employees](./6.%20Fired%20Federal%20Employees%20Who%20Stood%20Up.md#dr-erika-mcentarfer-bureau-of-labor-statistics-commissioner) |
+| **Carla Hayden, Shira Perlmutter, Colleen Shogan, Phyllis Fong & Park Rangers / VOA Staff** | Purged Watchdogs, Archivists, Rangers & Journalists | Refused illegal firings, defended copyright/library independence, protested public-land cuts on El Capitan, and defeated unlawful VOA purges | [Fired Federal Employees](./6.%20Fired%20Federal%20Employees%20Who%20Stood%20Up.md#carla-hayden-shira-perlmutter-and-colleen-shogan) |
 
 <UppChart id="rsf-press-freedom-peers" />
