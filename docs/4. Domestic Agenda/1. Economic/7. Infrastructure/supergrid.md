@@ -23,27 +23,25 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="grid-interconnection-queue" />
 
-## Philosophy and Vision
+## Connecting Cheap Clean Power Coast to Coast
 
-We believe that a modern, resilient, and interconnected national energy grid is fundamental to powering our future economy, integrating renewable energy sources, and ensuring energy security. A "supergrid" utilizing advanced transmission technologies, including underground cables where appropriate, can efficiently transport clean energy from where it is generated to where it is needed, reducing reliance on fossil fuels and enhancing grid stability. Our vision is to build a 21st-century energy infrastructure that supports a clean energy transition, creates high-paying jobs, and provides reliable, affordable electricity to all Americans.
+America's electric grid is split into three barely connected regional islands—Eastern, Western, and Texas (ERCOT)—trapping thousands of gigawatts of cheap wind, solar, and geothermal power in interconnection backlogs while storms, heatwaves, and wildfires knock out aging overhead lines.
+
+We build a **national High-Voltage Direct Current (HVDC) Supergrid** capable of moving massive clean power across time zones with minimal line loss—connecting Plains wind, Southwest solar, coastal offshore wind, and modern [Nuclear Energy](../../3.%20Environmental/3.%20Nuclear%20Energy.md) directly to homes and factories nationwide.
 
 <UppChart id="us-electricity-mix" />
 
-## Issues, Causes, and Solutions
+## How We Build, Site, and Pay for the National Supergrid
 
-The current energy grid is aging, vulnerable to extreme weather events and cyberattacks, and not adequately designed to handle the variable nature of renewable energy sources like solar and wind. Siting and permitting for new transmission lines, particularly overhead lines, face significant challenges. The existing note mentions underground cables and job programs.
+- **Interregional FERC Siting & Federal Corridors:** Grant FERC binding interregional transmission siting authority and establish a fair federal cost-allocation rule so parochial utility turf wars cannot block interstate power lines—routing primary HVDC trunks cleanly along existing interstate highways and reclaimed public [railroad rights-of-way](./1.%20Transportation.md) to minimize land disruption.
+- **Underground & Subsea Resilience Where It Counts:** Bury HVDC lines underground along high-wildfire, hurricane, ice-storm, and highway/rail corridors, and deploy subsea coastal transmission links—cutting storm blackouts, wildfire ignitions, and visual land conflict while keeping open-country overhead upgrades cost-effective where low-risk.
+- **Open-Access Public Backbone:** Finance priority interregional HVDC trunks through direct federal capital appropriations and long-term infrastructure bonds as an open-access public transmission backbone—preventing private monopoly utilities from extracting inflated guaranteed rates of return on taxpayer-enabled corridors.
+- **Break the Interconnection Queue:** Pair HVDC construction with objective [Clean Infrastructure Permitting](./5.%20State%20Capacity%20and%20Clean%20Permitting.md), automated grid-modeling software, and mandatory interregional transfer minimums across regional grid operators so clean generation connects in months instead of five years.
+- **Cyber, Physical & Transformer Readiness:** Harden substations against physical attacks, geomagnetic storms, and cyber threats while scaling domestic production of HVDC converters and large power transformers under [Domestic Manufacturing](../9.%20Domestic%20Manufacturing%20and%20Small%20Business.md).
+- **Direct Union Jobs Pipeline:** Coordinate line construction and underground cabling directly with our [Federal Jobs Programs](../2.%20Employment/1.%20Jobs%20Programs.md) and paid electrical-trades apprenticeships, creating hundreds of thousands of living-wage construction and engineering jobs nationwide.
 
-**Solutions:**
-- **Invest in a National High-Capacity Supergrid:** Fund the planning, development, and construction of a national high-voltage direct current (HVDC) supergrid capable of transmitting large amounts of electricity over long distances with minimal loss.
-- **Prioritize Underground and Subsea Cables:** Where feasible and environmentally appropriate, prioritize the use of underground and subsea cables for new transmission lines to enhance resilience against weather events and reduce visual impact. This addresses the existing note about underground cables.
-- **Streamline Permitting for Critical Transmission Infrastructure:** Reform permitting processes for nationally significant transmission projects to accelerate deployment while maintaining robust environmental and community review.
-- **Integrate Renewable Energy Sources:** Design the supergrid to seamlessly integrate diverse renewable energy sources, enabling the efficient transmission of power from areas with abundant solar, wind, or geothermal resources to demand centers.
-- **Create Green Jobs through Infrastructure Development:** Implement job training and apprenticeship programs specifically for the construction, operation, and maintenance of the supergrid and associated infrastructure, ensuring that this investment creates a significant number of good-paying jobs. This addresses the existing note about job programs.
-- **Enhance Grid Security and Resilience:** Incorporate advanced technologies and design principles to protect the supergrid from physical and cyber threats and improve its ability to withstand and recover from disruptions.
-- **Promote Interregional Cooperation:** Facilitate cooperation among regional grid operators to optimize the planning and operation of the national supergrid.
+## Lower Electric Bills & Unbreakable Grid Reliability
 
-## Outcome
-
-Building a national supergrid will accelerate the transition to a clean energy economy, significantly reducing greenhouse gas emissions and improving air quality. It will enhance grid reliability and resilience, lower energy costs for consumers by enabling access to the cheapest sources of renewable energy, and create a substantial number of skilled jobs in construction and energy sectors. This infrastructure investment is crucial for both environmental sustainability and long-term economic prosperity.
+When the wind drops in one region or a winter freeze hits another, clean power flows seamlessly across the country—ending regional blackouts, slashing wholesale electricity prices, and powering an electric, high-abundance economy.
 
 <UppChart id="eia-electricity-price-state-gap" />

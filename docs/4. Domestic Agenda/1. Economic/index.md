@@ -48,10 +48,11 @@ Workers lost bargaining power at the same time ownership consolidated across ban
 
 ## Contents
 
-- [**Income Inequality**](./1.%20Income%20Inequality/index.md) — Continuous progressive income tax, graduated wealth tax, 22% corporate rate with loophole closures and zero VAT, unconditional UBI, worker equity pools, public options, and repeat-violator nationalization.
+- [**Income Inequality**](./1.%20Income%20Inequality/index.md) — Continuous progressive income tax, graduated wealth tax, 22% corporate rate with zero VAT, unconditional UBI, and broad worker ownership through our Shared-Risk Employee Equity Pool.
+- [**Public Competition & Corporate Power**](./10.%20Competition%20and%20Public%20Enterprise/index.md) — Dedicated blueprints for [**Public Options in Every Major Sector**](./10.%20Competition%20and%20Public%20Enterprise/1.%20Public%20Options%20in%20Every%20Major%20Sector.md) and [**Nationalizing Criminal and Monopoly Corporations**](./10.%20Competition%20and%20Public%20Enterprise/2.%20Nationalizing%20Criminal%20and%20Monopoly%20Corporations.md).
 - [**Employment & Labor**](./2.%20Employment/index.md) — Direct jobs programs, paid apprenticeships, lower consumer tariffs, universal public childcare and 26-week paid leave, and enforceable worker protections.
 - [**Housing Affordability**](./3.%20Housing%20Affordability/index.md) — Six-part supply and public-competition plan combining infill densification, land value taxation, anti-gouging rent caps, shall-issue permitting, and one million union-built public homes.
-- [**Food Insecurity**](./4.%20Food%20Insecurity/index.md) — Realigned farm subsidies, public agricultural hubs, biotech and cultivated-food R&D, sustainable farming, and verified topsoil restoration.
+- [**Food Insecurity**](./4.%20Food%20Insecurity/index.md) — Household food security, SNAP/WIC adequacy, public regional food hubs, realigned farm subsidies, biotech and cultivated-food R&D, sustainable farming, and verified topsoil restoration.
 - [**Sustainable Extraction**](./5.%20Sustainable%20Extraction/index.md) — Clean, transparent standards for domestic minerals, ocean resources, and transitional gas extraction with strict environmental accountability.
 - [**Financial Regulation & Debt**](./6.%20Financial/index.md) — Debt discipline, Social Security solvency, antitrust and right-to-repair enforcement, private-equity curbs, insurance reform, postal banking, and closing tax loopholes.
 - [**Infrastructure**](./7.%20Infrastructure/index.md) — Fare-free local transit, modernized existing railways and reclaimed rail corridors without wasteful high-speed rail boondoggles, a national high-voltage direct-current (HVDC) power grid, municipal fiber, ratepayer-protected data centers, and zero stadium subsidies.

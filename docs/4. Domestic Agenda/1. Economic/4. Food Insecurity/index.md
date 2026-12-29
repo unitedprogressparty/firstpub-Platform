@@ -26,11 +26,12 @@ No resident of the world's richest agricultural nation should ever skip meals or
 
 <UppChart id="fao-arable-land-per-person" />
 
-Our food-security agenda lowers grocery prices while rebuilding the land that feeds us. We realign federal farm subsidies toward small and mid-sized growers producing nutritious food, launch public regional food hubs and processing facilities to break corporate middleman monopolies, and back science-driven genetic engineering and cultivated-protein research to boost yields and climate resilience. Pair that with water-smart regenerative farming and direct payments for verified topsoil recovery, and abundance becomes permanent instead of fragile.
+Our food-security agenda tackles both sides of the kitchen table: lowering grocery bills and ending hunger today while rebuilding the land that feeds us tomorrow. We strengthen SNAP and WIC, guarantee free school and summer meals, open public grocery options in food deserts, realign federal farm subsidies toward small and mid-sized growers, launch public regional food hubs and processing facilities to break corporate middleman monopolies, and back science-driven agricultural R&D alongside water-smart regenerative farming and verified topsoil recovery.
 
 ## Contents
 
+- [**Household Food Security, SNAP & Affordable Groceries**](./0.%20Household%20Food%20Security%20and%20Groceries.md) — Expanded SNAP and WIC indexed to real grocery costs, universal free school and summer meals, public grocery options in food deserts, and cracking down on supermarket and meatpacking cartels.
 - [**Agricultural Subsidies**](./1.%20Agricultural%20Subsidies.md) — Shift farm subsidies from corporate monocultures to small and mid-sized farms, nutritious crops, public regional food hubs, and agricultural antitrust enforcement.
-- [**Encourage Advancements**](./2.%20Encourage%20Advancements.md) — Invest $5 billion in genetically engineered crop R&D and cultivated-meat infrastructure with streamlined, science-based FDA, USDA, and EPA reviews.
+- [**Encourage Advancements**](./2.%20Encourage%20Advancements.md) — Invest \$50 billion over 10 years in genetically engineered crops, cultivated protein, vertical farming, soil restoration, and climate-resilient ag R&D with streamlined, science-based FDA, USDA, and EPA reviews.
 - [**Sustainable Farming**](./3.%20Sustainable%20Farming.md) — Scale drip irrigation, controlled-environment greenhouses, vertical farms, regenerative rotations, and agroecology to cut synthetic chemical dependence and serve food deserts.
 - [**Regenerative Soil Health**](./4.%20Soil%20Health.md) — Build a national topsoil and microbiome inventory, tie subsidies to verified soil recovery, cap nutrient runoff, expand municipal composting, and ban PFAS-tainted biosolids.
