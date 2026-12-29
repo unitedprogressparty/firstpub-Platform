@@ -6,7 +6,7 @@ sidebar_position: 0
 
 # Keep Track by Topic: Complete Catalog of Trump-Era Harms
 
-Every major act of corruption, authoritarian abuse, unlawful purge, trade war, rights rollback, and foreign-policy failure across all **six years of the Trump presidency** (**202 Term 1**, **389 Term 2**, and **58 spanning both terms**) has its own dedicated page below—**ordered most recent first (December 2026 → 2017)** across every sidebar, table, and index, and linked directly to [**By Agency**](../by_agency/index.md), [**By Date**](../chronological_timeline/index.md), [**By Solution & Reversal**](../by_solution/index.md), [**By Official**](../../../Officials/index.md), and the standalone [**Executive Orders Library**](../../Executive%20Orders/index.md).
+Browse **649 issue reports** covering both Trump administrations (**202 Term 1**, **389 Term 2**, and **58 spanning both terms**), organized across 15 categories with the newest entries listed first in each group (individual corporate cases precede sector rollups). Every report links to [**By Agency**](../by_agency/index.md), [**By Date**](../chronological_timeline/index.md), [**By Solution**](../by_solution/index.md), [**By Official**](../../../Officials/index.md), and the standalone [**Executive Orders Library**](../../Executive%20Orders/index.md).
 
 > **Special Cross-Cutting Trackers:** [**Tariffs & Trade Wars (Deep Dive)**](../tarrifs.md) · [**Public Statements & Conduct**](../Statements%20and%20Behavior.md) · [**Project 2025 Tracker**](../project_2025/index.md) · [**13 Policy Domain Dossiers**](../domain_dossiers/economy_fiscal_policy.md)
 
@@ -27,7 +27,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 | **2026-12-01** | [**FEMA Withholds Minnesota Disaster Relief in Post-Midterm Retribution**](./taxes-debt-and-safety-net-cuts/fema-withholding-minnesota-disaster-relief-post-midterm-retribution-2026.md) | [Billionaire Tax Giveaways, Debt & Safety-Net Cuts](./taxes-debt-and-safety-net-cuts/index.md) | [DHS](../by_agency/DHS.md), [HHS](../by_agency/HHS.md) |
 | **2026-11-27** | [**November 2026 Executive Directive Accelerating Federal Capital Executions**](./weaponized-doj-and-rule-of-law/eo-capital-punishment-expeditious-executions-2026.md) | [Weaponized DOJ & Rule-of-Law Collapse](./weaponized-doj-and-rule-of-law/index.md) | [DOJ](../by_agency/DOJ.md), [White House](../by_agency/White_House_EOP.md) |
 | **2026-11-25** | [**NSF Impounds \$1.4B in Science Grants & Chills Foreign Student Enrollment**](./education-and-campus-attacks/nsf-impounding-1-4-billion-federal-research-grants-2026.md) | [Dismantling Public Education & Campus Coercion](./education-and-campus-attacks/index.md) | [Commissions / IC](../by_agency/Independent_Commissions_and_IC.md), [ED](../by_agency/ED.md) |
-| **2026-11-25** | [**FCC Regulatory Giveaway to Massive Media Conglomerates**](./press-freedom-and-censorship/fcc-media-consolidation-giveaway-2026.md) | [Press Freedom Attacks, Censorship & Cultural Purges](./press-freedom-and-censorship/index.md) | [Commissions / IC](../by_agency/Independent_Commissions_and_IC.md) |
+| **2026-11-25** | [**FCC Rule Changes Allowing Further Media Consolidation**](./press-freedom-and-censorship/fcc-media-consolidation-giveaway-2026.md) | [Press Freedom Attacks, Censorship & Cultural Purges](./press-freedom-and-censorship/index.md) | [Commissions / IC](../by_agency/Independent_Commissions_and_IC.md) |
 | **2026-11-24** | [**ICE Shock Gloves, Detention Hunger Strikes & Re-Arresting Immigrants After Release**](./immigration-and-border-abuses/ice-shock-gloves-hunger-strikes-and-rearrests-after-release-2026.md) | [Immigration, Family Separation & ICE/CBP Abuses](./immigration-and-border-abuses/index.md) | [DHS](../by_agency/DHS.md), [DOJ](../by_agency/DOJ.md) |
 | **2026-11-24** | [**EOs 14407 & 14420: RFK Jr. Dismantling Core U.S. Childhood Vaccine Standards**](./healthcare-covid-and-public-health/eo-14407-14420-rfk-jr-gutting-childhood-vaccine-schedule-2026.md) | [Healthcare, COVID-19 & Public Health Sabotage](./healthcare-covid-and-public-health/index.md) | [HHS](../by_agency/HHS.md), [White House](../by_agency/White_House_EOP.md) |
 | **2026-11-20** | [**250-Foot Triumphal Arch Vanity Project Near Arlington Blocked by Court**](./corruption-and-self-dealing/court-blocks-250-foot-triumphal-arch-arlington-vanity-project-2026.md) | [Corruption, Bribery & Self-Dealing](./corruption-and-self-dealing/index.md) | [White House](../by_agency/White_House_EOP.md), [DOI](../by_agency/DOI.md) |
@@ -213,7 +213,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2025-04-28` · [**Nationwide Expansion of 287(g) Local-Police ICE Deputization**](./immigration-and-border-abuses/nationwide-287g-local-police-ice-deputization.md) *(Term 2 (2025–Present))*
 - `2025-04-14` · [**Arresting Legal Residents & Students Over Speech: Khalil, Ozturk & Mahdawi**](./immigration-and-border-abuses/detaining-legal-residents-over-speech-khalil-ozturk-mahdawi.md) *(Term 2 (2025–Present))*
 - `2025-04-11` · [**Ending TPS for Venezuela, Haiti, Afghanistan, Cameroon & Nepal**](./immigration-and-border-abuses/ending-tps-venezuela-haiti-afghanistan-cameroon-nepal.md) *(Term 2 (2025–Present))*
-- `2025-04-10` · [**Wrongful Rendition of Kilmar Abrego Garcia & Defying Supreme Court Return Order**](./immigration-and-border-abuses/defying-abrego-garcia-court-orders.md) *(Term 2 (2025–Present))*
+- `2025-04-10` · [**Wrongful Rendition of Kilmar Ábrego García & Defying Supreme Court Return Order**](./immigration-and-border-abuses/defying-abrego-garcia-court-orders.md) *(Term 2 (2025–Present))*
 - `2025-04-07` · [**Demanding Confidential IRS Tax Records to Target Immigrants**](./immigration-and-border-abuses/demanding-confidential-irs-tax-records-for-ice-raids.md) *(Term 2 (2025–Present))*
 - `2025-03-21` · [**Mass Revocation of Temporary Protected Status (TPS) & CHNV Humanitarian Parole**](./immigration-and-border-abuses/stripping-tps-and-humanitarian-parole.md) *(Term 2 (2025–Present))*
 - `2025-03-20` · [**Reviving Immigrant Family Detention Camps at Dilley & Karnes**](./immigration-and-border-abuses/reviving-family-detention-camps-dilley-and-karnes.md) *(Term 2 (2025–Present))*
@@ -361,7 +361,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2020-05-07` · [**AG William Barr Overruling Career Prosecutors for Roger Stone & Michael Flynn**](./weaponized-doj-and-rule-of-law/barr-interference-in-stone-and-flynn-cases.md) *(Term 1 (2017–2021))*
 - `2020-04-07` · [**Firing Capt. Brett Crozier for Warning About a COVID Outbreak**](./weaponized-doj-and-rule-of-law/firing-capt-brett-crozier-uss-roosevelt.md) *(Term 1 (2017–2021))*
 - `2020-01-31` · [**Blanket Stonewalling of Congressional Subpoenas & Impeachment Witnesses**](./weaponized-doj-and-rule-of-law/blocking-congressional-subpoenas-impeachment.md) *(Term 1 (2017–2021))*
-- `2019-11-24` · [**Pardoning War Criminal Eddie Gallagher & Overruling Navy Leaders**](./weaponized-doj-and-rule-of-law/pardoning-eddie-gallagher-overruling-navy.md) *(Term 1 (2017–2021))*
+- `2019-11-24` · [**Overruling Navy Leaders in the Eddie Gallagher Court-Martial**](./weaponized-doj-and-rule-of-law/pardoning-eddie-gallagher-overruling-navy.md) *(Term 1 (2017–2021))*
 - `2019-04-18` · [**Firing FBI Director James Comey & Ten Documented Acts of Mueller Obstruction**](./weaponized-doj-and-rule-of-law/firing-james-comey-and-mueller-obstruction.md) *(Term 1 (2017–2021))*
 - `2019-04-18` · [**AG Barr's Misleading Four-Page Mueller Report Summary**](./weaponized-doj-and-rule-of-law/barr-four-page-mueller-distortion.md) *(Term 1 (2017–2021))*
 - `2018-11-07` · [**Installing Unconfirmed Loyalist Matthew Whitaker as Acting AG**](./weaponized-doj-and-rule-of-law/appointing-acting-ag-matthew-whitaker.md) *(Term 1 (2017–2021))*
@@ -487,7 +487,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2025-05-22` · [**Excluding Poorest Families From Child Tax Credits & Starving Childcare Grants**](./taxes-debt-and-safety-net-cuts/blocking-refundable-child-tax-credit-and-childcare-aid.md) *(Both Terms)*
 - `2025-05-02` · [**Targeting CDFI Community Banks & Low-Income Housing Tax Credit Protections**](./taxes-debt-and-safety-net-cuts/weakening-cdfi-community-banks-and-affordable-housing-credit.md) *(Term 2 (2025–Present))*
 - `2025-04-21` · [**Intimidating the Federal Reserve & Threatening to Fire Chair Powell**](./taxes-debt-and-safety-net-cuts/attacking-federal-reserve-independence.md) *(Both Terms)*
-- `2025-04-15` · [**Killing Free IRS Direct File & Firing Billionaire Tax Auditors**](./taxes-debt-and-safety-net-cuts/killing-free-irs-direct-file-and-gutting-billionaire-audits.md) *(Term 2 (2025–Present))*
+- `2025-04-15` · [**Ending Free IRS Direct File & Firing IRS Auditors Investigating Billionaires**](./taxes-debt-and-safety-net-cuts/killing-free-irs-direct-file-and-gutting-billionaire-audits.md) *(Term 2 (2025–Present))*
 - `2025-04-01` · [**Eliminating Entire Staff of LIHEAP Low-Income Heating & Cooling Aid**](./taxes-debt-and-safety-net-cuts/eliminating-liheap-home-heating-and-cooling-assistance.md) *(Term 2 (2025–Present))*
 - `2025-03-18` · [**Gutting Social Security Administration Staff, Phone Access & Field Offices**](./taxes-debt-and-safety-net-cuts/gutting-social-security-administration-offices-and-staff.md) *(Term 2 (2025–Present))*
 - `2025-03-10` · [**Freezing & Politicizing DOT Transit, Rail & Bridge Infrastructure Grants**](./taxes-debt-and-safety-net-cuts/starving-public-transit-rail-and-local-infrastructure-grants.md) *(Term 2 (2025–Present))*
@@ -509,7 +509,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 
 - `2026-09-21` · [**SEC Moves to Rescind Rule 14a-8 Shareholder Proposal Rights**](./labor-unions-and-consumer-protection/sec-gutting-rule-14a-8-shareholder-accountability-2026.md) *(Term 2 (2025–Present))*
 - `2025-09-04` · [**Stalling Airline Delay-Compensation & Disabled-Passenger Wheelchair Rules**](./labor-unions-and-consumer-protection/stalling-airline-passenger-compensation-and-wheelchair-rules.md) *(Term 2 (2025–Present))*
-- `2025-07-11` · [**Killing the Ban on Putting Medical Debt on Consumer Credit Reports**](./labor-unions-and-consumer-protection/killing-medical-debt-credit-reporting-ban.md) *(Term 2 (2025–Present))*
+- `2025-07-11` · [**Repealing Protections Against Medical Debt on Consumer Credit Reports**](./labor-unions-and-consumer-protection/killing-medical-debt-credit-reporting-ban.md) *(Term 2 (2025–Present))*
 - `2025-07-02` · [**Gutting OFCCP Equal-Pay Enforcement & Shrinking DOL Women's Workforce Oversight**](./labor-unions-and-consumer-protection/gutting-ofccp-equal-pay-and-womens-bureau-capacity.md) *(Term 2 (2025–Present))*
 - `2025-06-25` · [**Attempting to Shut Down Job Corps Youth-Training Centers Nationwide**](./labor-unions-and-consumer-protection/attempting-to-shut-down-job-corps-nationwide.md) *(Term 2 (2025–Present))*
 - `2025-05-30` · [**Moving to Eliminate the U.S. Chemical Safety Board (CSB)**](./labor-unions-and-consumer-protection/targeting-chemical-safety-board-elimination.md) *(Term 2 (2025–Present))*
@@ -578,7 +578,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2025-05-15` · [**Purging Civil-Rights & Diversity Plaques, Exhibits & Monuments Across Federal Sites**](./civil-rights-women-and-lgbtq/purging-diversity-and-history-plaques-federal-sites.md) *(Term 2 (2025–Present))*
 - `2025-05-02` · [**Defunding Civil-Rights Legal Aid & Conditioning Domestic-Violence Shelter Grants**](./civil-rights-women-and-lgbtq/canceling-legal-aid-and-domestic-violence-shelter-grants.md) *(Term 2 (2025–Present))*
 - `2025-04-28` · [**Purging DOJ Civil Rights Division Attorneys & Halting Hate-Crime Protections**](./civil-rights-women-and-lgbtq/gutting-doj-civil-rights-division-and-hate-crime-enforcement.md) *(Term 2 (2025–Present))*
-- `2025-04-23` · [**Repealing Fair Housing Segregation & Disparate-Impact Protections**](./civil-rights-women-and-lgbtq/gutting-fair-housing-disparate-impact-and-affh-rules.md) *(Both Terms)*
+- `2025-04-23` · [**Rolling Back Fair-Housing Protections Against Segregation & Disparate Impact**](./civil-rights-women-and-lgbtq/gutting-fair-housing-disparate-impact-and-affh-rules.md) *(Both Terms)*
 - `2025-03-31` · [**Reinstating the Global Gag Rule & Freezing Title X Domestic Family-Planning Grants**](./civil-rights-women-and-lgbtq/global-gag-rule-and-title-x-family-planning-cuts.md) *(Both Terms)*
 - `2025-03-27` · [**Gutting Federal Disability-Rights Enforcement & Special-Education Oversight**](./civil-rights-women-and-lgbtq/weakening-ada-disability-rights-and-special-ed-oversight.md) *(Term 2 (2025–Present))*
 - `2025-03-14` · [**Eliminating Minority Business Development Agency & Slashing USDA Civil Rights**](./civil-rights-women-and-lgbtq/canceling-minority-business-and-black-farmer-relief.md) *(Term 2 (2025–Present))*
@@ -605,7 +605,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 ### [Press Freedom Attacks, Censorship & Cultural Purges](./press-freedom-and-censorship/index.md)
 
 - `2026-12-04` · [**EO 14440 & EO 14422: Culture-War Renaming ('Lake America' & John Wayne)**](./press-freedom-and-censorship/eo-14422-renaming-lake-ontario-lake-america-and-john-wayne-order-2026.md) *(Term 2 (2025–Present))*
-- `2026-11-25` · [**FCC Regulatory Giveaway to Massive Media Conglomerates**](./press-freedom-and-censorship/fcc-media-consolidation-giveaway-2026.md) *(Term 2 (2025–Present))*
+- `2026-11-25` · [**FCC Rule Changes Allowing Further Media Consolidation**](./press-freedom-and-censorship/fcc-media-consolidation-giveaway-2026.md) *(Term 2 (2025–Present))*
 - `2026-07-29` · [**EO 14416: Escalating Ideological Censorship Over the Smithsonian Institution**](./press-freedom-and-censorship/eo-14416-smithsonian-ideological-takeover-2026.md) *(Term 2 (2025–Present))*
 - `2025-10-20` · [**Banning Hundreds of Books Across DoDEA Schools & the U.S. Naval Academy**](./press-freedom-and-censorship/dodea-and-naval-academy-book-bans.md) *(Term 2 (2025–Present))*
 - `2025-09-15` · [**Suing Newsrooms & Pollsters (NYT, WSJ, CBS, ABC, Des Moines Register)**](./press-freedom-and-censorship/trump-lawsuits-against-nyt-wsj-cbs-abc-pollster.md) *(Term 2 (2025–Present))*
@@ -714,7 +714,7 @@ Every major act of corruption, authoritarian abuse, unlawful purge, trade war, r
 - `2025-07-29` · [**Dropped Enforcement Case: Fat Brands (DOJ)**](./corporate-enforcement-drops/dropped-case-fat-brands.md) *(Term 2 (2025–Present))*
 - `2025-07-29` · [**Dropped Enforcement Case: CWT Holdings LLC (DOJ)**](./corporate-enforcement-drops/dropped-case-cwt-holdings-llc.md) *(Term 2 (2025–Present))*
 - `2025-07-17` · [**Dropped Enforcement Case: Exxon Mobil and Pioneer Natural Resources (FTC)**](./corporate-enforcement-drops/dropped-case-exxon-mobil-and-pioneer-natural-resources.md) *(Term 2 (2025–Present))*
-- `2025-07-15` · [**Dropped Enforcement Case: Polymarket (CFTC)**](./corporate-enforcement-drops/dropped-case-polymarket.md) *(Term 2 (2025–Present))*
+- `2025-07-15` · [**Dropped Enforcement Case: Polymarket (CFTC & DOJ)**](./corporate-enforcement-drops/dropped-case-polymarket.md) *(Term 2 (2025–Present))*
 - `2025-07-10` · [**Dropped Enforcement Case: T-Mobile (DOJ Antitrust)**](./corporate-enforcement-drops/dropped-case-t-mobile.md) *(Term 2 (2025–Present))*
 - `2025-06-30` · [**Dropped Enforcement Case: Navy Federal Credit Union (CFPB)**](./corporate-enforcement-drops/dropped-case-navy-federal-credit-union.md) *(Term 2 (2025–Present))*
 - `2025-06-28` · [**Dropped Enforcement Case: Hewlett Packard Enterprise (DOJ Antitrust)**](./corporate-enforcement-drops/dropped-case-hewlett-packard-enterprise.md) *(Term 2 (2025–Present))*

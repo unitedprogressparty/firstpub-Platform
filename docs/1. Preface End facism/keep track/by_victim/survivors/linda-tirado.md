@@ -21,7 +21,7 @@ sidebar_position: 9
 | **Age / Background** | 38 · Accredited photojournalist blinded in her left eye by police |
 | **Agency / Context** | Minneapolis Police Department |
 | **Officers / Actors** | Minneapolis riot-control officers |
-| **Accountability Status** | Permanently blinded in left eye; \$600K Minneapolis settlement (2022); died of complications in 2024. |
+| **Accountability Status** | Permanently blinded in left eye; \$600K Minneapolis settlement (2022); entered hospice care in June 2024 from TBI complications (alive). |
 | **UPP Policy Solution** | [**Protect Press Freedom & Ban Police Attacks on Journalists**](../../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) |
 
 ---

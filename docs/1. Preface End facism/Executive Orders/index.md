@@ -10,27 +10,28 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="trump-eo-action-status" />
 
-Canonical accountability dossiers for all **513 official Trump Executive Orders** across both terms—**220 First-Term Orders (`EO 13765–EO 13984`, 2017–2021)** and **293 Second-Term Orders (`EO 14147–EO 14439`, 2025–Present)**—all standardized on the same five-section Federal Register primary-source template with explicit late-2026 **Action Status** tags, cross-referenced with [42 Landmark Deep-Dive Audits](#2-comprehensive-in-depth-legal-institutional--fiscal-audits-42-orders), [Accountability by Agency](../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md)../keep%20track/by_agency/index.md), [UPP Department Mandates](../../Departments/index.md), [13 Policy Domain Dossiers](../keep%20track/domain_dossiers/executive_action_general_governance.md), [By Solution & Reversal](../keep%20track/by_solution/index.md), [Day-by-Day Chronological Logs](../keep%20track/chronological_timeline/index.md), and [Day-One Omnibus Revocation Orders](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md).
+This library covers **513 official Trump Executive Orders** through **EO 14439**—**220 first-term orders (`EO 13765–EO 13984`, 2017–2021)** and **293 second-term orders (`EO 14147–EO 14439`, January 2025–November 2026)**—each built on a standardized five-section Federal Register template showing its current legal status and our proposed response. *(Late-November and December 2026 orders, including EOs 14440–14443, are already tracked in [By Topic](../keep%20track/by_topic/index.md) pending Federal Register cataloging.)*
 
-> **Complete Single-Page Master Table & Live Search:** Browse all 513 orders in one sortable table in the [**Master Executive Order Table (`every eo.md`)**](../keep%20track/every%20eo.md) (*this page groups orders by range & highlights 42 deep-dive audits*), read the [**Undo Authoritarian Policies Critique**](../index.md), or filter live in the [**Interactive Public Damage Explorer**](https://unitedprogressparty.com/explorer/).
+> **Navigate:** [**Search All 513 Executive Orders**](../keep%20track/every%20eo.md) · [**42 Detailed Legal & Budget Reviews**](#2-detailed-legal-institutional-and-budget-reviews-42-orders) · [**By Agency**](../keep%20track/by_agency/index.md) · [**By Solution**](../keep%20track/by_solution/index.md) · [**By Date**](../keep%20track/chronological_timeline/index.md) · [**Day-One Revocation Orders**](../keep%20track/transition_blueprints/day_one_omnibus_executive_orders.md) · [**Live Explorer**](https://unitedprogressparty.com/explorer/)
 
 ---
 
-## Action Status Breakdown (All 513 Orders, Late 2026)
+## Current Legal Status & What We Would Do (513 Orders)
 
 <UppChart id="fedreg-executive-orders-by-year" />
 
-| Action Status | First Term (220) | Second Term (293) | Total (513) | Meaning |
+| Status / Proposed Action | First Term (220) | Second Term (293) | Total (513) | Meaning |
 | :--- | :---: | :---: | :---: | :--- |
-| **Rescind & Rebuild** | 15 | 132 | **147** | Active structurally destructive orders needing Day-1 rescission plus rulemaking, staffing restoration, or legislation |
-| **Rescind Day 1** | 15 | 61 | **76** | Active harmful orders cleanly ended by immediate presidential rescission |
-| **Already Revoked / Expired** | 103 | 30 | **133** | Orders already revoked, superseded, or expired (including one-off holidays and closed commissions) |
-| **Keep / Audit** | 87 | 70 | **157** | Routine, ceremonial, technical, or benign/mixed orders not needing blind rescission |
+| **Revoke & Repair the Damage** | 15 | 132 | **147** | Active structurally destructive orders requiring day-one revocation plus rulemaking, rehiring, or legislation |
+| **Revoke on Day One** | 15 | 61 | **76** | Active harmful orders cleanly ended by immediate presidential revocation |
+| **Already Revoked or Expired** | 103 | 30 | **133** | Orders no longer in legal effect (already revoked, superseded, or expired) |
+| **Retain or Review** | 87 | 70 | **157** | Routine, ceremonial, technical, or mixed orders evaluated on their merits rather than rescinded blindly |
 
 ---
-## 1. Canonical Directory by Term & Order Number Range
 
-| Administration | Order Range | Date Span | Orders | Deep-Dive Audits | Linked Lawsuits | Jump to First Order |
+## 1. Browse Executive Orders by Term & Number Range
+
+| Administration | Order Range | Date Span | Orders | Detailed Reviews | Linked Lawsuits | Open First Order |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | Second Term | **EO 14147–EO 14199** | `2025-01-20` to `2025-02-04` | **53** | 34 | 138 | [Open EO 14147](./14147-14199/EO-14147.md) |
 | Second Term | **EO 14200–EO 14249** | `2025-02-05` to `2025-03-25` | **50** | 1 | 45 | [Open EO 14200](./14200-14249/EO-14200.md) |
@@ -46,9 +47,9 @@ Canonical accountability dossiers for all **513 official Trump Executive Orders*
 
 ---
 
-## 2. Comprehensive In-Depth Legal, Institutional & Fiscal Audits (42 Orders)
+## 2. Detailed Legal, Institutional and Budget Reviews (42 Orders)
 
-Each order marked with `★` in the sidebar contains an embedded section-by-section legal, constitutional, budgetary, and transition-reversal audit:
+Each order marked with `★` in the sidebar contains a section-by-section legal, constitutional, budgetary, and reversal review:
 
 | EO Number | Signed | Official Title | Implementing Department | Policy Domain |
 | :--- | :--- | :--- | :--- | :--- |
@@ -99,29 +100,31 @@ Each order marked with `★` in the sidebar contains an embedded section-by-sect
 
 ## 3. Distribution by Implementing Department & Agency
 
+*For regulatory context, the chart below shows agency-level Federal Register final rules alongside the table tallying how the 513 presidential Executive Orders are assigned across implementing departments and independent entities.*
+
 <UppChart id="fedreg-final-rules-by-agency" />
 
-| Department / Agency Dossier | Executive Orders | Explorer Filter |
+| Implementing Department or Entity | Executive Orders | Live Explorer |
 | :--- | :---: | :--- |
-| [**Executive Office of the President (White House & OMB)**](../keep%20track/by_agency/White_House_EOP.md) | **267** | [Filter WHITE_HOUSE in Explorer](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&q=EO) |
-| [**Department of Commerce (DOC)**](../keep%20track/by_agency/Commerce.md) | **34** | [Filter COMMERCE in Explorer](https://unitedprogressparty.com/explorer/?dept=COMMERCE&q=EO) |
-| [**Department of Defense (DoD)**](../keep%20track/by_agency/DoD.md) | **24** | [Filter DOD in Explorer](https://unitedprogressparty.com/explorer/?dept=DOD&q=EO) |
-| [**Department of Health and Human Services (HHS)**](../keep%20track/by_agency/HHS.md) | **22** | [Filter HHS in Explorer](https://unitedprogressparty.com/explorer/?dept=HHS&q=EO) |
-| [**Department of State (DOS)**](../keep%20track/by_agency/DOS.md) | **22** | [Filter STATE in Explorer](https://unitedprogressparty.com/explorer/?dept=STATE&q=EO) |
-| [**Environmental Protection Agency (EPA)**](../keep%20track/by_agency/EPA.md) | **18** | [Filter EPA in Explorer](https://unitedprogressparty.com/explorer/?dept=EPA&q=EO) |
-| [**Department of Homeland Security (DHS)**](../keep%20track/by_agency/DHS.md) | **17** | [Filter DHS in Explorer](https://unitedprogressparty.com/explorer/?dept=DHS&q=EO) |
-| [**Department of the Treasury**](../keep%20track/by_agency/Treasury.md) | **17** | [Filter TREASURY in Explorer](https://unitedprogressparty.com/explorer/?dept=TREASURY&q=EO) |
-| [**Department of Education (ED)**](../keep%20track/by_agency/ED.md) | **14** | [Filter ED in Explorer](https://unitedprogressparty.com/explorer/?dept=ED&q=EO) |
-| [**Department of the Interior (DOI)**](../keep%20track/by_agency/DOI.md) | **14** | [Filter INTERIOR in Explorer](https://unitedprogressparty.com/explorer/?dept=INTERIOR&q=EO) |
-| [**DOGE, OPM & GSA**](../keep%20track/by_agency/DOGE_OPM_GSA.md) | **12** | [Filter DOGE in Explorer](https://unitedprogressparty.com/explorer/?dept=DOGE&q=EO) |
-| [**Department of Justice (DOJ)**](../keep%20track/by_agency/DOJ.md) | **12** | [Filter DOJ in Explorer](https://unitedprogressparty.com/explorer/?dept=DOJ&q=EO) |
-| [**Department of Energy (DOE)**](../keep%20track/by_agency/DOE.md) | **10** | [Filter ENERGY in Explorer](https://unitedprogressparty.com/explorer/?dept=ENERGY&q=EO) |
-| [**Department of Labor (DOL)**](../keep%20track/by_agency/DOL.md) | **8** | [Filter DOL in Explorer](https://unitedprogressparty.com/explorer/?dept=DOL&q=EO) |
-| [**Department of Agriculture (USDA)**](../keep%20track/by_agency/USDA.md) | **5** | [Filter USDA in Explorer](https://unitedprogressparty.com/explorer/?dept=USDA&q=EO) |
-| [**Department of Veterans Affairs (VA)**](../keep%20track/by_agency/VA.md) | **5** | [Filter VA in Explorer](https://unitedprogressparty.com/explorer/?dept=VA&q=EO) |
-| [**Department of Transportation (DOT)**](../keep%20track/by_agency/DOT.md) | **4** | [Filter DOT in Explorer](https://unitedprogressparty.com/explorer/?dept=DOT&q=EO) |
-| [**Department of Housing and Urban Development (HUD)**](../keep%20track/by_agency/HUD.md) | **3** | [Filter HUD in Explorer](https://unitedprogressparty.com/explorer/?dept=HUD&q=EO) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **2** | [Filter INDEPENDENT_AGENCY in Explorer](https://unitedprogressparty.com/explorer/?dept=INDEPENDENT_AGENCY&q=EO) |
-| [**DOGE, OPM & GSA**](../keep%20track/by_agency/DOGE_OPM_GSA.md) | **1** | [Filter OPM in Explorer](https://unitedprogressparty.com/explorer/?dept=OPM&q=EO) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **1** | [Filter INTELLIGENCE in Explorer](https://unitedprogressparty.com/explorer/?dept=INTELLIGENCE&q=EO) |
-| [**Labor, Civil Rights, SSA, Intelligence & Commissions**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **1** | [Filter FERC in Explorer](https://unitedprogressparty.com/explorer/?dept=FERC&q=EO) |
+| [**Executive Office of the President (White House & OMB)**](../keep%20track/by_agency/White_House_EOP.md) | **267** | [View White House records](https://unitedprogressparty.com/explorer/?dept=WHITE_HOUSE&q=EO) |
+| [**Department of Commerce (DOC)**](../keep%20track/by_agency/Commerce.md) | **34** | [View Commerce records](https://unitedprogressparty.com/explorer/?dept=COMMERCE&q=EO) |
+| [**Department of Defense (DoD)**](../keep%20track/by_agency/DoD.md) | **24** | [View DoD records](https://unitedprogressparty.com/explorer/?dept=DOD&q=EO) |
+| [**Department of Health and Human Services (HHS)**](../keep%20track/by_agency/HHS.md) | **22** | [View HHS records](https://unitedprogressparty.com/explorer/?dept=HHS&q=EO) |
+| [**Department of State (DOS)**](../keep%20track/by_agency/DOS.md) | **22** | [View State Dept. records](https://unitedprogressparty.com/explorer/?dept=STATE&q=EO) |
+| [**Environmental Protection Agency (EPA)**](../keep%20track/by_agency/EPA.md) | **18** | [View EPA records](https://unitedprogressparty.com/explorer/?dept=EPA&q=EO) |
+| [**Department of Homeland Security (DHS)**](../keep%20track/by_agency/DHS.md) | **17** | [View DHS records](https://unitedprogressparty.com/explorer/?dept=DHS&q=EO) |
+| [**Department of the Treasury**](../keep%20track/by_agency/Treasury.md) | **17** | [View Treasury records](https://unitedprogressparty.com/explorer/?dept=TREASURY&q=EO) |
+| [**Department of Education (ED)**](../keep%20track/by_agency/ED.md) | **14** | [View Education records](https://unitedprogressparty.com/explorer/?dept=ED&q=EO) |
+| [**Department of the Interior (DOI)**](../keep%20track/by_agency/DOI.md) | **14** | [View Interior records](https://unitedprogressparty.com/explorer/?dept=INTERIOR&q=EO) |
+| [**DOGE**](../keep%20track/by_agency/DOGE_OPM_GSA.md) | **12** | [View DOGE records](https://unitedprogressparty.com/explorer/?dept=DOGE&q=EO) |
+| [**Department of Justice (DOJ)**](../keep%20track/by_agency/DOJ.md) | **12** | [View DOJ records](https://unitedprogressparty.com/explorer/?dept=DOJ&q=EO) |
+| [**Department of Energy (DOE)**](../keep%20track/by_agency/DOE.md) | **10** | [View Energy records](https://unitedprogressparty.com/explorer/?dept=ENERGY&q=EO) |
+| [**Department of Labor (DOL)**](../keep%20track/by_agency/DOL.md) | **8** | [View Labor records](https://unitedprogressparty.com/explorer/?dept=DOL&q=EO) |
+| [**Department of Agriculture (USDA)**](../keep%20track/by_agency/USDA.md) | **5** | [View USDA records](https://unitedprogressparty.com/explorer/?dept=USDA&q=EO) |
+| [**Department of Veterans Affairs (VA)**](../keep%20track/by_agency/VA.md) | **5** | [View VA records](https://unitedprogressparty.com/explorer/?dept=VA&q=EO) |
+| [**Department of Transportation (DOT)**](../keep%20track/by_agency/DOT.md) | **4** | [View DOT records](https://unitedprogressparty.com/explorer/?dept=DOT&q=EO) |
+| [**Department of Housing and Urban Development (HUD)**](../keep%20track/by_agency/HUD.md) | **3** | [View HUD records](https://unitedprogressparty.com/explorer/?dept=HUD&q=EO) |
+| [**Independent Agencies (General)**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **2** | [View independent-agency records](https://unitedprogressparty.com/explorer/?dept=INDEPENDENT_AGENCY&q=EO) |
+| [**Office of Personnel Management (OPM)**](../keep%20track/by_agency/DOGE_OPM_GSA.md) | **1** | [View OPM records](https://unitedprogressparty.com/explorer/?dept=OPM&q=EO) |
+| [**Intelligence Community (ODNI/CIA)**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **1** | [View intelligence records](https://unitedprogressparty.com/explorer/?dept=INTELLIGENCE&q=EO) |
+| [**Federal Energy Regulatory Commission (FERC)**](../keep%20track/by_agency/Independent_Commissions_and_IC.md) | **1** | [View FERC records](https://unitedprogressparty.com/explorer/?dept=FERC&q=EO) |

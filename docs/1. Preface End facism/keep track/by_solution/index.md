@@ -6,30 +6,32 @@ sidebar_position: 0
 
 # Trump-Era Harms Organized by UPP Solution & Reversal Mechanism
 
-Instead of treating accountability and positive policy as disconnected lists, this index groups all **12,260 documented Trump-era harms** directly by the **United Progress Party platform solution** and **five-tier transition reversal mechanism** that undo and permanently prevent them.
+Instead of treating accountability and governing solutions as separate worlds, this index maps our **12,260 recorded Trump-era events** and all **649 issue pages** directly to the **United Progress Party** proposals and legal mechanisms that reverse the damage or prevent a repeat.
 
 > **Navigate Other Views:** [**Keep Track Hub**](../index.md) · [**By Topic (649 Individual Harms)**](../by_topic/index.md) · [**By Agency**](../by_agency/index.md) · [**By Date**](../chronological_timeline/index.md) · [**By Official**](../../../Officials/index.md) · [**Executive Orders (Standalone)**](../../Executive%20Orders/index.md) · [**Master Platform Matrix**](../../../Branches/index.md)
 
 ---
 
-## 1. Documented Harms Mapped to UPP Platform Solutions
+## 1. Recorded Events Mapped to UPP Policy Proposals
 
-| UPP Platform Solution | Documented Harms | Topic / Domain Damage Dossier | Primary Agency Ledger | Executing Blueprint / Mandate |
+*Note: Several events span more than one policy area (so category counts sum to 12,384 across 12,260 distinct events). The reversal-tier table below counts the 11,641 events mapped directly to a specific legal reversal path.*
+
+| UPP Platform Solution | Documented Harms | Topic / Policy Dossier | Primary Agency Ledger | Our Plan for This Agency |
 | :--- | :---: | :--- | :--- | :--- |
-| [**Anti-Inflation, Repealing Blanket Tariffs & Fair Trade**](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md) | **124** | [**Tariffs & Trade Wars**](../tarrifs.md) · [10 Pages](../by_topic/tariffs-and-trade-wars/index.md) | [Commerce](../by_agency/Commerce.md) · [Treasury](../by_agency/Treasury.md) | [Commerce Mandate](../../../Departments/Commerce.md) |
-| [**Humane Immigration Reform & Border Standards**](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) | **2,158** | [Immigration & Border Enforcement](../domain_dossiers/immigration_border_enforcement.md) | [DHS](../by_agency/DHS.md) | [Governing Mandate](../../../Departments/DHS.md) |
-| [**Top Urgent Post-Sweep Structural Priorities**](../../4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md) | **1,959** | [Executive Action & General Governance](../domain_dossiers/executive_action_general_governance.md) | [White House / OMB](../by_agency/White_House_EOP.md) | [Governing Mandate](../../../Departments/White_House_EOP.md) |
-| [**Foreign Policy & International Law Platform**](../../../5.%20Foreign%20Policy/index.md) | **1,543** | [National Security, Defense & Foreign Policy](../domain_dossiers/national_security_defense_foreign_policy.md) | [State Dept.](../by_agency/DOS.md) | [Governing Mandate](../../../Departments/DOS.md) |
-| [**Universal Healthcare & Public Health Agenda**](../../../4.%20Domestic%20Agenda/6.%20Healthcare/index.md) | **1,165** | [Healthcare, Reproductive Rights & Public Health](../domain_dossiers/healthcare_reproductive_rights_public_health.md) | [HHS](../by_agency/HHS.md) | [Governing Mandate](../../../Departments/HHS.md) |
-| [**Environmental Protection & Climate Mitigation**](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md) | **1,119** | [Environment, Energy & Public Lands](../domain_dossiers/environment_energy_public_lands.md) | [EPA](../by_agency/EPA.md) | [Governing Mandate](../../../Agencies/EPA.md) |
-| [**Anti-Monopoly & Corporate Accountability Agenda**](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) | **1,087** | [Corporate Accountability & Financial Regulation](../domain_dossiers/corporate_accountability_financial_regulation.md) | [CFPB](../by_agency/Financial_and_Market_Regulators.md) | [Governing Mandate](../../../Agencies/Financial_and_Market_Regulators.md) |
-| [**Supreme Court & Judicial Accountability Reform**](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) | **1,075** | [Justice, Civil Rights & Rule of Law](../domain_dossiers/justice_civil_rights_rule_of_law.md) | [DOJ](../by_agency/DOJ.md) | [Governing Mandate](../../../Departments/DOJ.md) |
-| [**Executive Branch & Civil Service Reform**](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) | **527** | [Civil Service & Government Restructuring](../domain_dossiers/civil_service_government_restructuring.md) | [DOGE](../by_agency/DOGE_OPM_GSA.md) | [Governing Mandate](../../../Agencies/DOGE_OPM_GSA.md) |
-| [**Digital Privacy & Anti-Surveillance Platform**](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md) | **525** | [Intelligence, Surveillance & Freedom of the Press](../domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) | [Intelligence (ODNI/CIA/USAGM)](../by_agency/Independent_Commissions_and_IC.md) | [Governing Mandate](../../../Agencies/Independent_Commissions_and_IC.md) |
-| [**Federal Budget & Progressive Taxation**](../../../Federal%20budget.md) | **517** | [Economy & Fiscal Policy](../domain_dossiers/economy_fiscal_policy.md) | [Treasury](../by_agency/Treasury.md) | [Governing Mandate](../../../Departments/Treasury.md) |
-| [**Department of Education Protection & Reform**](../../../Departments/ED.md) | **256** | [Education & Civil Rights in Schools](../domain_dossiers/education_civil_rights_in_schools.md) | [Education](../by_agency/ED.md) | [Governing Mandate](../../../Departments/ED.md) |
-| [**Campaign Finance, Voting Rights & Ethics Reform**](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md) | **192** | [Democracy, Elections & Ethics](../domain_dossiers/democracy_elections_ethics.md) | [DOJ](../by_agency/DOJ.md) | [Governing Mandate](../../../Departments/DOJ.md) |
-| [**Worker Rights, Unions & Employment Agenda**](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md) | **137** | [Labor & Worker Rights](../domain_dossiers/labor_worker_rights.md) | [DOL](../by_agency/DOL.md) | [Governing Mandate](../../../Departments/DOL.md) |
+| [**Anti-Inflation, Repealing Blanket Tariffs & Fair Trade**](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md) | **124** | [**Tariffs & Trade Wars**](../tarrifs.md) · [24 Pages](../by_topic/tariffs-and-trade-wars/index.md) | [Commerce](../by_agency/Commerce.md) · [Treasury](../by_agency/Treasury.md) | [Read the plan →](../../../Departments/Commerce.md) |
+| [**Humane Immigration Reform & Border Standards**](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) | **2,158** | [Immigration & Border Enforcement](../domain_dossiers/immigration_border_enforcement.md) | [DHS](../by_agency/DHS.md) | [Read the plan →](../../../Departments/DHS.md) |
+| [**Top Urgent Post-Sweep Structural Priorities**](../../4.%20Top%20Urgent%20Priorities%20Based%20on%20Election%20Sweep.md) | **1,959** | [Executive Action & General Governance](../domain_dossiers/executive_action_general_governance.md) | [White House / OMB](../by_agency/White_House_EOP.md) | [Read the plan →](../../../Departments/White_House_EOP.md) |
+| [**Foreign Policy & International Law Platform**](../../../5.%20Foreign%20Policy/index.md) | **1,543** | [National Security, Defense & Foreign Policy](../domain_dossiers/national_security_defense_foreign_policy.md) | [State Dept.](../by_agency/DOS.md) | [Read the plan →](../../../Departments/DOS.md) |
+| [**Universal Healthcare & Public Health Agenda**](../../../4.%20Domestic%20Agenda/6.%20Healthcare/index.md) | **1,165** | [Healthcare, Reproductive Rights & Public Health](../domain_dossiers/healthcare_reproductive_rights_public_health.md) | [HHS](../by_agency/HHS.md) | [Read the plan →](../../../Departments/HHS.md) |
+| [**Environmental Protection & Climate Mitigation**](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md) | **1,119** | [Environment, Energy & Public Lands](../domain_dossiers/environment_energy_public_lands.md) | [EPA](../by_agency/EPA.md) | [Read the plan →](../../../Agencies/EPA.md) |
+| [**Anti-Monopoly & Corporate Accountability Agenda**](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) | **1,087** | [Corporate Accountability & Financial Regulation](../domain_dossiers/corporate_accountability_financial_regulation.md) | [CFPB](../by_agency/Financial_and_Market_Regulators.md) | [Read the plan →](../../../Agencies/Financial_and_Market_Regulators.md) |
+| [**Supreme Court & Judicial Accountability Reform**](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) | **1,075** | [Justice, Civil Rights & Rule of Law](../domain_dossiers/justice_civil_rights_rule_of_law.md) | [DOJ](../by_agency/DOJ.md) | [Read the plan →](../../../Departments/DOJ.md) |
+| [**Executive Branch & Civil Service Reform**](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) | **527** | [Civil Service & Government Restructuring](../domain_dossiers/civil_service_government_restructuring.md) | [DOGE](../by_agency/DOGE_OPM_GSA.md) | [Read the plan →](../../../Agencies/DOGE_OPM_GSA.md) |
+| [**Digital Privacy & Anti-Surveillance Platform**](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md) | **525** | [Intelligence, Surveillance & Freedom of the Press](../domain_dossiers/intelligence_surveillance_freedom_of_the_press.md) | [Intelligence (ODNI/CIA/USAGM)](../by_agency/Independent_Commissions_and_IC.md) | [Read the plan →](../../../Agencies/Independent_Commissions_and_IC.md) |
+| [**Federal Budget & Progressive Taxation**](../../../Federal%20budget.md) | **517** | [Economy & Fiscal Policy](../domain_dossiers/economy_fiscal_policy.md) | [Treasury](../by_agency/Treasury.md) | [Read the plan →](../../../Departments/Treasury.md) |
+| [**Department of Education Protection & Reform**](../../../Departments/ED.md) | **256** | [Education & Civil Rights in Schools](../domain_dossiers/education_civil_rights_in_schools.md) | [Education](../by_agency/ED.md) | [Read the plan →](../../../Departments/ED.md) |
+| [**Campaign Finance, Voting Rights & Ethics Reform**](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md) | **192** | [Democracy, Elections & Ethics](../domain_dossiers/democracy_elections_ethics.md) | [DOJ](../by_agency/DOJ.md) | [Read the plan →](../../../Departments/DOJ.md) |
+| [**Worker Rights, Unions & Employment Agenda**](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/index.md) | **137** | [Labor & Worker Rights](../domain_dossiers/labor_worker_rights.md) | [DOL](../by_agency/DOL.md) | [Read the plan →](../../../Departments/DOL.md) |
 
 ---
 
@@ -37,11 +39,11 @@ Instead of treating accountability and positive policy as disconnected lists, th
 
 | Reversal Tier | Mechanism & Statutory Authority | Mapped Actions | Action Blueprint / Owner |
 | :--- | :--- | :---: | :--- |
-| **Tier 1: Immediate Executive Rescission** | Day-One Omnibus Executive Orders revoking unconstitutional EOs & directives | **638** | [**Day-One Omnibus EOs**](../transition_blueprints/day_one_omnibus_executive_orders.md) |
-| **Tier 2: Agency APA Rulemaking** | Notice-and-comment rule reversals, civil-service restoration & grant unfreezing | **9,748** | [**Agency Rulemaking Manual**](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
-| **Tier 3: Judicial Confessions & Remands** | Solicitor General confessions of error, remand motions & consent decrees | **1,007** | [**Solicitor General Litigation Strategy**](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
-| **Tier 4: Congressional Legislation** | Statutory repeals, appropriation guardrails & structural enactments | **231** | [**Congressional Legislative Mandate**](../../../Branches/Congress_Legislative_Mandate.md) |
-| **Tier 5: Structural & Constitutional Safeguards** | Judiciary reform, Presidential Accountability & Interstate Compacts | **17** | [**Judiciary & State Compacts**](../../../Branches/Judiciary_and_State_Compacts.md) |
+| **Tier 1: Orders Revoked on Day One** | Day-One Omnibus Executive Orders revoking unlawful EOs and directives | **638** | [**Day-One Omnibus EOs**](../transition_blueprints/day_one_omnibus_executive_orders.md) |
+| **Tier 2: Agency Rulemaking & Restoration** | Notice-and-comment rule rewrites, civil-service rehiring, and grant unfreezing | **9,748** | [**Agency Rulemaking Manual**](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md) |
+| **Tier 3: Court Reviews & Remands** | Solicitor General acknowledgments of legal error, remand motions, and restored consent decrees | **1,007** | [**Solicitor General Litigation Strategy**](../transition_blueprints/agency_rulemaking_and_judicial_reversal_manual.md#2-solicitor-general-judicial-reversal-strategy-984-lawsuits) |
+| **Tier 4: Acts of Congress** | Statutory repeals, spending guardrails, and structural legislation | **231** | [**Congressional Legislative Mandate**](../../../Branches/Congress_Legislative_Mandate.md) |
+| **Tier 5: Structural & Constitutional Protections** | Judicial reform, presidential accountability, and interstate compacts | **17** | [**Judiciary & State Compacts**](../../../Branches/Judiciary_and_State_Compacts.md) |
 
 > **Dedicated Restoration Funding (FY 2028–FY 2030):** Undoing these harms is explicitly budgeted inside our [**Proposed FY 2028 Federal Budget**](../../../Federal%20budget.md) and itemized in [**Civic Restoration — Institutional Restoration Budget**](../../6.%20Civic%20Restoration.md#6-federal-institutional-restoration-budget-fy-2028fy-2030): **\$45B/yr** over three years (sunsetting to \$0 by FY 2032) for civil-service rehiring/backpay, agency rebuilding, restarted grants, and DOGE IT remediation—offset by **\$20B/yr** in recouped dropped corporate penalties and fraud clawbacks.
 
@@ -49,9 +51,9 @@ Instead of treating accountability and positive policy as disconnected lists, th
 
 ## 3. All 649 Individual Harms Organized by UPP Solution
 
-The same [649 individual harm pages](../by_topic/index.md), regrouped under the exact platform policy that undoes and prevents each one:
+All [649 issue pages](../by_topic/index.md), grouped under the platform proposal designed to reverse the harm, repair the damage, or harden the law against a repeat:
 
-### [In government](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) (57)
+### [Government Corruption & Conflicts of Interest](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/1.%20In%20government.md) (67)
 
 - [**Trump International Hotel Foreign Emoluments**](../by_topic/corruption-and-self-dealing/trump-international-hotel-foreign-emoluments.md) — *Mandatory Blind Trusts, Divestiture & Emoluments Enforcement*
 - [**Mar-a-Lago & Bedminster Secret Service Overcharging**](../by_topic/corruption-and-self-dealing/mar-a-lago-secret-service-overcharging.md) — *Prohibit Federal Spending at Presidential Properties*
@@ -110,8 +112,18 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Filing Retaliatory Lawsuits Against CBS, ABC, Des Moines Register & Pollsters**](../by_topic/press-freedom-and-censorship/retaliatory-defamation-suits-against-newsrooms-and-pollsters.md) — *Pass a Federal Anti-SLAPP Statute & Ban Presidential Settlement Shakedowns*
 - [**USPS Retaliation Threats Against Amazon and The Washington Post**](../by_topic/press-freedom-and-censorship/usps-retaliation-threats-amazon-washington-post.md) — *Ban Executive Retaliation Against Independent Media Owners*
 - [**Purging National Archives Leadership & Censoring Federal Historical Exhibits**](../by_topic/press-freedom-and-censorship/purging-national-archives-and-federal-exhibits.md) — *Insulate the National Archives & Restore Presidential Records Integrity*
+- [**250-Foot Triumphal Arch Vanity Project Near Arlington Blocked by Court**](../by_topic/corruption-and-self-dealing/court-blocks-250-foot-triumphal-arch-arlington-vanity-project-2026.md) — *Stop Unappropriated Vanity Construction*
+- [**Spring 2026 Epstein File Disclosures & Administration Stonewalling**](../by_topic/corruption-and-self-dealing/epstein-files-coverup-and-spring-2026-disclosures-backlash.md) — *Mandate Full Public Release of Epstein Records*
+- [**Monetizing America's 250th: Freedom 250 Slush Fund, Russian Oligarch Cash & Gold Doral Statue**](../by_topic/corruption-and-self-dealing/freedom-250-semiquincentennial-corporate-slush-and-oligarch-payoffs-2026.md) — *End Pay-to-Play Sponsorships & Foreign Influence*
+- [**Hosting the 2026 G20 Summit at Trump National Doral Miami & Mar-a-Lago**](../by_topic/corruption-and-self-dealing/g20-summit-trump-national-doral-mar-a-lago-2026.md) — *End Government Corruption & Enforce Emoluments*
+- [**Installing Jared Kushner as Unvetted 'Special Peace Envoy' Amid Gulf Business Ties**](../by_topic/corruption-and-self-dealing/kushner-unvetted-special-peace-envoy-conflict-of-interest-2026.md) — *Enforce Nepotism Bans & Foreign-Agent Disclosures*
+- [**Ethics & Lobbying Probes Into Howard Lutnick, Nvidia Access & China Chip Smuggling**](../by_topic/corruption-and-self-dealing/lutnick-nvidia-china-chip-smuggling-ethics-probe-2026.md) — *End Corporate Capture & Lobbying Access*
+- [**Trump Suing His Own IRS for \$10 Billion & Cutting a Self-Dealing Settlement**](../by_topic/corruption-and-self-dealing/trump-10-billion-irs-lawsuit-and-self-dealing-settlement-2026.md) — *Ban Presidential Self-Settlements With Federal Agencies*
+- [**Trump Crypto Empire Passes \$1B: \$100M Bobby Zhou WLFI Deal & VIP Meme-Coin Dinners**](../by_topic/corruption-and-self-dealing/trump-crypto-empire-passes-1-billion-and-bobby-zhou-wlfi-deal-2026.md) — *Outlaw Presidential Crypto & Commercial Self-Dealing*
+- [**\$400M White House Ballroom: \$333M Donors, Foreign Steel & \$352M Diverted Secret Service Funds**](../by_topic/corruption-and-self-dealing/white-house-ballroom-333m-donors-352m-secret-service-diversion-2026.md) — *Ban Private Donor Slush Funds & Protect Appropriations*
+- [**Leaving 55%+ of Inspector General Posts Vacant & Nominating Conflicted Watchdog Eric Ueland**](../by_topic/doge-and-civil-service-purges/leaving-55-percent-inspector-general-posts-vacant-2026.md) — *Mandate Independent, Fully Staffed Inspectors General*
 
-### [Combating Corruption Beyond Government: Business, Education](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md) (49)
+### [Combating Corruption Beyond Government: Business, Education](../../../4.%20Domestic%20Agenda/2.%20Social/11.%20Corruption/2.%20In%20business%20and%20education.md) (50)
 
 - [**World Liberty Financial & Pausing SEC Fraud Case Against Justin Sun**](../by_topic/corruption-and-self-dealing/world-liberty-financial-and-justin-sun-sec-pause.md) — *Independent SEC Enforcement & Anti-Corruption Clawbacks*
 - [**Suspending Foreign Corrupt Practices Act (FCPA) Anti-Bribery Enforcement**](../by_topic/corruption-and-self-dealing/suspending-fcpa-foreign-bribery-enforcement.md) — *Restore Full FCPA Prosecution & Anti-Bribery Enforcement*
@@ -162,8 +174,9 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Dropped Enforcement Case: Caterpillar (DOL)**](../by_topic/corporate-enforcement-drops/dropped-case-caterpillar.md) — *Re-Open Quashed Corporate Investigations & Bar Donor Leniency*
 - [**Dropped Enforcement Case: Apple (CFPB)**](../by_topic/corporate-enforcement-drops/dropped-case-apple.md) — *Re-Open Quashed Corporate Investigations & Bar Donor Leniency*
 - [**Dropped Enforcement Case: Activision (FTC)**](../by_topic/corporate-enforcement-drops/dropped-case-activision.md) — *Re-Open Quashed Corporate Investigations & Bar Donor Leniency*
+- [**CFTC Probes Suspicious Oil Trades Placed Before Trump Iran War Announcements**](../by_topic/corruption-and-self-dealing/cftc-oil-insider-trading-probe-iran-war-2026.md) — *Crack Down on Insider Trading & War Profiteering*
 
-### [Executive](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) (40)
+### [Presidential Power & Civil Service Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/2.%20Executive.md) (46)
 
 - [**Corrupt Term 1 Pardons for Stone, Manafort, Flynn, Kushner & Blackwater**](../by_topic/corruption-and-self-dealing/pay-to-play-term1-crony-pardons.md) — *Constitutional Limits on Self-Serving & Corrupt Pardons*
 - [**Term 2 Pardons for Fraudsters, Crypto Criminals & Corrupt Politicians**](../by_topic/corruption-and-self-dealing/pardoning-fraudsters-and-corrupt-politicians-term2.md) — *Restitution Protection & Anti-Corruption Pardon Reform*
@@ -205,8 +218,14 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Revoking CNN Correspondent Jim Acosta's White House Press Pass**](../by_topic/press-freedom-and-censorship/revoking-cnn-jim-acosta-white-house-press-pass.md) — *Protect Press Credentials from Arbitrary Political Revocation*
 - [**Ending Formal White House Press Briefings for Over a Year**](../by_topic/press-freedom-and-censorship/ending-daily-white-house-press-briefings-for-a-year.md) — *Restore Regular On-the-Record White House Press Accountability*
 - [**Reviving DOJ Leak Subpoenas Against Investigative Journalists**](../by_topic/press-freedom-and-censorship/leak-subpoenas-and-journalist-record-seizures.md) — *Codify a Federal Reporter's Shield Law & Whistleblower Protection*
+- [**CREW Sues to Block Trump's Unlawful \$1.8 Billion Slush Fund**](../by_topic/corruption-and-self-dealing/crew-suit-blocking-1-8-billion-white-house-slush-fund-2026.md) — *Restore Congressional Power of the Purse*
+- [**2026 Pay-to-Play Pardon Wave: Vázquez Garced, Velutini, George Santos & 77 Fake Electors**](../by_topic/corruption-and-self-dealing/pardon-wanda-vazquez-garced-velutini-and-2026-donor-clemency-wave.md) — *Reform Presidential Pardon Power & Ban Self-Pardons*
+- [**Defying the Presidential Records Act Until Forced to Comply by Federal Court**](../by_topic/doge-and-civil-service-purges/court-orders-white-house-presidential-records-act-compliance-2026.md) — *Enforce Criminal Penalties for Destroying Public Records*
+- [**Weaponizing Official SSA & IRS Mass Emails for Partisan Pro-Trump Propaganda**](../by_topic/doge-and-civil-service-purges/ssa-irs-partisan-emails-praising-trump-2026.md) — *Enforce Strict Hatch Act Penalties on Agency Leadership*
+- [**EO 14440 & EO 14422: Culture-War Renaming ('Lake America' & John Wayne)**](../by_topic/press-freedom-and-censorship/eo-14422-renaming-lake-ontario-lake-america-and-john-wayne-order-2026.md) — *Restore Nonpartisan Geographic Naming Boards*
+- [**Promising Mass Preemptive Pardons to Insulate Staff Carrying Out Unlawful Orders**](../by_topic/weaponized-doj-and-rule-of-law/promising-mass-preemptive-pardons-to-staff-2026.md) — *Constitutional Ban on Corrupt & Preemptive Staff Pardons*
 
-### [Immigration Reform](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) (38)
+### [Humane Immigration Reform & Border Accountability](../../../4.%20Domestic%20Agenda/2.%20Social/3.%20Immigration%20Reform.md) (42)
 
 - [**Muslim Travel Ban (EO 13769 & EO 13780)**](../by_topic/immigration-and-border-abuses/muslim-travel-ban-eo-13769.md) — *NO BAN Act Codification & Non-Discriminatory Legal Pathways*
 - [**'Zero Tolerance' Policy Forcibly Separating 5,500+ Migrant Children**](../by_topic/immigration-and-border-abuses/zero-tolerance-family-separation.md) — *Permanent Statutory Ban on Family Separation & DOJ Prosecution of Abuses*
@@ -214,14 +233,14 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Abusing Title 42 Public-Health Authority to Expel Asylum Seekers**](../by_topic/immigration-and-border-abuses/title-42-asylum-expulsions.md) — *Statutory Bar Against Abusing Public-Health Law to Suspend Asylum*
 - [**Attempting to Terminate DACA & Strip Protections From 700,000+ Dreamers**](../by_topic/immigration-and-border-abuses/daca-termination-and-dreamer-targeting.md) — *Permanent Pathway to Citizenship for Dreamers & Long-Term Residents*
 - [**Invoking 1798 Alien Enemies Act & Renditioning Migrants to El Salvador's CECOT**](../by_topic/immigration-and-border-abuses/alien-enemies-act-and-cecot-renditions.md) — *Repeal Alien Enemies Act Abuse & Prosecute Unlawful Renditions*
-- [**Wrongful Rendition of Kilmar Abrego Garcia & Defying Supreme Court Return Order**](../by_topic/immigration-and-border-abuses/defying-abrego-garcia-court-orders.md) — *Prosecute Current ICE/CBP Officials & Enforce Contempt Sanctions*
+- [**Wrongful Rendition of Kilmar Ábrego García & Defying Supreme Court Return Order**](../by_topic/immigration-and-border-abuses/defying-abrego-garcia-court-orders.md) — *Investigate & Prosecute ICE/CBP Criminal Abuses & Enforce Contempt Sanctions*
 - [**Unconstitutional Order Stripping 14th Amendment Birthright Citizenship (EO 14160)**](../by_topic/immigration-and-border-abuses/birthright-citizenship-revocation-eo-14160.md) — *Immediate Rescission & Unconditional Defense of the 14th Amendment*
 - [**Using Guantanamo Bay Military Base as a Migrant Detention Camp**](../by_topic/immigration-and-border-abuses/guantanamo-bay-migrant-detention-camp.md) — *Close Offshore Migrant Detention & End Militarized Immigration Custody*
 - [**Authorizing ICE Raids Inside Schools, Churches & Hospitals**](../by_topic/immigration-and-border-abuses/rescinding-sensitive-locations-school-church-hospital-raids.md) — *Codify Sensitive-Locations Protections & Prosecute Unlawful Raids*
 - [**Mass Revocation of Temporary Protected Status (TPS) & CHNV Humanitarian Parole**](../by_topic/immigration-and-border-abuses/stripping-tps-and-humanitarian-parole.md) — *Restore TPS, Humanitarian Parole & ~1M/Year Legal Immigration Pathways*
 - [**Indefinite Suspension of U.S. Refugee Resettlement & Abandoning Afghan Allies**](../by_topic/immigration-and-border-abuses/dismantling-us-refugee-resettlement.md) — *Restore Vetted Refugee Admissions & Honor Afghan Ally Commitments*
 - [**Surge in ICE In-Custody Deaths & For-Profit Private Detention Expansion**](../by_topic/immigration-and-border-abuses/ice-in-custody-deaths-and-private-prison-expansion.md) — *Ban Private Detention Contracts & Prosecute ICE/Contractor Neglect*
-- [**Fatal CBP Shootings, High-Speed Pursuits & Border Patrol Impunity**](../by_topic/immigration-and-border-abuses/fatal-cbp-pursuits-and-use-of-force-impunity.md) — *Prosecute Current ICE & CBP Officials, End Qualified Immunity & Reform Use of Force*
+- [**Fatal CBP Shootings, High-Speed Pursuits & Border Patrol Impunity**](../by_topic/immigration-and-border-abuses/fatal-cbp-pursuits-and-use-of-force-impunity.md) — *Investigate & Prosecute ICE & CBP Criminal Abuses, End Qualified Immunity & Reform Use of Force*
 - [**Handing Over 40%+ of the Southern Border to Active-Duty Military Zones**](../by_topic/immigration-and-border-abuses/militarizing-southern-border-and-domestic-troops.md) — *Restore Posse Comitatus Firewall & Civilian Border Stewardship*
 - [**Deporting U.S. Citizen Children & Wrongfully Detaining American Citizens**](../by_topic/immigration-and-border-abuses/deporting-us-citizen-children-and-arresting-citizens.md) — *Criminal Prosecution of Unlawful ICE Detentions & Ironclad Due Process*
 - [**Kids in Cages: Inhumane Clint & Ursula Detention Conditions**](../by_topic/immigration-and-border-abuses/kids-in-cages-clint-ursula-detention.md) — *Enforce Humane Detention Standards & End Child Caging*
@@ -246,8 +265,12 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Aggressive Workplace, Farm & Day-Laborer Immigration Sweeps**](../by_topic/immigration-and-border-abuses/warrantless-workplace-farm-and-home-depot-sweeps.md) — *Ban Racial-Profiling Sweeps & Protect Workers with Labor Rights*
 - [**Purging 100+ Immigration Judges & Proclamation 10888 Asylum Ban**](../by_topic/immigration-and-border-abuses/firing-100-immigration-judges-and-proclamation-10888-asylum-ban.md) — *Create Independent Article I Immigration Courts & Restore Asylum Law*
 - [**Mass Revocation of International Student Visas Over Campus Speech**](../by_topic/education-and-campus-attacks/revoking-international-student-visas-and-sevis-records.md) — *First Amendment Due Process & Open Scholarly Exchange*
+- [**Whistleblower Exposes Insider Ties to Private Deportation Contractor**](../by_topic/corruption-and-self-dealing/private-deportation-contractor-whistleblower-scandal-2026.md) — *Abolish For-Profit Deportation & Prosecute Abuses*
+- [**EOs 14418 & 14419: Escalating the Assault on 14th Amendment Birthright Citizenship**](../by_topic/immigration-and-border-abuses/eo-14418-14419-escalating-attack-on-birthright-citizenship-2026.md) — *Defend 14th Amendment Birthright Citizenship*
+- [**EO 14442: Ideological Visa & Green Card Bans ('Foreign Extremism')**](../by_topic/immigration-and-border-abuses/eo-14442-foreign-extremism-entry-ban-and-vetting-crackdown-2026.md) — *End Ideological Visa Screening & Restore Due Process*
+- [**ICE Shock Gloves, Detention Hunger Strikes & Re-Arresting Immigrants After Release**](../by_topic/immigration-and-border-abuses/ice-shock-gloves-hunger-strikes-and-rearrests-after-release-2026.md) — *Abolish Abusive ICE Operations & Investigate & Prosecute Criminal Abuses*
 
-### [Surplus extraction (corporate)](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) (30)
+### [Corporate Power & One Public Option](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/3.%20Surplus%20extraction%20%28corporate%29.md) (31)
 
 - [**Shutting Down the Consumer Financial Protection Bureau (CFPB)**](../by_topic/labor-unions-and-consumer-protection/shutting-down-cfpb-and-halting-consumer-protection.md) — *Fully Fund & Empower the CFPB Against Predatory Finance*
 - [**Killing the \$5 Bank Overdraft Cap & \$8 Credit-Card Late-Fee Limit**](../by_topic/labor-unions-and-consumer-protection/repealing-bank-overdraft-and-credit-card-late-fee-caps.md) — *Statutorily Ban Junk Fees, Usurious Rates & Predatory Banking*
@@ -273,12 +296,13 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Dropped Enforcement Case: Consensys (SEC)**](../by_topic/corporate-enforcement-drops/dropped-case-consensys.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
 - [**Dropped Enforcement Case: Citibank (CFPB)**](../by_topic/corporate-enforcement-drops/dropped-case-citibank.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
 - [**Dropped Enforcement Case: Wells Fargo (CFPB)**](../by_topic/corporate-enforcement-drops/dropped-case-wells-fargo.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
-- [**Dropped Enforcement Case: Polymarket (DOJ)**](../by_topic/corporate-enforcement-drops/dropped-case-polymarket.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
+- [**Dropped Enforcement Case: Polymarket (CFTC & DOJ)**](../by_topic/corporate-enforcement-drops/dropped-case-polymarket.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
 - [**Dropped Enforcement Case: Capital One (DOJ Antitrust)**](../by_topic/corporate-enforcement-drops/dropped-case-capital-one.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
 - [**Dropped Enforcement Case: Binance (DOJ)**](../by_topic/corporate-enforcement-drops/dropped-case-binance.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
 - [**Dropped Enforcement Case: Halkbank (DOJ)**](../by_topic/corporate-enforcement-drops/dropped-case-halkbank.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
 - [**Dropped Enforcement Case: Crypto.com (SEC)**](../by_topic/corporate-enforcement-drops/dropped-case-crypto-com.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
 - [**Dropped Enforcement Case: Coinbase (SEC)**](../by_topic/corporate-enforcement-drops/dropped-case-coinbase.md) — *Re-File Dropped Financial/Crypto Cases & Restore CFPB/SEC Enforcement*
+- [**SEC Moves to Rescind Rule 14a-8 Shareholder Proposal Rights**](../by_topic/labor-unions-and-consumer-protection/sec-gutting-rule-14a-8-shareholder-accountability-2026.md) — *Strengthen Worker & Shareholder Corporate Governance*
 
 ### [Free National Healthcare](../../../4.%20Domestic%20Agenda/6.%20Healthcare/1.%20Universal%20Access/2.%20Free%20National%20Healthcare.md) (20)
 
@@ -303,9 +327,9 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Dropped Enforcement Case: Pfizer (DOJ)**](../by_topic/corporate-enforcement-drops/dropped-case-pfizer.md) — *End Pharma Monopoly Leniency & Prosecute Healthcare Fraud*
 - [**Dropped Enforcement Case: Merck (DOJ)**](../by_topic/corporate-enforcement-drops/dropped-case-merck.md) — *End Pharma Monopoly Leniency & Prosecute Healthcare Fraud*
 
-### [Voting rights](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md) (20)
+### [Voting Rights & Nonpartisan Elections](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/2.%20Voting%20rights.md) (23)
 
-- [**Seven-State Fraudulent Fake Electors Conspiracy**](../by_topic/election-subversion-and-jan-6/seven-state-fake-electors-scheme.md) — *National Popular Vote & Ironclad Electoral Count Enforcement*
+- [**The Seven-State Fake-Elector Scheme**](../by_topic/election-subversion-and-jan-6/seven-state-fake-electors-scheme.md) — *National Popular Vote & Ironclad Electoral Count Enforcement*
 - [**USPS Mail-Sorting Machine Dismantling Ahead of 2020 Election**](../by_topic/election-subversion-and-jan-6/usps-dejoy-2020-mail-ballot-sabotage.md) — *Universal Vote-by-Mail Standards & Postal Service Protection*
 - [**Firing CISA Director Chris Krebs & Dismantling Election-Security Defense**](../by_topic/election-subversion-and-jan-6/firing-cisa-director-chris-krebs-and-gutting-election-security.md) — *Restore CISA Election Defense & Independent Cybersecurity Audits*
 - [**EO 14248 Unlawful Presidential Overhaul of Voter Registration & Mail Ballots**](../by_topic/election-subversion-and-jan-6/eo-14248-voting-restrictions-and-citizenship-barriers.md) — *Automatic Voter Registration, VRA Restoration & Federal Ballot Access*
@@ -315,7 +339,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Roger Stone Coordinating With WikiLeaks on Stolen Emails**](../by_topic/election-subversion-and-jan-6/roger-stone-wikileaks-coordination.md) — *Defend Election Integrity Against Foreign Cyber Sabotage*
 - [**Kris Kobach's Sham Voter Fraud Commission**](../by_topic/election-subversion-and-jan-6/kobach-sham-voter-fraud-commission.md) — *Federal Voting Rights Protection & Data Privacy*
 - [**Blocking Bipartisan Election-Security Legislation After 2016**](../by_topic/election-subversion-and-jan-6/blocking-election-security-bills-2019.md) — *Mandatory Paper Ballots & Federal Election Security Funding*
-- [**Floating Unconstitutionally Delaying the 2020 Election**](../by_topic/election-subversion-and-jan-6/floating-delaying-2020-election.md) — *Protect Fixed Election Dates & Peaceful Transfer of Power*
+- [**Suggesting an Unconstitutional Delay of the 2020 Election**](../by_topic/election-subversion-and-jan-6/floating-delaying-2020-election.md) — *Protect Fixed Election Dates & Peaceful Transfer of Power*
 - [**Urging North Carolina Supporters to Commit Felony Double Voting**](../by_topic/election-subversion-and-jan-6/telling-supporters-to-vote-twice.md) — *Criminal Accountability for Election Interference & Incitement*
 - [**Court-Blocked SAVE & SSA National Voter-Purge Database**](../by_topic/election-subversion-and-jan-6/court-blocked-save-voter-purge-citizenship-database.md) — *Ban Unlawful Federal Voter-Purge Databases & Enforce Privacy Act*
 - [**Voter-Suppression EO Lawsuits: NAACP, LULAC, DNC & DSCC v. Trump**](../by_topic/election-subversion-and-jan-6/voting-rights-lawsuits-naacp-lulac-dnc-dscc-v-trump.md) — *Codify National Voter Registration Protections & Federal Voting Rights Act*
@@ -325,8 +349,11 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Pressuring GOP-Led States into Extreme Mid-Decade Gerrymandering**](../by_topic/election-subversion-and-jan-6/pressuring-states-into-extreme-mid-decade-gerrymandering.md) — *Mandate Independent Redistricting Commissions & Ban Mid-Decade Maps*
 - [**DOJ Pressure & Intimidation of County Clerks and Secretaries of State**](../by_topic/election-subversion-and-jan-6/intimidating-county-clerks-and-state-secretaries-of-state.md) — *Strengthen Federal Protections & Physical Security for Election Workers*
 - [**Threatening to Repeal D.C. Home Rule & Seize Local Metropolitan Police**](../by_topic/weaponized-doj-and-rule-of-law/threatening-to-seize-dc-home-rule-and-police.md) — *Grant D.C. Statehood & Full Democratic Self-Governance*
+- [**DOJ's Largest-Ever Partisan Midterm Election-Monitor Push & Leo Terrell Abuses**](../by_topic/election-subversion-and-jan-6/doj-largest-ever-partisan-midterm-election-monitors-2026.md) — *Protect Nonpartisan Election Administration*
+- [**Firing Election Assistance Commission & Unlawful DHS SAVE Voter-Purge Database**](../by_topic/election-subversion-and-jan-6/firing-election-assistance-commission-and-dhs-save-voter-purge-2026.md) — *Outlaw Mass Voter Purges & Restore EAC Independence*
+- [**Conditioning North Carolina Disaster Aid on GOP Midterm Wins**](../by_topic/election-subversion-and-jan-6/threatening-north-carolina-disaster-aid-for-midterm-wins-2026.md) — *Criminalize Quid-Pro-Quo Threats Over Federal Aid*
 
-### [Disease Prevention, Pandemic Preparedness](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md) (18)
+### [Disease Prevention, Pandemic Preparedness](../../../4.%20Domestic%20Agenda/6.%20Healthcare/2.%20Disease.md) (19)
 
 - [**Deliberately Downplaying COVID-19 & Pushing to 'Slow the Testing Down'**](../by_topic/healthcare-covid-and-public-health/covid-19-downplaying-and-testing-suppression.md) — *Censorship-Proof Pandemic Early Warning & Scientific Independence*
 - [**Forcing States Into PPE Bidding Wars & Seizing Hospital Medical Supplies**](../by_topic/healthcare-covid-and-public-health/covid-ppe-hoarding-and-state-bidding-wars.md) — *Public Domestic Medical Manufacturing & Strategic Reserves*
@@ -346,6 +373,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Gutting HHS Infectious-Disease, HIV Prevention & STD Surveillance Programs**](../by_topic/healthcare-covid-and-public-health/dismantling-hhs-office-of-infectious-disease-and-hiv-prevention.md) — *Restore Federal HIV/STI Prevention & Free PrEP Access*
 - [**Clawing Back \$1B+ in Pandemic-Preparedness & Local Health Grants**](../by_topic/healthcare-covid-and-public-health/canceling-1b-pandemic-preparedness-and-flu-surveillance-grants.md) — *Lock In Dedicated Local Pandemic & Disease-Surveillance Funding*
 - [**Gutting ARPA-H & National Cancer Institute Research Staff**](../by_topic/healthcare-covid-and-public-health/gutting-arpa-h-and-nci-cancer-research-staff.md) — *Restore Predictable Cancer, ARPA-H & Clinical-Trial Funding*
+- [**EOs 14407 & 14420: RFK Jr. Dismantling Core U.S. Childhood Vaccine Standards**](../by_topic/healthcare-covid-and-public-health/eo-14407-14420-rfk-jr-gutting-childhood-vaccine-schedule-2026.md) — *Restore Evidence-Based CDC/FDA Vaccine Science*
 
 ### [Waste Management](../../../4.%20Domestic%20Agenda/3.%20Environmental/4.%20Waste%20Management.md) (12)
 
@@ -362,7 +390,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Dropped Enforcement Case: Exxon Mobil and Pioneer Natural Resources (FTC)**](../by_topic/corporate-enforcement-drops/dropped-case-exxon-mobil-and-pioneer-natural-resources.md) — *Enforce Polluter-Pays Liability & Restore EPA/DOJ Environmental Cases*
 - [**Dropped Enforcement Case: Adani Green Energy Ltd and Azure Power Global (DOJ, SEC)**](../by_topic/corporate-enforcement-drops/dropped-case-adani-green-energy-ltd-and-azure-power-global.md) — *Enforce Polluter-Pays Liability & Restore EPA/DOJ Environmental Cases*
 
-### [Mitigate Impacts](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md) (11)
+### [Climate Mitigation & Environmental Protection](../../../4.%20Domestic%20Agenda/3.%20Environmental/1.%20Mitigate%20Impacts.md) (13)
 
 - [**Repealing the Clean Power Plan & Biden Power-Plant Carbon Standards**](../by_topic/climate-epa-and-public-lands/repealing-clean-power-plan-and-power-plant-carbon-rules.md) — *Restore Clean Air Act Carbon Caps & Zero-Carbon Grid Mandate*
 - [**Attacking California & Multi-State Clean Air Act Vehicle Waivers**](../by_topic/climate-epa-and-public-lands/revoking-california-clean-air-act-waiver.md) — *Protect State Clean Air Authority & National Zero-Emission Floors*
@@ -375,8 +403,10 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Dismantling the EPA Good Neighbor Cross-State Smog Rule**](../by_topic/climate-epa-and-public-lands/repealing-epa-good-neighbor-smog-plan.md) — *Enforce Cross-State Clean Air Protections & Ozone Limits*
 - [**Clawing Back \$20 Billion in EPA Greenhouse Gas Reduction Fund Awards**](../by_topic/climate-epa-and-public-lands/clawing-back-20b-epa-greenhouse-gas-reduction-fund.md) — *Protect Green Bank Funding & Local Clean-Energy Financing*
 - [**Rescinding Government-Wide CEQ NEPA Environmental-Review Rules**](../by_topic/climate-epa-and-public-lands/rescinding-ceq-nepa-implementing-rules.md) — *Restore Strong, Uniform NEPA Environmental Reviews*
+- [**CEQ Formally Rescinds Federal NEPA Environmental Review Rules Nationwide**](../by_topic/climate-epa-and-public-lands/ceq-rescinds-nepa-environmental-review-rules-2026.md) — *Restore Binding NEPA Environmental & Community Reviews*
+- [**Fall 2026 EPA/DOT Blitz: Repealing Power-Plant, Vehicle GHG & Methane Rules**](../by_topic/climate-epa-and-public-lands/epa-repeals-power-plant-carbon-vehicle-ghg-and-methane-rules-2026.md) — *Re-Enact Binding Carbon, Methane & Vehicle Standards*
 
-### [Natural Disaster Resilience](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md) (11)
+### [Natural Disaster Resilience](../../../4.%20Domestic%20Agenda/3.%20Environmental/6.%20Natural%20Disasters.md) (12)
 
 - [**Reckless Firings at FAA Aviation Safety, NOAA Weather & NNSA Nuclear Security**](../by_topic/doge-and-civil-service-purges/purging-faa-noaa-and-nuclear-safety-staff.md) — *Protect Public-Safety Scientific Agencies From Political Purges*
 - [**Canceling FEMA BRIC Pre-Disaster Grants & Hollowing Out Disaster Response**](../by_topic/doge-and-civil-service-purges/gutting-fema-disaster-mitigation-and-bric.md) — *Expand BRIC Pre-Mitigation & Fast Direct Household Disaster Recovery*
@@ -389,14 +419,15 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Diverting FEMA Disaster Relief Funds to ICE Detention**](../by_topic/taxes-debt-and-safety-net-cuts/diverting-fema-disaster-funds-to-ice-detention.md) — *Ring-Fence Disaster Relief Funds from Enforcement Diversion*
 - [**Threatening to Withhold Federal Wildfire Relief from California**](../by_topic/taxes-debt-and-safety-net-cuts/threatening-to-withhold-california-wildfire-relief.md) — *Guarantee Non-Partisan Disaster Aid to All States*
 - [**Restricting FEMA Individual Disaster Aid & Politicizing State Declarations**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-fema-individual-aid-and-politicizing-declarations.md) — *Guarantee Nonpartisan Disaster Relief & Full FEMA Funding*
+- [**FEMA Withholds Minnesota Disaster Relief in Post-Midterm Retribution**](../by_topic/taxes-debt-and-safety-net-cuts/fema-withholding-minnesota-disaster-relief-post-midterm-retribution-2026.md) — *Outlaw Political Conditions on Emergency Disaster Relief*
 
 ### [Racial Justice](../../../4.%20Domestic%20Agenda/2.%20Social/2.%20Combat%20Racial%20Inequality.md) (11)
 
-- [**Reverting Fort Liberty & Fort Moore Back to Confederate Base Names**](../by_topic/weaponized-doj-and-rule-of-law/renaming-us-military-bases-back-to-confederate-names.md) — *Enforce Congressional Naming Laws & Honor Diverse Service Members*
+- [**Restoring Confederate Names at Fort Liberty & Fort Moore**](../by_topic/weaponized-doj-and-rule-of-law/renaming-us-military-bases-back-to-confederate-names.md) — *Enforce Congressional Naming Laws & Honor Diverse Service Members*
 - [**Rescinding Federal School-Discipline Racial-Equity Guidance**](../by_topic/education-and-campus-attacks/rescinding-school-discipline-racial-equity-guidance.md) — *Restore Equitable School Discipline & Supportive Counseling*
 - [**Revoking LBJ's 1965 Civil-Rights Order (EO 11246) & Purging Federal DEI**](../by_topic/civil-rights-women-and-lgbtq/repealing-1965-equal-employment-order-and-dismantling-dei.md) — *Restore Equal-Opportunity Contracting & Anti-Discrimination Enforcement*
 - [**Purging DOJ Civil Rights Division Attorneys & Halting Hate-Crime Protections**](../by_topic/civil-rights-women-and-lgbtq/gutting-doj-civil-rights-division-and-hate-crime-enforcement.md) — *Rebuild DOJ Civil Rights Division & Aggressively Prosecute Hate Crimes*
-- [**Repealing Fair Housing Segregation & Disparate-Impact Protections**](../by_topic/civil-rights-women-and-lgbtq/gutting-fair-housing-disparate-impact-and-affh-rules.md) — *Enforce Strict Fair Housing & Disparate-Impact Civil-Rights Remedies*
+- [**Rolling Back Fair-Housing Protections Against Segregation & Disparate Impact**](../by_topic/civil-rights-women-and-lgbtq/gutting-fair-housing-disparate-impact-and-affh-rules.md) — *Enforce Strict Fair Housing & Disparate-Impact Civil-Rights Remedies*
 - [**Eliminating Minority Business Development Agency & Slashing USDA Civil Rights**](../by_topic/civil-rights-women-and-lgbtq/canceling-minority-business-and-black-farmer-relief.md) — *Close the Racial Wealth Gap & Enforce Equitable Economic Access*
 - [**Official Xenophobic Rhetoric Driving Discriminatory Federal Policy**](../by_topic/civil-rights-women-and-lgbtq/official-xenophobic-racist-rhetoric-driving-policy.md) — *Enforce Non-Discriminatory Policy & Accountability Standards*
 - [**Shutting Down EPA's EJScreen & Federal Environmental-Justice Mapping Tools**](../by_topic/civil-rights-women-and-lgbtq/rescinding-ejscreen-and-climate-equity-mapping-tools.md) — *Restore Public Environmental-Justice Mapping & Frontline Aid*
@@ -416,7 +447,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Leaking Classified Israeli Intelligence to Russian Officials in the Oval Office**](../by_topic/foreign-policy-nato-and-wars/leaking-classified-israeli-intel-to-russians-oval-office.md) — *Enforce Strict Classification & Intelligence-Sharing Discipline*
 - [**Pulling U.S. Staff & Commitments From NATO European Deterrence Planning**](../by_topic/foreign-policy-nato-and-wars/pulling-us-personnel-from-nato-deterrence-planning.md) — *Reaffirm NATO Article 5 & Allied Deterrence Commitments*
 
-### [Reforming Trade Agreements for Workers, Environment, Fair Competition](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/1.%20Trade%20Agreements.md) (9)
+### [Reforming Trade Agreements for Workers, Environment, Fair Competition](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/1.%20Trade%20Agreements.md) (10)
 
 - [**Term 1 Section 232 Steel & Aluminum Tariffs on Democratic Allies**](../by_topic/tariffs-and-trade-wars/term1-section-232-steel-aluminum-tariffs.md) — *End Abusive Section 232 Tariffs on Allies & Negotiate Green-Steel Standards*
 - [**50% Coercive Tariffs on Canada Tied to '51st State' Annexation Threats**](../by_topic/tariffs-and-trade-wars/canada-50-percent-tariff-coercion-and-51st-state.md) — *Restore Respectful North American Trade & Labor/Climate Standards*
@@ -427,8 +458,9 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Revoking India's GSP Duty-Free Trade Preferences**](../by_topic/tariffs-and-trade-wars/revoking-india-gsp-trade-preferences.md) — *Strategic Indo-Pacific Trade Cooperation*
 - [**India 25% Secondary-Sanctions Tariffs & Diplomatic Whiplash**](../by_topic/tariffs-and-trade-wars/india-25-percent-secondary-sanctions-tariffs.md) — *Replace Unilateral Tariff Coercion with Multilateral Trade Diplomacy*
 - [**Alienating South Korea, Japan & Taiwan With Transactional Tariffs & Shakedowns**](../by_topic/foreign-policy-nato-and-wars/alienating-japan-south-korea-taiwan-protectionism.md) — *Rebuild Trusted Indo-Pacific Trade & Defense Alliances*
+- [**50% Tariffs on Canada, 200% Wine Threats & 'Transshipment Scam' Trade War**](../by_topic/tariffs-and-trade-wars/fifty-percent-canada-tariffs-and-transshipment-trade-war-2026.md) — *End Erratic Unilateral Tariffs & Rebuild Allied Trade*
 
-### [Upholding International Law](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/4.%20Upholding%20International%20Law.md) (9)
+### [Upholding International Law](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/4.%20Upholding%20International%20Law.md) (10)
 
 - [**Third-Country Deportation Renditions to South Sudan, Libya, Eswatini & Panama**](../by_topic/immigration-and-border-abuses/third-country-renditions-south-sudan-libya-eswatini-panama.md) — *Ban Unlawful Third-Country Renditions & Enforce Anti-Torture Law*
 - [**Pardoning Blackwater Contractors Who Massacred 14 Iraqi Civilians**](../by_topic/weaponized-doj-and-rule-of-law/pardoning-blackwater-nisour-square-contractors.md) — *Enforce Accountability for War Crimes & Private Contractors*
@@ -439,6 +471,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Recognizing Occupied Golan Heights and Cutting UNRWA Refugee Aid**](../by_topic/foreign-policy-nato-and-wars/recognizing-golan-heights-and-cutting-unrwa-aid.md) — *Uphold International Law & Fund Humanitarian Refugee Relief*
 - [**Operation Southern Spear: Unilateral Lethal Boat Strikes in the Caribbean & Eastern Pacific**](../by_topic/foreign-policy-nato-and-wars/operation-southern-spear-caribbean-pacific-boat-strikes.md) — *End Unauthorized Lethal Strikes & Enforce Maritime Due Process*
 - [**Sanctioning Foreign Judges, ICC Prosecutors & UN Human-Rights Officials**](../by_topic/foreign-policy-nato-and-wars/sanctioning-foreign-judges-and-un-rights-officials.md) — *End Sanctions on Independent Courts & Honor International Law*
+- [**Sanctioning the President & Prosecutor of the International Criminal Court**](../by_topic/foreign-policy-nato-and-wars/sanctioning-icc-president-and-prosecutor-2026.md) — *Back International Courts & End Retaliatory Sanctions*
 
 ### [Campaign Finance](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/7.%20Campaign%20Finance.md) (8)
 
@@ -451,7 +484,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Publicly Soliciting China & Ukraine to Investigate Joe Biden**](../by_topic/election-subversion-and-jan-6/soliciting-china-and-ukraine-interference-live-tv.md) — *Criminalize Soliciting Foreign Election Interference*
 - [**Purported Firing of FEC Chair Ellen Weintraub & Campaign-Finance Paralysis**](../by_topic/election-subversion-and-jan-6/firing-fec-chair-ellen-weintraub-and-campaign-finance-collapse.md) — *Restore Independent FEC Governance & Enforce Campaign Finance Laws*
 
-### [Combating Misinformation, Disinformation, Cyber Threats](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md) (8)
+### [Combating Misinformation, Disinformation, Cyber Threats](../../../4.%20Domestic%20Agenda/5.%20Technology/2.%20Misinformation.md) (10)
 
 - [**Pushing Unproven Hydroxychloroquine & Musings on Injecting Disinfectant**](../by_topic/healthcare-covid-and-public-health/pushing-hydroxychloroquine-and-disinfectant.md) — *Combat Deadly Medical Misinformation & Protect Scientific Authority*
 - [**Ordering the Defunding of NPR, PBS & the Corporation for Public Broadcasting**](../by_topic/press-freedom-and-censorship/defunding-cpb-npr-and-pbs-public-broadcasting.md) — *Guarantee Independent, Politically Insulated Public Media Funding*
@@ -461,6 +494,8 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Sustained 'Enemy of the People' Campaign and Press Intimidation**](../by_topic/press-freedom-and-censorship/sustained-enemy-of-the-people-press-intimidation.md) — *Protect Journalists & Reject Authoritarian Anti-Press Rhetoric*
 - [**Pressuring Tech Platforms & Dismantling U.S. Disinformation Research**](../by_topic/press-freedom-and-censorship/pressuring-tech-platforms-and-disinfo-researchers.md) — *Rebuild Nonpartisan Foreign-Influence Defense & Transparency*
 - [**Cutting CPB Funding & Threatening Rural Public Radio/TV Emergency Stations**](../by_topic/press-freedom-and-censorship/cutting-cpb-threatening-local-emergency-stations.md) — *Restore Long-Term, Nonpartisan Public Broadcasting Funding*
+- [**EO 14416: Escalating Ideological Censorship Over the Smithsonian Institution**](../by_topic/press-freedom-and-censorship/eo-14416-smithsonian-ideological-takeover-2026.md) — *Protect Museum & Historical Curatorial Independence*
+- [**FCC Rule Changes Allowing Further Media Consolidation**](../by_topic/press-freedom-and-censorship/fcc-media-consolidation-giveaway-2026.md) — *Break Up Media Monopolies & Restore Local News Rules*
 
 ### [Digital Privacy](../../../4.%20Domestic%20Agenda/5.%20Technology/3.%20Protect%20Privacy.md) (8)
 
@@ -484,18 +519,19 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Repeatedly Threatening to Invoke the Insurrection Act Against U.S. Protests**](../by_topic/weaponized-doj-and-rule-of-law/threatening-to-invoke-insurrection-act-domestically.md) — *Reform the Insurrection Act to Require Rapid Congressional Approval*
 - [**Labeling Democratic Cities 'Anarchist Jurisdictions' to Cut Grants**](../by_topic/civil-rights-women-and-lgbtq/designating-democratic-cities-anarchist-jurisdictions.md) — *Bar Partisan Impoundment & Punitive Federal Grant Cuts*
 
-### [Honor the military](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/1.%20Honor%20the%20Military.md) (8)
+### [Honor the military](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/1.%20Honor%20the%20Military.md) (9)
 
 - [**Arlington National Cemetery Politicization & Historical Purges**](../by_topic/corruption-and-self-dealing/arlington-national-cemetery-politicization-and-purges.md) — *Protect Military Cemeteries from Partisan Misuse & Historical Erasure*
 - [**Purging Joint Chiefs Chair Gen. CQ Brown & Top Pentagon JAG Legal Officers**](../by_topic/weaponized-doj-and-rule-of-law/purging-joint-chiefs-and-top-military-jag-lawyers.md) — *Protect Apolitical Military Leadership & Independent JAG Legal Review*
-- [**Pardoning War Criminal Eddie Gallagher & Overruling Navy Leaders**](../by_topic/weaponized-doj-and-rule-of-law/pardoning-eddie-gallagher-overruling-navy.md) — *Protect Military Justice & Geneva Convention Accountability*
+- [**Overruling Navy Leaders in the Eddie Gallagher Court-Martial**](../by_topic/weaponized-doj-and-rule-of-law/pardoning-eddie-gallagher-overruling-navy.md) — *Protect Military Justice & Geneva Convention Accountability*
 - [**Firing Capt. Brett Crozier for Warning About a COVID Outbreak**](../by_topic/weaponized-doj-and-rule-of-law/firing-capt-brett-crozier-uss-roosevelt.md) — *Protect Whistleblower Officers & Troop Health Readiness*
 - [**Purging Women & Minority Senior Military Officers Across the Pentagon**](../by_topic/weaponized-doj-and-rule-of-law/purging-women-and-minority-senior-military-officers.md) — *Insulate Senior Military Promotions from Partisan & Demographic Purges*
 - [**Signalgate: Leaking Live Yemen War Plans in an Unsecured Commercial Signal Chat**](../by_topic/foreign-policy-nato-and-wars/hegseth-signalgate-classified-war-plans-leak.md) — *Enforce Strict Operational Security & Accountability for Senior Command*
 - [**Ignoring Reports of Russian Bounties on U.S. Troops in Afghanistan**](../by_topic/foreign-policy-nato-and-wars/ignoring-russian-bounties-us-troops-afghanistan.md) — *Prioritize Service-Member Safety Over Autocrat Appeasement*
 - [**Calling Fallen Troops 'Suckers and Losers' and Attacking Gold Star Families**](../by_topic/foreign-policy-nato-and-wars/calling-fallen-troops-suckers-losers-attacking-gold-star.md) — *Honor Veterans, Fallen Service Members & Gold Star Families*
+- [**Watchdog Calls to Impeach Defense Secretary Pete Hegseth**](../by_topic/foreign-policy-nato-and-wars/pogo-impeachment-call-defense-secretary-hegseth-2026.md) — *Restore Civilian Military Accountability & Oversight*
 
-### [Judicial](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) (8)
+### [Court Reform & Judicial Independence](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/3.%20Judicial.md) (13)
 
 - [**Pardoning Sheriff Joe Arpaio for Defying a Federal Court**](../by_topic/corruption-and-self-dealing/pardon-term1-joe-arpaio.md) — *Protect Judicial Contempt Authority & Rule of Law*
 - [**Filing 60+ Meritless Post-Election Fraud Lawsuits**](../by_topic/election-subversion-and-jan-6/sixty-plus-meritless-post-election-lawsuits.md) — *Sanction Frivolous Anti-Democratic Litigation*
@@ -505,8 +541,13 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Mass Prosecutor Resignations at SDNY & D.C. U.S. Attorney's Office**](../by_topic/weaponized-doj-and-rule-of-law/mass-prosecutor-resignations-sdny-and-dc-us-attorney.md) — *Protect Career U.S. Attorneys from Quid-Pro-Quo Dismissal Orders*
 - [**Targeting Federal Judges' Families & Public Attacks on Courts**](../by_topic/weaponized-doj-and-rule-of-law/targeting-federal-judges-families-and-attacking-scotus.md) — *Expand Judicial Security & Protect Courts from Executive Intimidation*
 - [**Suing Newsrooms & Pollsters (NYT, WSJ, CBS, ABC, Des Moines Register)**](../by_topic/press-freedom-and-censorship/trump-lawsuits-against-nyt-wsj-cbs-abc-pollster.md) — *Pass a Federal Anti-SLAPP Law Protecting Free Press*
+- [**DOJ Seeks Retaliatory Indictment of Jan. 6 Star Witness Cassidy Hutchinson**](../by_topic/weaponized-doj-and-rule-of-law/doj-attempt-indict-cassidy-hutchinson-2026.md) — *End Retaliatory Prosecutions of Congressional Witnesses*
+- [**EO 14441: Rewriting the DOJ Order of Succession to Lock In Loyalists**](../by_topic/weaponized-doj-and-rule-of-law/eo-14441-doj-order-of-succession-loyalist-lock-in-2026.md) — *Restore Senate-Confirmed DOJ Independence*
+- [**FBI Director Kash Patel Launches Retaliatory Probe of U.S. Intelligence Officials**](../by_topic/weaponized-doj-and-rule-of-law/fbi-kash-patel-investigating-intelligence-officials-2026.md) — *Firewall FBI Investigations From White House Orders*
+- [**Firing AG Pam Bondi & Installing Personal Criminal Defense Lawyer Todd Blanche**](../by_topic/weaponized-doj-and-rule-of-law/firing-pam-bondi-and-confirming-todd-blanche-attorney-general-2026.md) — *Restore Independent Justice Department Leadership*
+- [**Judge Throws Out Vindictive DOJ Indictment Against Kilmar Ábrego García**](../by_topic/weaponized-doj-and-rule-of-law/vindictive-prosecution-kilmar-abrego-garcia-dismissed-2026.md) — *Sanction Prosecutors for Vindictive Indictments*
 
-### [Lgbtq](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md) (8)
+### [LGBTQ+ Rights](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/3.%20Lgbtq.md) (8)
 
 - [**Rescinding Title IX Guidance Protecting Transgender Students**](../by_topic/education-and-campus-attacks/rescinding-transgender-student-title-ix-guidance.md) — *Enact Explicit Federal Protections for LGBTQ+ Students*
 - [**Banning & Purging Transgender Service Members from the U.S. Military**](../by_topic/civil-rights-women-and-lgbtq/banning-transgender-service-members-from-us-military.md) — *Guarantee Full Open Military Service & Equal Benefits for LGBTQ+ Troops*
@@ -517,18 +558,19 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Stripping ACA Section 1557 Healthcare Protections for Trans Patients**](../by_topic/civil-rights-women-and-lgbtq/stripping-aca-section-1557-trans-healthcare-protections.md) — *Guarantee Non-Discriminatory Healthcare Under Section 1557*
 - [**Stripping Trans & Nonbinary Health, Housing & Prison Protections Across Agencies**](../by_topic/civil-rights-women-and-lgbtq/stripping-trans-housing-health-and-prison-protections.md) — *Restore Trans Healthcare, Housing & Custodial Safety Rights*
 
-### [Overhaul Police](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) (8)
+### [Overhaul Police (FPAUDJA)](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/1.%20Overhaul%20Police.md) (9)
 
 - [**Nationwide Expansion of 287(g) Local-Police ICE Deputization**](../by_topic/immigration-and-border-abuses/nationwide-287g-local-police-ice-deputization.md) — *Repeal 287(g) & Separate Local Policing from Federal Immigration Enforcement*
 - [**Deputizing FBI, DEA, ATF & IRS Agents for Mass Immigration Raids**](../by_topic/immigration-and-border-abuses/deputizing-fbi-dea-atf-irs-agents-for-mass-immigration-raids.md) — *Keep Criminal Investigators Focused on Violent Crime, Fraud & Terror*
 - [**Tear-Gassing Peaceful Lafayette Square Protesters for a Photo-Op**](../by_topic/weaponized-doj-and-rule-of-law/lafayette-square-peaceful-protester-assault.md) — *FPAUDJA: End Qualified Immunity, Demilitarize Police & Protect Peaceful Assembly*
-- [**Freezing & Dropping DOJ Police Consent Decrees (Minneapolis, Louisville & Nationwide)**](../by_topic/weaponized-doj-and-rule-of-law/ending-doj-police-consent-decrees.md) — *Enact FPAUDJA: End Qualified Immunity, Abolish Police Unions & Disarm Police*
+- [**Freezing & Dropping DOJ Police Consent Decrees (Minneapolis, Louisville & Nationwide)**](../by_topic/weaponized-doj-and-rule-of-law/ending-doj-police-consent-decrees.md) — *Enact FPAUDJA: End Qualified Immunity, Abolish Police Unions & Disarm Militarized Police*
 - [**Deploying Unmarked Federal Agents in Portland & Federalizing Troops in Los Angeles**](../by_topic/weaponized-doj-and-rule-of-law/deploying-unmarked-federal-agents-portland-and-la-troops.md) — *Outlaw Secret Police Tactics & Strictly Restrict Domestic Military Deployment*
 - [**Cutting Grants to Fight Neo-Nazi & White-Supremacist Terrorism**](../by_topic/weaponized-doj-and-rule-of-law/cutting-domestic-extremism-prevention-grants.md) — *Restore Domestic Terrorism Prevention & Extremism Monitoring*
 - [**Gutting ATF Gun-Trafficking Enforcement & Gun-Safety Rules**](../by_topic/weaponized-doj-and-rule-of-law/gutting-atf-gun-trafficking-enforcement-while-militarizing-raids.md) — *Restore ATF Oversight of Rogue Gun Dealers & Ban Ghost Guns*
 - [**Term 1 Rollback of DOJ Policing Oversight and Consent Decrees**](../by_topic/civil-rights-women-and-lgbtq/rolling-back-doj-policing-oversight-term-1.md) — *Restore DOJ Pattern-or-Practice Probes & Binding Consent Decrees*
+- [**EO 14443: 'National Compact to Defeat Violent Crime' Coercing State Policing**](../by_topic/weaponized-doj-and-rule-of-law/eo-14443-federal-crime-compact-coercing-states-2026.md) — *Demilitarize Policing & Restore Local Justice Autonomy*
 
-### [Race, Religion, Ethnicity, Gender, Orientation, Ableness](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md) (8)
+### [Equal Rights & Anti-Discrimination](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/1.%20Race,%20Religion,%20Ethnicity,%20Gender,%20Orientation,%20Ableness.md) (9)
 
 - [**Arresting Legal Residents & Students Over Speech: Khalil, Ozturk & Mahdawi**](../by_topic/immigration-and-border-abuses/detaining-legal-residents-over-speech-khalil-ozturk-mahdawi.md) — *Repeal Ideological Deportation Clauses & Protect First Amendment Speech*
 - [**Charlottesville 'Very Fine People on Both Sides' After Neo-Nazi Murder**](../by_topic/weaponized-doj-and-rule-of-law/charlottesville-very-fine-people-response.md) — *Condemn White Supremacy & Enforce Civil Rights Protections*
@@ -538,6 +580,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Gutting Federal Disability-Rights Enforcement & Special-Education Oversight**](../by_topic/civil-rights-women-and-lgbtq/weakening-ada-disability-rights-and-special-ed-oversight.md) — *Fully Fund IDEA, Community Living & Enforce Strict ADA Accessibility*
 - [**Removing Racial, Gender & LGBTQ+ Demographic Data from Federal Surveys**](../by_topic/civil-rights-women-and-lgbtq/removing-demographic-and-lgbtq-data-from-federal-surveys.md) — *Mandate Transparent, Inclusive Federal Demographic Data*
 - [**Designating English-Only & Revoking Federal Language-Access Directives (EO 14224)**](../by_topic/civil-rights-women-and-lgbtq/eo-14224-english-only-language-access-rollback.md) — *Restore Multilingual Government & Emergency Access*
+- [**Court Blocks USDA Secretary Brooke Rollins From Proselytizing Federal Workers**](../by_topic/civil-rights-women-and-lgbtq/usda-secretary-rollins-proselytizing-federal-workers-2026.md) — *Enforce Separation of Church & State in Federal Workplaces*
 
 ### [Tuition Free College](../../../4.%20Domestic%20Agenda/2.%20Social/6.%20Improve%20Education/1.%20Tuition%20Free%20College.md) (8)
 
@@ -561,7 +604,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Gutting Federal Library (IMLS), Museum, Arts (NEA) & Humanities (NEH) Agencies**](../by_topic/press-freedom-and-censorship/gutting-imls-libraries-museums-nea-and-neh.md) — *Protect & Expand Federal Funding for Public Libraries, Arts & Humanities*
 - [**Banning Hundreds of Books Across DoDEA Schools & the U.S. Naval Academy**](../by_topic/press-freedom-and-censorship/dodea-and-naval-academy-book-bans.md) — *Ban Federal Censorship & Protect School Library Freedom*
 
-### [Biodiversity Restoration](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md) (7)
+### [Biodiversity Restoration](../../../4.%20Domestic%20Agenda/3.%20Environmental/5.%20Biodiversity.md) (8)
 
 - [**Slashing Bears Ears & Grand Staircase-Escalante National Monuments**](../by_topic/climate-epa-and-public-lands/slashing-bears-ears-and-grand-staircase-monuments.md) — *Permanent Monument Protections & Co-Management With Tribal Nations*
 - [**Gutting Endangered Species Act Habitat & Listing Rules**](../by_topic/climate-epa-and-public-lands/gutting-endangered-species-act-protections.md) — *Strengthen the Endangered Species Act & 30x30 Habitat Restoration*
@@ -570,8 +613,9 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Opening the Northeast Canyons Marine Monument to Commercial Fishing**](../by_topic/climate-epa-and-public-lands/shrinking-northeast-canyons-marine-monument.md) — *Restore Full Marine Monument & Deep-Sea Habitat Protections*
 - [**Opening Alaska's NPR-A & Western Sage-Grouse Habitat to Oil & Gas Leasing**](../by_topic/climate-epa-and-public-lands/leasing-alaska-npra-and-sage-grouse-habitat.md) — *Safeguard Arctic Reserves & Western Wildlife Corridors*
 - [**Ordering Accelerated Clear-Cut Logging Across National Forests (EO 14225)**](../by_topic/climate-epa-and-public-lands/eo-14225-accelerated-national-forest-logging.md) — *Protect Old-Growth Forests & Science-Based Wildfire Management*
+- [**Forcing U.S. Forest Service Headquarters Relocation to Purge Career Experts**](../by_topic/doge-and-civil-service-purges/forest-service-headquarters-relocation-purge-2026.md) — *Reverse Political Relocations & Rebuild Forest Service Staff*
 
-### [Fostering Responsible Technological Innovation](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md) (7)
+### [Fostering Responsible Technological Innovation](../../../4.%20Domestic%20Agenda/5.%20Technology/1.%20Encourage%20Innovation.md) (8)
 
 - [**Eliminating GSA's 18F Digital Services Unit & Public Tech Infrastructure**](../by_topic/doge-and-civil-service-purges/doge-dismantling-18f-and-federal-tech-modernization.md) — *Build Open-Source In-House Public Digital Infrastructure*
 - [**Gutting NSF STEM Grants, Peer Review & Career Scientific Staff**](../by_topic/doge-and-civil-service-purges/gutting-nsf-stem-grants-and-firing-scientific-staff.md) — *Restore Merit-Based NSF Peer Review & Long-Term Basic Science Funding*
@@ -580,8 +624,9 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Overhauling the \$42.5B BEAD Rural Broadband Program to Sideline Fiber & Municipal Networks**](../by_topic/taxes-debt-and-safety-net-cuts/overhauling-bead-rural-broadband-against-fiber-and-munis.md) — *Invest in Open Fiber & Municipal Rural Broadband*
 - [**Freezing Federal Arts, Humanities & STEM Fellowships at Public Universities**](../by_topic/education-and-campus-attacks/freezing-neh-nea-nsf-university-fellowships.md) — *Protect Peer-Reviewed STEM, Arts & Humanities Fellowships*
 - [**Repealing Net Neutrality & Threatening Independent Federal Economic Statistics**](../by_topic/press-freedom-and-censorship/repealing-net-neutrality-and-suppressing-economic-data.md) — *Restore Net Neutrality & Statutory Independence of Federal Data Agencies*
+- [**NSF Impounds \$1.4B in Science Grants & Chills Foreign Student Enrollment**](../by_topic/education-and-campus-attacks/nsf-impounding-1-4-billion-federal-research-grants-2026.md) — *Restore Full NSF Science Funding & Global Research Talent*
 
-### [PTO, Safety](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/4.%20PTO,%20Safety.md) (7)
+### [Paid Leave & Workplace Safety](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/4.%20PTO,%20Safety.md) (7)
 
 - [**Shutting Down NIOSH Worker-Health, Black-Lung & Mine-Safety Labs**](../by_topic/healthcare-covid-and-public-health/shutting-down-niosh-worker-health-and-black-lung-labs.md) — *Fully Restore NIOSH Worker-Health, Mine-Safety & 9/11 Care Programs*
 - [**Blocking Overtime Pay Protections for Millions of Salaried Workers**](../by_topic/labor-unions-and-consumer-protection/gutting-overtime-pay-eligibility-for-millions-of-workers.md) — *Enforce Strict 1.5x Overtime Over 8 Hours/Day & 40 Hours/Week*
@@ -600,7 +645,7 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Sharpiegate: Doctored Hurricane Map and NOAA Gag Threat**](../by_topic/press-freedom-and-censorship/sharpiegate-doctored-noaa-hurricane-map-nws-gag.md) — *Enact Binding Scientific Integrity Laws Shielding Forecasters*
 - [**Suppressing Federal Climate, Health & Labor Datasets and Advisory Boards**](../by_topic/press-freedom-and-censorship/suppressing-federal-science-data-and-advisory-boards.md) — *Legally Protect Federal Statistics & Scientific Advisory Boards*
 
-### [Inflation](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md) (6)
+### [Anti-Inflation & Fair Trade](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/4.%20Inflation.md) (7)
 
 - [**Term 1 Section 301 China Trade War Taxing \$360B+ in Goods**](../by_topic/tariffs-and-trade-wars/term1-section-301-china-trade-war.md) — *Targeted Friend-Shoring & Domestic Investment Over Regressive Consumer Tariffs*
 - [**2025 IEEPA Emergency 25% Tariffs on Canada & Mexico**](../by_topic/tariffs-and-trade-wars/term2-ieepa-canada-mexico-25-percent-tariffs.md) — *Day-One Rescission of Unlawful IEEPA Blanket Tariffs*
@@ -608,12 +653,13 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Abrupt Repeal of Duty-Free De Minimis Treatment for Everyday Parcels**](../by_topic/tariffs-and-trade-wars/de-minimis-exemption-repeal.md) — *Targeted Forced-Labor & Safety Customs Rules Without Regressive Fees*
 - [**Section 201 Washing-Machine & Solar-Panel Tariffs**](../by_topic/tariffs-and-trade-wars/washing-machine-and-solar-panel-tariffs.md) — *Target Subsidies & Invest in Clean Manufacturing Instead of Broad Taxes*
 - [**White House Attacks on Amazon for Disclosing Tariff Price Impacts**](../by_topic/tariffs-and-trade-wars/attacking-amazon-over-showing-tariff-price-impacts.md) — *Protect Consumer Price Transparency & Ban Retaliation Against Speech*
+- [**Supreme Court 6–3 Strike-Down of IEEPA Tariffs & New Tariff Workarounds**](../by_topic/tariffs-and-trade-wars/scotus-strikes-down-ieepa-tariffs-6-3-defiance-2026.md) — *Repeal Unlawful Emergency Tariffs & Lower Consumer Costs*
 
 ### [Unions](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/1.%20Unions.md) (6)
 
 - [**Dismantling the Federal Mediation & Conciliation Service (FMCS)**](../by_topic/doge-and-civil-service-purges/dismantling-fmcs-federal-labor-mediation-service.md) — *Restore Neutral Federal Labor Mediation & Protect Collective Bargaining*
 - [**Unlawfully Firing NLRB Member Gwynne Wilcox & Paralyzing Labor Law**](../by_topic/labor-unions-and-consumer-protection/unlawful-firing-of-nlrb-member-gwynne-wilcox.md) — *Pass the PRO Act, Restore Independent NLRB & Ban Captive-Audience Union Busting*
-- [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) — *Codify Unconditional Federal & Public-Sector Collective Bargaining*
+- [**Stripping Collective Bargaining Rights from Over 1 Million Federal Workers**](../by_topic/labor-unions-and-consumer-protection/stripping-federal-worker-collective-bargaining-rights.md) — *Restore Unlawfully Revoked Federal Worker Rights & Codify Statutory Pay, Pension & Merit Protections*
 - [**Undercutting the FTC Noncompete Ban & Airline Consumer Compensation**](../by_topic/labor-unions-and-consumer-protection/blocking-federal-noncompete-ban-and-airline-refund-protections.md) — *Statutorily Ban Noncompetes & Enforce Strict Passenger Rights*
 - [**Term 1 NLRB Rollbacks Gutting Organizing and Joint-Employer Rules**](../by_topic/labor-unions-and-consumer-protection/anti-union-term-1-nlrb-rollbacks.md) — *Pass the PRO Act & Restore Independent NLRB Enforcement*
 - [**Repealing the Union-Buster Persuader Disclosure Rule**](../by_topic/labor-unions-and-consumer-protection/repealing-union-buster-persuader-disclosure-rule.md) — *Require Full Disclosure of Anti-Union Consultant Spending*
@@ -629,18 +675,20 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 ### [Global Democracy, Human Rights](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/1.%20Democracy%20and%20Human%20Rights.md) (5)
 
 - [**Punitive Tariffs on Brazil to Intimidate Courts Prosecuting Bolsonaro**](../by_topic/tariffs-and-trade-wars/brazil-punitive-tariffs-over-bolsonaro-prosecution.md) — *Ban Using U.S. Trade Taxes to Shield Foreign Authoritarian Allies*
-- [**Dismantling Voice of America, Radio Free Europe & Radio Free Asia**](../by_topic/press-freedom-and-censorship/dismantling-voice-of-america-and-radio-free-asia.md) — *Protect Firewall-Protected Independent International Broadcasting*
+- [**Dismantling Voice of America, Radio Free Europe & Radio Free Asia**](../by_topic/press-freedom-and-censorship/dismantling-voice-of-america-and-radio-free-asia.md) — *Protect International Public Broadcasters From Political Interference*
 - [**Dismantling Voice of America & RFE/RL International Language Services**](../by_topic/press-freedom-and-censorship/dismantling-voa-and-rferl-language-services.md) — *Restore Independent International Public Broadcasting*
 - [**Starving NED, IRI & NDI Global Democracy-Support Programs**](../by_topic/foreign-policy-nato-and-wars/cutting-ned-iri-ndi-democracy-support-programs.md) — *Restore Bipartisan Global Democracy & Dissident Support*
 - [**Politicizing State Dept. Human-Rights Reports to Whitewash Allied Autocrats**](../by_topic/foreign-policy-nato-and-wars/politicizing-state-dept-human-rights-reports.md) — *Restore Objective, Nonpartisan Human-Rights Reporting*
 
-### [Legislative](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md) (5)
+### [Congressional Oversight & Legislative Reform](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/4.%20Legislative.md) (7)
 
 - [**2020 Census Manipulation & Attempted Exclusion of Residents From Apportionment**](../by_topic/election-subversion-and-jan-6/2020-census-citizenship-question-and-undercount.md) — *Independent Non-Partisan Census Bureau & House Expansion*
 - [**Purging Librarian of Congress Carla Hayden & Copyright Register Shira Perlmutter**](../by_topic/doge-and-civil-service-purges/firing-librarian-of-congress-carla-hayden-and-shira-perlmutter.md) — *Shield Legislative-Branch Cultural & Copyright Officers from White House Firing*
 - [**Unlawful Executive Tariff Overreach Challenged in Court of International Trade**](../by_topic/tariffs-and-trade-wars/court-of-international-trade-tariff-overreach.md) — *Reclaim Congressional Constitutional Authority Over Tariffs & Taxes*
 - [**SCOTUS Ruling Striking Down IEEPA Tariffs & Immediate Replacement Evasion**](../by_topic/tariffs-and-trade-wars/scotus-learning-resources-striking-ieepa-tariffs-and-evasion.md) — *Restore Exclusive Congressional Authority Over Tariffs & Trade Taxes*
 - [**Blanket Stonewalling of Congressional Subpoenas & Impeachment Witnesses**](../by_topic/weaponized-doj-and-rule-of-law/blocking-congressional-subpoenas-impeachment.md) — *Enforceable Congressional Subpoena Power & Fast-Track Judicial Review*
+- [**EO 14439: Gagging Federal Contractors From Answering Congressional Subpoenas**](../by_topic/corruption-and-self-dealing/eo-14439-gagging-federal-contractors-congressional-subpoenas-2026.md) — *Restore Congressional Subpoena Power & Oversight*
+- [**Slowing & Halting Intelligence Sharing With Congress**](../by_topic/foreign-policy-nato-and-wars/halting-intelligence-sharing-with-congress-2026.md) — *Enforce Mandatory Intelligence-Committee Briefings*
 
 ### [Minimum Wage](../../../4.%20Domestic%20Agenda/1.%20Economic/2.%20Employment/4.%20Worker%20Protections/2.%20Minimum%20Wage.md) (5)
 
@@ -654,25 +702,27 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 
 - [**Revolving-Door IRS Commissioner Chaos Amid DOGE Power Struggles**](../by_topic/doge-and-civil-service-purges/forcing-acting-irs-commissioner-turnover-and-doge-clashes.md) — *Restore Stable IRS Leadership & Fund Billionaire Tax Enforcement*
 - [**2017 Tax Cuts and Jobs Act (TCJA) Billionaire & Corporate Giveaway**](../by_topic/taxes-debt-and-safety-net-cuts/2017-tax-cuts-and-jobs-act-billionaire-giveaway.md) — *Repeal Billionaire Giveaways & Enact Progressive Wealth/Corporate Taxes*
-- [**Killing Free IRS Direct File & Firing Billionaire Tax Auditors**](../by_topic/taxes-debt-and-safety-net-cuts/killing-free-irs-direct-file-and-gutting-billionaire-audits.md) — *Permanent Free Direct File & Mandatory Ultra-Wealthy Audits*
+- [**Ending Free IRS Direct File & Firing IRS Auditors Investigating Billionaires**](../by_topic/taxes-debt-and-safety-net-cuts/killing-free-irs-direct-file-and-gutting-billionaire-audits.md) — *Permanent Free Direct File & Mandatory Ultra-Wealthy Audits*
 - [**Capping the SALT Deduction to Punish Blue-State Taxpayers**](../by_topic/taxes-debt-and-safety-net-cuts/salt-deduction-cap-punishing-blue-state-families.md) — *Restore Fair, Non-Partisan Progressive Tax Deductions*
 - [**Opportunity Zone Tax Shelters Enriching Billionaire Real Estate Developers**](../by_topic/taxes-debt-and-safety-net-cuts/opportunity-zone-billionaire-real-estate-shelters.md) — *Close Capital-Gains Tax Shelters & Require Community Accountability*
 
-### [Reforming U.S. Development Assistance](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/9.%20Development%20Assistance.md) (5)
+### [Reforming U.S. Development Assistance](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/9.%20Development%20Assistance.md) (6)
 
 - [**Unlawful Shutdown & Dismantling of USAID**](../by_topic/doge-and-civil-service-purges/unlawful-dismantling-of-usaid.md) — *Restore Statutory USAID & Rebuild Global Humanitarian Relief*
 - [**Gutting the Woodrow Wilson Center & U.S. African Development Foundation**](../by_topic/doge-and-civil-service-purges/dismantling-woodrow-wilson-center-and-african-development-foundation.md) — *Protect Congressionally Chartered Research & Grassroots Aid Agencies*
 - [**Freezing PEPFAR HIV Medicine, Malaria & Global Famine Relief**](../by_topic/foreign-policy-nato-and-wars/dismantling-pepfar-and-global-humanitarian-aid.md) — *Fully Restore PEPFAR, Global Health Diplomacy & Humane Aid*
 - [**Cutting Hundreds of Millions in Central America Humanitarian Aid**](../by_topic/foreign-policy-nato-and-wars/cutting-central-america-humanitarian-aid-2019.md) — *Invest in Root-Cause Stability & Anti-Corruption Aid*
 - [**Dismantling USAID Disaster-Response (DART) Teams Worldwide**](../by_topic/foreign-policy-nato-and-wars/dismantling-usaid-dart-disaster-response-teams.md) — *Rebuild USAID DART Rapid-Response Humanitarian Capacity*
+- [**Killing \$45 Million in Life-Saving U.S. HIV Response Aid to Namibia**](../by_topic/healthcare-covid-and-public-health/ending-45-million-namibia-hiv-aid-2026.md) — *Restore PEPFAR & Global Life-Saving Health Aid*
 
-### [Responsibly Ending Current Wars](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/3.%20Ending%20Current%20Wars.md) (5)
+### [Responsibly Ending Current Wars](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/3.%20Ending%20Current%20Wars.md) (6)
 
 - [**Term 2 Ukraine Aid & Intelligence Freeze, Oval Office Ambush & Kremlin Alignment**](../by_topic/foreign-policy-nato-and-wars/term-2-ukraine-aid-freeze-and-oval-office-ambush.md) — *Unwavering Support for Democratic Sovereignty & Just Peace in Ukraine*
 - [**Signing the Doha Deal With the Taliban & Freeing 5,000 Taliban Fighters**](../by_topic/foreign-policy-nato-and-wars/doha-taliban-deal-bypassing-afghan-government.md) — *Responsible Diplomatic Transitions Protecting Allies & Refugees*
 - [**Proposing Forced Displacement of Gaza's Population & Lifting Bomb Restraints**](../by_topic/foreign-policy-nato-and-wars/gaza-forced-displacement-plan-and-lifting-weapons-restraints.md) — *Enforce Leahy Law Human-Rights Conditions & Negotiated Palestinian/Israeli Peace*
 - [**Vetoing the Bipartisan Congress Yemen War-Powers Resolution**](../by_topic/foreign-policy-nato-and-wars/vetoing-bipartisan-yemen-war-powers-resolution.md) — *Restore Congressional War Powers & End Unauthorized Conflicts*
 - [**Slashing Global Refugee Assistance & UN Peacekeeping Contributions**](../by_topic/foreign-policy-nato-and-wars/slashing-global-refugee-and-un-peacekeeping-aid.md) — *Fully Fund Refugee Relief & UN Peacekeeping Missions*
+- [**Unauthorized 2026 U.S.–Israel Iran War, Khamenei Killing & Hidden War Costs**](../by_topic/foreign-policy-nato-and-wars/us-israel-2026-iran-war-and-khamenei-assassination.md) — *End Unauthorized Wars & Repeal Blank-Check War Powers*
 
 ### [Transportation](../../../4.%20Domestic%20Agenda/1.%20Economic/7.%20Infrastructure/1.%20Transportation.md) (5)
 
@@ -689,12 +739,13 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Rescinding EMTALA Emergency-Room Abortion Guidance & Gutting Clinic Protection**](../by_topic/civil-rights-women-and-lgbtq/rescinding-emtala-emergency-abortion-guidance-and-face-act.md) — *Enforce Nationwide EMTALA Care, Protect Clinics & Guarantee Mifepristone Access*
 - [**Reinstating the Global Gag Rule & Freezing Title X Domestic Family-Planning Grants**](../by_topic/civil-rights-women-and-lgbtq/global-gag-rule-and-title-x-family-planning-cuts.md) — *Permanently Repeal the Global Gag Rule & Fully Fund Title X*
 
-### [DOGE, Office of Personnel Management (OPM), GSA](../../../Agencies/DOGE_OPM_GSA.md) (4)
+### [DOGE, Office of Personnel Management (OPM), GSA](../../../Agencies/DOGE_OPM_GSA.md) (5)
 
 - [**Chaotic GSA Mass Lease Cancellations & Public-Building Fire Sales**](../by_topic/doge-and-civil-service-purges/gsa-federal-building-and-lease-selloff.md) — *Public Stewardship of Federal Buildings & Transparent GSA Procurement*
 - [**Relocating USDA Research Agencies to Force Scientist Resignations**](../by_topic/doge-and-civil-service-purges/usda-ers-nifa-kansas-city-relocation.md) — *Protect Federal Scientific Agencies From Forced Relocations*
 - [**Relocating BLM Headquarters to Grand Junction to Hollow Out Staff**](../by_topic/doge-and-civil-service-purges/blm-hq-relocation-grand-junction.md) — *Restore Career Public-Lands Leadership & Expertise*
 - [**Weaponizing OPM '5 Things You Did Last Week' Harassment Emails**](../by_topic/doge-and-civil-service-purges/weaponizing-opm-five-things-loyalty-emails.md) — *End Unlawful OPM Surveillance & Protect Nonpartisan Civil Service*
+- [**EO 14410: Operationalizing 'Schedule Policy/Career' to Purge Civil Servants**](../by_topic/doge-and-civil-service-purges/eo-14410-implementing-schedule-policy-career-civil-service-purge-2026.md) — *Restore Merit Civil Service & Outlaw Schedule F*
 
 ### [Expand Public Housing](../../../4.%20Domestic%20Agenda/1.%20Economic/3.%20Housing%20Affordability/6.%20Expand%20Public%20Housing.md) (4)
 
@@ -724,12 +775,13 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Unilateral North Korea Concessions Amid Expanding Missile Arsenal**](../by_topic/foreign-policy-nato-and-wars/unilateral-north-korea-concessions-missile-expansion.md) — *Pursue Verifiable Arms Control & Allied Deterrence*
 - [**Letting the New START Nuclear Arms-Control Treaty Expire Without Replacement**](../by_topic/foreign-policy-nato-and-wars/letting-new-start-nuclear-treaty-expire.md) — *Negotiate Binding Multilateral Nuclear Caps & Verification*
 
-### [Ocean](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md) (4)
+### [Ocean Governance & Deep-Sea Protection](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/2.%20Ocean.md) (5)
 
 - [**Fast-Tracking Deep-Sea Seabed Mining & Gutting Appliance Efficiency Standards**](../by_topic/climate-epa-and-public-lands/deep-sea-mining-and-repealing-appliance-efficiency-standards.md) — *Enforce Ocean Ecosystem Moratoriums & Modern Efficiency Standards*
 - [**Revoking the National Ocean Policy to Favor Resource Extraction**](../by_topic/climate-epa-and-public-lands/revoking-obama-ocean-policy-eo-13840.md) — *Restore Science-Based Ocean Stewardship & Conservation*
 - [**Proposing to Open Nearly All U.S. Coasts to Offshore Oil Drilling**](../by_topic/climate-epa-and-public-lands/opening-coasts-to-offshore-oil-drilling.md) — *Ban New Offshore Oil Leasing & Protect Coastal Economies*
 - [**Weakening Post-Deepwater Horizon Blowout-Preventer Safety Rules**](../by_topic/climate-epa-and-public-lands/weakening-deepwater-horizon-blowout-preventer-rules.md) — *Mandate Strict Offshore Drilling Safety & Accountability*
+- [**Invoking War Powers for Domestic Oil & 32M-Acre Deep-Sea Mining Off American Samoa**](../by_topic/climate-epa-and-public-lands/war-powers-domestic-petroleum-and-deep-sea-mining-american-samoa-2026.md) — *Ban Destructive Deep-Sea Mining & Abuse of War Powers*
 
 ### [Department of Veterans Affairs (VA)](../../../Departments/VA.md) (3)
 
@@ -737,17 +789,18 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Firing VA Healthcare Workers & Pushing 80,000-Position VA Cuts**](../by_topic/doge-and-civil-service-purges/gutting-va-healthcare-and-crisis-staff.md) — *Protect & Fully Staff Public VA Hospitals Alongside Universal Healthcare*
 - [**Cutting VA PACT Act, Toxic-Exposure & Mental-Health Staffing Targets**](../by_topic/healthcare-covid-and-public-health/cutting-va-pact-act-and-veterans-mental-health-staffing.md) — *Fully Staff VA Medical Centers, PACT Act Claims & Crisis Lines*
 
-### [Establish Ubi](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/2.%20Establish%20Ubi.md) (3)
+### [Establish Universal Basic Income](../../../4.%20Domestic%20Agenda/1.%20Economic/1.%20Income%20Inequality/2.%20Establish%20Ubi.md) (3)
 
 - [**Slashing SNAP Food Assistance for Low-Income Families & Seniors**](../by_topic/taxes-debt-and-safety-net-cuts/slashing-snap-food-assistance-for-working-families.md) — *Universal Basic Income & Fully Funded Nutrition Security*
 - [**Eliminating Entire Staff of LIHEAP Low-Income Heating & Cooling Aid**](../by_topic/taxes-debt-and-safety-net-cuts/eliminating-liheap-home-heating-and-cooling-assistance.md) — *Guarantee Universal Basic Utilities & Income Security*
 - [**Excluding Poorest Families From Child Tax Credits & Starving Childcare Grants**](../by_topic/taxes-debt-and-safety-net-cuts/blocking-refundable-child-tax-credit-and-childcare-aid.md) — *Universal Basic Income, Fully Refundable Child Credits & Universal Childcare*
 
-### [Federal Budget](../../../Federal%20budget.md) (3)
+### [Federal Budget](../../../Federal%20budget.md) (4)
 
 - [**35-Day Longest Federal Shutdown in U.S. History Over Border Wall**](../by_topic/doge-and-civil-service-purges/shutdown-2018-2019-longest-35-days.md) — *Automatic Continuing Resolutions to End Shutdown Hostage-Taking*
 - [**Shutting Down OMB's Public Federal Spending Apportionment Database**](../by_topic/doge-and-civil-service-purges/shutting-down-public-omb-federal-spending-database.md) — *Enforce Real-Time Public Spending Transparency & Anti-Impoundment Laws*
 - [**2025 'One Big Beautiful Bill' Extending Billionaire Cuts via Safety-Net Austerity**](../by_topic/taxes-debt-and-safety-net-cuts/2025-reconciliation-tax-and-austerity-bill.md) — *Balanced Progressive Federal Budget Taxing Concentrated Wealth*
+- [**OMB Secret Spending Defiance & Threatening Sanctuary-State Funding Cutoffs**](../by_topic/taxes-debt-and-safety-net-cuts/omb-illegal-secret-spending-and-sanctuary-state-funding-blackmail-2026.md) — *Mandate Live Public Spending Ledgers & End Impoundment*
 
 ### [National Debt](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/1.%20National%20Debt.md) (3)
 
@@ -755,23 +808,26 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Adding \$7.8 Trillion to the National Debt in Term 1**](../by_topic/taxes-debt-and-safety-net-cuts/7-8-trillion-term-1-national-debt-explosion.md) — *Responsible Progressive Revenue & Productive Public Investment*
 - [**Using Debt-Ceiling Brinkmanship to Force Austerity & Safety-Net Cuts**](../by_topic/taxes-debt-and-safety-net-cuts/debt-ceiling-brinkmanship-for-austerity-cuts.md) — *Abolish Debt-Ceiling Hostage-Taking & Fund Budgets Fairly*
 
-### [Peaceful Resistance Guide](../../10.%20Peaceful%20Resistance%20Guide.md) (3)
+### [Peaceful Resistance & Protest Rights](../../10.%20Peaceful%20Resistance%20Guide.md) (4)
 
 - [**Telling the Proud Boys to 'Stand Back and Stand By'**](../by_topic/election-subversion-and-jan-6/proud-boys-stand-back-and-stand-by.md) — *Counter Violent Extremism & Protect Democratic Institutions*
 - [**Targeting Student Journalists & Suppressing Campus Free Assembly**](../by_topic/education-and-campus-attacks/targeting-student-journalists-and-campus-assembly.md) — *Safeguard First Amendment Speech & Campus Assembly Rights*
 - [**Retaliating Against Whistleblowers & Gutting the Office of Special Counsel**](../by_topic/press-freedom-and-censorship/retaliating-against-government-whistleblowers.md) — *Ironclad Whistleblower Protections & Independent Special Counsel*
+- [**Conspiracy Charges Against 15 Minneapolis Anti-ICE Protesters & Olympian David Hearn**](../by_topic/weaponized-doj-and-rule-of-law/charging-minneapolis-ice-protesters-and-indicting-olympian-david-hearn-2026.md) — *Protect Peaceful Protest & Drop Retaliatory Indictments*
 
-### [Preventing Future Wars Through Diplomacy, Arms Control](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/4.%20Preventing%20Future%20Wars.md) (3)
+### [Preventing Future Wars Through Diplomacy, Arms Control](../../../5.%20Foreign%20Policy/3.%20Defense,%20Peace%20and%20Security/4.%20Preventing%20Future%20Wars.md) (4)
 
 - [**Assassinating Iranian Gen. Qasem Soleimani Without Congressional Authorization**](../by_topic/foreign-policy-nato-and-wars/soleimani-assassination-and-escalation-without-congress.md) — *Strict War Powers Enforcement & Congressional Consent for Force*
 - [**Unauthorized Military Strikes on Iran & Lethal Strikes on Unverified Maritime Vessels**](../by_topic/foreign-policy-nato-and-wars/unilateral-strikes-on-iran-and-unauthorized-caribbean-strikes.md) — *Strict War Powers Enforcement, Repeal Zombie AUMFs & Enforce Maritime Law*
 - [**Threatening Unilateral Military Intervention in Mexico & Escalating in Venezuela**](../by_topic/foreign-policy-nato-and-wars/threatening-military-intervention-mexico-and-venezuela.md) — *Respect Sovereignty & End Unilateral Hemispheric Force*
+- [**Unauthorized Caracas Raid Capturing Maduro & Claiming 65B Barrels of Venezuelan Oil**](../by_topic/foreign-policy-nato-and-wars/unauthorized-caracas-raid-capturing-maduro-and-venezuelan-oil-seizure-2026.md) — *Ban Regime-Change Raids & Resource-Extraction Imperialism*
 
-### [Reforming International Institutions](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/5.%20Reforming%20International%20Institutions.md) (3)
+### [Reforming International Institutions](../../../5.%20Foreign%20Policy/4.%20Diplomacy,%20Law%20and%20Human%20Rights/5.%20Reforming%20International%20Institutions.md) (4)
 
 - [**Sanctioning International Criminal Court Prosecutors & Quitting UN Rights Bodies**](../by_topic/foreign-policy-nato-and-wars/sanctioning-international-criminal-court-and-quitting-un-bodies.md) — *Support International War-Crimes Accountability & Strengthen UN Institutions*
 - [**Withdrawing from UNESCO and the UN Human Rights Council**](../by_topic/foreign-policy-nato-and-wars/quitting-unesco-and-un-human-rights-council.md) — *Rejoin & Reform Multilateral Human-Rights Institutions*
 - [**Withdrawing From Global Health, Climate & UN Human-Rights Bodies (EO 14199)**](../by_topic/foreign-policy-nato-and-wars/withdrawing-from-unhrc-who-and-rights-treaties.md) — *Rejoin WHO, UN Human-Rights Bodies & Multilateral Treaties*
+- [**Unilateral 'Board of Peace' Scheme Attempting to Replace UN Oversight in Gaza**](../by_topic/foreign-policy-nato-and-wars/gaza-board-of-peace-replacing-un-oversight-2026.md) — *Rebuild Multilateral Peacekeeping Through the UN*
 
 ### [Resilient, Sustainable, Ethical Global Supply Chains](../../../5.%20Foreign%20Policy/5.%20International%20Economic%20Policy/3.%20Global%20Supply%20Chains.md) (3)
 
@@ -790,25 +846,27 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 - [**Retaliatory Farm Export Collapse & \$28 Billion Taxpayer Bailouts**](../by_topic/tariffs-and-trade-wars/term1-farm-retaliation-and-28-billion-bailouts.md) — *Stable Family-Farm Parity & Predictable Export Trade Policy*
 - [**Cutting SNAP Food-Aid Waivers for Struggling Unemployed Adults**](../by_topic/taxes-debt-and-safety-net-cuts/cutting-snap-work-waiver-flexibility-2019.md) — *Strengthen SNAP Food Assistance & Remove Punitive Barriers*
 
-### [Carbon Tax](../../../4.%20Domestic%20Agenda/3.%20Environmental/2.%20Carbon%20Tax.md) (2)
+### [Carbon Pricing & Greenhouse Gas Standards](../../../4.%20Domestic%20Agenda/3.%20Environmental/2.%20Carbon%20Tax.md) (3)
 
 - [**Repealing Oil & Gas Methane-Leak Standards & Waste Fees**](../by_topic/climate-epa-and-public-lands/repealing-methane-leak-and-flaring-rules.md) — *Enforce Progressive Carbon & Methane Pollution Pricing*
 - [**Suing States (New York, Vermont) Over Climate Superfund Polluter-Pays Laws**](../by_topic/climate-epa-and-public-lands/doj-lawsuits-against-ny-vt-climate-superfund-laws.md) — *Defend State Polluter-Pays Laws & Carbon Pricing*
+- [**EPA Repeals 2009 Greenhouse Gas Endangerment Finding & 'Dept. of War' Coal Order**](../by_topic/climate-epa-and-public-lands/epa-repeals-greenhouse-gas-endangerment-finding-and-coal-war-order-2026.md) — *Codify Greenhouse Gas Regulation & Carbon Pricing*
 
 ### [Closing the Gender & Racial Pay Gap](../../../4.%20Domestic%20Agenda/2.%20Social/1.%20Rights/4.%20Women%E2%80%99s%20Rights/4.%20Pay%20inequality.md) (2)
 
 - [**Gutting OFCCP Equal-Pay Enforcement & Shrinking DOL Women's Workforce Oversight**](../by_topic/labor-unions-and-consumer-protection/gutting-ofccp-equal-pay-and-womens-bureau-capacity.md) — *Restore Contractor Equal-Pay Audits & Pay Transparency*
 - [**Halting EEOC Pay-Data Collection & Dropping Transgender Worker Suits**](../by_topic/civil-rights-women-and-lgbtq/rolling-back-eeoc-workplace-harassment-and-pay-equity.md) — *Mandate Transparent Pay Equity Reporting & Full EEOC Enforcement*
 
-### [Federal reserve](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/5.%20Federal%20reserve.md) (2)
+### [Federal Reserve Independence & Accountability](../../../4.%20Domestic%20Agenda/1.%20Economic/6.%20Financial/5.%20Federal%20reserve.md) (2)
 
 - [**Firing Surface Transportation Board, NCUA & Independent Financial Regulators**](../by_topic/doge-and-civil-service-purges/purging-stb-ncua-and-fdic-independent-board-members.md) — *Codify For-Cause Removal & Independence for Financial and Safety Boards*
 - [**Intimidating the Federal Reserve & Threatening to Fire Chair Powell**](../by_topic/taxes-debt-and-safety-net-cuts/attacking-federal-reserve-independence.md) — *Protect Central Bank Independence With Full-Employment Accountability*
 
-### [Honoring Native American Treaties](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md) (2)
+### [Honoring Native American Treaties](../../../4.%20Domestic%20Agenda/4.%20Political%20Reform/5.%20Honor%20Treaties.md) (3)
 
 - [**Fast-Tracking the Dakota Access Pipeline Over Tribal Objections**](../by_topic/climate-epa-and-public-lands/fast-tracking-dakota-access-pipeline.md) — *Honor Tribal Treaties & Require Full Environmental Reviews*
 - [**Undermining Indigenous Treaties, Sacred Sites & Tribal Sovereignty**](../by_topic/civil-rights-women-and-lgbtq/undermining-indigenous-treaties-and-tribal-sovereignty.md) — *Honor All Tribal Treaties, Sacred Lands & Fully Fund Tribal Services*
+- [**Border-Wall Bulldozers Cutting Through Ancient Las Playas Intaglio Indigenous Geoglyph**](../by_topic/immigration-and-border-abuses/border-wall-destroying-las-playas-intaglio-indigenous-geoglyph-2026.md) — *Halt Border Wall Waivers & Honor Tribal Heritage Treaties*
 
 ### [Leading the Global Response to the Climate Change Crisis](../../../5.%20Foreign%20Policy/6.%20Climate,%20Environment%20and%20Global%20Commons/1.%20Global%20Climate%20Crisis.md) (2)
 
@@ -837,13 +895,15 @@ The same [649 individual harm pages](../by_topic/index.md), regrouped under the 
 
 - [**Embracing Dictators & Shielding Mohammed bin Salman After Khashoggi's Murder**](../by_topic/foreign-policy-nato-and-wars/embracing-autocrats-and-shielding-khashoggi-murder.md) — *End Autocrat Appeasement & Condition Partnerships on Human Rights*
 
-### [End Mass Incarceration](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md) (1)
+### [End Mass Incarceration (FDCEA)](../../../4.%20Domestic%20Agenda/2.%20Social/5.%20Criminal%20Justice%20Reform/2.%20End%20Mass%20Incarceration.md) (2)
 
 - [**Resuming Federal Execution Spree & Expanding For-Profit Private Prisons**](../by_topic/weaponized-doj-and-rule-of-law/reviving-federal-executions-and-private-prisons.md) — *Enact FDCEA: Abolish Private Prisons, End Cash Bail & Decarcerate*
+- [**November 2026 Executive Directive Accelerating Federal Capital Executions**](../by_topic/weaponized-doj-and-rule-of-law/eo-capital-punishment-expeditious-executions-2026.md) — *Abolish the Federal Death Penalty*
 
-### [Gas](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md) (1)
+### [Sustainable Extraction & Fossil-Fuel Royalties](../../../4.%20Domestic%20Agenda/1.%20Economic/5.%20Sustainable%20Extraction/3.%20Gas.md) (2)
 
 - [**Opening the Arctic National Wildlife Refuge & Public Lands to Drilling**](../by_topic/climate-epa-and-public-lands/opening-anwr-and-public-lands-to-fossil-fuel-drilling.md) — *End New Fossil-Fuel Leasing on Public Lands & Waters*
+- [**EO 14408 & DOI Arctic Drilling Blitz: Opening NPR-A & Cutting Fossil-Fuel Royalties**](../by_topic/climate-epa-and-public-lands/arctic-npra-public-lands-oil-drilling-and-royalty-giveaway-2026.md) — *End Public-Land Oil Giveaways & Restore Royalty Rates*
 
 ### [Long-Term Mental Healthcare Reform](../../../4.%20Domestic%20Agenda/6.%20Healthcare/4.%20Mental%20Health/7.%20Long%20Term%20Care.md) (1)
 
