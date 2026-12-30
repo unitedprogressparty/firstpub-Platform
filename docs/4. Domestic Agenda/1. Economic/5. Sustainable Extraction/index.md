@@ -23,7 +23,7 @@ import UppChart from '@site/src/components/Charts/UppChart';
 
 <UppChart id="critical-minerals-import-reliance" />
 
-Modern economies run on physical minerals, ocean resources, and transitional fuels—the question is never whether society extracts them, but whether corporations strip ecosystems for short-term payouts while leaving communities with poisoned water and stranded liabilities.
+Building clean grids, modern rail, and domestic electronics still requires physical minerals—yet some resources belong safely untouched on the ocean floor, fossil fuels must be phased down cleanly, and every active site must answer to public stewardship. Wherever extraction takes place, the test is clear: do corporations strip ecosystems for quick payouts and leave poisoned water behind, or do public standards protect workers, watersheds, and taxpayers?
 
 <UppChart id="methane-emissions-by-sector" />
 
@@ -31,10 +31,10 @@ Modern economies run on physical minerals, ocean resources, and transitional fue
 
 <UppChart id="global-deforestation-by-region" />
 
-The United Progress Party puts resource extraction under strict public stewardship: domestic supply chains for clean energy and infrastructure built with high labor and environmental standards, zero unbonded corporate cleanup dumping, fair public royalties for shared national resources, and durable transition support for extraction communities.
+The United Progress Party puts resource extraction under strict public accountability: clean domestic critical-mineral supply chains with strong union and environmental standards, full upfront reclamation bonds so corporations can never abandon toxic cleanup sites to taxpayers, fair public royalties for shared national resources, a precautionary pause on deep-sea seabed mining, and funded economic transition plans for fossil-fuel communities.
 
 ## Contents
 
-- [**Mineral Extraction**](./1.%20Mineral.md) — Clean critical-mineral supply chains with strict safety, reclamation, and royalty rules.
-- [**Ocean Resources**](./2.%20Ocean.md) — Protecting marine ecosystems and opposing reckless deep-sea seabed mining.
-- [**Natural Gas Transition**](./3.%20Gas.md) — Rapid methane-leak enforcement and managed phase-down toward clean baseload power.
+- [**Mineral Extraction**](./1.%20Mineral.md) — Clean critical-mineral supply chains with strict safety, upfront reclamation bonds, and fair public royalties.
+- [**Ocean Resources**](./2.%20Ocean.md) — Ratifying UNCLOS, holding a precautionary pause on deep-sea mining, and protecting marine ecosystems and fisheries.
+- [**Natural Gas Transition**](./3.%20Gas.md) — Rapid methane-leak enforcement and a managed phase-down toward clean baseload power.
